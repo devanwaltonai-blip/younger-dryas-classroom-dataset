@@ -20,6 +20,6 @@ The original files (`raw/`, about 1.3 GB) are not in this repository. The script
 
 ## 3. Code, website and media
 
-The build scripts (`scripts/`), the website (`docs/`) and the three films were made for this project. The films use a synthetic narration voice. Any illustrations on the website are AI-generated and are labelled as imagined scenes. No licence has been chosen for this material yet; until one is added, please ask before reusing it outside a classroom.
+The build scripts (`scripts/`), the website (`docs/`) and the three films were made for this project. The films are drawn by `scripts/site/make_videos.py` from the dataset itself and use a synthetic narration voice (ElevenLabs). The four illustrations in `docs/img/art/` were made with Midjourney, are captioned on the site as imagined scenes, and are subject to Midjourney's terms. No licence has been chosen for this material yet; until one is added, please ask before reusing it outside a classroom.
 
 Two website assets are derived from third-party data and carry its terms: `docs/img/blinkerwall_*.png` (Geersen et al. 2024, CC BY 4.0) and `docs/img/points/` (Hess, Matzig and Riede 2024; see `docs/data/points.json`).

@@ -47,6 +47,8 @@ For teaching, use the cleaned tables in `classroom/`: 50 CSV files (105,000 rows
 3. `python -I scripts/build/build_all.py` rebuilds every table in `classroom/` and runs the checks.
 4. `python -I scripts/site/build_map_assets.py` and `python -I scripts/site/build_site_data.py` refresh the website's data (the first also needs `pyshp` and `pyproj`).
 
+5. `python -I scripts/site/make_videos.py` re-renders the three films from the same data files and the narration audio in `docs/media/` (needs an ffmpeg binary).
+
 The AI coding is not repeated on a rebuild; the saved answers in `classroom/ai_coding/_cache/` are reused. To repeat it you need your own API keys in a `.env` file, which is never committed.
 
 Several quantities in `classroom/` were constructed for teaching and are not published results: the 100-year sea-level curve, drowned-land areas, the habitat model, the date-density index with its constant-population comparison, and approximate ages for American point styles. Each is flagged in `classroom/tables.csv`.
