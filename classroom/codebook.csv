@@ -1,0 +1,713 @@
+table,file,column,meaning,unit,example
+region_period_summary,region_period_summary.csv,region_id,Region (see regions.csv),,LEV_S
+region_period_summary,region_period_summary.csv,period,"late_glacial, bolling_allerod, younger_dryas or early_holocene",,late_glacial
+region_period_summary,region_period_summary.csv,older_limit_calBP,Start of the period within the study window,cal BP,16000
+region_period_summary,region_period_summary.csv,younger_limit_calBP,End of the period within the study window,cal BP,14650
+region_period_summary,region_period_summary.csv,centuries,"Length of the period in 100-year bins: periods differ in length, so compare rates, not totals",count,13
+region_period_summary,region_period_summary.csv,regional_temp_C,Average regional temperature (LGMR),deg C,16.24
+region_period_summary,region_period_summary.csv,regional_temp_vs_BA_C,The same relative to the Bolling-Allerod,deg C,-2.09
+region_period_summary,region_period_summary.csv,model_map_temp_C,Mean annual temperature of the region from the PaleoClim model map for the period (a second opinion; see places/regional_model_climate.csv),deg C,15.1
+region_period_summary,region_period_summary.csv,model_map_winter_temp_C,Mean temperature of the coldest three months from the same map,deg C,5.6
+region_period_summary,region_period_summary.csv,model_map_precip_mm,Yearly precipitation from the same map,mm,242
+region_period_summary,region_period_summary.csv,pollen_july_temp_anomaly_C,Average pollen-based July temperature anomaly,deg C,
+region_period_summary,region_period_summary.csv,local_climate_index,Average of the local record's index (positive = milder),standard deviations,-0.61
+region_period_summary,region_period_summary.csv,sea_level_m,Average global sea level,m,-96.3
+region_period_summary,region_period_summary.csv,density_index,Average density of dated occupation (1 = the region's average over the whole window),ratio,0.427
+region_period_summary,region_period_summary.csv,constant_population_index,What that would be with no change in population,ratio,1.007
+region_period_summary,region_period_summary.csv,n_dates,Usable dates with a median in the period,count,16
+region_period_summary,region_period_summary.csv,dates_per_century,n_dates divided by centuries,dates per 100 years,1.2
+region_period_summary,region_period_summary.csv,n_sites,Sites with a usable date in the period,count,13
+region_period_summary,region_period_summary.csv,sites_also_dated_in_previous_period,How many of those sites also have a date in the period before,count,
+region_period_summary,region_period_summary.csv,share_of_previous_sites_still_dated_pct,"Of the sites dated in the previous period, the share that also have a date in this one",percent,
+region_period_summary,region_period_summary.csv,n_fauna_dates_extinct,Dated finds of now-extinct large mammal species,count,0
+region_period_summary,region_period_summary.csv,n_fauna_dates_surviving,Dated finds of surviving large mammal species,count,0
+region_timeline_100yr,region_timeline_100yr.csv,region_id,Region (see regions.csv),,LEV_S
+region_timeline_100yr,region_timeline_100yr.csv,bin_calBP,Midpoint of the 100-year bin,cal BP,15950
+region_timeline_100yr,region_timeline_100yr.csv,period,Named period,,late_glacial
+region_timeline_100yr,region_timeline_100yr.csv,greenland_temp_C,"Temperature on the Greenland ice sheet (GISP2 ice core): the same for every region, the pacemaker of the North Atlantic",deg C,-49
+region_timeline_100yr,region_timeline_100yr.csv,greenland_d18o,Oxygen-isotope ratio of Greenland ice (NGRIP): higher means warmer; the same for every region,per mil,-41.56
+region_timeline_100yr,region_timeline_100yr.csv,regional_temp_C,"Mean annual temperature of the region from the LGMR reconstruction, interpolated from 200-year steps",deg C,15.94
+region_timeline_100yr,region_timeline_100yr.csv,regional_temp_vs_BA_C,regional_temp_C minus the region's Bolling-Allerod average,deg C,-2.38
+region_timeline_100yr,region_timeline_100yr.csv,pollen_july_temp_anomaly_C,"July temperature from fossil pollen relative to each site's average; one value per 500 years, repeated; blank if fewer than 5 sites",deg C,
+region_timeline_100yr,region_timeline_100yr.csv,pollen_n_sites,Pollen sites behind that value,count,
+region_timeline_100yr,region_timeline_100yr.csv,local_record_id,The nearest detailed climate record (see climate/climate_records.csv); blank where the collection has none nearby,,soreq_cave_d18o
+region_timeline_100yr,region_timeline_100yr.csv,local_climate_index,"That record's 100-year value as a z-score, flipped where needed so that positive always means milder (warmer or wetter) and negative harsher",standard deviations,-1.63
+region_timeline_100yr,region_timeline_100yr.csv,sea_level_m,Global sea level relative to today: the same for every region,m,-96.3
+region_timeline_100yr,region_timeline_100yr.csv,sea_rise_this_century_m,Rise since the previous bin,m per 100 years,0
+region_timeline_100yr,region_timeline_100yr.csv,date_density,Dated occupation phases in the century (see people/date_density_100yr.csv),site phases,1.267
+region_timeline_100yr,region_timeline_100yr.csv,density_index,date_density relative to the region's average (1 = average),ratio,0.442
+region_timeline_100yr,region_timeline_100yr.csv,constant_population_index,What density_index would do with no change in population at all,ratio,1.015
+region_timeline_100yr,region_timeline_100yr.csv,n_dates,Usable archaeological dates with a median in the bin,count,1
+region_timeline_100yr,region_timeline_100yr.csv,n_sites,Sites with such a date,count,1
+region_timeline_100yr,region_timeline_100yr.csv,n_fauna_dates_extinct,"Dated finds of large mammals of species now extinct, in the region",count,0
+region_timeline_100yr,region_timeline_100yr.csv,n_fauna_dates_surviving,"Dated finds of large mammals of species that survive today, in the region",count,0
+regions,regions.csv,region_id,Short code used in every table,,LEV_S
+regions,regions.csv,region_name,Name,,Southern Levant
+regions,regions.csv,lon_min,Western edge of the box,decimal degrees,34
+regions,regions.csv,lat_min,Southern edge,decimal degrees,29
+regions,regions.csv,lon_max,Eastern edge,decimal degrees,37
+regions,regions.csv,lat_max,Northern edge,decimal degrees,33.5
+regions,regions.csv,why_included,What makes the region interesting for the Younger Dryas,,"Natufian heartland: Israel, Palestine, Jordan"
+regions,regions.csv,n_usable_dates,"Usable archaeological radiocarbon dates, 16,000-8,000 cal BP",count,862
+regions,regions.csv,n_dated_sites,Sites they come from,count,130
+regions,regions.csv,n_fauna_dates,Large-mammal dates in the region,count,10
+regions,regions.csv,n_adna_individuals,People with ancient DNA,count,24
+regions,regions.csv,climate_records_inside,Climate records located inside the box,,soreq_cave_d18o
+regions,regions.csv,local_record_id,Record used for local_climate_index in region_timeline_100yr.csv (may lie just outside the box),,soreq_cave_d18o
+climate_records,climate/climate_records.csv,record_id,Short name used to join the three climate tables,,ngrip_d18o
+climate_records,climate/climate_records.csv,record_name,Full name of the record,,NGRIP ice core oxygen isotopes
+climate_records,climate/climate_records.csv,archive,"What the record was measured in: ice core, cave, lake sediment, lake level, ocean sediment, or reconstruction",,ice core
+climate_records,climate/climate_records.csv,lat,Latitude of the site (blank for global reconstructions),decimal degrees,75.1
+climate_records,climate/climate_records.csv,lon,Longitude of the site,decimal degrees,-42.32
+climate_records,climate/climate_records.csv,region_id,"Region the site falls in, if any (see regions.csv)",,
+climate_records,climate/climate_records.csv,variable,What was measured,,d18O of ice
+climate_records,climate/climate_records.csv,unit,Unit of the value column,,per mil
+climate_records,climate/climate_records.csv,higher_value_means,"Plain-language reading of a HIGHER value. Capitals mark records where higher means colder, drier or weaker",,warmer air over Greenland
+climate_records,climate/climate_records.csv,n_points_in_window,"Measurements between 16,000 and 8,000 cal BP",count,400
+climate_records,climate/climate_records.csv,oldest_age_in_window,Oldest measurement inside the window,cal BP,15990
+climate_records,climate/climate_records.csv,youngest_age_in_window,Youngest measurement inside the window,cal BP,8010
+climate_records,climate/climate_records.csv,typical_spacing_years,Average gap between measurements inside the window,years,20
+climate_records,climate/climate_records.csv,bins_with_data,How many of the eighty 100-year bins contain at least one measurement,count,80
+climate_records,climate/climate_records.csv,mean_bolling_allerod,"Mean of the binned values, 14,650-12,850 cal BP",record unit,-38.603
+climate_records,climate/climate_records.csv,mean_younger_dryas,"Mean of the binned values, 12,850-11,650 cal BP",record unit,-40.648
+climate_records,climate/climate_records.csv,mean_early_holocene,"Mean of the binned values, 11,650-8,000 cal BP",record unit,-35.688
+climate_records,climate/climate_records.csv,change_into_younger_dryas,mean_younger_dryas minus mean_bolling_allerod,record unit,-2.045
+climate_records,climate/climate_records.csv,source_id,Row in catalog/sources.csv with the citation and licence,,CL01
+climate_records,climate/climate_records.csv,caveat,What to keep in mind when using this record,,The reference record that defines the Younger Dryas. Original ages are before AD 2000; 50 years subtracted.
+climate_100yr,climate/climate_100yr.csv,record_id,Record (see climate_records.csv),,ngrip_d18o
+climate_100yr,climate/climate_100yr.csv,bin_calBP,Midpoint of the 100-year bin,cal BP,15950
+climate_100yr,climate/climate_100yr.csv,period,Named period the bin falls in,,late_glacial
+climate_100yr,climate/climate_100yr.csv,value,Mean of the measurements in the bin,see climate_records.csv,-41.558
+climate_100yr,climate/climate_100yr.csv,n_points,Measurements averaged,count,5
+climate_100yr,climate/climate_100yr.csv,z_score,"Value minus the record's mean over 16,000-8,000, divided by its standard deviation: lets records in different units share an axis",standard deviations,-1.297
+climate_series,climate/climate_series.csv,record_id,Record (see climate_records.csv),,ngrip_d18o
+climate_series,climate/climate_series.csv,age_calBP,Age of the measurement,cal BP,6510
+climate_series,climate/climate_series.csv,value,Measured value in the record's own unit,see climate_records.csv,-35.01
+climate_series,climate/climate_series.csv,period,Named period the age falls in,,early_holocene
+regional_temperature_200yr,places/regional_temperature_200yr.csv,region_id,Region (see regions.csv),,AFR_N
+regional_temperature_200yr,places/regional_temperature_200yr.csv,age_calBP,Midpoint of a 200-year step,cal BP,15900
+regional_temperature_200yr,places/regional_temperature_200yr.csv,period,Named period,,late_glacial
+regional_temperature_200yr,places/regional_temperature_200yr.csv,temp_C,Mean annual air temperature averaged over the region's box,deg C,18.26
+regional_temperature_200yr,places/regional_temperature_200yr.csv,temp_uncertainty_C,Spread (one standard deviation) across the 500 versions of the reconstruction,deg C,0.52
+regional_temperature_200yr,places/regional_temperature_200yr.csv,temp_vs_bolling_allerod_C,temp_C minus the region's own Bolling-Allerod average: negative means colder than the warm interval before the Younger Dryas,deg C,-1.41
+regional_temperature_200yr,places/regional_temperature_200yr.csv,n_grid_cells,Grid cells averaged (each about 2.5 by 1.9 degrees),count,286
+regional_model_climate,places/regional_model_climate.csv,region_id,Region (see regions.csv),,LEV_S
+regional_model_climate,places/regional_model_climate.csv,map_period,"late_glacial (Heinrich Stadial 1), bolling_allerod, younger_dryas, early_holocene or present",,late_glacial
+regional_model_climate,places/regional_model_climate.csv,map_years,Years the map averages over,,"17,000-14,700 cal BP (Heinrich Stadial 1)"
+regional_model_climate,places/regional_model_climate.csv,temp_annual_C,"Mean annual temperature, averaged over the land in the region's box",deg C,15.1
+regional_model_climate,places/regional_model_climate.csv,temp_warmest_quarter_C,"Mean temperature of the warmest three months, averaged over the land in the region's box",deg C,24
+regional_model_climate,places/regional_model_climate.csv,temp_coldest_quarter_C,"Mean temperature of the coldest three months, averaged over the land in the region's box",deg C,5.6
+regional_model_climate,places/regional_model_climate.csv,precip_annual_mm,"Total yearly precipitation, averaged over the land in the region's box",mm,241.9
+regional_model_climate,places/regional_model_climate.csv,precip_driest_quarter_mm,"Precipitation of the driest three months, averaged over the land in the region's box",mm,0
+regional_model_climate,places/regional_model_climate.csv,n_land_cells,Land grid cells averaged (18 km cells); changes between periods because coastlines and ice sheets moved,count,419
+pollen_climate_500yr,places/pollen_climate_500yr.csv,region_id,Region (see regions.csv),,ANAT
+pollen_climate_500yr,places/pollen_climate_500yr.csv,bin500_calBP,Midpoint of a 500-year bin,cal BP,15750
+pollen_climate_500yr,places/pollen_climate_500yr.csv,period,Named period of the midpoint,,late_glacial
+pollen_climate_500yr,places/pollen_climate_500yr.csv,july_temp_anomaly_C,"July temperature reconstructed from fossil pollen, as a difference from each site's own 16,000-8,000 average, then averaged over sites",deg C,0.68
+pollen_climate_500yr,places/pollen_climate_500yr.csv,annual_temp_anomaly_C,The same for mean annual temperature,deg C,-0.15
+pollen_climate_500yr,places/pollen_climate_500yr.csv,precip_anomaly_pct,"The same for yearly precipitation, as a percentage of each site's average",percent,-20.8
+pollen_climate_500yr,places/pollen_climate_500yr.csv,n_samples,Pollen samples averaged,count,6
+pollen_climate_500yr,places/pollen_climate_500yr.csv,n_sites,Lake and bog sites contributing,count,4
+key_sites_climate,places/key_sites_climate.csv,site_id,"Site (see curated/sites.csv for dates, culture and evidence)",,L01
+key_sites_climate,places/key_sites_climate.csv,site_name,Site name,,Ohalo II
+key_sites_climate,places/key_sites_climate.csv,region_id,Region (see regions.csv),,LEV_S
+key_sites_climate,places/key_sites_climate.csv,lat,Latitude,decimal degrees,32.72
+key_sites_climate,places/key_sites_climate.csv,lon,Longitude,decimal degrees,35.57
+key_sites_climate,places/key_sites_climate.csv,yd_relation,"Whether the site's occupation falls before, during or after the Younger Dryas (from curated/sites.csv)",,before
+key_sites_climate,places/key_sites_climate.csv,map_period,"Which climate map the row is read from: late_glacial, bolling_allerod, younger_dryas, early_holocene or present",,late_glacial
+key_sites_climate,places/key_sites_climate.csv,map_years,Years the map averages over,,"17,000-14,700 cal BP (Heinrich Stadial 1)"
+key_sites_climate,places/key_sites_climate.csv,temp_annual_C,"Mean annual temperature in that period, from the PaleoClim model maps",deg C,16.9
+key_sites_climate,places/key_sites_climate.csv,temp_warmest_quarter_C,"Mean temperature of the warmest three months in that period, from the PaleoClim model maps",deg C,24.2
+key_sites_climate,places/key_sites_climate.csv,temp_coldest_quarter_C,"Mean temperature of the coldest three months in that period, from the PaleoClim model maps",deg C,8.8
+key_sites_climate,places/key_sites_climate.csv,precip_annual_mm,"Total yearly precipitation in that period, from the PaleoClim model maps",mm,482
+key_sites_climate,places/key_sites_climate.csv,precip_driest_quarter_mm,"Precipitation of the driest three months in that period, from the PaleoClim model maps",mm,0
+dated_sites_climate,places/dated_sites_climate.csv,site_id,"Site (join to dated_sites.csv for name, position and dates)",,S00363
+dated_sites_climate,places/dated_sites_climate.csv,region_id,Region,,
+dated_sites_climate,places/dated_sites_climate.csv,periods_present,Which periods have dates at the site (copied from dated_sites.csv),,EH
+dated_sites_climate,places/dated_sites_climate.csv,temp_BA,"Modelled mean annual temperature, Bolling-Allerod",deg C,22.1
+dated_sites_climate,places/dated_sites_climate.csv,wintertemp_BA,"Modelled mean temperature of the coldest three months, Bolling-Allerod",deg C,20.6
+dated_sites_climate,places/dated_sites_climate.csv,precip_BA,"Modelled yearly precipitation, Bolling-Allerod",mm,1477
+dated_sites_climate,places/dated_sites_climate.csv,temp_YD,"Modelled mean annual temperature, Younger Dryas",deg C,22.6
+dated_sites_climate,places/dated_sites_climate.csv,wintertemp_YD,"Modelled mean temperature of the coldest three months, Younger Dryas",deg C,21.2
+dated_sites_climate,places/dated_sites_climate.csv,precip_YD,"Modelled yearly precipitation, Younger Dryas",mm,1587
+dated_sites_climate,places/dated_sites_climate.csv,temp_EH,"Modelled mean annual temperature, early Holocene",deg C,23.1
+dated_sites_climate,places/dated_sites_climate.csv,wintertemp_EH,"Modelled mean temperature of the coldest three months, early Holocene",deg C,22
+dated_sites_climate,places/dated_sites_climate.csv,precip_EH,"Modelled yearly precipitation, early Holocene",mm,1650
+dated_sites_climate,places/dated_sites_climate.csv,temp_change_into_YD,temp_YD minus temp_BA,deg C,0.5
+dated_sites_climate,places/dated_sites_climate.csv,wintertemp_change_into_YD,wintertemp_YD minus wintertemp_BA,deg C,0.6
+dated_sites_climate,places/dated_sites_climate.csv,precip_change_into_YD_pct,Change in yearly precipitation from BA to YD,percent,7.4
+sea_level_100yr,land_and_sea/sea_level_100yr.csv,bin_calBP,Midpoint of the 100-year bin,cal BP,15950
+sea_level_100yr,land_and_sea/sea_level_100yr.csv,period,Named period,,late_glacial
+sea_level_100yr,land_and_sea/sea_level_100yr.csv,sea_level_m,"Global sea level relative to today, from a curve fitted here through shallow-water corals from Barbados and Tahiti",m,-96.3
+sea_level_100yr,land_and_sea/sea_level_100yr.csv,rise_this_century_m,Rise since the previous (older) bin,m per 100 years,0
+sea_level_100yr,land_and_sea/sea_level_100yr.csv,sea_level_stack_m,"For comparison: a published stack of ocean-sediment records, which has only one value per 1,000 years, interpolated",m,-97.5
+sea_level_points,land_and_sea/sea_level_points.csv,place,"Barbados, Tahiti or Sunda Shelf",,Barbados
+sea_level_points,land_and_sea/sea_level_points.csv,sample,Sample name,,RGF15-19-3
+sea_level_points,land_and_sea/sea_level_points.csv,indicator,What was dated,,coral M. annularis
+sea_level_points,land_and_sea/sea_level_points.csv,age_calBP,Age,cal BP,20632
+sea_level_points,land_and_sea/sea_level_points.csv,age_error,"Age uncertainty where given (one sigma, or half the calibrated range)",years,31
+sea_level_points,land_and_sea/sea_level_points.csv,sea_level_m,Height of the indicator relative to today's sea level (negative = below),m,-119.3
+sea_level_points,land_and_sea/sea_level_points.csv,dating,Dating method,,uranium-thorium
+sea_level_points,land_and_sea/sea_level_points.csv,used_in_curve,yes if the point feeds the curve in sea_level_100yr.csv,,no
+sea_level_points,land_and_sea/sea_level_points.csv,reading,How to turn the indicator into a sea level,,"A coral species that can live 20 m or more down, corrected for uplift. Sea level was somewhere above this, possibly far above."
+sea_level_points,land_and_sea/sea_level_points.csv,source_id,Row in catalog/sources.csv,,CL19
+exposed_land_by_sea_level,land_and_sea/exposed_land_by_sea_level.csv,landscape_id,Drowned landscape (see curated/drowned_landscapes.csv),,D01
+exposed_land_by_sea_level,land_and_sea/exposed_land_by_sea_level.csv,landscape,Name,,Doggerland (southern North Sea)
+exposed_land_by_sea_level,land_and_sea/exposed_land_by_sea_level.csv,sea_level_m,"A sea level relative to today, in 5 m steps",m,0
+exposed_land_by_sea_level,land_and_sea/exposed_land_by_sea_level.csv,land_area_km2,Area inside the landscape's box that lies above that sea level,km2,107752
+exposed_land_by_sea_level,land_and_sea/exposed_land_by_sea_level.csv,extra_land_km2,land_area_km2 minus the land area at today's sea level: the ground that has since drowned,km2,0
+exposed_land_by_sea_level,land_and_sea/exposed_land_by_sea_level.csv,share_of_box_land_pct,Land as a share of the whole box,percent,27.4
+exposed_land_by_sea_level,land_and_sea/exposed_land_by_sea_level.csv,grid_resolution_m,Cell size of the seafloor grid used,m,488
+drowned_land_100yr,land_and_sea/drowned_land_100yr.csv,landscape_id,Drowned landscape,,D01
+drowned_land_100yr,land_and_sea/drowned_land_100yr.csv,landscape,Name,,Doggerland (southern North Sea)
+drowned_land_100yr,land_and_sea/drowned_land_100yr.csv,bin_calBP,Midpoint of the 100-year bin,cal BP,15950
+drowned_land_100yr,land_and_sea/drowned_land_100yr.csv,period,Named period,,late_glacial
+drowned_land_100yr,land_and_sea/drowned_land_100yr.csv,sea_level_m,Sea level from sea_level_100yr.csv,m,-96.3
+drowned_land_100yr,land_and_sea/drowned_land_100yr.csv,extra_land_km2,Land above the sea then that is under water now,km2,284054
+drowned_land_100yr,land_and_sea/drowned_land_100yr.csv,land_lost_this_century_km2,Land drowned since the previous (older) bin,km2 per 100 years,0
+radiocarbon_dates,people/radiocarbon_dates.csv,date_id,Row identifier,,D00001
+radiocarbon_dates,people/radiocarbon_dates.csv,site_id,Site the sample came from (see dated_sites.csv),,S01138
+radiocarbon_dates,people/radiocarbon_dates.csv,site_name,"Site name as given by the database, accents removed",,Dufuna
+radiocarbon_dates,people/radiocarbon_dates.csv,country,Country,,Nigeria
+radiocarbon_dates,people/radiocarbon_dates.csv,lat,Latitude. United States and Canadian sites in p3k14c are moved to the county centre to protect them,decimal degrees,12.26
+radiocarbon_dates,people/radiocarbon_dates.csv,lon,Longitude,decimal degrees,11.187
+radiocarbon_dates,people/radiocarbon_dates.csv,region_id,Region (see regions.csv); blank if outside all regions,,AFR_N
+radiocarbon_dates,people/radiocarbon_dates.csv,lab_id,Laboratory number of the measurement,,KN-4683
+radiocarbon_dates,people/radiocarbon_dates.csv,c14_age,Radiocarbon age as measured (NOT a calendar age),radiocarbon years BP,7264
+radiocarbon_dates,people/radiocarbon_dates.csv,c14_error,One-sigma laboratory uncertainty,radiocarbon years,55
+radiocarbon_dates,people/radiocarbon_dates.csv,cal_median_BP,Middle of the calibrated calendar-age distribution (IntCal20),cal BP,8090
+radiocarbon_dates,people/radiocarbon_dates.csv,cal_older_BP,Older end of the 95% calendar-age range,cal BP,8175
+radiocarbon_dates,people/radiocarbon_dates.csv,cal_younger_BP,Younger end of the 95% calendar-age range,cal BP,7975
+radiocarbon_dates,people/radiocarbon_dates.csv,period,Named period of cal_median_BP. If the 95% range crosses a boundary this label is uncertain,,early_holocene
+radiocarbon_dates,people/radiocarbon_dates.csv,material,"What was dated, as written in the database (lower case)",,wood dugout
+radiocarbon_dates,people/radiocarbon_dates.csv,material_group,"material sorted into one of eleven groups by two AI models, disagreements settled by a third review (see ai_coding/README.md)",,wood
+radiocarbon_dates,people/radiocarbon_dates.csv,taxon,Species or other label given by the database,,
+radiocarbon_dates,people/radiocarbon_dates.csv,culture_label,Archaeological culture as written in the European Palaeolithic database (blank for other databases),,
+radiocarbon_dates,people/radiocarbon_dates.csv,culture_group,"culture_label sorted into one of twelve groups by two AI models, disagreements settled by a third review (see ai_coding/README.md)",,
+radiocarbon_dates,people/radiocarbon_dates.csv,site_phase,Dates at one site within 200 radiocarbon years of each other share a phase and count once in date_density_100yr.csv,,S01138-1
+radiocarbon_dates,people/radiocarbon_dates.csv,usable,"yes, or the reason the date is left out of density counts",,yes
+radiocarbon_dates,people/radiocarbon_dates.csv,source_db,Database the row was taken from,,p3k14c
+radiocarbon_dates,people/radiocarbon_dates.csv,n_databases,How many of the seven databases list this measurement,count,1
+radiocarbon_dates,people/radiocarbon_dates.csv,source_id,Row in catalog/sources.csv,,HU01
+dated_sites,people/dated_sites.csv,site_id,Site identifier,,S00001
+dated_sites,people/dated_sites.csv,site_name,Most common spelling,,Site 1024
+dated_sites,people/dated_sites.csv,country,Country,,Sudan
+dated_sites,people/dated_sites.csv,lat,Latitude,decimal degrees,
+dated_sites,people/dated_sites.csv,lon,Longitude,decimal degrees,
+dated_sites,people/dated_sites.csv,region_id,Region (see regions.csv),,
+dated_sites,people/dated_sites.csv,n_dates,Dates in the window,count,2
+dated_sites,people/dated_sites.csv,n_usable_dates,Dates marked usable,count,0
+dated_sites,people/dated_sites.csv,oldest_median_BP,Oldest calibrated median,cal BP,12930
+dated_sites,people/dated_sites.csv,youngest_median_BP,Youngest calibrated median,cal BP,12880
+dated_sites,people/dated_sites.csv,n_phases,Separate occupation phases (dates more than 200 radiocarbon years apart),count,0
+dated_sites,people/dated_sites.csv,dates_late_glacial,"Usable dates with a median before 14,650",count,0
+dated_sites,people/dated_sites.csv,dates_bolling_allerod,"Usable dates with a median in 14,650-12,850",count,0
+dated_sites,people/dated_sites.csv,dates_younger_dryas,"Usable dates with a median in 12,850-11,650",count,0
+dated_sites,people/dated_sites.csv,dates_early_holocene,"Usable dates with a median after 11,650",count,0
+dated_sites,people/dated_sites.csv,periods_present,"Which periods have at least one usable date: LG, BA, YD, EH joined by +",,
+date_density_100yr,people/date_density_100yr.csv,region_id,Region (see regions.csv),,LEV_S
+date_density_100yr,people/date_density_100yr.csv,bin_calBP,Midpoint of the 100-year bin,cal BP,15950
+date_density_100yr,people/date_density_100yr.csv,period,Named period,,late_glacial
+date_density_100yr,people/date_density_100yr.csv,date_density,"Summed calibrated probability of site phases in the bin: roughly, how many dated occupation phases fall in this century",site phases,1.267
+date_density_100yr,people/date_density_100yr.csv,density_index,date_density divided by the region's average over the window (1 = average),ratio,0.442
+date_density_100yr,people/date_density_100yr.csv,constant_population_index,What density_index would look like if the true number of sites never changed: the bumps and dips come from the calibration curve alone,ratio,1.015
+date_density_100yr,people/date_density_100yr.csv,n_dates,Usable dates whose calibrated median falls in the bin,count,1
+date_density_100yr,people/date_density_100yr.csv,n_sites,Sites with at least one such date,count,1
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,fp_site_id,Site identifier in this table (not the same as site_id in dated_sites.csv),,FP0001
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,site_name,Site name,,"Margineda, Balma de la"
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,country,Country,,Andorra
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,province,Province or state,,Andorra
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,lat,Latitude,decimal degrees,42.578
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,lon,Longitude,decimal degrees,1.627
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,region_id,Region (see regions.csv),,EUR_S
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,coordinate_precision,How well the position is known,,nearest village
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,attribution,Archaeological culture as written by the regional specialist,,"Azilian, Sauveterrien, Sauveterroid?, Epipalaeolithic microlaminar, Magdalenian"
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,culture_group,"attribution sorted into one of twelve groups by two AI models, disagreements settled by a third review (see ai_coding/README.md)",,several_cultures
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,allerod,"1 if the finds are assigned to the warm Allerod interval (Greenland Interstadial 1d-a, about 14,000-12,850 cal BP)",0 or 1,1
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,younger_dryas,"1 if the finds are assigned to the Younger Dryas (Greenland Stadial 1, about 12,850-11,650 cal BP)",0 or 1,1
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,general_dating_only,yes if the site can only be placed somewhere in the Final Palaeolithic or its transition to the Holocene,,no
+europe_late_palaeolithic_sites,people/europe_late_palaeolithic_sites.csv,phase,"allerod only, younger dryas only, allerod and younger dryas, or not dated to one phase",,allerod and younger dryas
+paleoindian_points,people/paleoindian_points.csv,point_id,Identifier in the Paleoindian Database of the Americas,,1
+paleoindian_points,people/paleoindian_points.csv,state,US state,,Alabama
+paleoindian_points,people/paleoindian_points.csv,county,County where the point was found,,Limestone
+paleoindian_points,people/paleoindian_points.csv,county_lat,Latitude of the county centre (exact find spots are not published),decimal degrees,34.81
+paleoindian_points,people/paleoindian_points.csv,county_lon,Longitude of the county centre,decimal degrees,-86.981
+paleoindian_points,people/paleoindian_points.csv,point_type,Type name as recorded,,CLOVIS
+paleoindian_points,people/paleoindian_points.csv,database_type_group,"The database's own grouping, where it gives one",,Clovis
+paleoindian_points,people/paleoindian_points.csv,point_group,"point_type sorted into one of seven groups by two AI models, disagreements settled by a third review (see ai_coding/README.md and paleoindian_point_groups.csv)",,clovis
+paleoindian_points,people/paleoindian_points.csv,sequence_order,"Rough order in time of the group: 1 oldest, 4 youngest; blank if it cannot be placed",,1
+paleoindian_points,people/paleoindian_points.csv,raw_material,Stone the point is made of,,"Chert, fossiliferous unidentified"
+paleoindian_points,people/paleoindian_points.csv,length_mm,"Length, only where the point is complete along that dimension",mm,74
+paleoindian_points,people/paleoindian_points.csv,width_mm,"Greatest width, where complete",mm,25
+paleoindian_points,people/paleoindian_points.csv,thickness_mm,"Greatest thickness, where complete",mm,6
+paleoindian_points,people/paleoindian_points.csv,base_width_mm,"Width of the base, where complete",mm,20
+paleoindian_points,people/paleoindian_points.csv,reworked,"Whether the point was resharpened or reworked, as recorded",,NONE
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,state,US state,,Alabama
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,county,County,,Blount
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,county_lat,Latitude of the county centre,decimal degrees,33.981
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,county_lon,Longitude of the county centre,decimal degrees,-86.567
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,n_points,All recorded points,count,3
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,n_clovis,Points in group: Clovis,count,0
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,n_later_fluted,"Points in group: Later fluted points (Cumberland, Redstone, Barnes, Gainey)",count,1
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,n_unfluted_lanceolate,"Points in group: Unfluted lance-shaped points (Quad, Beaver Lake, Suwannee, Simpson)",count,2
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,n_dalton_and_related,Points in group: Dalton and relatives,count,0
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,n_early_archaic,Points in group: Early Archaic notched points,count,0
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,n_fluted_untyped,"Points in group: Fluted, type not given",count,0
+paleoindian_points_by_county,people/paleoindian_points_by_county.csv,n_untyped_or_unknown,Points in group: Type not given or unclear,count,0
+paleoindian_point_groups,people/paleoindian_point_groups.csv,point_group,Group used in paleoindian_points.csv,,clovis
+paleoindian_point_groups,people/paleoindian_point_groups.csv,label,Plain name,,Clovis
+paleoindian_point_groups,people/paleoindian_point_groups.csv,sequence_order,Rough order in time: 1 oldest,,1
+paleoindian_point_groups,people/paleoindian_point_groups.csv,usual_age_calBP,Approximate age range usually given for the style in the Southeast,cal BP,"about 13,300-12,800"
+paleoindian_point_groups,people/paleoindian_point_groups.csv,relation_to_younger_dryas,"Where that falls relative to the Younger Dryas (12,850-11,650)",,ends about when the Younger Dryas begins
+paleoindian_point_groups,people/paleoindian_point_groups.csv,n_points,Points in this group,count,2834
+first_farming_sites,people/first_farming_sites.csv,farm_site_id,Row identifier,,NF001
+first_farming_sites,people/first_farming_sites.csv,site_name,Site,,Abu Hureyra
+first_farming_sites,people/first_farming_sites.csv,country,Country,,Syria
+first_farming_sites,people/first_farming_sites.csv,area,Broad area given by the source,,Near East
+first_farming_sites,people/first_farming_sites.csv,lat,Latitude,decimal degrees,35.87
+first_farming_sites,people/first_farming_sites.csv,lon,Longitude,decimal degrees,38.4
+first_farming_sites,people/first_farming_sites.csv,region_id,Region (see regions.csv),,LEV_N
+first_farming_sites,people/first_farming_sites.csv,culture_or_period,Culture or period label from the source,,PPNB
+first_farming_sites,people/first_farming_sites.csv,lab_id,Laboratory number of the date,,OxA-1228
+first_farming_sites,people/first_farming_sites.csv,c14_age,Radiocarbon age of the earliest farming layer,radiocarbon years BP,9680
+first_farming_sites,people/first_farming_sites.csv,c14_error,Laboratory uncertainty,radiocarbon years,90
+first_farming_sites,people/first_farming_sites.csv,cal_BP,Calibrated age as published by the source in 2005,cal BP,10987
+first_farming_sites,people/first_farming_sites.csv,cal_error,Uncertainty of the calibrated age,years,166
+first_farming_sites,people/first_farming_sites.csv,material,What was dated,,
+first_farming_sites,people/first_farming_sites.csv,distance_from_abu_hureyra_km,"Straight-line (great-circle) distance from Abu Hureyra on the Syrian Euphrates, calculated here",km,0
+ancient_dna_individuals,people/ancient_dna_individuals.csv,individual_id,Identifier of the person,,TAF010
+ancient_dna_individuals,people/ancient_dna_individuals.csv,genetic_id,Identifier of the best data set for that person in the source archive,,TAF010.AG
+ancient_dna_individuals,people/ancient_dna_individuals.csv,group_label,"Label given by the geneticists: place, culture and period",,Morocco_Iberomaurusian
+ancient_dna_individuals,people/ancient_dna_individuals.csv,locality,Site,,"Taforalt Cave (Oriental, Cercle d'Aklim, Tafoughalt, Lotissement Riyad Al Istiyaf)"
+ancient_dna_individuals,people/ancient_dna_individuals.csv,country,Country,,Morocco
+ancient_dna_individuals,people/ancient_dna_individuals.csv,lat,Latitude,decimal degrees,34.814
+ancient_dna_individuals,people/ancient_dna_individuals.csv,lon,Longitude,decimal degrees,-2.404
+ancient_dna_individuals,people/ancient_dna_individuals.csv,region_id,Region (see regions.csv),,AFR_N
+ancient_dna_individuals,people/ancient_dna_individuals.csv,date_mean_BP,Mean age of the individual,cal BP,14649
+ancient_dna_individuals,people/ancient_dna_individuals.csv,date_sd,Uncertainty of that age,years,241
+ancient_dna_individuals,people/ancient_dna_individuals.csv,period,Named period of date_mean_BP,,bolling_allerod
+ancient_dna_individuals,people/ancient_dna_individuals.csv,date_basis,Whether the skeleton itself was dated or the age comes from its archaeological layer,,direct radiocarbon date on the skeleton
+ancient_dna_individuals,people/ancient_dna_individuals.csv,sex,"Genetic sex: M, F or U (unknown)",,M
+ancient_dna_individuals,people/ancient_dna_individuals.csv,y_haplogroup,Paternal lineage (males only),,E1b1b
+ancient_dna_individuals,people/ancient_dna_individuals.csv,mt_haplogroup,Maternal lineage,,U6a7b
+ancient_dna_individuals,people/ancient_dna_individuals.csv,snps_covered,How many of about 1.2 million genome positions were read: a measure of data quality,count,708642
+ancient_dna_individuals,people/ancient_dna_individuals.csv,quality,The archive's assessment of the sample,,Questionable
+ancient_dna_individuals,people/ancient_dna_individuals.csv,publication,Short code of the publication,,VanDeLoosdrechtKrauseScience2018
+megafauna_dates,animals/megafauna_dates.csv,fauna_id,Row identifier,,F0001
+megafauna_dates,animals/megafauna_dates.csv,genus,Genus. 'gen.' or 'cf.' mean the bone could not be identified to genus,,Coelodonta
+megafauna_dates,animals/megafauna_dates.csv,species,Genus and species as given,,Coelodonta antiquitatis
+megafauna_dates,animals/megafauna_dates.csv,common_name,Everyday name for the genus (added here),,woolly rhinoceros
+megafauna_dates,animals/megafauna_dates.csv,family,Zoological family,,Rhinocerotidae
+megafauna_dates,animals/megafauna_dates.csv,body_size,megafauna (adults over about 45 kg) or mesofauna,,megafauna
+megafauna_dates,animals/megafauna_dates.csv,global_status,Whether the species is extinct or extant today. A genus can survive on one continent and vanish from another,,extinct
+megafauna_dates,animals/megafauna_dates.csv,continent,"North America, Europe (west of 60 E) or Asia, from the coordinates",,
+megafauna_dates,animals/megafauna_dates.csv,region_id,Region (see regions.csv); blank if outside all regions,,
+megafauna_dates,animals/megafauna_dates.csv,site_name,Find site,,unknown locality
+megafauna_dates,animals/megafauna_dates.csv,country,Country,,Russia
+megafauna_dates,animals/megafauna_dates.csv,lat,Latitude,decimal degrees,
+megafauna_dates,animals/megafauna_dates.csv,lon,Longitude,decimal degrees,
+megafauna_dates,animals/megafauna_dates.csv,lab_id,Laboratory number,,OxA-16310
+megafauna_dates,animals/megafauna_dates.csv,c14_age,Radiocarbon age as measured,radiocarbon years BP,13235
+megafauna_dates,animals/megafauna_dates.csv,c14_error,One-sigma laboratory uncertainty,radiocarbon years,55
+megafauna_dates,animals/megafauna_dates.csv,cal_median_BP,Middle of the calibrated age distribution (IntCal20),cal BP,15890
+megafauna_dates,animals/megafauna_dates.csv,cal_older_BP,Older end of the 95% range,cal BP,16080
+megafauna_dates,animals/megafauna_dates.csv,cal_younger_BP,Younger end of the 95% range,cal BP,15715
+megafauna_dates,animals/megafauna_dates.csv,period,"Named period of cal_median_BP (blank before 16,000 is not used: ages before 14,650 are late_glacial)",,late_glacial
+megafauna_dates,animals/megafauna_dates.csv,material,"Bone, tooth, dung and so on",,vertebrae
+megafauna_dates,animals/megafauna_dates.csv,reliability,"The database authors' quality flag, simplified: no problem flagged, caution, or unreliable",,no problem flagged
+megafauna_dates,animals/megafauna_dates.csv,reliability_note,"Their reason, where given",,Provenance (unknown)
+megafauna_dates,animals/megafauna_dates.csv,reference,First publication of the date,,"Lorenzen et al, Nature 479(7373): 359-364 (2011)"
+megafauna_counts_500yr,animals/megafauna_counts_500yr.csv,continent,"North America, Europe or Asia",,Asia
+megafauna_counts_500yr,animals/megafauna_counts_500yr.csv,genus,Genus,,Alces
+megafauna_counts_500yr,animals/megafauna_counts_500yr.csv,common_name,Everyday name,,moose / European elk
+megafauna_counts_500yr,animals/megafauna_counts_500yr.csv,bin500_calBP,Midpoint of a 500-year bin (wider than the usual 100 years because dates are few),cal BP,13750
+megafauna_counts_500yr,animals/megafauna_counts_500yr.csv,period,Named period of the bin midpoint,,bolling_allerod
+megafauna_counts_500yr,animals/megafauna_counts_500yr.csv,n_dates,"Dated finds whose calibrated median falls in the bin, excluding dates flagged unreliable",count,1
+megafauna_last_dates,animals/megafauna_last_dates.csv,continent,"North America, Europe or Asia",,Asia
+megafauna_last_dates,animals/megafauna_last_dates.csv,genus,Genus,,Alces
+megafauna_last_dates,animals/megafauna_last_dates.csv,common_name,Everyday name,,moose / European elk
+megafauna_last_dates,animals/megafauna_last_dates.csv,species_status,extinct or extant: the commonest status among this genus's dated species on this continent,,extant
+megafauna_last_dates,animals/megafauna_last_dates.csv,n_dates,"Dated finds 20,000-8,000 cal BP, excluding unreliable",count,5
+megafauna_last_dates,animals/megafauna_last_dates.csv,youngest_median_BP,Calibrated median of the youngest date in the window,cal BP,8100
+megafauna_last_dates,animals/megafauna_last_dates.csv,youngest_older_BP,Older end of that date's 95% range,cal BP,8205
+megafauna_last_dates,animals/megafauna_last_dates.csv,youngest_younger_BP,Younger end of that date's 95% range,cal BP,8040
+megafauna_last_dates,animals/megafauna_last_dates.csv,youngest_period,Named period of the youngest date,,early_holocene
+megafauna_last_dates,animals/megafauna_last_dates.csv,youngest_fauna_id,Row of that date in megafauna_dates.csv,,F0011
+megafauna_last_dates,animals/megafauna_last_dates.csv,dates_before_younger_dryas,"Dates older than 12,850",count,1
+megafauna_last_dates,animals/megafauna_last_dates.csv,dates_during_younger_dryas,"Dates in 12,850-11,650",count,0
+megafauna_last_dates,animals/megafauna_last_dates.csv,dates_after_younger_dryas,"Dates younger than 11,650 (down to 8,000 only)",count,4
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,species,Scientific name,,Hordeum spontaneum
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,common_name,Everyday name,,wild barley
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,cell_lat,Latitude of the centre of an 18 km grid cell where the species has been recorded,decimal degrees,8.083
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,cell_lon,Longitude of the cell centre,decimal degrees,38.083
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,n_records,Records in the cell,count,1
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,in_home_region,"yes if the cell lies in the Near East and eastern Mediterranean (20-65 E, 25-45 N); only these cells define the comfort range",,no
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,region_id,Region (see regions.csv),,
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,temp_now,Mean annual temperature of the grid cell today (1979-2013),deg C,13.5
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,wintertemp_now,Mean temperature of the coldest three months today (1979-2013),deg C,12
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,precip_now,Yearly precipitation today (1979-2013),mm,1288
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,temp_YD,Mean annual temperature of the grid cell in the Younger Dryas (model),deg C,11.2
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,wintertemp_YD,Mean temperature of the coldest three months in the Younger Dryas (model),deg C,9.6
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,precip_YD,Yearly precipitation in the Younger Dryas (model),mm,1303
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,temp_BA,Mean annual temperature of the grid cell in the Bolling-Allerod (model),deg C,11.3
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,wintertemp_BA,Mean temperature of the coldest three months in the Bolling-Allerod (model),deg C,9.6
+wild_ancestor_locations,plants_and_prey/wild_ancestor_locations.csv,precip_BA,Yearly precipitation in the Bolling-Allerod (model),mm,1182
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,species,Scientific name,,Hordeum spontaneum
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,common_name,Everyday name,,wild barley
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,role,Why the species matters to the story,,cereal: ancestor of barley
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,n_cells,Grid cells with records anywhere,count,677
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,n_home_cells,"Grid cells in the home region, used for the ranges",count,576
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,envelope_usable,"yes, or why no range is given",,yes
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,temp_low,Mean annual temperature that 95% of home cells are warmer than,deg C,11.2
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,temp_middle,Middle (median) home cell,deg C,17.3
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,temp_high,Mean annual temperature that 95% of home cells are cooler than,deg C,21.4
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,wintertemp_low,The same for the coldest three months: low end,deg C,-0.3
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,wintertemp_middle,Median,deg C,7
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,wintertemp_high,High end,deg C,13.3
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,precip_low,The same for yearly precipitation: low end,mm,121
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,precip_middle,Median,mm,417
+wild_ancestor_climate_ranges,plants_and_prey/wild_ancestor_climate_ranges.csv,precip_high,High end,mm,752
+wild_ancestor_suitable_area,plants_and_prey/wild_ancestor_suitable_area.csv,species,Scientific name,,Hordeum spontaneum
+wild_ancestor_suitable_area,plants_and_prey/wild_ancestor_suitable_area.csv,common_name,Everyday name,,wild barley
+wild_ancestor_suitable_area,plants_and_prey/wild_ancestor_suitable_area.csv,map_period,"bolling_allerod, younger_dryas, early_holocene or present",,bolling_allerod
+wild_ancestor_suitable_area,plants_and_prey/wild_ancestor_suitable_area.csv,area_id,"NEAR_EAST (25-60 E, 27-42 N) or one of the regions LEV_S, LEV_N, ANAT, ZAGROS",,NEAR_EAST
+wild_ancestor_suitable_area,plants_and_prey/wild_ancestor_suitable_area.csv,suitable_area_km2,"Land where annual temperature, winter temperature and precipitation all fall inside the species' comfort range",km2,1274656
+wild_ancestor_suitable_area,plants_and_prey/wild_ancestor_suitable_area.csv,share_of_land_pct,That area as a share of all land in the box,percent,27.9
+myth_motifs,stories/myth_motifs.csv,motif_id,Motif code in Berezkin's catalogue,,a1
+myth_motifs,stories/myth_motifs.csv,title,Short title,,The old sun
+myth_motifs,stories/myth_motifs.csv,description,What happens in the motif,,"Another sun, usually less benevolent and/or powerful, existed before the present one"
+myth_motifs,stories/myth_motifs.csv,n_groups,How many of the 958 peoples tell a story with this motif,count,44
+myth_motifs,stories/myth_motifs.csv,flood,"yes, no or unsure: Does this story motif involve a great flood, deluge or rising water that covers the land or the world, or people surviving such a flood?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",,no
+myth_motifs,stories/myth_motifs.csv,world_fire,"yes, no or unsure: Does this story motif involve a great fire that burns the world or the land (a world conflagration), or the sun or heat scorching the earth?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",,no
+myth_motifs,stories/myth_motifs.csv,cold_or_darkness,"yes, no or unsure: Does this story motif involve a long or endless winter, great cold, snow or ice covering the world, or a long darkness in which the sun disappears, is stolen or stops shining?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",,no
+myth_motifs,stories/myth_motifs.csv,sky_object_falls,"yes, no or unsure: Does this story motif involve something falling from the sky to the earth, such as a star, the sky itself, stones or fire from the sky, or an extra sun or moon being shot down?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",,no
+myth_motifs,stories/myth_motifs.csv,earlier_world_destroyed,"yes, no or unsure: Does this story motif describe an earlier world, age or race of people being destroyed or replaced before the present one?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",,no
+myth_motifs,stories/myth_motifs.csv,animals_vanish,"yes, no or unsure: Does this story motif involve game animals disappearing, being hidden away, withheld or released, or giant animals of the past dying out?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",,no
+myth_groups,stories/myth_groups.csv,group,"People or oral tradition, as named in the catalogue",,Abaza (Abazins)
+myth_groups,stories/myth_groups.csv,continent,Continent,,Asia
+myth_groups,stories/myth_groups.csv,country,Present-day country of the group's centre,,Russia
+myth_groups,stories/myth_groups.csv,language_family,Language family,,North Caucasian
+myth_groups,stories/myth_groups.csv,lat,Latitude of the group's centre,decimal degrees,44.2
+myth_groups,stories/myth_groups.csv,lon,Longitude,decimal degrees,42
+myth_groups,stories/myth_groups.csv,region_id,Region (see regions.csv); blank for most groups,,
+myth_groups,stories/myth_groups.csv,n_motifs,Motifs recorded for the group,count,184
+myth_groups,stories/myth_groups.csv,n_sources,Books and articles the group's stories were taken from,count,16
+myth_groups,stories/myth_groups.csv,first_recorded_year,Year of the earliest source,year AD,1907
+myth_groups,stories/myth_groups.csv,n_flood,Motifs the group tells that are tagged yes for: flood,count,0
+myth_groups,stories/myth_groups.csv,n_world_fire,Motifs the group tells that are tagged yes for: world_fire,count,0
+myth_groups,stories/myth_groups.csv,n_cold_or_darkness,Motifs the group tells that are tagged yes for: cold_or_darkness,count,0
+myth_groups,stories/myth_groups.csv,n_sky_object_falls,Motifs the group tells that are tagged yes for: sky_object_falls,count,0
+myth_groups,stories/myth_groups.csv,n_earlier_world_destroyed,Motifs the group tells that are tagged yes for: earlier_world_destroyed,count,0
+myth_groups,stories/myth_groups.csv,n_animals_vanish,Motifs the group tells that are tagged yes for: animals_vanish,count,0
+myth_groups,stories/myth_groups.csv,flood_share_pct,n_flood as a share of n_motifs,percent,0
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,trench,Excavation trench,,A
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,phase,"The excavators' phase, as written. Numbered separately in each trench, 1 = lowest and oldest. 'a; b' means levels shared between phases; 'subsoil' is the natural ground below the site; blank means no phase was given",,1
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,phase_number,The phase as a number; blank if not a single phase,,1
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,n_levels_in_archive,All excavation levels recorded for this trench and phase,count,4
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,n_levels_with_counts,"How many of them have stone counts in the file. If 0, the count columns are blank",count,0
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,n_indoors,Counted levels that were inside buildings,count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,n_outdoors,Counted levels that were outside,count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,total_flint,Chipped flint pieces in the counted levels,count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,total_obsidian,Obsidian pieces in the counted levels,count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,total_chipped_stone,Flint plus obsidian,count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obsidian_pct,Obsidian as a share of all chipped stone,percent,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_blades,Obsidian blades (long narrow flakes) with no further shaping,count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_knives,Obsidian 'blade and flake knives',count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_retouched,Obsidian blades or flakes with a reworked (retouched) edge,count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_notched,Obsidian pieces with a notch chipped into the edge,count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_arrowheads,Obsidian arrowheads,count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_scrapers,Obsidian scrapers (end scrapers on blades plus flake scrapers),count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_flakes_chips,"Obsidian flakes, chips and splintered pieces: waste from working the stone",count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_cores,"Obsidian cores and core-trimming pieces (cores, core tablets, crested blades): evidence that obsidian was worked on the spot",count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_typed_total,Sum of the eight obs_ columns. Equal to total_obsidian in 172 of the 206 levels; a few fewer in 33 (not every piece was sorted by type) and a few more in one,count,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_blades_share_pct,Plain blades as a share of the obsidian pieces sorted by type,percent,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_tools_share_pct,"Shaped tools (knives, retouched pieces, notched pieces, arrowheads, scrapers) as a share of the obsidian pieces sorted by type",percent,
+abu_hureyra_by_phase,dossiers/abu_hureyra_by_phase.csv,obs_waste_share_pct,"Working waste (flakes, chips, cores and core trimmings) as a share of the obsidian pieces sorted by type",percent,
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,level_id,"Row identifier made here: AH, trench letter, level number",,AH-B-070
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,trench,"Excavation trench (B, D, E or G: the only trenches with stone counts in this file)",,B
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,level_number,"Level number given by the excavators. Within a trench, low numbers are near the surface and high numbers are deep",,70
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,level_as_dug,The label used in the field (year/number),,73/2
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,phase,"The excavators' building phase for this level, as written. Phases are numbered separately in each trench, from 1 at the bottom (oldest) upward. The file does not give dates for phases",,8
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,phase_number,The phase as a number; blank if the level is assigned to more than one phase,,8
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,level_type,"What kind of deposit it was: floor, pit, hearth, mudbrick wall, burial, occupation debris and so on",,mudbrick or mud wash; occupation debris
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,level_description,The excavators' short description,,"mudbrick wash, plaster, occupation soil"
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,indoors_or_outdoors,Whether the level was inside a building or outside; blank if not recorded,,outdoors
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,total_flint,Pieces of chipped flint counted from this level (tools and waste together),count,36
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,total_obsidian,Pieces of obsidian (volcanic glass brought from far away) counted from this level,count,0
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,total_chipped_stone,Flint plus obsidian,count,36
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,obsidian_pct,Obsidian as a share of all chipped stone,percent,0
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,n_count_sheets,How many count sheets in the archive were added together for this level,count,1
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,n_flint_bags,How many finds bags from this level are listed in the archive,count,3
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,obs_blades,Obsidian blades (long narrow flakes) with no further shaping,count,0
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,obs_knives,Obsidian 'blade and flake knives',count,0
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,obs_retouched,Obsidian blades or flakes with a reworked (retouched) edge,count,0
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,obs_notched,Obsidian pieces with a notch chipped into the edge,count,0
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,obs_arrowheads,Obsidian arrowheads,count,0
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,obs_scrapers,Obsidian scrapers (end scrapers on blades plus flake scrapers),count,0
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,obs_flakes_chips,"Obsidian flakes, chips and splintered pieces: waste from working the stone",count,0
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,obs_cores,"Obsidian cores and core-trimming pieces (cores, core tablets, crested blades): evidence that obsidian was worked on the spot",count,0
+abu_hureyra_levels,dossiers/abu_hureyra_levels.csv,obs_typed_total,Sum of the eight obs_ columns. Equal to total_obsidian in 172 of the 206 levels; a few fewer in 33 (not every piece was sorted by type) and a few more in one,count,0
+ancient_wolves,dossiers/ancient_wolves.csv,sample_id,The geneticists' identifier for the wolf,,CGG19
+ancient_wolves,dossiers/ancient_wolves.csv,place,Find place,,"Mus-Khaya exposure, 5 km downstream from the Yana RHS site, Siberia"
+ancient_wolves,dossiers/ancient_wolves.csv,world_area,Broad area as labelled by the study,,Siberia
+ancient_wolves,dossiers/ancient_wolves.csv,lat,Latitude,decimal degrees,70.722
+ancient_wolves,dossiers/ancient_wolves.csv,lon,Longitude,decimal degrees,135.537
+ancient_wolves,dossiers/ancient_wolves.csv,region_id,Region used in this dataset (see regions.csv); blank if outside all regions,,
+ancient_wolves,dossiers/ancient_wolves.csv,age_calBP,Age of the animal used in the study,cal BP,19710
+ancient_wolves,dossiers/ancient_wolves.csv,age_older_calBP,"Older end of the calibrated radiocarbon range, where given",cal BP,19940
+ancient_wolves,dossiers/ancient_wolves.csv,age_younger_calBP,Younger end of that range,cal BP,19480
+ancient_wolves,dossiers/ancient_wolves.csv,period,Named climate period of age_calBP,,late_glacial
+ancient_wolves,dossiers/ancient_wolves.csv,age_basis,"How the age was obtained: a radiocarbon date on the bone, or an estimate from the DNA itself (much less exact)",,radiocarbon
+ancient_wolves,dossiers/ancient_wolves.csv,c14_age,"Radiocarbon age as measured, where given",radiocarbon years BP,16300
+ancient_wolves,dossiers/ancient_wolves.csv,c14_error,Laboratory uncertainty of that measurement,radiocarbon years,75
+ancient_wolves,dossiers/ancient_wolves.csv,lab_id,Laboratory number of the radiocarbon date,,AAR-21021
+ancient_wolves,dossiers/ancient_wolves.csv,bone_sampled,Bone or tooth the DNA came from,,"mandible, right"
+ancient_wolves,dossiers/ancient_wolves.csv,sex,Genetic sex: M or F,,M
+ancient_wolves,dossiers/ancient_wolves.csv,genome_coverage,"How many times, on average, each position of the genome was read: higher = better data",x-fold,0.08
+ancient_wolves,dossiers/ancient_wolves.csv,publication,Where the genome was first published ('This study' = Bergstrom et al. 2022),,This study
+arctic_edna_animals,causes/arctic_edna_animals.csv,sample_id,Sample identifier used by the researchers,,tm6_17
+arctic_edna_animals,causes/arctic_edna_animals.csv,site_code,Short code of the site,,ZL
+arctic_edna_animals,causes/arctic_edna_animals.csv,site_name,Site and country,,"Zagoskin Lake, Alaska, USA"
+arctic_edna_animals,causes/arctic_edna_animals.csv,arctic_area,"The researchers' four areas: North Atlantic, Northwest and central Siberia, Northeast Siberia, North America",,North America
+arctic_edna_animals,causes/arctic_edna_animals.csv,lat,Latitude of the site,decimal degrees,63.471
+arctic_edna_animals,causes/arctic_edna_animals.csv,lon,Longitude of the site,decimal degrees,-162.053
+arctic_edna_animals,causes/arctic_edna_animals.csv,region_id,"Region (see regions.csv); blank for most Arctic sites, which lie outside the 13 regions",,BERINGIA
+arctic_edna_animals,causes/arctic_edna_animals.csv,sediment,permafrost (frozen ground) or lake sediment,,lake sediment
+arctic_edna_animals,causes/arctic_edna_animals.csv,age_calBP,"Age of the sediment sample (the file's 'Age (ka BP)' times 1,000)",cal BP,18181
+arctic_edna_animals,causes/arctic_edna_animals.csv,age_basis,How the sample was dated,,worked out from dated levels above and below
+arctic_edna_animals,causes/arctic_edna_animals.csv,period,"Named period of the age (ages before 14,650 are late_glacial, back to 20,000 here)",,late_glacial
+arctic_edna_animals,causes/arctic_edna_animals.csv,mammoth,"1 if woolly mammoth DNA was found in the sample, 0 if not",0 or 1,0
+arctic_edna_animals,causes/arctic_edna_animals.csv,horse,"1 if horse DNA was found, 0 if not",0 or 1,0
+arctic_edna_animals,causes/arctic_edna_animals.csv,woolly_rhinoceros,"1 if woolly rhinoceros DNA was found, 0 if not",0 or 1,0
+arctic_edna_animals,causes/arctic_edna_animals.csv,bison,"1 if bison DNA was found, 0 if not",0 or 1,0
+arctic_edna_animals,causes/arctic_edna_animals.csv,reindeer,"1 if reindeer (caribou) DNA was found, 0 if not",0 or 1,0
+arctic_edna_animals,causes/arctic_edna_animals.csv,hare,"1 if hare DNA was found, 0 if not",0 or 1,0
+arctic_edna_animals,causes/arctic_edna_animals.csv,wolf,"1 if wolf DNA was found, 0 if not",0 or 1,0
+arctic_edna_animals,causes/arctic_edna_animals.csv,vole,"1 if vole DNA was found, 0 if not",0 or 1,0
+arctic_edna_animals,causes/arctic_edna_animals.csv,n_animals_detected,How many of the eight animals were found in the sample,count,0
+fire_charcoal_500yr,causes/fire_charcoal_500yr.csv,area_type,"world, continent or region. The same records are counted at all three levels, so do not add them together",,world
+fire_charcoal_500yr,causes/fire_charcoal_500yr.csv,area,"World, a continent name, or a region_id (see regions.csv). Continents use rough boxes and include sites outside the 13 regions",,World
+fire_charcoal_500yr,causes/fire_charcoal_500yr.csv,bin500_calBP,"Midpoint of a 500-year bin: 12,750 means 13,000 to 12,500 cal BP",cal BP,15750
+fire_charcoal_500yr,causes/fire_charcoal_500yr.csv,period,"Named period of the bin midpoint. Careful: the bin 12,750 straddles the start of the Younger Dryas (12,850) and 11,750 straddles its end (11,650)",,late_glacial
+fire_charcoal_500yr,causes/fire_charcoal_500yr.csv,charcoal_z,"Charcoal index: average z-score of the sites in this area and bin. 0 = normal for 16,000-8,000; above 0 = more burning than normal",z-score,-0.37
+fire_charcoal_500yr,causes/fire_charcoal_500yr.csv,charcoal_z_log,"The same index worked out on a log scale, which stops a few huge charcoal peaks from dominating. If the two columns disagree, trust neither",z-score,-0.683
+fire_charcoal_500yr,causes/fire_charcoal_500yr.csv,n_sites,Sites contributing to this bin. With fewer than about 10 the index is too noisy to read,count,70
+fire_charcoal_500yr,causes/fire_charcoal_500yr.csv,n_records,Charcoal records contributing (a site can have more than one),count,78
+fire_charcoal_500yr,causes/fire_charcoal_500yr.csv,n_samples,Samples contributing,count,323
+fire_sites,causes/fire_sites.csv,record_id,Record identifier: RPD plus the database's entity number,,RPD0987
+fire_sites,causes/fire_sites.csv,site_name,"Lake, bog or other site",,Lake Ifrah
+fire_sites,causes/fire_sites.csv,record_name,Name of the core or sample series at that site (a site can have more than one),,Lake Ifrah core
+fire_sites,causes/fire_sites.csv,lat,Latitude,decimal degrees,33.559
+fire_sites,causes/fire_sites.csv,lon,Longitude,decimal degrees,-4.931
+fire_sites,causes/fire_sites.csv,continent,"Continent, from the coordinates using rough boxes (Greenland and Central America count as North America; Turkey and the Near East as Asia)",,Africa
+fire_sites,causes/fire_sites.csv,region_id,Region (see regions.csv); blank if outside all regions,,AFR_N
+fire_sites,causes/fire_sites.csv,deposit,Kind of sediment the charcoal was in,,
+fire_sites,causes/fire_sites.csv,charcoal_measure,"How charcoal was counted: concentration, influx, raw count and so on",,concentration
+fire_sites,causes/fire_sites.csv,unit,Unit of the original values (um = micrometres),,fragments >5um g-1
+fire_sites,causes/fire_sites.csv,n_samples,"Samples between 16,000 and 8,000 cal BP",count,13
+fire_sites,causes/fire_sites.csv,oldest_age_calBP,Age of the oldest of those samples,cal BP,15769
+fire_sites,causes/fire_sites.csv,youngest_age_calBP,Age of the youngest,cal BP,8354
+fire_sites,causes/fire_sites.csv,mean_z_before_YD,"Average charcoal z-score in the warm period before the Younger Dryas (14,650-12,850 cal BP)",z-score,-0.56
+fire_sites,causes/fire_sites.csv,n_before,Samples in that average,count,3
+fire_sites,causes/fire_sites.csv,mean_z_during_YD,"Average charcoal z-score during the Younger Dryas (12,850-11,650 cal BP)",z-score,-0.87
+fire_sites,causes/fire_sites.csv,n_during,Samples in that average,count,2
+fire_sites,causes/fire_sites.csv,mean_z_after_YD,"Average charcoal z-score after the Younger Dryas (11,650-8,000 cal BP)",z-score,0.85
+fire_sites,causes/fire_sites.csv,n_after,Samples in that average,count,6
+fire_sites,causes/fire_sites.csv,mean_z_500yr_before_onset,"Average z-score in the 500 years just before the cold began (13,350-12,850 cal BP)",z-score,-0.3
+fire_sites,causes/fire_sites.csv,mean_z_500yr_after_onset,"Average z-score in the first 500 years of the cold (12,850-12,350 cal BP)",z-score,-0.79
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,measurement_id,Row identifier,,HI001
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,method,Dating method: argon-argon or uranium-lead. Both are clocks based on slow radioactive decay,,argon-argon (40Ar/39Ar)
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,material,What was measured,,"single grain, heated in steps with a laser"
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,sample,Sample label as given in the file (the file does not describe the samples further),,HW21-2016-QL01
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,grain_or_crystal,The single grain or crystal measured. Argon: laboratory number without the step letter. Uranium-lead: sample plus crystal number,,11020-01
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,analysis_id,"Laboratory label of this one measurement (a heating step, or a spot on a crystal)",,11020-01A
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,age_Ma,Age given by this measurement,million years (Ma),449.04
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,age_error_Ma,"One-sigma uncertainty of the age, as given in the file",million years,28.36
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,age_type,Which kind of age this is,,step age: the age given by the argon gas released in one heating step
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,laser_power_W,Argon only: laser power of the heating step. Low-power first steps release loosely held gas and often give odd ages,watts,1
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,pct_radiogenic_argon,Argon only: share of the argon-40 that came from radioactive decay rather than from air. Higher is more trustworthy,%,3
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,pb207_pb206_age_Ma,"Uranium-lead only: a second age from the same spot, from the ratio of two kinds of lead. Good for very old crystals; for young ones it is so imprecise that it can even come out below zero",million years (Ma),
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,pb207_pb206_error_Ma,Uranium-lead only: its one-sigma uncertainty,million years,
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,texture,Uranium-lead only: what the crystal looks like. 'Recrystallized' and 'Porous' crystals were altered by the impact; 'Unaffected' ones kept their original structure,,
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,used_for_final_age,"Uranium-lead only: whether the researchers used this spot for the 'younger' age (the impact) or the 'older' age (the original rock), in the file's words; 'no' if not marked",,
+hiawatha_crater_dates,causes/hiawatha_crater_dates.csv,younger_dryas_would_be_Ma,"For comparison: the start of the Younger Dryas (12,850 years ago) in the same unit",million years (Ma),0.01285
+laacher_see_reference_curve,causes/laacher_see_reference_curve.csv,calendar_age_BP,"Calendar age of the tree ring, one row per year",BP (years before 1950),13161
+laacher_see_reference_curve,causes/laacher_see_reference_curve.csv,c14_age,Radiocarbon age that a ring of this calendar age has (smoothed),radiocarbon years BP,11193
+laacher_see_reference_curve,causes/laacher_see_reference_curve.csv,c14_error,One-sigma uncertainty,radiocarbon years,20
+laacher_see_reference_curve,causes/laacher_see_reference_curve.csv,period,Named period of the calendar age,,bolling_allerod
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,tree,Name the researchers gave the tree. All three were buried by the eruption's ash flows,,Birch 1
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,wood,"Kind of tree, from its name",,birch
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,find_location,"Where the tree was found, as far as the file says ('unknown' for Poplar 1)",,"Brohltal, site 1"
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,lat,Latitude of the find spot (blank if unknown),decimal degrees,50.4758
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,lon,Longitude of the find spot (blank if unknown),decimal degrees,7.3247
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,region_id,Region (see regions.csv); blank if the find spot is unknown,,EUR_N
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,material,"What survives of the wood: charcoal, or wood with its cellulose intact",,charcoal
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,tree_ring_number,"Which growth ring was sampled, counting outward from the centre of the trunk. Half numbers mean two rings were sampled together. Blank for one sample taken at the very centre (the pith)",ring,
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,years_before_eruption,"How many years before the eruption this ring grew, from counting rings inward from the last one ('Yrs prior to LSE' in the file)",years,105
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,rings_in_sample,Number of rings combined for this measurement (blank for the pith sample),count,
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,lab_number,Laboratory number of the measurement (ETH = ETH Zurich),,ETH-96112
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,c14_age,Radiocarbon age as measured,radiocarbon years BP,11137
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,c14_error,One-sigma laboratory uncertainty,radiocarbon years,22
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,cal_median_BP,Added here: middle of the calendar-age range you get by calibrating this ONE measurement on its own (IntCal20),cal BP,13085
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,cal_older_BP,Added here: older end of that 95% range,cal BP,13105
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,cal_younger_BP,Added here: younger end of that 95% range,cal BP,12990
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,modelled_older_BP,"From the file, Poplar 1 only: older end of the 95% age range for this ring after matching the whole ring sequence to a reference tree-ring record",BP,
+laacher_see_tree_rings,causes/laacher_see_tree_rings.csv,modelled_younger_BP,"From the file, Poplar 1 only: younger end of that range",BP,
+meltwater_records,causes/meltwater_records.csv,record_id,"Short code for the record; links to meltwater_series.csv. SL = St Lawrence (eastern route), BF = Beaufort Sea (northern, Mackenzie route)",,BF_JPC15_D18O
+meltwater_records,causes/meltwater_records.csv,name,Plain name of the record,,"Beaufort Sea oxygen isotopes, JPC15"
+meltwater_records,causes/meltwater_records.csv,place,Where the sediment core was taken,,"Sea floor of the Beaufort Sea off the Mackenzie River, Arctic Canada (HLY1302 JPC15/27)"
+meltwater_records,causes/meltwater_records.csv,lat,Latitude of the core,decimal degrees,71.105
+meltwater_records,causes/meltwater_records.csv,lon,Longitude of the core,decimal degrees,-135.148
+meltwater_records,causes/meltwater_records.csv,region_id,"Region (see regions.csv); blank if outside all regions. These are sea-floor cores, so the region is only the nearest land",,BERINGIA
+meltwater_records,causes/meltwater_records.csv,measured,What was measured,,Oxygen isotope value (delta 18O) of the shells of the floating plankton Neogloboquadrina pachyderma
+meltwater_records,causes/meltwater_records.csv,unit,Unit of the values,,per mil PDB
+meltwater_records,causes/meltwater_records.csv,higher_value_means,"How to read the numbers: which direction means more fresh water, where the file lets us say",,LOWER means fresher surface water. The file's own summary calls the flood signal '18O-depleted water': melt water holds less of the heavy oxygen-18. (Warmer water also lowers the value a little.)
+meltwater_records,causes/meltwater_records.csv,age_scale,Where the ages come from,,The file gives depth in the core only. Each depth was turned into an age here using the depth-to-age table published for the same core in source CL67
+meltwater_records,causes/meltwater_records.csv,n_points,"Measurements between 17,500 and 6,500 cal BP",count,136
+meltwater_records,causes/meltwater_records.csv,oldest_age_calBP,Age of the oldest of those measurements,cal BP,15306
+meltwater_records,causes/meltwater_records.csv,youngest_age_calBP,Age of the youngest,cal BP,6548
+meltwater_records,causes/meltwater_records.csv,mean_before_YD,"Average value in the warm period before the Younger Dryas (14,650-12,850 cal BP)",same as unit,2.01828
+meltwater_records,causes/meltwater_records.csv,n_before,Measurements in that average,count,72
+meltwater_records,causes/meltwater_records.csv,mean_during_YD,"Average value during the Younger Dryas (12,850-11,650 cal BP)",same as unit,2.06625
+meltwater_records,causes/meltwater_records.csv,n_during,Measurements in that average,count,12
+meltwater_records,causes/meltwater_records.csv,mean_after_YD,"Average value after the Younger Dryas (11,650-8,000 cal BP)",same as unit,3.00408
+meltwater_records,causes/meltwater_records.csv,n_after,Measurements in that average,count,25
+meltwater_records,causes/meltwater_records.csv,mean_500yr_before_onset,"Average value in the 500 years just before the cold began (13,350-12,850 cal BP)",same as unit,2.18091
+meltwater_records,causes/meltwater_records.csv,mean_500yr_after_onset,"Average value in the first 500 years of the cold (12,850-12,350 cal BP)",same as unit,1.233
+meltwater_records,causes/meltwater_records.csv,source_id,Source (see catalog/sources.csv),,CL42
+meltwater_records,causes/meltwater_records.csv,caveat,The main weakness of this record,,"The ages are our own step, not the 2018 authors': they come from a later study of the same core, so the timing of features can differ by 100-300 years from the 2018 paper. Samples are 2-20 cm apart."
+meltwater_series,causes/meltwater_series.csv,record_id,Record code (see meltwater_records.csv),,BF_JPC15_D18O
+meltwater_series,causes/meltwater_series.csv,age_calBP,Age of the sample. For the two BF_..._D18O records the age was worked out here from the sample's depth (see age_scale in meltwater_records.csv),cal BP,15306
+meltwater_series,causes/meltwater_series.csv,value,"Measured value, in the unit given for that record in meltwater_records.csv",see meltwater_records.csv,1.414
+meltwater_series,causes/meltwater_series.csv,period,Named period of the age,,late_glacial
+obsidian_by_period,dossiers/obsidian_by_period.csv,aspro_period,ASPRO period number as written in the database,,0
+obsidian_by_period,dossiers/obsidian_by_period.csv,aspro_label_levant,Name of the period in the Levant,,Epi-Palaeolithic
+obsidian_by_period,dossiers/obsidian_by_period.csv,older_calBP,Start of the period; blank for period 0,cal BP,
+obsidian_by_period,dossiers/obsidian_by_period.csv,younger_calBP,End of the period,cal BP,14450
+obsidian_by_period,dossiers/obsidian_by_period.csv,vs_younger_dryas,"Whole period before, after, or overlapping the Younger Dryas",,before
+obsidian_by_period,dossiers/obsidian_by_period.csv,n_sites,Sites with sourced obsidian,count,1
+obsidian_by_period,dossiers/obsidian_by_period.csv,n_links,Site-to-source links,count,1
+obsidian_by_period,dossiers/obsidian_by_period.csv,n_artefacts,Artefacts behind those links,count,1
+obsidian_by_period,dossiers/obsidian_by_period.csv,n_links_with_distance,"Links where the source has coordinates, so a distance could be calculated",count,1
+obsidian_by_period,dossiers/obsidian_by_period.csv,median_distance_km,Middle value of the link distances (each link counts once),km,400
+obsidian_by_period,dossiers/obsidian_by_period.csv,artefact_weighted_mean_km,Average distance per artefact. A single site with hundreds of analysed pieces can dominate this number,km,400
+obsidian_by_period,dossiers/obsidian_by_period.csv,max_distance_km,Longest link,km,400
+obsidian_by_period,dossiers/obsidian_by_period.csv,farthest_link,Source and site of the longest link,,Nemrut Dag / Bingol A to Zarzi
+obsidian_by_period,dossiers/obsidian_by_period.csv,cappadocia_pct,Share of artefacts (with a located source) from the Cappadocian volcanoes of central Turkey,percent,0
+obsidian_by_period,dossiers/obsidian_by_period.csv,van_pct,"Share from the volcanoes of the Lake Van area, eastern Turkey",percent,100
+obsidian_by_period,dossiers/obsidian_by_period.csv,other_areas_pct,Share from the Northwest and Transcaucasian sources,percent,0
+obsidian_links,dossiers/obsidian_links.csv,link_id,Row identifier made here,,OB001
+obsidian_links,dossiers/obsidian_links.csv,record_id,The database's identifier for the site-and-period record (several links can share one),,0_1
+obsidian_links,dossiers/obsidian_links.csv,site_name,Archaeological site where the obsidian was found,,Zarzi
+obsidian_links,dossiers/obsidian_links.csv,country,Country,,Iraq
+obsidian_links,dossiers/obsidian_links.csv,site_area,The database's own name for the site's area,,Northern Zagros
+obsidian_links,dossiers/obsidian_links.csv,region_id,"Region used in this dataset (see regions.csv); blank if outside all regions (Cyprus, Armenia and two sites in eastern Turkey)",,ZAGROS
+obsidian_links,dossiers/obsidian_links.csv,site_lat,Latitude of the site,decimal degrees,35.817
+obsidian_links,dossiers/obsidian_links.csv,site_lon,Longitude of the site,decimal degrees,45.017
+obsidian_links,dossiers/obsidian_links.csv,aspro_period,Period number in the ASPRO scheme used by the database (0 = oldest). '2 or 3' means the record could not be placed more exactly,,0
+obsidian_links,dossiers/obsidian_links.csv,aspro_label_levant,"What that period is called in the Levant, from the database's chronology table. Other areas use other names (see period_as_written)",,Epi-Palaeolithic
+obsidian_links,dossiers/obsidian_links.csv,period_as_written,The layer or period as the database describes it for this site,,Level B - Zarzian
+obsidian_links,dossiers/obsidian_links.csv,older_calBP,"Start of the ASPRO period (database's BC year + 1950). Blank for period 0, which has no stated start",cal BP,
+obsidian_links,dossiers/obsidian_links.csv,younger_calBP,End of the ASPRO period,cal BP,14450
+obsidian_links,dossiers/obsidian_links.csv,vs_younger_dryas,"Whether the whole ASPRO period falls before, after, or overlaps the Younger Dryas (12,850-11,650). The periods are thousands of years long, so 'overlaps' does not mean the obsidian itself dates to the cold spell",,before
+obsidian_links,dossiers/obsidian_links.csv,source_name,"The volcano or chemical group the obsidian was matched to, as named in the database. 'Unknown' = no match found",,Nemrut Dag / Bingol A
+obsidian_links,dossiers/obsidian_links.csv,source_area,"Area of the source volcano, from the database's source list (Cappadocia = central Turkey; Van = eastern Turkey; Northwest; Transcaucasia)",,Van
+obsidian_links,dossiers/obsidian_links.csv,source_point_used,Which entry of the database's source list supplied the coordinates. For 'Nemrut Dag / Bingol A' (two volcanoes with matching chemistry) the nearer one is used,,Nemrut Dag
+obsidian_links,dossiers/obsidian_links.csv,source_lat,Latitude of the source,decimal degrees,38.65
+obsidian_links,dossiers/obsidian_links.csv,source_lon,Longitude of the source,decimal degrees,42.23
+obsidian_links,dossiers/obsidian_links.csv,n_artefacts,Obsidian artefacts from this site and period matched to this source,count,1
+obsidian_links,dossiers/obsidian_links.csv,n_sourced_in_record,"All artefacts in the record, added up over every source column",count,1
+obsidian_links,dossiers/obsidian_links.csv,share_pct,n_artefacts as a share of n_sourced_in_record,percent,100
+obsidian_links,dossiers/obsidian_links.csv,n_analysed_as_written,The database's own 'obsidian analyzed' figure. It differs slightly from n_sourced_in_record in a few records,count,1
+obsidian_links,dossiers/obsidian_links.csv,distance_km,"Straight-line (great-circle) distance from source to site, calculated here. Blank if the source has no coordinates. People walked further than this: routes go round mountains",km,400
+obsidian_links,dossiers/obsidian_links.csv,distance_km_other_candidate,Only for 'Nemrut Dag / Bingol A': the distance if the obsidian came from the further of the two volcanoes,km,512
+obsidian_links,dossiers/obsidian_links.csv,studies,The chemical sourcing studies behind the record,,"Renfrew, C. et al 1966"
+okuzini_bones,dossiers/okuzini_bones.csv,bone_id,Row identifier made here (OKZ0001 is in the top unit),,OKZ0001
+okuzini_bones,dossiers/okuzini_bones.csv,label,"The excavators' bag label: grid square, digging level and a running number. A few labels are used twice",,Bone I5d10-1
+okuzini_bones,dossiers/okuzini_bones.csv,unit,"Geological unit (layer) the bone came from, as a Roman numeral. Unit II is near the top of the cave fill and XII is the deepest. III-IV and VII/VIII mean the bone is from the boundary of two units",,II
+okuzini_bones,dossiers/okuzini_bones.csv,unit_depth_order,The Roman numeral as a number so the units sort from top (2) to bottom (12); boundary units get a half step. Bigger number = deeper = older,,2
+okuzini_bones,dossiers/okuzini_bones.csv,horizon,"The excavators' thin digging level inside the unit, as written. Numbers rise with depth. The value 1213 is copied as it stands in the file",,10
+okuzini_bones,dossiers/okuzini_bones.csv,square,Grid square of the excavation,,I5d
+okuzini_bones,dossiers/okuzini_bones.csv,date_early_BCE,Start of the date range the file gives for this bone's unit,years BC,11900
+okuzini_bones,dossiers/okuzini_bones.csv,date_late_BCE,End of that date range,years BC,11700
+okuzini_bones,dossiers/okuzini_bones.csv,older_calBP,Start of the range in years before present (BC year + 1950),cal BP,13850
+okuzini_bones,dossiers/okuzini_bones.csv,younger_calBP,End of the range in years before present,cal BP,13650
+okuzini_bones,dossiers/okuzini_bones.csv,date_scope,"'this unit' if the file gives the unit its own dates (units II, III, III-IV, IV). 'whole cave sequence only' if the file just repeats the range for the whole cave (units V to XII): those units are NOT dated one by one",,this unit
+okuzini_bones,dossiers/okuzini_bones.csv,period,"Named climate period of the middle of the date range, only where the unit has its own dates",,bolling_allerod
+okuzini_bones,dossiers/okuzini_bones.csv,taxon_as_written,The animal as the bone specialist recorded it (scientific name or size class),,Capra aegagrus
+okuzini_bones,dossiers/okuzini_bones.csv,taxon_linked_name,The standard name the archive linked it to,,Capra aegagrus
+okuzini_bones,dossiers/okuzini_bones.csv,animal_group,"A simple group added here: sheep and goat (wild), deer, wild boar, hare, bird, rodent, carnivore, tortoise, frog/toad/lizard, or one of two 'not identified further' size classes",,sheep and goat (wild)
+okuzini_bones,dossiers/okuzini_bones.csv,common_name,"Everyday name, added here from the scientific name",,wild goat
+okuzini_bones,dossiers/okuzini_bones.csv,body_part,"Bone or tooth as the specialist recorded it (anatomical terms, some in Latin)",,Loose mandibular tooth
+okuzini_bones,dossiers/okuzini_bones.csv,body_part_plain,The same body part in the archive's standard English wording,,tooth of lower jaw
+okuzini_bones,dossiers/okuzini_bones.csv,body_region,"Broad part of the body, grouped here: head, backbone and ribs, front leg or wing, back leg, foot, shell",,"head (skull, jaw, teeth, horn or antler)"
+okuzini_bones,dossiers/okuzini_bones.csv,side,"left, right or central, where it could be told",,left
+okuzini_bones,dossiers/okuzini_bones.csv,n_fragments,Number of pieces counted under this record (usually 1),count,1
+okuzini_bones,dossiers/okuzini_bones.csv,growth_end_near_body,"Whether the growth cap at the end of the bone nearer the body had fused: fused = adult, unfused = young animal. Blank if it could not be seen",,
+okuzini_bones,dossiers/okuzini_bones.csv,growth_end_far_from_body,The same for the end further from the body,,
+okuzini_bones,dossiers/okuzini_bones.csv,sex,"male or female, in the few cases it could be told",,
+okuzini_bones,dossiers/okuzini_bones.csv,record_uri,Web address of the original record in the Open Context archive,,http://opencontext.org/subjects/1A3DE7A5-49D0-41CB-25DD-D1FCF8E031A9
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,unit,"Geological unit (layer), Roman numeral. II is near the top, XII the deepest",,II
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,unit_depth_order,The unit as a number for sorting: bigger = deeper = older,,2
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,older_calBP,Start of the date range the file gives for the unit,cal BP,13850
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,younger_calBP,End of that range,cal BP,13650
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,date_scope,'this unit' if the unit has its own dates; 'whole cave sequence only' if the file just repeats the range for the whole cave,,this unit
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,period,"Named climate period, only where the unit has its own dates",,bolling_allerod
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,animal_group,Simple animal group (see okuzini_bones.csv),,sheep and goat (wild)
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,n_bones,Bone records of this group in this unit,count,302
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,n_fragments,Pieces counted under those records,count,358
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,unit_total_bones,All bone records in the unit,count,773
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,share_of_unit_pct,n_bones as a share of all bone records in the unit,percent,39.1
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,share_of_named_pct,n_bones as a share of the bones that could be put in a named animal group (leaves out the two 'not identified further' size classes). Blank for those two classes,percent,54.9
+okuzini_by_layer,dossiers/okuzini_by_layer.csv,small_sample,yes if the unit has fewer than 100 bones: its percentages can swing a lot by chance,,no
+questions,ai_challenge/questions.csv,question_id,Question number,,Q01
+questions,ai_challenge/questions.csv,theme,The kind of mistake the question invites,,units
+questions,ai_challenge/questions.csv,question,"The question, to put to a person or an AI assistant with the tables attached",,"By how many degrees Celsius did Greenland cool, on average, from the Bolling-Allerod warm period to the Younger Dryas?"
+questions,ai_challenge/questions.csv,tables,Tables needed,,climate/climate_records.csv
+questions,ai_challenge/questions.csv,careless_answer,The answer a quick or over-confident analysis gives,,"2.0 degrees, taken from the NGRIP record"
+questions,ai_challenge/questions.csv,careful_answer,"A defensible answer, computed from the tables by scripts/build/build_challenge.py",,"About 8.5 degrees C, from the GISP2 temperature record. The NGRIP record changes by 2.0, but its unit is per mil of oxygen isotopes, not degrees."
+questions,ai_challenge/questions.csv,trap,The general lesson,,Two Greenland records sit side by side. Only one is in degrees; the other is an isotope ratio that tracks temperature.
+questions,ai_challenge/questions.csv,how_computed,The exact calculation behind the numbers,,mean_bolling_allerod minus mean_younger_dryas for gisp2_temperature and for ngrip_d18o
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,site,Shubayqa 1 or Shubayqa 6,,Shubayqa 1
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,culture,Cultural period as written (see shubayqa_tool_use.csv),,Early Natufian
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,culture_order,"1 (oldest) to 7 (youngest), from the period names; blank for Mixed. The files give no dates",,1
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,n_tools,Tools studied from this period,count,160
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,n_use_worked_out,Tools whose motion of use could be worked out (leaves out 'undetermined' and 'unused'). The five percentages that follow are shares of this number,count,134
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,cutting_pct,Used with a cutting or sawing motion (longitudinal),percent,67.9
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,scraping_pct,Used with a scraping motion (transversal),percent,27.6
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,drilling_pct,Used for drilling or boring (rotational),percent,0
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,projectile_pct,Used as weapon tips (projectile),percent,0.7
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,other_motion_pct,"Piercing, whittling or several motions",percent,3.7
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,n_undetermined,Tools whose use could not be worked out,count,25
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,n_unused,Tools with no traces of use,count,1
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,n_hardness_worked_out,Tools where the hardness of the worked material could be judged. The four percentages that follow are shares of this number,count,139
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,soft_pct,Worked a soft material,percent,10.8
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,soft_medium_pct,Worked a soft-to-medium material,percent,31.7
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,medium_pct,Worked a medium-hard material,percent,39.6
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,hard_pct,Worked a hard material,percent,18
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,n_plant_gloss,Tools with plant-cutting gloss,count,8
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,n_checked_for_gloss,Tools for which gloss was recorded yes or no,count,160
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,n_sickles,Tools the archaeologists classed as sickle pieces,count,8
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,n_borers,Tools classed as borers,count,0
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,n_lunates,"Crescent-shaped microliths (lunates, including Helwan lunates)",count,22
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,n_el_khiam_points,El-Khiam points (small notched arrowheads),count,0
+shubayqa_by_phase,dossiers/shubayqa_by_phase.csv,most_common_tool_type,The most frequent tool type in the sample,,Backed
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,tool_id,The analyst's number for the stone tool,,1
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,site,Shubayqa 1 or Shubayqa 6: two neighbouring sites in the Black Desert of Jordan,,Shubayqa 1
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,culture,"The cultural period the tool's layer is assigned to, as written: Early, Late and Final Natufian (hunter-gatherers), then EPPNA, MPPNA and LPPNA (the excavators' labels for stages of the Pre-Pottery Neolithic A, the first farmers' period). 'Mixed' = layers that mix periods",,Early Natufian
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,culture_order,"1 (oldest) to 7 (youngest), following the names of the periods. Blank for Mixed. An ordering only: the files give no dates",,1
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,phase_or_space,"The excavators' phase number (Shubayqa 1) or building space (Shubayqa 6, 'Sp'), as written",,7
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,context,Number of the excavated deposit the tool came from,,83
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,context_type,"Kind of deposit: occupation layer, midden (rubbish heap), hearth, ash layer and so on",,hearth
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,raw_material,"flint, chalcedony or obsidian",,flint
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,blank_type,"The kind of stone flake the tool was made on (blade, bladelet = small blade, flake, lunate = crescent-shaped piece...)",,bladelet
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,tool_type,"The archaeologists' name for the tool's shape. A name describes shape, not proven use: that is what the microscope study tests",,Backed
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,microlith_type,For very small tools (microliths): geometric or non-geometric shape. Blank for other tools,,non-geometric
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,preservation,complete or broken,,broken
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,use_motion,"How the tool was moved in use, judged from microscopic wear: longitudinal, transversal, rotational, projectile, piercing, whittling, multiple, undetermined or unused",,transversal
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,use_motion_plain,The same in everyday words (wording added here),,scraping or shaving (edge moved sideways across the material)
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,second_motions,The motions involved when use_motion is 'multiple',,
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,contact_hardness,"How hard the worked material was: soft (such as meat or fresh hide), soft-medium, medium (such as wood or plants), hard (such as bone, antler or stone), or undetermined. Blank for unused tools. The files give hardness only, not the exact material; the examples in brackets are general guidance, not from the files",,hard
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,plant_gloss,yes if the edge has the bright 'sickle gloss' left by cutting plant stems such as cereals or reeds; no if not; blank if the tool is not in the file that records gloss,,no
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,recycled_or_resharpened,yes if the tool was re-shaped or re-sharpened after first use,,no
+shubayqa_tool_use,dossiers/shubayqa_tool_use.csv,result,How far the microscope study got for this tool (summary made here from the two columns above),,motion and material hardness worked out

@@ -1,0 +1,57 @@
+{
+ "file": "places/regional_model_climate.csv",
+ "title": "Regional climate in five periods from the model maps",
+ "description": "A second opinion on regional climate: the PaleoClim maps (a climate model run downscaled to 18 km) averaged over each region.",
+ "rows": 65,
+ "sources": [
+  "CL57"
+ ],
+ "notes": "Model output. Ice-covered ground counts as land, so regions that held ice sheets look very cold early on. The period averages hide change inside each period.",
+ "columns": [
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "map_period",
+   "description": "late_glacial (Heinrich Stadial 1), bolling_allerod, younger_dryas, early_holocene or present",
+   "unit": ""
+  },
+  {
+   "name": "map_years",
+   "description": "Years the map averages over",
+   "unit": ""
+  },
+  {
+   "name": "temp_annual_C",
+   "description": "Mean annual temperature, averaged over the land in the region's box",
+   "unit": "deg C"
+  },
+  {
+   "name": "temp_warmest_quarter_C",
+   "description": "Mean temperature of the warmest three months, averaged over the land in the region's box",
+   "unit": "deg C"
+  },
+  {
+   "name": "temp_coldest_quarter_C",
+   "description": "Mean temperature of the coldest three months, averaged over the land in the region's box",
+   "unit": "deg C"
+  },
+  {
+   "name": "precip_annual_mm",
+   "description": "Total yearly precipitation, averaged over the land in the region's box",
+   "unit": "mm"
+  },
+  {
+   "name": "precip_driest_quarter_mm",
+   "description": "Precipitation of the driest three months, averaged over the land in the region's box",
+   "unit": "mm"
+  },
+  {
+   "name": "n_land_cells",
+   "description": "Land grid cells averaged (18 km cells); changes between periods because coastlines and ice sheets moved",
+   "unit": "count"
+  }
+ ]
+}

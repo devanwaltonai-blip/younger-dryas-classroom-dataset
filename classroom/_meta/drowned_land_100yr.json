@@ -1,0 +1,49 @@
+{
+ "file": "land_and_sea/drowned_land_100yr.csv",
+ "title": "Land lost to the rising sea, century by century",
+ "description": "The two tables above combined: for each landscape, how much now-drowned land was still dry in each century and how fast it was going.",
+ "rows": 960,
+ "sources": [
+  "LS01",
+  "CL19",
+  "CL50"
+ ],
+ "notes": "Inherits every caveat of the sea-level curve and of the land-area table. Only open-ocean shelves are included: the Black Sea, Baltic, Lake Huron and Lake Agassiz rows in drowned_landscapes.csv were lakes with their own water levels.",
+ "columns": [
+  {
+   "name": "landscape_id",
+   "description": "Drowned landscape",
+   "unit": ""
+  },
+  {
+   "name": "landscape",
+   "description": "Name",
+   "unit": ""
+  },
+  {
+   "name": "bin_calBP",
+   "description": "Midpoint of the 100-year bin",
+   "unit": "cal BP"
+  },
+  {
+   "name": "period",
+   "description": "Named period",
+   "unit": ""
+  },
+  {
+   "name": "sea_level_m",
+   "description": "Sea level from sea_level_100yr.csv",
+   "unit": "m"
+  },
+  {
+   "name": "extra_land_km2",
+   "description": "Land above the sea then that is under water now",
+   "unit": "km2"
+  },
+  {
+   "name": "land_lost_this_century_km2",
+   "description": "Land drowned since the previous (older) bin",
+   "unit": "km2 per 100 years"
+  }
+ ]
+}

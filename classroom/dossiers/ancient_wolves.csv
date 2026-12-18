@@ -1,0 +1,18 @@
+sample_id,place,world_area,lat,lon,region_id,age_calBP,age_older_calBP,age_younger_calBP,period,age_basis,c14_age,c14_error,lab_id,bone_sampled,sex,genome_coverage,publication
+CGG19,"Mus-Khaya exposure, 5 km downstream from the Yana RHS site, Siberia",Siberia,70.722,135.537,,19710,19940,19480,late_glacial,radiocarbon,16300,75,AAR-21021,"mandible, right",M,0.08,This study
+IN18-005,"Belaya Gora, Siberia",Siberia,68.604,147.189,,18148,18385,17911,late_glacial,radiocarbon,14930,90,OxA-38195,rib,M,1.71,This study
+AL2657,"Eliseevichi, western Russia",Europe,53.139,33.642,,17633,17860,17405,late_glacial,radiocarbon,14445,65,OxA-35646,mandible,M,0.93,This study
+CGG33,"Ulakhan Sular, Siberia",Siberia,67.694,135.74,,16864,,,late_glacial,radiocarbon,13925,70,OxA-31946,zygomatic arch,F,15.36,Ramos-Madrigal et al. 2021
+CANIS-ALAS-016,"Titaluk River, North Slope, Alaska",North America,69.725,-155.264,BERINGIA,15542,15767,15317,late_glacial,radiocarbon,13000,50,Beta-339272,mandible,F,2.94,This study
+JK2181,"Hohle Fels, Germany",Europe,48.2,9.45,EUR_S,15447,15631,15262,late_glacial,radiocarbon,12928,31,ETH-75071,"maxilla, left with p4, m1",M,0.71,This study
+Tumat1,"Tumat, Siberia",Siberia,71.008,139.889,,14618,14985,14250,bolling_allerod,radiocarbon,12460,50,GrA-52435,tooth,M,0.46,This study
+Tumat2,"Tumat, Siberia",Siberia,71.008,139.889,,14122,,,bolling_allerod,radiocarbon,12223,34,ETH-73412,mummified tissue,F,5.12,"Mak et al. 2017 (partial), Ramos-Madrigal et al. 2021 (partial)"
+CGG21,"Berelekh geoarchaeological complex, Berelekh river, Siberia",Siberia,70.5,144.039,,13974,14394,13555,bolling_allerod,radiocarbon,12060,140,LE-8936,femur,M,0.19,This study
+CGG20,"Nikita Lake site, Muksunuokha river",Siberia,71.581,141.619,,13660,13765,13555,bolling_allerod,radiocarbon,11840,50,Beta-362943,humerus,F,0.08,This study
+367,"Ballynamintra Cave, Ireland",Europe,52.15,-7.7,EUR_N,13334,13440,13227,bolling_allerod,radiocarbon,11480,45,OxA-35455 (nearby sample 119),"metatarsal, third",F,0.02,This study
+JK2179,"Hohle Fels, Germany",Europe,48.2,9.45,EUR_S,13229,13308,13150,bolling_allerod,radiocarbon,11400,30,ETH-75070,"carpal, right",M,3.18,This study
+IRK,"Plunkett Cave, Kesh caves, Ireland",Europe,54.058,-8.45,EUR_N,13219,13332,13106,bolling_allerod,radiocarbon,11390,50,OxA-38063,mandible,F,0.2,This study
+TU839,"Le Parc du Chateau, Auneau, Eure-et-Loir",Europe,48.462,1.778,EUR_S,10055,10219,9891,early_holocene,radiocarbon,8920,50,Poz-70124,bone powder,F,0.52,This study
+TU840,"Le Parc du Chateau, Auneau, Eure-et-Loir",Europe,48.462,1.778,EUR_S,9716,9887,9544,early_holocene,radiocarbon,8700,50,Poz-70126,bone powder,F,1.04,This study
+AL2370,"Durriloch, Boltigen i.S., Bern, Switzerland",Europe,46.659,7.382,EUR_S,9348,9492,9206,early_holocene,radiocarbon,,,,canine,F,0.44,This study
+CH1109,"Noyen-Sur-Seine, France",Europe,48.458,3.335,EUR_S,8629,8721,8537,early_holocene,radiocarbon,7824,37,OxA-36901,femur,F,0.03,This study

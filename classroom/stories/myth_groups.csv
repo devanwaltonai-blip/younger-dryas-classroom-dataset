@@ -1,0 +1,959 @@
+group,continent,country,language_family,lat,lon,region_id,n_motifs,n_sources,first_recorded_year,n_flood,n_world_fire,n_cold_or_darkness,n_sky_object_falls,n_earlier_world_destroyed,n_animals_vanish,flood_share_pct
+Abaza (Abazins),Asia,Russia,North Caucasian,44.2,42,,184,16,1907,0,0,0,0,0,0,0
+Abkhaz,Asia,Georgia,North Caucasian,43.16,40.65,,305,42,1892,2,2,0,0,2,0,0.7
+Aceh,Asia,Indonesia,Austronesian,5.3,95.6,,24,7,1898,0,0,0,0,0,0,0
+Ache,South America,Paraguay,Tupian,-25,-55.5,SAM,16,10,1918,1,0,0,0,0,0,6.2
+Achomavi,North America,United States,Hokan,40.68,-121.46,NAM_W,54,11,1877,0,0,0,1,0,0,0
+"Acoli,Alur,Lango",Africa,Uganda,Nilo-Saharan,2.7,32.5,,45,14,1912,0,0,0,0,0,0,0
+Aguaruna,South America,Peru,Jivaroan-Cahuapanan?,-5,-78.5,SAM,115,18,1924,1,0,0,0,0,1,0.9
+Aimara,South America,Bolivia,Jaqui (Aru),-17.26,-68.65,SAM,52,38,1638,1,1,1,0,2,0,1.9
+Ainu,Asia,Japan,isolate,43,143,JAPAN,128,32,1883,1,0,4,0,0,0,0.8
+"Aka,Baka a.o.Western Pygmies",Africa,Republic of Congo,Niger-Kongo,2,17,,51,8,1927,0,0,0,0,0,0,0
+"Akan,Ashanti,Akwapim,Tvi",Africa,Ghana,Niger-Kongo,6.5,-1.5,,80,34,1900,0,0,0,0,0,0,0
+Akawai,South America,Guyana,Cariban,7,-60,SAM,31,10,1868,1,0,0,0,0,0,3.2
+"Akkad,Assyria,Babylon",Asia,Iraq,Afrasian,33,44,,41,18,1899,1,0,0,0,0,0,2.4
+Akuriyo,South America,Suriname,Cariban,3.2,-55.4,SAM,11,2,1989,0,0,0,0,0,0,0
+"Alabama,Koasati",North America,United States,Muskogean,32,-87,NAM_E,121,9,1900,3,0,2,0,0,0,2.5
+Albanians,Europe,Albania,Indoeuropean,41.5,20,EUR_S,242,54,1877,0,0,0,0,0,0,0
+Alsea,North America,United States,Penuti,44.5,-123.9,NAM_W,37,3,1920,0,0,0,0,0,0,0
+Aleut,North America,United States,Escoaleut,53.61,-166.44,,62,20,1840,0,0,2,0,0,0,0
+Algeria Arabs,Africa,Algeria,Afrasian,33.84,4.11,AFR_N,231,12,1884,0,0,0,0,0,0,0
+Algonkian proper,North America,Canada,Algic,47,-77,NAM_E,35,6,1904,0,0,1,0,0,0,0
+"Alor, Solor",Asia,Indonesia,Austronesian,-8.3,124,,34,8,1908,1,1,0,2,0,0,2.9
+"Cashinahua,Mayoruna",South America,Brazil,Pano-Tacana,-8,-72.5,SAM,108,23,1921,2,0,2,2,0,0,1.9
+Amhara,Africa,Ethiopia,Afrasian,11.5,38,,72,10,1889,0,0,0,0,0,0,0
+Ami,Asia,Taiwan,Austronesian,23.4,121.35,,33,11,1916,1,1,0,0,1,0,3
+Amuesha,South America,Peru,Arawak,-9.5,-75.5,SAM,38,9,1923,0,0,0,0,0,0,0
+Anambe,South America,Brazil,Tupian,-5,-51.5,SAM,5,1,1882,0,0,0,0,0,0,0
+Turks,Asia,Turkey,Altaic,38,34,ANAT,419,34,1883,0,0,0,0,0,0,0
+Ancient Egypt,Africa,Egypt,Afrasian,27.5,30.7,AFR_N,48,26,1893,0,0,1,0,0,0,0
+Ancient Greece,Europe,Greece,Indoeuropean,37.5,24,EUR_S,210,37,1883,1,4,0,0,2,0,0.5
+Ancient Italy,Europe,Italy,Indoeuropean,42,13.5,EUR_S,41,17,1899,0,0,0,0,0,0,0
+Andaman,Asia,India,isolate,12,92.5,,30,7,1932,0,0,1,1,0,0,0
+Andoque,South America,Colombia,isolate,-0.5,-73.5,SAM,55,11,1906,4,1,0,0,1,0,7.3
+Apinaye,South America,Brazil,Macro Ge,-6,-48,SAM,68,5,1939,0,1,1,0,0,0,0
+Arabs (literary tradition),Asia,Saudi Arabia,Afrasian,32,40,,70,43,1871,0,0,0,0,0,0,0
+Arabs: Egypt,Africa,Egypt,Afrasian,30.38,31.18,AFR_N,292,25,1878,0,0,0,1,0,0,0
+Arabs: Libya,Africa,Libya,Afrasian,30,17,AFR_N,77,10,1883,0,0,0,0,0,0,0
+Arabs of Sudan,Africa,Sudan,Afrasian,15,30,AFR_N,145,14,1900,0,0,0,0,0,0,0
+"Arabs: Palestine,Syria,Lebanon",Asia,Syria,Afrasian,34.11,37.99,LEV_N,350,40,1878,0,0,0,0,0,0,0
+Aragon,Europe,Spain,Indoeuropean,42.2,0,EUR_S,95,6,1885,0,0,0,0,0,0,0
+Arapaho,North America,United States,Algic,40,-103,NAM_W,152,13,1903,1,0,0,0,0,3,0.7
+Arikara,North America,United States,Caddoan,45,-100.5,NAM_W,109,11,1893,0,0,1,0,0,1,0
+Armenians,Asia,Turkey,Indoeuropean,39.93,43.65,,398,48,1878,1,0,0,1,0,0,0.3
+Arnham Land,Oceania,Australia,Australian,-14,133,,66,2,1958,1,0,0,0,0,0,1.5
+Ashaninca,South America,Peru,Arawak,-11.5,-74.4,SAM,57,15,1944,1,0,2,0,0,0,1.8
+AsiaticEskimo,Asia,Russia,Escoaleut,65,-173,,128,24,1902,0,0,1,0,1,0,0
+Assamese,Asia,Bangladesh,Indoeuropean,25,91,,78,9,1908,0,0,0,0,0,0,0
+Assiniboine,North America,Canada,Sioux-Katawba,50,-104.5,NAM_W,169,13,1888,0,0,2,0,1,0,0
+Astrakhan Tatars and Nogai,Asia,Russia,Altaic,47,47.5,,18,41,1883,1,0,0,0,0,0,5.6
+"Asurini,Paracana.",South America,Brazil,Tupian,-2.5,-49.5,SAM,15,3,1978,0,0,0,0,0,0,0
+Atacameno,South America,Chile,Kunza,-23.5,-70,SAM,8,2,1988,0,0,0,0,0,0,0
+Athna,North America,United States,Na-Dene,62,-145,BERINGIA,68,14,1933,0,0,4,0,0,0,0
+Atsugevi,North America,United States,Hokan,40.08,-121,NAM_W,31,5,1908,1,1,1,0,2,0,3.2
+Attikamek,North America,Canada,Algic,47.5,-74,NAM_E,13,1,1928,0,0,1,0,0,0,0
+"Avar,Andi,Akhvakh",Asia,Russia,North Caucasian,42.4,46.7,,233,35,1883,0,0,0,0,1,0,0
+Ayacucho dep.,South America,Peru,Kechua,-14,-74.3,SAM,24,7,1957,0,0,0,0,0,0,0
+Ayoreo,South America,Paraguay,Zamuco,-20,-60,SAM,44,4,1958,2,0,0,1,0,2,4.5
+Azerbaijan,Asia,Iran,Altaic,39,48,,291,35,1870,0,0,0,0,0,0,0
+Aztec,North America,Mexico,Uto-Aztecan,19.5,-99,,68,48,1870,1,1,0,0,5,0,1.5
+Baffin Land Eskimo,North America,Canada,Escoaleut,65,-66,,69,7,1888,0,0,0,0,0,0,0
+"Banhar,Moi,Sedang",Asia,Vietnam,Austroasiatic,16,108.5,,54,15,1878,0,0,0,0,0,0,0
+Bakairi,South America,Brazil,Cariban,-14,-55,SAM,33,5,1897,1,0,2,1,1,0,3
+Balahi,Asia,India,Indoeuropean,21.8,76.5,,15,2,1950,0,0,0,0,0,0,0
+"Bali, Lombok",Asia,Indonesia,Austronesian,-8.46,115.48,,71,15,1921,0,0,0,1,0,0,0
+Baluch,Asia,Pakistan,Indoeuropean,28,63,,143,11,1892,0,0,0,0,0,0,0
+"Banda,Gbaya,Ngbandi,Manja",Africa,Central African Republic,Niger-Kongo,7,20,,17,16,1903,1,0,0,0,0,1,5.9
+"Baniwa, Bare, Piapoco",South America,Brazil,Arawak,1.5,-68.5,SAM,92,42,1887,0,0,1,0,0,0,0
+Bannock,North America,United States,Uto-Aztecan,43,-112,NAM_W,10,6,1936,1,1,0,0,1,0,10
+"Barasana,Taibano,Makuna",South America,Colombia,Tucano,0.2,-70.4,SAM,138,35,1952,3,1,1,1,3,2,2.2
+Bari,South America,Venezuela,Chibchan,9.5,-73,SAM,19,8,1903,0,0,0,0,0,0,0
+"Bari, Kakwa",Africa,Sudan,Nilo-Saharan,5.5,31,,14,6,1903,0,0,0,0,0,0,0
+Bashkir,Asia,Russia,Altaic,54,57,,432,45,1892,2,2,3,2,1,0,0.5
+Basque,Europe,Spain,isolate,43,-1.5,EUR_S,219,40,1875,0,0,0,0,0,0,0
+Batak; Gayo,Asia,Indonesia,Austronesian,2.3,98.9,,56,27,1812,1,2,0,1,0,0,1.8
+Beaver,North America,Canada,Na-Dene,57,-120,,53,8,1896,0,0,0,0,0,2,0
+Bedja,Africa,Sudan,Afrasian,19.5,36.5,AFR_N,6,2,1889,0,0,0,0,0,0,0
+Bella Coola,North America,Canada,Salishan,51.8,-127,NAM_W,177,7,1895,1,2,4,0,1,0,0.6
+"Bemba,Kaonde,Lamba",Africa,Congo (Democratic Republic of the),Niger-Kongo,-11.5,28,,83,25,1909,0,0,2,0,0,0,0
+Bengali,Asia,Bangladesh,Indoeuropean,23,89,,164,26,1879,0,0,0,0,0,0,0
+"Tiv,Jukun,Mbete,Wute,Ekoi",Africa,Nigeria,Niger-Kongo,7,10,,109,27,1911,0,1,0,0,0,0,0
+Tunisia Berber,Africa,Tunisia,Afrasian,33.3,9.5,AFR_N,25,3,1893,0,0,0,0,0,0,0
+Bering Strait Inupiat,North America,United States,Escoaleut,65.79,-165.65,BERINGIA,101,34,1886,0,0,2,0,0,0,0
+"Bhil, Barela-Bhilala",Asia,India,Indoeuropean,23.4,74.4,,35,7,1908,0,1,1,0,0,0,0
+"Baiga,Bhuiya,Bhumiya",Asia,India,Austroasiatic,23,81,,128,12,1909,0,2,0,0,0,0,0
+"Baule, Nzema, Agni",Africa,Cote D'Ivoire,Niger-Kongo,7.5,-4,,67,12,1903,0,0,0,0,0,0,0
+Bilin,Africa,Eritrea,Nilo-Saharan,15.5,38,,23,2,1881,0,0,0,0,0,0,0
+Biloxi,North America,United States,Sioux-Katawba,30.5,-89,NAM_E,31,1,1912,2,0,0,0,0,1,6.5
+Biu-Mandara,Africa,Nigeria,Afrasian,10.73,13.04,,85,16,1925,1,1,0,0,1,0,1.2
+Blackfoot,North America,Canada,Algic,51,-112.5,NAM_W,184,25,1893,0,0,1,0,0,4,0
+"Boa,Komo,Nyanga",Africa,Congo (Democratic Republic of the),Niger-Kongo,0,27,,21,6,1911,0,0,0,0,0,0,0
+Bobo,Africa,Burkina Faso,Niger-Kongo,11.5,-4.5,,13,7,1913,0,0,0,0,0,0,0
+Chiriguano,South America,Bolivia,Tupian,-17,-64,SAM,123,27,1910,4,1,1,0,2,0,3.3
+"Bondo,Didayi,Gutob",Asia,India,Austroasiatic,18.25,82.18,,64,3,1949,1,2,0,1,0,0,1.6
+Bongo,Africa,Sudan,Niger-Kongo,7.5,28,,6,2,1950,0,0,0,0,0,0,0
+Bora,South America,Peru,Witoto,-2.5,-72,SAM,46,12,1913,3,1,0,0,1,0,6.5
+Bororo,South America,Brazil,Macro Ge,-15.5,-54,SAM,70,5,1897,1,0,1,0,1,0,1.4
+Boruca,North America,Costa Rica,Chibchan,8.9,-83.3,,4,5,1903,0,0,0,0,0,0,0
+Bosnia Muslims,Europe,Bosnia and Herzegovina,Indoeuropean,44,18,EUR_S,108,12,1877,1,0,1,1,0,0,0.9
+Botocudo,South America,Brazil,Macro Ge,-17,-41,SAM,37,5,1946,0,0,0,0,0,0,0
+"Bozo,Sorko",Africa,Mali,Niger-Kongo,14,-5,AFR_N,6,4,1924,0,0,0,0,0,0,0
+Brahui,Asia,Pakistan,Dravidian,29,66,,5,1,1938,0,0,0,0,0,0,0
+Bretagne,Europe,France,Indoeuropean,48.24,-3.96,EUR_S,188,29,1870,0,0,0,0,0,0,0
+"Bribri,Cabecar",North America,Costa Rica,Chibchan,9.5,-83.4,,69,16,1903,1,0,2,0,0,0,1.4
+"Bugi, Macassar",Asia,Indonesia,Austronesian,-5,119.7,,32,13,1904,0,0,0,0,0,0,0
+Bukhara Arabs,Asia,Uzbekistan,Afrasian,39.8,64.5,,72,2,1969,0,0,0,0,0,0,0
+Bulgarians,Europe,Bulgaria,Indoeuropean,42.5,25,EUR_S,564,63,1859,2,2,0,1,0,0,0.4
+Bunak,Asia,Timor-Leste,Papuan,-9.3,125.2,,13,2,1972,0,0,0,0,0,0,0
+"Burmese,Intha,Arakan",Asia,Myanmar,Sino-Tibetan,20,95,,128,17,1893,0,0,0,0,0,0,0
+Burusho,Asia,Pakistan,isolate,36.6,75,,28,3,1935,0,0,0,0,0,0,0
+Buryat,Asia,Russia,Altaic,52,107,,346,44,1881,2,1,1,0,1,3,0.6
+Bushmen,Africa,South Africa,Khoisan,-26,20,,60,19,1911,0,0,0,0,0,0,0
+"Kuba,Dengese,Bushoongo,Yansi",Africa,Congo (Democratic Republic of the),Niger-Kongo,-4,21.5,,20,10,1910,0,0,1,0,0,0,0
+Byelorussians,Europe,Belarus,Indoeuropean,53,27,EUR_N,431,41,1890,1,0,1,0,0,0,0.2
+Caddo,North America,United States,Caddoan,33,-95,NAM_E,81,6,1896,2,0,0,0,0,3,2.5
+Caduveo,South America,Brazil,Guaikuru,-22,-57,SAM,51,3,1949,0,0,0,0,0,0,0
+"Cahuilla, Cupeno",North America,United States,Uto-Aztecan,33.5,-117.5,NAM_W,47,10,1908,0,0,0,0,1,0,0
+"Ramkokamekra,Apaniekra",South America,Brazil,Macro Ge,-6.5,-44.5,SAM,51,6,1946,0,1,0,0,0,0,0
+Karaja,South America,Brazil,Macro Ge,-10.5,-50.5,SAM,60,12,1891,2,1,1,1,2,0,3.3
+Caribou,North America,Canada,Escoaleut,65,-97,,47,9,1901,0,0,0,0,0,0,0
+Kariri,South America,Brazil,Macro-Ge,-11.5,-40.3,SAM,9,3,1944,0,0,0,0,1,0,0
+Carrier,North America,Canada,Na-Dene,53.5,-123,NAM_W,156,8,1895,1,0,0,0,0,0,0.6
+Cashibo,South America,Peru,Pano-Tacana,-8.8,-75.5,SAM,34,10,1930,0,0,0,0,1,0,0
+Catalonia,Europe,Spain,Indoeuropean,41.3,2,EUR_S,302,20,1879,1,0,0,0,0,0,0.3
+Catawba,North America,United States,Sioux-Katawba,36,-79.5,NAM_E,21,3,1905,1,0,0,0,0,0,4.8
+Cayapa (Chachi),South America,Ecuador,Barbacoan,1,-79,SAM,18,2,1925,0,0,0,0,0,0,0
+Cayapo,South America,Brazil,Macro Ge,-8,-51,SAM,105,8,1963,1,1,0,1,1,2,1
+Central Australia,Oceania,Australia,Australian,-23.5,133,,41,14,1905,1,0,1,0,0,0,2.4
+"Bunun,Tsou,Kanabu",Asia,Taiwan,Austronesian,23.4,121,,51,17,1903,1,1,0,2,0,0,2
+Tibetans (U-Tsang),Asia,China,Sino-Tibetan,30.55,88.84,,208,38,1886,1,0,1,0,0,0,0.5
+Central Vanuatu,Oceania,Vanuatu,Austronesian,-15,167.5,,74,23,1881,0,0,1,0,0,1,0
+Central Yupiq,North America,United States,Escoaleut,60,-160,BERINGIA,97,32,1899,0,0,4,0,0,0,0
+Sepik-Ramu Papuans,Oceania,Papua New Guinea,Sepik-Ramu,-4.3,143,,52,10,1941,1,0,0,0,0,3,1.9
+Ceram,Asia,Indonesia,Austronesian,-3.3,128,,30,9,1916,0,0,0,0,0,0,0
+Chacobo,South America,Bolivia,Pano-Tacana,-12,-66,SAM,48,9,1931,0,0,0,1,0,0,0
+"Chagga, Digo",Africa,Tanzania,Niger-Kongo,-4,38,,57,18,1899,0,0,0,0,0,0,0
+Chamacoco,South America,Paraguay,Zamuco,-21,-59,SAM,110,9,1931,1,0,0,1,2,2,0.9
+Chamorro,Oceania,Northern Mariana Islands,Austronesian,15,145.5,,7,3,1939,0,0,0,0,0,0,0
+Chayahuita,South America,Peru,Jivaroan-Cahuapanan?,-5.8,-77,SAM,52,10,1971,3,0,2,0,0,0,5.8
+Chechen,Asia,Russia,North Caucasian,43.17,46.05,,116,26,1883,0,0,0,0,0,0,0
+"Chelan, Wenatchi",North America,United States,Salishan,47.5,-120,NAM_W,3,2,1942,0,0,0,0,0,0,0
+Chemehuevi,North America,United States,Uto-Aztecan,34.7,-115.3,NAM_W,67,8,1903,1,1,0,1,0,0,1.5
+"Adyghe, Kabardin",Asia,Russia,North Caucasian,44.41,40.79,,348,38,1883,0,0,0,0,1,0,0
+Chero,Asia,India,Indoeuropean,22.5,87,,8,1,1949,0,0,0,0,0,0,0
+Cherokee,North America,United States,Iroquois,35,-83.5,NAM_E,132,17,1889,3,2,2,0,1,1,2.3
+Cheyenne,North America,United States,Algic,43,-104,NAM_W,92,24,1893,0,0,0,1,0,2,0
+Chilcotin,North America,Canada,Na-Dene,52,-124,NAM_W,104,5,1895,0,0,4,0,0,0,0
+Chimila,South America,Colombia,Chibchan,9.5,-74.5,SAM,20,3,1945,1,1,0,1,2,0,5
+"Chin,Kuki,Lakher,Mizo,Lushei",Asia,India,Kuki-Chin-Naga,23,93,,106,25,1893,0,0,1,3,1,0,0
+"Chin-Naga(Rengma,Ao,Angami etc",Asia,India,Kuki-Chin-Naga,26,95,,139,26,1908,1,0,1,0,0,1,0.7
+"Chinantec,Mazatec",North America,Mexico,Oto-Mangean,17,-97.5,,103,19,1931,1,0,2,0,2,0,1
+Chinese folklore,Asia,China,Sino-Tibetan,30,115,,207,48,1881,1,0,0,1,0,0,0.5
+Chipaya,South America,Bolivia,Uru-Chipaya,-18.5,-67,SAM,15,14,1934,1,1,0,0,2,0,6.7
+Chipewyan,North America,Canada,Na-Dene,60,-106,,90,14,1886,0,0,4,0,0,2,0
+Chiricahua Apache,North America,United States,Na-Dene,33,-108,NAM_W,74,3,1938,1,0,1,0,1,3,1.4
+Chitimacha,North America,United States,Tunican,29.9,-91.5,NAM_E,13,1,1912,3,0,0,0,0,0,23.1
+Choco,South America,Colombia,isolate,5.86,-77.09,SAM,100,26,1912,2,1,0,0,1,0,2
+"Choktaw,Chichasaw",North America,United States,Muskogean,33,-88.5,NAM_E,44,9,1907,3,0,0,0,1,0,6.8
+Chol,North America,Mexico,Mayan,17.8,-92.7,,46,9,1930,1,0,0,0,1,1,2.2
+Chontal,North America,Mexico,Mayan,18,-93,,21,5,1988,0,0,0,0,0,0,0
+Chorote,South America,Paraguay,Matacoan,-21.5,-62,SAM,93,7,1964,1,1,0,0,2,3,1.1
+Chorti,North America,Guatemala,Mayan,15.2,-89,,41,15,1940,1,0,0,0,1,0,2.4
+Chugach,North America,United States,Escoaleut,60.2,-148,BERINGIA,48,5,1866,0,0,1,0,0,0,0
+Chukchi,Asia,Russia,Paleoasiatic,67,-179,,221,29,1900,2,0,6,0,0,1,0.9
+Chulym Turks,Asia,Russia,Altaic,57,86,,52,6,1883,0,0,0,0,0,0,0
+Chumash,North America,United States,isolate,34.5,-120,NAM_W,62,7,1942,0,1,0,0,0,0,0
+Chuvash,Asia,Russia,Altaic,55,47.5,,305,39,1874,1,0,1,0,1,0,0.3
+Coast Miwok,North America,United States,Penuti,38,-122.8,NAM_W,32,2,1978,0,0,1,1,0,0,0
+"Omagua, Cocama",South America,Brazil,Tupian,-4,-64.5,SAM,7,3,1906,1,0,0,0,0,0,14.3
+Cocopa,North America,Mexico,Hokan,32.2,-115,NAM_W,22,10,1932,1,0,0,0,0,0,4.5
+"Kalispel,Coeur d'Alene",North America,United States,Salishan,47.5,-117,NAM_W,108,9,1917,0,0,0,1,0,2,0
+Colorado (Tsachila),South America,Ecuador,Barbacoan,-0.4,-79,SAM,67,7,1937,1,1,0,0,2,0,1.5
+Comanche,North America,United States,Uto-Aztecan,32,-102,NAM_W,34,8,1896,0,0,0,0,0,2,0
+Comoros Islands,Africa,Comoros,Niger-Kongo,-12,44,,28,6,1876,0,0,0,0,0,0,0
+"Comox,Pentlatch",North America,Canada,Salishan,50,-125,NAM_W,96,5,1895,0,0,0,0,0,0,0
+Kongo,Africa,Angola,Niger-Kongo,-6.5,14,,113,37,1898,0,0,1,1,0,0,0
+Coos,North America,United States,Penuti,43.4,-124.2,NAM_W,97,5,1909,0,0,0,0,0,0,0
+Copper Eskimo,North America,Canada,Escoaleut,68.5,-108,,72,6,1922,0,0,0,0,0,0,0
+Cora,North America,Mexico,Uto-Aztecan,22,-104.8,,44,9,1902,5,3,0,0,1,0,11.4
+Ohlone,North America,United States,Penuti,36.8,-122,NAM_W,16,5,1903,0,0,0,0,0,0,0
+Kraho,South America,Brazil,Macro Ge,-8.3,-48,SAM,60,4,1978,0,1,0,0,2,0,0
+"Creek, Seminole",North America,United States,Muskogean,33,-86,NAM_E,98,15,1900,4,0,2,0,0,2,4.1
+Crenye,South America,Brazil,Macro Ge,-4,-45,SAM,11,6,1971,0,0,0,0,0,0,0
+Cuba Mestizos,North America,Dominican Republic,Indoeuropean,18.5,-71,,6,2,1981,1,0,0,0,0,1,16.7
+"Chuvans, Markovo",Asia,Russia,Indoeuropean,64.5,170,,50,8,1918,0,0,0,0,0,0,0
+Russkoye Ustye,Asia,Russia,Indoeuropean,71.08,149.17,,21,5,1986,1,0,0,0,0,0,4.8
+Crimea Tatars,Europe,Ukraine,Altaic,45,34,,103,53,1883,0,0,0,0,0,0,0
+Croatians,Europe,Croatia,Indoeuropean,44.5,15.5,EUR_S,185,37,1867,1,0,0,1,0,0,0.5
+"Efik, Ibibio, Ikom",Africa,Nigeria,Niger-Kongo,5.5,8,,36,10,1910,0,0,0,0,0,0,0
+Crow,North America,United States,Sioux-Katawba,47,-109,NAM_W,131,15,1903,0,0,1,0,0,1,0
+Cubeo,South America,Colombia,Tucano,1.3,-70.4,SAM,38,12,1910,1,1,1,0,1,0,2.6
+Cuiva,South America,Venezuela,Guajibo,8,-72,SAM,37,2,1977,1,0,0,0,1,0,2.7
+"Culina,Araua,Apurina",South America,Peru,Araua,-11,-71,SAM,25,26,1891,2,1,0,0,1,0,8
+Kuna,South America,Colombia,Chibchan,8.32,-77.15,SAM,89,14,1929,1,1,0,1,3,0,1.1
+Czech,Europe,Czech Republic,Indoeuropean,49.8,15,EUR_N,288,35,1878,0,0,0,0,0,0,0
+"Dan,Guro,Mano,Sapa,Ngere",Africa,Cote D'Ivoire,Niger-Kongo,9,-7,,71,13,1924,0,0,1,0,0,1,0
+Danes,Europe,Denmark,Indoeuropean,56,10,EUR_N,270,41,1845,0,0,0,0,0,0,0
+Dards,Asia,Pakistan,Indoeuropean,35.8,74.5,,75,14,1877,0,0,0,0,0,0,0
+Dargin (Dargwa),Asia,Russia,North Caucasian,42.2,47.6,,176,23,1883,0,0,0,0,0,0,0
+Darkhad,Asia,Mongolia,Altaic,51,100,,81,10,1883,0,1,1,3,0,0,0
+Daghur,Asia,China,Altaic,50.5,125,,113,8,1930,0,0,0,0,0,0,0
+Dena'ina,North America,United States,Na-Dene,61.5,-152,BERINGIA,87,14,1875,1,0,3,0,0,2,1.1
+"Desana,Siriano,Tatuyo,Bara",South America,Brazil,Tucano,0.3,-70,SAM,102,37,1952,2,1,1,0,1,0,2
+Dhanwar,Asia,India,Indoeuropean,17.3,74.7,,15,5,1944,0,0,0,0,0,0,0
+Dholuo,Africa,Kenya,Nilo-Saharan,-0.2,34.6,,44,8,1936,0,1,0,0,0,0,0
+"Dido,Khvarshi,Hunzib",Asia,Russia,North Caucasian,42.2,45.9,,31,4,1995,0,0,0,0,0,0,0
+Diegueno,North America,United States,Hokan,32.6,-116.5,NAM_W,50,16,1901,0,0,0,0,0,0,0
+"Nuer,Dinka",Africa,Sudan,Nilo-Saharan,8,30.5,,37,8,1909,0,0,0,0,0,0,0
+Dogon,Africa,Mali,Niger-Kongo,15,-4,AFR_N,47,13,1938,0,0,0,0,0,0,0
+"Slavey, Dogrib",North America,Canada,Na-Dene,62,-119,,56,16,1886,0,0,3,0,0,0,0
+Dolgan,Asia,Russia,Altaic,70.93,102.35,,85,24,1871,2,1,0,0,1,0,2.4
+Island Caribs,North America,Guadeloupe,Arawak,16,-62,,31,6,1868,0,0,0,0,0,0,0
+Dongxiang,Asia,China,Altaic,35.43,103.84,CHINA_N,23,29,1883,0,0,0,0,0,0,0
+"Duala,Basa,Kwiri",Africa,Cameroon,Niger-Kongo,5,10,,48,11,1903,0,0,0,0,0,0,0
+"Murut,Dusun,Tombonuvo,Bajau",Asia,Malaysia,Austronesian,5,117,,78,18,1913,0,1,2,2,0,0,0
+"Dutch, Flemish, Frisians",Europe,Netherlands,Indoeuropean,51.8,5.25,EUR_N,239,55,1875,0,0,0,0,1,0,0
+Ancient China,Asia,China,Sino-Tibetan,35,113,CHINA_N,140,55,1899,2,2,1,3,2,0,1.4
+Buduma,Africa,Cameroon,Niger-Kongo,12.8,14.4,AFR_N,5,3,1911,0,0,0,0,0,0,0
+Eest Greenland Eskimo,North America,Greenland,Escoaleut,66,-37,,40,17,1818,0,0,0,0,0,0,0
+Easter Island,South America,Chile,Austronesian,-27.17,-109.38,,14,6,1933,0,0,0,0,0,0,0
+"Abor,Gallong,Tani",Asia,India,North Assam,28.5,95,,161,19,1908,3,2,2,3,1,1,1.9
+Eastern Cree,North America,Canada,Algic,52,-75,NAM_E,34,6,1886,0,0,1,0,0,0,0
+Eastern Keres,North America,United States,Keresan,35.5,-107,NAM_W,71,16,1891,0,1,0,0,1,1,0
+Eastern Khanty(Ostyaks),Asia,Russia,Uralic,61,75,,167,37,1883,1,1,1,0,2,1,0.6
+"Eastern Sami, incl. Skolts",Asia,Russia,Uralic,68,33,,172,46,1853,1,1,0,0,0,0,0.6
+Eastern Shohone,North America,United States,Uto-Aztecan,43,-109,NAM_W,24,4,1909,1,0,0,0,0,0,4.2
+Swampy Cree (Eastern),North America,Canada,Algic,54,-84,,77,10,1886,1,0,1,0,0,0,1.3
+Tibetans: Kham,Asia,China,Sino-Tibetan,30,97,,51,38,1886,0,0,0,0,0,0,0
+Mbuti & Efe Pigmies,Africa,Congo (Democratic Republic of the),Nilo-Saharan,1,29.5,,29,15,1910,0,0,0,1,0,0,0
+"Mpongwe,Nkomi,Mindumu",Africa,Gabon,Niger-Kongo,-2,12,,51,14,1912,0,0,0,0,0,0,0
+Enets,Asia,Russia,Uralic,71,83,,85,13,1953,0,0,0,0,0,0,0
+England,Europe,United Kingdom,Indoeuropean,52.5,-1,EUR_N,174,40,1866,0,0,0,0,1,0,0
+Ese'ejja,South America,Bolivia,Pano-Tacana,-12,-68.5,SAM,29,5,1942,0,0,0,0,0,0,0
+Estonians,Europe,Estonia,Uralic,58.7,25,EUR_N,432,48,1853,0,0,2,0,0,0,0
+Evens (Lamuts),Asia,Russia,Altaic,63,144,,166,39,1918,2,1,0,0,1,1,1.2
+Kamchatka Evens,Asia,Russia,Altaic,55.68,158.56,,17,1,1918,0,0,2,0,0,0,0
+Ewe,Africa,Ghana,Niger-Kongo,6,1,,68,16,1890,1,1,0,1,0,0,1.5
+Eyak,North America,United States,Na-Dene,60.5,-144,BERINGIA,61,6,1938,0,0,3,0,0,0,0
+"Fang,Bube,Bulu,Tanga",Africa,Cameroon,Niger-Kongo,3,12,,97,30,1889,0,0,0,0,0,1,0
+Fataluku,Asia,Timor-Leste,Papuan,-8.4,127,,5,1,1972,0,0,0,0,0,0,0
+Fiji,Oceania,Fiji,Austronesian,-17.5,178.5,,21,9,1866,0,0,0,0,0,0,0
+Finns,Europe,Finland,Uralic,61,24,EUR_N,434,52,1853,1,0,2,0,1,1,0.2
+"Fipa,Bende,Iramba",Africa,Tanzania,Niger-Kongo,-7,31,,12,8,1926,0,0,0,0,0,0,0
+Flathead,North America,United States,Salishan,47.5,-113.5,NAM_W,29,5,1901,1,2,0,0,2,0,3.4
+Flores,Asia,Indonesia,Austronesian,-9,122,,47,14,1938,0,0,0,0,0,0,0
+Fon,Africa,Benin,Niger-Kongo,7,2,,69,9,1907,0,1,0,1,0,0,0
+Forest Nenets,Asia,Russia,Uralic,64,73,,57,38,1856,0,0,0,0,0,0,0
+French,Europe,France,Indoeuropean,47,2,EUR_S,433,53,1878,2,1,0,0,1,0,0.5
+Gabrielino,North America,United States,Uto-Aztecan,34,-118,NAM_W,6,4,1875,0,0,0,0,0,0,0
+Gagauz,Europe,Moldova,Altaic,46.2,28.7,EUR_S,175,11,1901,0,1,0,0,0,0,0
+"Ganda,Nyoro,Haya",Africa,Uganda,Niger-Kongo,0,31.5,,53,31,1893,0,0,0,0,0,0,0
+"Garo,Bodo,Hami,Riga",Asia,India,Konyak-Bodo-Garo,24.8,92.5,,140,18,1885,3,2,2,2,1,1,2.1
+"Tigre, Tigrigna",Africa,Eritrea,Afrasian,15,39,,46,9,1910,0,0,0,0,0,0,0
+Georgians,Asia,Georgia,Kartwelian,42,44,,488,42,1883,1,1,0,0,1,0,0.2
+Germans,Europe,Germany,Indoeuropean,49.88,10.18,EUR_N,457,59,1845,0,0,0,0,1,0,0
+"Gilbert,Nauru,Banaba",Oceania,Kiribati,Austronesian,0.4,173.8,,68,15,1922,0,0,0,0,0,0,0
+"Gogo,Zaramo,Kaguru",Africa,Tanzania,Niger-Kongo,-7,38,,97,25,1909,0,0,0,0,0,0,0
+Gola,Africa,Liberia,Niger-Kongo,7.4,-10.7,,14,4,1921,0,0,0,0,0,0,0
+Gondi,Asia,India,Dravidian,21.4,79.5,,107,9,1892,1,0,1,0,0,0,0.9
+Greeks (modern),Europe,Greece,Indoeuropean,39,23,EUR_S,457,39,1875,0,0,0,1,0,1,0
+Cyprus Greeks,Asia,Cyprus,Indoeuropean,34.8,33,AFR_N,11,5,1877,0,0,0,0,0,0,0
+Gros Ventre,North America,Canada,Algic,50,-109,NAM_W,105,6,1903,2,1,1,0,1,2,1.9
+Guajiro,South America,Colombia,Arawak,12,-71.63,SAM,84,10,1942,2,0,1,0,0,1,2.4
+Guarani,South America,Brazil,Tupian,-25.5,-54,SAM,82,12,1912,1,1,0,0,2,0,1.2
+Guayabero,South America,Colombia,Guajibo,2.2,-73,SAM,34,3,1977,0,0,0,0,0,0,0
+"Guaymi,Bocota",North America,Panama,Chibchan,8.43,-81.84,SAM,21,7,1928,2,2,0,0,2,0,9.5
+"Karina, Galibi",South America,Guyana,Cariban,5,-59,SAM,139,23,1880,1,0,1,0,0,0,0.7
+Gujarati,Asia,India,Indoeuropean,22,72,,27,5,1903,0,0,0,0,0,0,0
+Veracruz Nahuatl,North America,Mexico,Uto-Aztecan,17.8,-94,,48,28,1925,2,0,0,0,0,0,4.2
+Hadza,Africa,Tanzania,Khoisan,-3.6,34.8,,21,6,1956,0,0,0,1,0,1,0
+Haida,North America,Canada,isolate,53,-132,,185,29,1889,0,0,4,0,1,1,0
+Halmahera,Asia,Indonesia,Papuan,1,128.4,,64,12,1898,0,0,0,0,0,0,0
+Han,North America,United States,Na-Dene,62.8,-142,BERINGIA,48,9,1910,0,0,2,0,0,0,0
+Harakmbet,South America,Peru,isolate,-12,-71,SAM,46,10,1960,2,2,0,3,2,0,4.3
+Hare,North America,Canada,Na-Dene,67,-125,,37,2,1886,0,0,0,0,0,1,0
+Hausa,Africa,Nigeria,Niger-Kongo,12,7,AFR_N,160,42,1862,0,0,0,0,0,0,0
+Hawaii,North America,United States,Austronesian,20.58,-156.33,,48,12,1876,0,0,1,0,0,1,0
+"Konde,Matumbi,Pangwa",Africa,Tanzania,Niger-Kongo,-9,37,,32,14,1909,0,0,0,0,0,0,0
+"Heiltsuk,Oowekeeno",North America,Canada,Wakashan,51.7,-128,NAM_W,79,5,1895,1,2,3,0,2,0,1.3
+Herrero,Africa,Namibia,Niger-Kongo,-21.5,18,,16,6,1916,0,0,0,0,0,0,0
+Hidatsa,North America,United States,Sioux-Katawba,47,-102,NAM_W,64,11,1877,0,0,0,0,0,1,0
+Highland Tajik,Asia,Tajikistan,Indoeuropean,38.5,71.5,,125,15,1900,0,0,0,0,0,0,0
+"Hindi, Chhattisgarhi",Asia,India,Indoeuropean,25.28,80.2,,248,15,1892,2,2,0,0,1,0,0.8
+Hitchiti,North America,United States,Muskogean,31.5,-85,NAM_E,19,1,1929,0,0,0,0,0,0,0
+"Hittite, Hurrit",Asia,Turkey,Indoeuropean,39,38,,15,1,1977,0,0,1,0,0,0,0
+Hixkaryana,South America,Brazil,Cariban,-1,-59,SAM,39,3,1965,0,0,0,0,0,0,0
+Hopi,North America,United States,Uto-Aztecan,36.5,-110,NAM_W,126,39,1881,5,1,0,0,3,1,4
+Hoti,South America,Venezuela,isolate,5.5,-65.5,SAM,5,2,2003,0,0,0,1,0,0,0
+Huastec,North America,Mexico,Mayan,21.5,-98,,37,18,1930,3,1,0,0,3,0,8.1
+Huave,North America,Mexico,isolate,16.4,-94.7,,12,4,1929,0,0,0,0,0,0,0
+Dungan,Asia,China,Sino-Tibetan,37,107,CHINA_N,120,11,1893,0,0,0,0,0,0,0
+Huichol,North America,Mexico,Uto-Aztecan,22.5,-104.5,,64,32,1900,1,1,1,0,3,0,1.6
+Hungarians,Europe,Hungary,Uralic,47,19.5,EUR_S,398,40,1877,0,0,1,0,1,0,0
+"Hupa,Chilula",North America,United States,Na-Dene,41,-123.5,NAM_W,46,5,1904,0,0,0,0,1,3,0
+"Huron, Wyandot",North America,Canada,Iroquois,44,-79,NAM_E,66,7,1888,0,0,1,0,0,0,0
+Ica dep.,South America,Peru,"unknown, (Spanish)",-14.43,-75.27,SAM,6,2,1988,0,0,0,0,0,0,0
+"Ifaluk, Lamotrek, Satawal",Oceania,Federated States of Micronesia,Austronesian,7.36,143.9,,34,6,1931,0,0,1,0,0,0,0
+Igbo; Isoko,Africa,Nigeria,Niger-Kongo,5.5,7,,59,20,1893,0,0,0,0,0,0,0
+Iglulik,North America,Canada,Escoaleut,69.5,-84,,91,15,1888,0,0,0,0,0,2,0
+Ijaw,Africa,Nigeria,Niger-Kongo,5,6.5,,34,15,1910,0,0,0,0,0,0,0
+Ijka,South America,Colombia,Chibchan,10.5,-73.5,SAM,14,3,1969,0,0,2,0,1,0,0
+Ila,Africa,Zambia,Niger-Kongo,-15.5,27,,38,9,1920,0,0,0,0,0,0,0
+"India, literary sources",Asia,India,Indoeuropean,24.65,83.54,,176,50,1859,1,2,1,0,2,0,0.6
+Ingalik,North America,United States,Na-Dene,62,-160,BERINGIA,46,6,1914,0,0,3,0,0,0,0
+Ingrians,Asia,Russia,Uralic,59.5,30,EUR_N,16,9,1910,0,0,2,0,0,0,0
+Ingush,Asia,Russia,North Caucasian,43.31,45.89,,288,28,1875,0,1,1,0,1,0,0
+Inland Tlingit,North America,Canada,Na-Dene,60,-132,BERINGIA,77,5,1970,0,0,5,0,1,0,0
+Iowa,North America,United States,Sioux-Katawba,41.5,-94,NAM_E,109,4,1892,1,0,1,0,0,0,0.9
+Irakw,Africa,Tanzania,Afrasian,-4.5,35.2,,19,26,1878,0,0,0,0,0,0,0
+Iranxe,South America,Brazil,isolate,-13,-57.5,SAM,102,4,1960,0,0,1,0,1,1,0
+Ireland,Europe,Ireland,Indoeuropean,53,-8,EUR_N,283,32,1859,0,0,0,0,0,0,0
+Italians (continental),Europe,Italy,Indoeuropean,43.62,11.46,EUR_S,410,33,1872,0,0,0,0,0,0,0
+Jicaque,North America,Honduras,Hokan?,15.1,-88,,32,3,1977,0,1,1,0,0,0,0
+Jicarilla Apache,North America,United States,Na-Dene,36.5,-104,NAM_W,128,16,1891,3,1,0,0,3,4,2.3
+Juang,Asia,India,Austroasiatic,23.25,85.25,,24,2,1949,0,0,0,0,0,0,0
+Juruna,South America,Brazil,Tupian,-7,-52,SAM,37,2,1949,1,0,0,1,0,0,2.7
+"Yucuna, Kabiyari",South America,Colombia,Arawak,-1,-70,SAM,107,26,1910,1,0,0,0,0,3,0.9
+Kabyle,Africa,Algeria,Afrasian,36.2,3.3,EUR_S,304,32,1882,0,0,1,1,0,1,0
+Kachin,Asia,Myanmar,Sino-Tibetan,26,97.5,,100,15,1859,1,1,1,3,0,1,1
+Kafirs,Asia,Afghanistan,Indoeuropean,35.5,70.5,,52,11,1952,0,0,1,0,0,0,0
+"Kaingang, Xokleng",South America,Brazil,Macro Ge,-24.5,-50,SAM,27,1,2015,2,0,0,0,0,0,7.4
+Kalapuya,North America,United States,Penuti,44.6,-123,NAM_W,62,2,1912,0,0,0,1,1,2,0
+"Kalenjin,Nande,Arusha",Africa,Kenya,Nilo-Saharan,1,35,,56,11,1905,0,0,0,0,0,0,0
+Kalmyk,Asia,Russia,Altaic,46.43,45.55,,249,43,1866,0,0,2,0,0,0,0
+Kamakan,South America,Brazil,Macro Ge,-14.5,-40.5,SAM,13,3,1930,1,1,0,0,1,0,7.7
+Kamaiura,South America,Brazil,Tupian,-12.5,-54,SAM,104,20,1953,1,0,1,0,0,0,1
+Kamba,Africa,Kenya,Niger-Kongo,-2,39,,52,19,1920,0,0,0,0,0,0,0
+Kamchadal,Asia,Russia,Paleoasiatic?,54.04,158,,69,12,1883,0,0,0,0,0,1,0
+New Caledonia,Oceania,New Caledonia,Austronesian,-21.5,164.5,,27,5,1881,0,0,0,0,0,0,0
+Kanamari,South America,Brazil,Catukinan,-7,-68,SAM,17,6,1925,1,0,0,1,0,0,5.9
+Candoshi,South America,Peru,Candoshi,-4,-77,SAM,18,8,1912,2,0,0,0,0,0,11.1
+Kanuri,Africa,Nigeria,Niger-Kongo,12.87,12.3,AFR_N,6,5,1854,0,0,0,0,0,0,0
+Kapingamarangi,Oceania,Papua New Guinea,Austronesian,1.07,154.8,,20,7,1934,0,0,0,0,0,0,0
+Kara Kalpak,Asia,Uzbekistan,Altaic,43,60,,136,11,1909,0,0,0,0,0,0,0
+"Karachays, Balkar",Asia,Russia,Altaic,44.03,41.58,,327,43,1883,1,0,0,0,1,0,0.3
+Karelians,Asia,Russia,Uralic,63.68,31.38,,338,32,1853,0,0,2,0,0,1,0
+Karen,Asia,Myanmar,Sino-Tibetan,18,97,,88,11,1859,0,1,0,2,0,0,0
+Carijona,South America,Colombia,Cariban,0,-72,SAM,76,8,1952,2,0,0,0,0,1,2.6
+Karok,North America,United States,Hokan,42,-123.5,NAM_W,91,9,1875,0,0,1,1,0,2,0
+Kashmiri,Asia,India,Indoeuropean,33.5,75.5,,117,18,1884,0,0,0,0,0,0,0
+Kashubians,Europe,Poland,Indoeuropean,54.3,18,EUR_N,40,13,1862,0,0,0,0,0,0,0
+Kaska,North America,Canada,Na-Dene,60.5,-129,BERINGIA,103,9,1917,0,0,2,0,0,1,0
+"Katu, Bru",Asia,Vietnam,Austroasiatic,16.2,107.4,,18,3,1976,0,0,0,0,0,0,0
+Kawaiisu,North America,United States,Uto-Aztecan,36.5,-118,NAM_W,62,3,1937,0,0,1,1,0,0,0
+Kaxuyana,South America,Brazil,Cariban,1,-57.5,SAM,26,4,1953,1,1,0,0,1,0,3.8
+Kayabi,South America,Brazil,Tupian,-12,-55.5,SAM,67,4,1970,0,0,0,1,0,1,0
+"Kayan,Kenya,Bahau,""Klemantan""",Asia,Indonesia,Austronesian,0,116,,44,10,1912,0,0,0,0,0,0,0
+Kazakh,Asia,Kazakhstan,Altaic,48,69,,460,50,1881,0,0,2,0,0,1,0
+Volga (Kazan) Tatars,Asia,Russia,Altaic,55.19,50.65,,358,48,1881,1,0,0,0,1,0,0.3
+"Kechua: South Peru, Bolivia",South America,Peru,Kechua,-14,-71.5,SAM,105,23,1917,1,1,0,0,4,0,1
+"Kei,Tanimbar,Babar,Watubela",Asia,Indonesia,Austronesian,-7.5,131.5,,28,26,1898,0,0,0,0,0,0,0
+Kekchi; Mopan,North America,Guatemala,Mayan,16.5,-89.8,,82,24,1907,0,0,0,0,1,2,0
+Kerek,Asia,Russia,Paleoasiatic,62.6,178,,33,5,1958,0,0,2,0,0,0,0
+"Sukuma,Gusii,Kumbi",Africa,Tanzania,Niger-Kongo,-3,33,,61,19,1903,1,0,2,0,0,0,1.6
+"Kete,Luba-Kasai,Kanioka",Africa,Congo (Democratic Republic of the),Niger-Kongo,-7,22.5,,44,10,1909,0,0,1,0,0,1,0
+"Ket, Yug",Asia,Russia,Yeniseian,61.92,89.58,,131,26,1914,1,0,1,1,0,1,0.8
+Khakas,Asia,Russia,Altaic,53.5,90,,258,32,1891,3,1,3,0,1,0,1.2
+Kharia,Asia,India,Austroasiatic,21.4,86.1,,28,5,1940,2,1,0,0,1,0,7.1
+Khasi,Asia,Bangladesh,Austroasiatic,25,92,,42,11,1859,1,1,3,0,1,0,2.4
+Khmer,Asia,Cambodia,Austroasiatic,13,104,,112,20,1878,1,2,0,0,1,0,0.9
+"Khmu, Puoc",Asia,Laos,Austroasiatic,20,102,,65,9,1928,0,0,0,0,0,0,0
+Khoikhoi,Africa,South Africa,Khoisan,-32,21,,70,27,1874,0,0,0,0,0,0,0
+Khotan Saka,Asia,China,Indoeuropean,37,80,,2,1,2012,0,0,0,0,0,0,0
+Khwarezm Uzbek,Asia,Uzbekistan,Altaic,41.7,60.5,,20,2,1969,0,0,0,0,0,0,0
+Kikuyu,Africa,Kenya,Niger-Kongo,-1,37,,62,17,1926,0,0,0,0,0,0,0
+Kiliwa,North America,Mexico,Hokan,31,-115.4,NAM_W,19,3,1939,0,0,0,1,0,0,0
+Kimberley Plateau,Oceania,Australia,Australian,-16,126,,12,6,1903,0,0,0,0,0,0,0
+Kiowa,North America,United States,Kiowa-Tanoan,35,-100,NAM_W,82,10,1898,0,0,1,0,0,3,0
+Kiowa-Apache,North America,United States,Na-Dene,36,-98,NAM_W,55,1,1949,0,0,1,0,0,2,0
+"Kirati (Rai,Limbu,Newar)",Asia,Nepal,Sino-Tibetan,27.2,87,,67,7,1925,0,0,0,0,0,0,0
+Kirghiz,Asia,Kyrgyzstan,Altaic,41.5,75,,259,25,1881,1,0,2,0,0,1,0.4
+Kissi,Africa,Liberia,Niger-Kongo,8.4,-10.2,,3,1,1973,0,0,0,0,0,0,0
+Kitanemuk,North America,United States,Uto-Aztecan,35,-117.3,NAM_W,19,2,1978,0,0,0,0,0,0,0
+"Klamath, Modoc",North America,United States,Penuti,43.5,-122,NAM_W,112,11,1890,0,0,0,1,1,0,0
+Kodiak,North America,United States,Escoaleut,57.83,-152.98,BERINGIA,66,12,1812,0,0,3,0,0,0,0
+Cofan,South America,Colombia,Chinchan,0.3,-77,SAM,74,9,1957,1,0,0,0,0,2,1.4
+Kogi,South America,Colombia,Chibchan,11,-74,SAM,82,12,1926,0,0,1,0,1,0,0
+Komi,Asia,Russia,Uralic,63,55,,258,44,1883,1,0,0,1,0,1,0.4
+Konds (Khonds),Asia,India,Dravidian,20.8,84,,111,7,1892,1,2,0,1,0,0,0.9
+Konkani,Asia,India,Indoeuropean,15,74.2,,35,2,1892,0,0,0,0,0,0,0
+"Vai, Kone",Africa,Sierra Leone,Niger-Kongo,7,-11.5,,36,8,1914,0,0,0,0,0,0,0
+Korea,Asia,South Korea,Altaic,37.72,127.06,,211,38,1785,0,1,1,1,0,0,0
+Korku,Asia,India,Austroasiatic,22,77,,10,4,1923,0,0,0,0,0,0,0
+Xhosa,Africa,South Africa,Niger-Kongo,-32.5,26.5,,64,14,1875,0,0,0,0,0,0,0
+Koyukon,North America,United States,Na-Dene,65.6,-154,BERINGIA,115,21,1903,1,0,4,0,0,1,0.9
+"Kpelle, Kono",Africa,Guinea,Niger-Kongo,8,-9,,64,6,1921,0,0,1,0,0,0,0
+"Akposo,Akebu,Santrokofi",Africa,Ghana,Niger-Kongo,7,0.5,,22,9,1907,1,0,0,0,0,0,4.5
+Krache; Ga,Africa,Ghana,Niger-Kongo,8,0,,47,8,1936,0,0,1,0,0,0,0
+Kru,Africa,Liberia,Niger-Kongo,6,-8,,62,3,1947,0,0,0,0,0,0,0
+Kubu,Asia,Indonesia,Austronesian,-2.5,103.5,,7,2,1925,0,0,0,0,0,0,0
+Kutchin,North America,United States,Na-Dene,68.46,-145.66,BERINGIA,136,17,1878,0,0,4,0,0,2,0
+"Kalapalo, Kuikuro",South America,Brazil,Cariban,-13.5,-54.5,SAM,71,19,1897,0,0,1,0,0,0,0
+Kumaoni (Central Pahari),Asia,India,Indoeuropean,29.5,80,,70,14,1879,0,0,0,0,0,0,0
+Kumyk,Asia,Russia,Altaic,43,47.2,,203,25,1882,0,0,0,0,0,0,0
+Kunama,Africa,Eritrea,Nilo-Saharan,15,37.3,,4,2,1912,0,0,0,0,0,0,0
+Kurd,Asia,Iran,Indoeuropean,35,46,ZAGROS,253,17,1894,0,0,0,0,0,0,0
+Kutenai,North America,Canada,isolate,50,-116,NAM_W,111,10,1917,0,1,1,1,0,5,0
+Kwakiutl,North America,Canada,Wakashan,51,-127.3,NAM_W,159,26,1895,0,1,4,0,0,2,0
+Labrador Eskimo,North America,Canada,Escoaleut,59,-70,,61,11,1818,0,0,0,0,0,0,0
+Lacandon,North America,Mexico,Mayan,17.2,-91.5,,69,15,1907,2,1,0,0,2,0,2.9
+"Lahu,Sani,Nasu,Jino",Asia,China,Sino-Tibetan,23,102,,109,7,1936,1,1,1,3,1,0,0.9
+Lake Miwok,North America,United States,Penuti,38.5,-122.7,NAM_W,5,3,1928,1,1,0,0,1,0,20
+Laks,Asia,Russia,North Caucasian,42.1,47.1,,151,19,1883,0,0,0,0,0,0,0
+Lampung; S. Sumatra Malay,Asia,Indonesia,Austronesian,-5,105,,11,2,1898,0,0,0,0,0,0,0
+Lao,Asia,Laos,Tai-Kadai,17,104.8,,39,11,1899,0,0,2,0,0,0,0
+Latvians,Europe,Latvia,Indoeuropean,56.5,23.5,EUR_N,467,47,1878,1,0,1,0,0,0,0.2
+"Lavrung,Jiarong,Qiang",Asia,China,Sino-Tibetan,31.5,103,,37,4,1976,0,1,0,0,0,1,0
+"Lega, Bangubangu",Africa,Congo (Democratic Republic of the),Niger-Kongo,-3,27,,6,2,1936,0,0,0,0,0,0,0
+"Lele, Tobanga",Africa,Chad,Afrasian,9.5,16,,6,1,1993,0,0,0,0,0,0,0
+Lenape,North America,United States,Algic,40.5,-74.5,NAM_E,78,7,1945,1,0,0,0,0,1,1.3
+Lenca,North America,Honduras,isolate,14.2,-87.5,,6,2,1986,0,0,0,0,1,0,0
+Lepcha,Asia,India,Sino-Tibetan,27.1,83.7,,119,15,1914,2,1,1,3,1,1,1.7
+"Letuama,Ufaina,Yahuna",South America,Colombia,Tucano,-0.6,-69.7,SAM,72,13,1910,5,1,0,0,2,3,6.9
+"Lezgians,Kiurin; Archin",Asia,Russia,North Caucasian,41.4,47.6,,177,22,1870,0,0,0,0,0,0,0
+Lillooet,North America,Canada,Salishan,50.5,-122.8,NAM_W,106,9,1898,0,0,0,0,0,2,0
+Lima dep.,South America,Peru,"Kechua, Jaqui, (Spanish)",-11.93,-76.64,SAM,59,37,1909,3,1,0,0,2,2,5.1
+Limba,Africa,Sierra Leone,Niger-Kongo,9.5,-11.8,,11,2,1990,0,0,0,0,0,0,0
+Lingala,Africa,Congo (Democratic Republic of the),Niger-Kongo,2,19,,31,15,1901,0,0,1,0,0,0,0
+Lipan Apache,North America,United States,Na-Dene,30,-100,NAM_W,101,7,1898,0,0,0,0,0,3,0
+"Lisu, Lolo,Yi,Achang",Asia,China,Sino-Tibetan,26,101,,129,26,1903,3,2,1,3,1,0,2.3
+Lithuanians,Europe,Lithuania,Indoeuropean,55.3,24,EUR_N,481,46,1846,1,2,1,1,1,0,0.2
+Livonians,Europe,Latvia,Uralic,57.71,22.55,EUR_N,179,33,1910,0,0,0,0,1,1,0
+"Klallam,Lkungen",North America,United States,Salishan,48,-122,NAM_W,61,12,1895,0,0,0,0,0,0,0
+Lobi,Africa,Burkina Faso,Niger-Kongo,10.5,-3.4,,18,3,1936,0,0,0,0,0,0,0
+Locono,South America,Suriname,Arawak,6,-57,SAM,89,13,1868,2,1,1,0,1,0,2.2
+Lower Amazon,South America,Brazil,unknown,-2,-53,SAM,7,2,1875,0,0,0,0,0,0,0
+"Chehalis, Cowlitz",North America,United States,Salishan,47.12,-123.54,NAM_W,161,5,1895,1,1,0,0,1,2,0.6
+Lower Chinook,North America,United States,Penuti,46.97,-123.9,NAM_W,57,7,1894,0,0,0,0,0,0,0
+Loyalty,Oceania,New Caledonia,Austronesian,-21,167.2,,20,2,1873,0,0,2,0,0,0,0
+"Lozi,Rotse,Lui,Subia",Africa,Zambia,Niger-Kongo,-15,22.5,,24,14,1895,0,0,0,0,0,0,0
+"Luba,Bena,Tabwa",Africa,Congo (Democratic Republic of the),Niger-Kongo,-7,26,,82,22,1912,0,0,0,0,0,0,0
+"Chokwe,Luchazi",Africa,Angola,Niger-Kongo,-12,22,,27,10,1931,0,0,0,0,0,0,0
+"Luiseno, Juaneno",North America,United States,Uto-Aztecan,34,-116,NAM_W,58,14,1903,1,0,0,0,0,0,1.7
+Lunda,Africa,Congo (Democratic Republic of the),Niger-Kongo,-10,23,,14,13,1936,0,0,0,0,0,0,0
+"Luri, Bakhtiari",Asia,Iran,Indoeuropean,33,48.5,ZAGROS,90,2,1919,0,0,0,0,0,0,0
+Lushootseed,North America,United States,Salishan,47.6,-123.3,NAM_W,188,21,1899,0,1,1,0,1,2,0
+Maba,Africa,Chad,Nilo-Saharan,14,21,AFR_N,6,6,1891,0,0,0,0,0,0,0
+Macedonians,Europe,Macedonia,Indoeuropean,41.7,22,EUR_S,231,46,1894,1,2,1,2,0,0,0.4
+Machiguenga,South America,Peru,Arawak,-11.5,-72.9,SAM,78,24,1921,0,0,0,0,1,0,0
+Mackenzie Delta Eskimo,North America,Canada,Escoaleut,69.5,-135,BERINGIA,49,1,1886,1,1,3,0,1,0,2
+Macu,South America,Brazil,Macu-Puinave,-1,-68,SAM,27,4,1969,0,0,0,0,0,0,0
+Makuxi,South America,Guyana,Cariban,4.5,-59.6,SAM,83,18,1878,2,0,2,0,0,0,2.4
+Mai Huna (Coto),South America,Colombia,Tucano,-1,-74,SAM,60,5,1921,1,0,0,1,1,0,1.7
+Maidu,North America,United States,Penuti,39,-121.5,NAM_W,118,15,1877,0,1,1,0,1,0,0
+"Makaa, Kaka",Africa,Cameroon,Niger-Kongo,4,14,,14,1,1988,1,0,0,0,0,0,7.1
+Makiritare,South America,Venezuela,Cariban,5.5,-65,SAM,85,10,1959,2,1,0,0,1,0,2.4
+Makka,South America,Paraguay,Matacoan,-23.5,-59,SAM,83,7,1970,0,0,0,0,1,2,0
+Malagasy,Africa,Madagascar,Austronesian,-19.41,46.08,,144,25,1883,0,0,0,0,0,0,0
+"Malawi,Wenda,Tumbuka,Nsenga",Africa,Mozambique,Niger-Kongo,-15,34,,57,15,1892,0,0,0,0,0,0,0
+Muslim Malay,Asia,Malaysia,Austronesian,2.3,103.3,,75,42,1812,0,1,0,1,0,0,0
+Malayali; Kannikaran,Asia,India,Dravidian,9,77,,16,2,1915,0,0,0,0,0,0,0
+"Maliseet,Passamaquoddy",North America,Canada,Algic,46.5,-67.5,NAM_E,84,9,1895,0,0,0,0,0,1,0
+Maltese,Europe,Malta,Afrasian,36,14.2,EUR_S,133,7,1912,0,0,0,0,0,0,0
+"Mam, Ixil",North America,Mexico,Mayan,15.5,-92.5,,26,13,1949,1,1,0,0,2,1,3.8
+"Katawishi,Manao etc.",South America,Brazil,different,-3,-62,SAM,89,4,1890,1,1,1,0,1,0,1.1
+Manchu,Asia,China,Altaic,45.5,127,,43,15,1903,0,0,0,1,0,0,0
+Mandan,North America,United States,Sioux-Katawba,46.5,-101.5,NAM_W,72,17,1883,0,1,1,0,0,1,0
+"Manden,Bamana,Malinke,Diula",Africa,Mali,Niger-Kongo,13,-8,AFR_N,120,30,1905,0,0,1,0,0,0,0
+"Manjak,Balant,Papel,Felupe,Diola",Africa,Senegal,Niger-Kongo,12.5,-16,AFR_N,42,4,1929,0,1,0,1,0,0,0
+Mangareva,Oceania,French Polynesia,Austronesian,-23,-135,,20,3,1933,0,0,0,0,0,0,0
+"Mangbetu,Lugbara,Madi",Africa,Congo (Democratic Republic of the),Nilo-Saharan,3,29,,28,4,1928,0,0,0,1,0,0,0
+Mansi,Asia,Russia,Uralic,62.72,63.65,,229,31,1905,2,2,1,0,2,1,0.9
+"Maori,Moriori",Oceania,New Zealand,Austronesian,-40,175,,65,16,1894,0,0,0,0,1,0,0
+Mapuche,South America,Chile,isolate,-39,-72.5,SAM,36,1,1962,0,0,3,0,0,0,0
+Marathi,Asia,India,Indoeuropean,20,75,,119,19,1868,0,0,0,0,0,0,0
+Mari,Asia,Russia,Uralic,57,48,,366,34,1858,2,0,0,0,1,0,0.5
+"Muria,Maria,Pardhan",Asia,India,Dravidian,18.5,81,,141,10,1944,1,2,1,1,0,1,0.7
+Maritime Koryak (Alyutor),Asia,Russia,Paleoasiatic,60,165,,89,18,1902,0,0,3,0,0,0,0
+Marquesas,Oceania,French Polynesia,Austronesian,-9,-140,,34,10,1916,0,0,0,0,0,0,0
+Marshal Islands,Oceania,Marshall Islands,Austronesian,9,168,,60,11,1910,0,0,0,0,0,0,0
+Marubo,South America,Brazil,Pano-Tacana,-6,-72.5,SAM,10,2,1933,0,0,0,0,0,0,0
+Masai,Africa,Tanzania,Nilo-Saharan,-5,37,,57,16,1859,0,0,0,0,0,1,0
+Mataco,South America,Argentina,Matacoan,-23.3,-63,SAM,128,15,1923,1,1,0,1,1,2,0.8
+Mawe,South America,Brazil,Tupian,-3.5,-57,SAM,51,6,1890,2,1,0,0,1,0,3.9
+Maxakali,South America,Brazil,Macro Ge,-18,-42,SAM,12,1,1971,0,1,0,0,0,0,0
+"Yaqui,Mayo,Sinaloa",North America,Mexico,Uto-Aztecan,26.5,-109,NAM_W,30,9,1943,0,1,0,0,1,1,0
+"Mbundu, Owambo",Africa,Angola,Niger-Kongo,-13.5,17.5,,73,23,1894,0,0,0,0,0,0,0
+"Waura,Mehinaku",South America,Brazil,Arawak,-13,-54,SAM,88,26,1958,0,0,0,0,2,0,0
+"Mehri,Jibbali,Harsusi",Asia,Yemen,Afrasian,17,52.2,,93,11,1902,0,0,0,0,0,0,0
+"N.Britain,N.Ireland",Oceania,Papua New Guinea,Austronesian,-2,147,,68,20,1909,0,0,0,0,0,0,0
+Central Solomons,Oceania,Solomon Islands,Austronesian,-8,157,,45,2,1995,0,0,0,0,0,0,0
+"Buka, Bougenville",Oceania,Papua New Guinea,Austronesian,-6,155,,27,10,1891,0,0,0,0,0,0,0
+Admiralty islands,Oceania,Papua New Guinea,Austronesian,-5,152,,35,5,1908,0,0,0,0,0,0,0
+SE New Guinea Melanesians,Oceania,Papua New Guinea,Austronesian,-10,148,,57,13,1879,1,0,0,0,0,1,1.8
+Massim district,Oceania,Papua New Guinea,Austronesian,-10.2,150.4,,63,9,1894,0,0,0,0,1,0,0
+North New Guinea Melanesians,Oceania,Papua New Guinea,Austronesian,-6,146,,95,19,1891,1,0,0,0,0,0,1.1
+"Mende,Bandi,Loma",Africa,Sierra Leone,Niger-Kongo,8,-12,,56,5,1921,0,2,1,1,0,0,0
+Menomini,North America,United States,Algic,45.5,-88.5,NAM_E,192,10,1896,1,1,1,0,0,1,0.5
+Mentawai,Asia,Indonesia,Austronesian,-2.5,99.5,,53,8,1913,0,2,0,1,0,0,0
+"Meo,Dao,Man (Vietnam,Laos)",Asia,Laos,Austroasiatic,19,103,,54,10,1930,3,2,1,3,1,0,5.6
+"Meriri, Pulo Anna",Oceania,Palau,Austronesian,5.3,132.2,,4,1,1964,0,0,0,0,0,0,0
+Mescalero Apache,North America,United States,Na-Dene,32.8,-105,NAM_W,27,3,1938,0,0,0,0,0,0,0
+Soconuzco Mestizos; Cotzumalguapa,North America,Mexico,Spanish,14.7,-92.35,,11,2,1966,0,0,0,0,0,0,0
+"Miami, Illini",North America,United States,Algic,40,-87.5,NAM_E,19,7,1917,0,0,0,0,0,0,0
+"Miao,Yao (South China)",Asia,China,Austroasiatic,25,109,,169,25,1908,3,2,1,3,1,0,1.8
+Micmac,North America,Canada,Algic,45.32,-63.26,NAM_E,120,18,1893,0,0,2,0,0,1,0
+Mikir,Asia,India,Sino-Tibetan,26.3,93,,15,6,1908,0,0,0,0,0,0,0
+Minahasa,Asia,Indonesia,Austronesian,0.36,123.29,,69,17,1898,0,0,0,0,0,0,0
+Minangkabau,Asia,Indonesia,Austronesian,-2,101.5,,16,7,1894,0,0,0,0,0,0,0
+Mindanao,Asia,Philippines,Austronesian,8,125,,109,12,1913,2,0,0,0,0,0,1.8
+"Mingrelians, Laz",Asia,Georgia,Kartwelian,42.3,42.3,,98,29,1878,1,1,0,0,0,0,1
+"Mixtec,Trique",North America,Mexico,Oto-Mangean,16.7,-98,,64,34,1899,1,0,0,0,2,0,1.6
+Mocovi,South America,Argentina,Guaikuru,-27.5,-62,SAM,87,10,1822,3,2,0,0,2,0,3.4
+Mahican,North America,United States,Algic,42.5,-73.5,NAM_E,4,2,1903,0,0,0,0,0,0,0
+"Mojo,Manasi,etc.",South America,Bolivia,Arawak+isolates,-16,-64,SAM,23,10,1822,0,0,0,0,1,0,0
+Mon,Asia,Myanmar,Austroasiatic,16.5,96.5,,34,4,1916,0,0,0,0,0,0,0
+"Mongo,Tetela,Kuba,Nkundu",Africa,Congo (Democratic Republic of the),Niger-Kongo,-2,22,,43,19,1920,0,0,2,0,0,1,0
+Mongols (Khalkha),Asia,Mongolia,Altaic,45.62,108.34,,339,53,1881,0,1,1,3,0,0,0
+Mongols (Inner Mongolia),Asia,China,Altaic,40,108,CHINA_N,143,48,1881,0,0,0,1,0,0,0
+"Monguor,Shirongol",Asia,China,Altaic,37.2,100.2,CHINA_N,88,8,1893,0,0,0,2,0,0,0
+Monache,North America,United States,Uto-Aztecan,36.8,-119,NAM_W,33,6,1923,0,0,0,0,0,0,0
+Montagnais,North America,Canada,Algic,51,-67,NAM_E,92,10,1909,1,0,3,0,0,0,1.1
+Mordvins,Asia,Russia,Uralic,53,45,,265,32,1883,0,0,2,0,0,0,0
+Morocco Arabs,Africa,Morocco,Afrasian,33.14,-7.55,AFR_N,196,34,1882,0,0,0,0,0,0,0
+"Moseten,Chimane",South America,Bolivia,isolate?,-15.5,-67.5,SAM,46,7,1924,2,0,0,0,0,0,4.3
+Muisca,South America,Colombia,Chibchan,5.3,-73.5,SAM,48,5,1882,2,0,0,0,0,0,4.2
+Mundurucu,South America,Brazil,Tupian,-11,-58,SAM,118,12,1890,2,1,1,0,1,2,1.7
+Mura,South America,Brazil,isolate,-5,-60,SAM,12,4,1890,1,1,0,0,1,0,8.3
+"Murle, Me'en, Didinga",Africa,Ethiopia,Nilo-Saharan,11,35,,24,5,1950,0,0,0,0,0,0,0
+Mustang,Asia,Nepal,Sino-Tibetan,28.5,84,,75,4,1985,0,0,0,0,0,0,0
+Puebla & Huasteca Nahua,North America,Mexico,Uto-Aztecan,19,-98,,76,1,1985,2,0,2,0,2,0,2.6
+Nambikwara,South America,Brazil,isolate,-14,-59,SAM,73,5,1953,0,0,1,1,0,1,0
+"Namuzi, Naxi; Pumi",Asia,China,Sino-Tibetan,27,102,,42,2,1994,0,0,0,0,0,1,0
+Nanai,Asia,Russia,Altaic,47.4,135,,232,40,1896,1,1,1,2,0,1,0.4
+"Napo,Kanelo",South America,Ecuador,Quechua,-2,-76,SAM,161,29,1919,4,1,0,0,2,2,2.5
+Naskapi,North America,Canada,Algic,56.5,-70,,93,8,1894,0,0,3,0,0,0,0
+Natchez,North America,United States,isolate,31.4,-91.4,NAM_E,66,4,1929,1,1,0,0,1,2,1.5
+Navajo,North America,United States,Na-Dene,36,-108,NAM_W,185,50,1889,1,0,0,0,1,0,0.5
+"Tonga, Ndebele",Africa,Mozambique,Niger-Kongo,-23,32,,65,20,1908,0,0,0,0,0,0,0
+Tibetans: Amdo,Asia,China,Sino-Tibetan,35.29,97.12,,126,39,1886,1,2,1,0,1,0,0.8
+Negidals,Asia,Russia,Altaic,52.5,138,,89,18,1933,0,1,1,1,0,2,0
+Luzon Negritos,Asia,Philippines,Austronesian,14,123,,19,3,1937,0,0,0,0,0,0,0
+Nepali; Tharu,Asia,Nepal,Indoeuropean,28,83,,102,3,1949,0,1,1,1,0,0,0
+Netsilik,North America,Canada,Escoaleut,68.5,-97,,84,8,1899,0,0,0,0,0,0,0
+Nez Perce,North America,United States,Penuti,46,-117,NAM_W,121,14,1891,0,0,0,1,0,4,0
+Nganasan,Asia,Russia,Uralic,72,94,,131,20,1871,0,0,1,0,1,2,0
+"Mbum,Mundang",Africa,Cameroon,Niger-Kongo,9.5,14,,38,14,1912,0,0,0,0,0,0,0
+Nicobar,Asia,India,Austroasiatic,7.03,93.8,,13,2,1930,0,0,0,0,0,0,0
+Niue,Oceania,Niue,Austronesian,-19,-169.8,,21,7,1916,0,0,0,0,0,0,0
+Nivakle,South America,Paraguay,Matacoan,-23,-60.5,SAM,104,11,1911,1,1,0,1,2,0,1
+Nivkh,Asia,Russia,isolate,53,141.5,,138,37,1903,0,1,1,2,0,0,0
+Nogai,Asia,Russia,Altaic,45.28,44.37,,218,27,1883,0,0,0,0,0,0,0
+"Nootka,Makah",North America,Canada,Wakashan,49,-125.5,NAM_W,104,17,1875,0,0,5,0,0,0,0
+North Alaskan Inupiat,North America,United States,Escoaleut,68.78,-160.65,BERINGIA,178,37,1886,0,0,4,0,0,0,0
+Tehuelche,South America,Argentina,Chon,-47,-69,SAM,58,10,1867,1,1,0,0,1,1,1.7
+Cook Islands northern,Oceania,Cook Islands,Austronesian,-10.4,-161,,8,6,1876,0,0,0,0,0,0,0
+NorthernFoothillsYokuts,North America,United States,Penuti,36.8,-119.5,NAM_W,30,3,1908,0,0,1,0,0,0,0
+Northern Gur (Oti-Volta),Africa,Burkina Faso,Niger-Kongo,13,-0.5,AFR_N,160,21,1912,0,0,1,0,0,0,0
+Northern Khanty,Asia,Russia,Uralic,64.95,64.65,,131,32,1893,1,1,0,0,2,1,0.8
+Northern Luzon,Asia,Philippines,Austronesian,17,121,,144,28,1915,2,1,0,1,1,0,1.4
+Northern Naga (Konyak etc.),Asia,India,Konyak-Bodo-Garo,27,95.5,,49,8,1910,0,0,0,0,0,0,0
+Northern Ojibwa,North America,Canada,Algic,53,-90,NAM_E,94,44,1885,0,0,1,0,0,0,0
+Northern Paiute,North America,United States,Uto-Aztecan,42,-119,NAM_W,139,25,1883,2,1,2,1,0,4,1.4
+Northern Peru: Costa,South America,Peru,"different, (Spanish)",-7,-79.8,SAM,42,13,1937,0,0,1,0,2,0,0
+Northern Peru: Sierra,South America,Peru,"Kechua, Kulli",-8.65,-77.72,SAM,68,8,1947,0,1,1,0,1,0,0
+Northern Ryukyu; Awami Islands,Asia,Japan,Altaic,30,130,JAPAN,60,1,1910,0,0,0,0,0,0,0
+Northern Saulteaux,North America,Canada,Algic,52.5,-95,NAM_E,30,6,1911,1,0,0,0,0,0,3.3
+Northern Sel'kup,Asia,Russia,Uralic,64.7,82,,143,30,1871,1,0,0,0,0,1,0.7
+Northern Shoshone,North America,United States,Uto-Aztecan,44,-114,NAM_W,83,9,1909,0,0,1,1,0,3,0
+"Atayal,Sedeq,Saisiyat",Asia,Taiwan,Austronesian,24.4,121.4,,61,17,1904,0,1,0,2,1,0,0
+"Banks, Torres islands",Oceania,Vanuatu,Austronesian,-14.3,167.5,,31,15,1873,0,0,0,0,0,0,0
+Nuba,Africa,Sudan,Nilo-Saharan,19.35,30.62,AFR_N,79,27,1879,0,0,0,0,0,0,0
+"Numfoor,Warope",Asia,Indonesia,Austronesian,-1.5,135,,17,6,1916,0,0,0,0,0,0,0
+Nunivak,North America,United States,Escoaleut,60.07,-166.44,BERINGIA,34,4,1946,0,0,1,0,0,0,0
+"Niamwesi,Sumbwa",Africa,Tanzania,Niger-Kongo,-5,33,,34,16,1909,0,0,0,0,0,0,0
+"Nyaturu,Isanzu,Nilamba",Africa,Tanzania,Niger-Kongo,-5,34.8,,54,8,1915,0,0,1,0,0,0,0
+Nyangi,Africa,Uganda,Nilo-Saharan,3,33,,4,1,1951,0,0,0,0,0,0,0
+Nyimang,Africa,Sudan,Niger-Kongo,12.3,30.8,AFR_N,7,2,1982,0,0,0,0,0,0,0
+Nyungwe (Tete),Africa,Mozambique,Niger-Kongo,-16.7,33,,13,2,1910,0,0,0,0,0,0,0
+Oaxaca Mixe,North America,Mexico,Mixe-Zoquean,17,-95.5,,42,19,1928,1,0,0,0,0,0,2.4
+Ofaie,South America,Brazil,Macro Ge,-22,-53,SAM,23,2,1914,0,0,0,0,0,1,0
+Oirat,Asia,Mongolia,Altaic,49,92,,123,23,1881,0,1,1,3,0,1,0
+Ojibwa (Eastern),North America,United States,Algic,48,-89,NAM_E,101,31,1885,1,0,2,0,0,0,1
+Ojibwa (Western),North America,Canada,Algic,46.15,-81.19,NAM_E,227,42,1885,1,0,3,0,0,0,0.4
+"Okanagon,Sanpoil",North America,United States,Salishan,49,-118.5,NAM_W,110,12,1911,0,0,0,0,0,2,0
+Olcha,Asia,Russia,Altaic,52.3,140.2,,46,15,1939,0,1,0,2,0,0,0
+Old Testament,Asia,Palestine,Afrasian,31.91,35.17,LEV_S,37,8,1893,1,0,0,0,0,0,2.7
+"Omaha, Ponka",North America,United States,Sioux-Katawba,42.5,-98,NAM_W,95,15,1884,0,0,1,0,0,0,0
+Omotic,Africa,Ethiopia,Afrasian,6.6,36.5,,16,4,1904,0,0,0,0,0,0,0
+"Ontong Java,Takuu,Nukumanu,Nukuria",Oceania,Solomon Islands,Austronesian,-5.16,159.21,,40,3,1930,0,0,0,0,0,0,0
+Opata,North America,Mexico,Uto-Aztecan,30.5,-109.5,NAM_W,2,2,1950,0,0,0,0,0,0,0
+Oraon (Kurukh),Asia,India,Dravidian,22.4,85,,72,8,1894,1,1,0,0,1,0,1.4
+"Umpqua,Coquille,Tututni",North America,United States,Na-Dene,42.5,-124.5,NAM_W,101,7,1877,1,0,0,2,0,1,1
+Orinoco Caribs,South America,Venezuela,Cariban,8,-64,SAM,38,20,1880,1,0,0,0,0,0,2.6
+Oriya,Asia,India,Indoeuropean,20,86,,81,3,1886,0,0,0,0,0,0,0
+"Ormuzd strait, Saheli",Asia,Iran,Afrasian,27,55,,2,3,1984,0,0,0,0,0,0,0
+Oroch,Asia,Russia,Altaic,48,138,,138,27,1888,1,1,3,2,0,0,0.7
+"Oromo,Konso,Sidamo",Africa,Ethiopia,Afrasian,6,38,,42,19,1889,0,0,0,0,0,0,0
+"Osage, Kansa",North America,United States,Sioux-Katawba,37.3,-93.7,NAM_E,73,12,1888,0,0,0,0,0,0,0
+Ossetians,Asia,Russia,Indoeuropean,43,44,,363,41,1870,2,1,1,0,2,0,0.6
+Ngaju,Asia,Indonesia,Austronesian,-3,114.5,,48,8,1892,0,0,0,0,0,0,0
+"Iban,Bidayu,Sakarram",Asia,Indonesia,Austronesian,-0.93,111.97,,81,25,1863,1,1,0,1,0,0,1.2
+"Mundari,Ho,Asur,Birhor",Asia,India,Austroasiatic,22.5,85.3,,142,15,1871,1,3,1,1,1,0,0.7
+"Bole, Tangale",Africa,Nigeria,Afrasian,10.3,10.8,,35,5,1960,0,0,0,0,0,0,0
+Oto,North America,United States,Sioux-Katawba,42,-96.3,NAM_W,39,7,1892,0,0,0,0,0,0,0
+Ottawa,North America,Canada,Algic,44,-81,NAM_E,20,2,1891,1,0,0,0,0,0,5
+Owens Valley Mono,North America,United States,Uto-Aztecan,37.2,-118.5,NAM_W,9,19,1883,0,0,0,0,0,1,0
+"Paez,Guambia",South America,Colombia,"isolate, Barbacoan",2.5,-76.5,SAM,24,7,1882,1,0,0,0,1,0,4.2
+Paipai,North America,Mexico,Hokan,31.8,-115.8,NAM_W,8,4,1941,0,0,0,0,0,0,0
+Palau,Oceania,Palau,Austronesian,7.5,134.5,,44,17,1873,0,0,0,0,0,0,0
+Palaung,Asia,Myanmar,Austroasiatic,22,97,,35,10,1936,0,1,0,0,0,0,0
+Palawan,Asia,Philippines,Austronesian,9,117.7,,15,4,1961,0,0,0,0,1,0,0
+Palikur,South America,French Guiana,Arawak,4,-51.8,SAM,6,1,1926,0,0,0,0,0,0,0
+"Otomi,Pame,Jonaz",North America,Mexico,Oto-Mangean,20.5,-99.5,,38,13,1945,0,0,0,0,1,0,0
+Panamint,North America,United States,Uto-Aztecan,36.5,-117.2,NAM_W,19,2,1937,0,1,1,1,0,0,0
+Panare (E'napa),South America,Venezuela,Cariban,7,-66,SAM,13,5,1959,0,0,0,0,0,0,0
+Punjabi,Asia,Pakistan,Indoeuropean,30.17,72.09,,169,20,1879,0,0,0,0,0,0,0
+Papago,North America,United States,Uto-Aztecan,32,-113,NAM_W,44,14,1875,2,0,0,0,0,0,4.5
+"Li,Dong,Maonan",Asia,China,Tai-Kadai,19,109.5,,17,3,1959,0,0,0,0,0,0,0
+Paresi,South America,Brazil,Arawak,-15,-55.5,SAM,164,8,1942,0,0,0,0,0,1,0
+Parintintin,South America,Brazil,Tupian,-9,-62,SAM,36,7,1890,0,0,0,0,0,0,0
+"Pasco,Junin,Huancavelica dep.",South America,Peru,Kechua,-11.44,-76.23,SAM,65,13,1923,2,2,0,0,4,0,3.1
+Pashto,Asia,Afghanistan,Indoeuropean,33,67,,91,17,1867,0,0,0,0,0,0,0
+Pawnee,North America,United States,Caddoan,41,-99,NAM_W,153,13,1894,2,1,0,0,1,1,1.3
+"Paya,Sumu,Misquito",North America,Nicaragua,Chibchan,14,-85,,53,13,1860,1,0,0,0,0,0,1.9
+Pemon,South America,Venezuela,Cariban,6,-62.3,SAM,139,19,1915,1,1,2,0,1,0,0.7
+Persians,Asia,Iran,Indoeuropean,32.23,54.09,ZAGROS,422,42,1879,0,0,1,0,1,0,0
+Piaroa,South America,Venezuela,Salivan,5,-67.5,SAM,32,7,1959,0,0,0,0,0,0,0
+Pima,North America,United States,Uto-Aztecan,32.8,-112,NAM_W,70,15,1908,4,1,0,0,3,1,5.7
+Pipil,North America,El Salvador,Uto-Aztecan,13.5,-89.5,,16,4,1907,0,0,0,0,1,0,0
+Piro,South America,Peru,Arawak,-12,-70,SAM,32,9,1951,1,0,0,0,1,1,3.1
+Plains Cree,North America,Canada,Algic,54,-109,,148,22,1886,1,0,1,0,0,0,0.7
+Plains Ojibwa,North America,Canada,Algic,49.5,-98,NAM_W,63,41,1885,0,0,1,0,0,0,0
+Polar Eskimo,North America,Greenland,Escoaleut,77.5,-68,,80,11,1899,0,0,0,0,0,0,0
+Poles,Europe,Poland,Indoeuropean,52,21,EUR_N,361,51,1860,0,0,1,0,1,0,0
+"Rennel,Tikopia,Bellona,Futuna(Erronan)",Oceania,Solomon Islands,Austronesian,-11.6,160,,52,15,1914,0,0,0,0,0,0,0
+Pomo,North America,United States,Hokan,38.96,-122.99,NAM_W,123,14,1898,2,1,3,0,3,1,1.6
+Ponape district,Oceania,Federated States of Micronesia,Austronesian,6.9,158,,26,6,1899,0,0,0,0,0,0,0
+Tlapanec; Popoloca,North America,Mexico,Oto-Mangean,17.5,-99,,30,6,1938,2,0,0,0,0,0,6.7
+Potawatomi,North America,United States,Algic,44.5,-85,NAM_E,46,6,1900,2,0,0,0,0,0,4.3
+Prussians,Asia,Russia,Indoeuropean,54.5,20.4,EUR_N,7,3,1882,0,0,0,0,0,0,0
+Puelche,South America,Argentina,isolate,-42,-67.5,SAM,10,1,1919,0,0,0,0,0,0,0
+Puinave,South America,Colombia,Macu-Puinave,2.8,-68.5,SAM,13,3,1963,0,0,0,0,1,0,0
+Qwapaw,North America,United States,Sioux-Katawba,33.3,-91.4,NAM_E,13,2,1892,0,0,0,0,0,0,0
+Queensland,Oceania,Australia,Australian,-17,143,,20,8,1904,0,0,0,0,0,0,0
+"Quiche,Pocomam",North America,Guatemala,Mayan,15,-91,,90,33,1900,0,0,0,0,3,0,0
+"Quileute, Chemakum",North America,United States,Chimakum,47.6,-124,NAM_W,85,7,1900,0,0,3,0,0,0,0
+Quinault,North America,United States,Salishan,47.2,-124,NAM_W,96,6,1902,0,0,0,0,0,0,0
+Rajasthani,Asia,India,Indoeuropean,27,75,,47,7,1894,0,0,0,0,0,0,0
+"Rama,Guatuso",North America,Costa Rica,Chibchan,10.7,-84.5,,24,4,1979,1,0,0,0,1,0,4.2
+"Rawang, Anong, Drung",Asia,Myanmar,Sino-Tibetan,28,98,,23,5,1940,0,1,1,3,0,1,0
+"Berber (Morocco,SW Algeria)",Africa,Morocco,Afrasian,33.55,-5,AFR_N,178,40,1882,1,0,0,1,0,0,0.6
+Reindeer Koryak,Asia,Russia,Paleoasiatic,63,165,,77,19,1900,0,0,3,0,0,0,0
+Rikbaktsa,South America,Brazil,Macro-Ge,-13,-57,SAM,77,4,1973,1,0,0,0,0,1,1.3
+Romanians,Europe,Romania,Indoeuropean,44.45,26.12,EUR_S,453,47,1877,3,3,1,2,1,0,0.7
+Romansh,Europe,Switzerland,Indoeuropean,46.6,9.6,EUR_S,167,15,1912,0,0,0,0,0,0,0
+Roti,Asia,Indonesia,Austronesian,-10.9,123,,22,4,1932,0,0,0,0,0,0,0
+Rotuma,Oceania,Fiji,Austronesian,-12.3,177.2,,22,8,1916,0,0,0,0,0,0,0
+"Shughni,Rushani,Khufi,Bartangi",Asia,Tajikistan,Indoeuropean,38,72,,151,8,1927,0,0,0,0,0,1,0
+Russians,Asia,Russia,Indoeuropean,54.45,37.1,,597,104,1866,2,0,1,1,0,1,0.3
+"Rutul, Tsahur",Asia,Russia,North Caucasian,41.6,47.2,,86,11,1894,0,0,0,0,0,0,0
+"Rwanda,Shi,Rundi",Africa,Congo (Democratic Republic of the),Niger-Kongo,-3,29,,54,20,1908,0,0,0,0,0,0,0
+"Ngonde,Safwa.Mkulwe,Kinga",Africa,Tanzania,Niger-Kongo,-9,33,,57,14,1909,1,0,0,0,0,0,1.8
+"Saho, Afar",Africa,Ethiopia,Nilo-Saharan,13,41,,53,4,1885,0,0,0,0,0,0,0
+Torres Strait Islands,Oceania,Australia,Australian,-10,142.5,,32,8,1877,0,0,0,0,0,0,0
+Sakata,Africa,Congo (Democratic Republic of the),Niger-Kongo,-3.4,18,,64,5,1933,0,0,0,0,0,0,0
+Salinan,North America,United States,Hokan?,35.6,-121,NAM_W,23,3,1900,2,1,0,0,2,0,8.7
+Saliva,South America,Colombia,Salivan,5,-71.3,SAM,7,3,1960,0,0,0,0,0,0,0
+Samoa,Oceania,Samoa,Austronesian,-13.3,-172,,44,17,1891,1,0,0,0,0,0,2.3
+"Lengua, Sanapana",South America,Paraguay,Mascoyan,-24,-59.5,SAM,36,8,1911,0,0,0,0,0,0,0
+Sandawe,Africa,Tanzania,Khoisan,-5.3,35.5,,37,7,1916,0,0,0,0,0,0,0
+Sanema,South America,Venezuela,Yanomamo,4.3,-64.5,SAM,76,6,1959,1,1,1,1,1,0,1.3
+Sangir Islands,Asia,Indonesia,Austronesian,3.6,125.5,,37,4,1898,0,0,0,0,0,0,0
+"Santa-Cruz, Reef islands",Oceania,Solomon Islands,Austronesian,-11,166,,25,8,1893,0,0,0,0,0,0,0
+"Santali,Turi",Asia,India,Austroasiatic,24,87,,148,16,1887,0,1,0,1,0,0,0
+Santee,North America,United States,Sioux-Katawba,44.69,-94.08,NAM_E,113,13,1893,0,0,0,0,0,0,0
+Sanye,Africa,Kenya,Afrasian,-3,39.9,,9,4,1908,0,0,0,0,0,0,0
+Sara,Africa,Chad,Nilo-Saharan,10,18,,44,7,1985,0,0,0,0,0,0,0
+"Sardinia, Corsica",Europe,Italy,Indoeuropean,40,9,EUR_S,194,40,1879,0,0,0,0,0,0,0
+Sarikoli,Asia,China,Indoeuropean,36.8,75.8,,71,6,1638,0,0,0,0,0,0,0
+Sarsi,North America,Canada,Na-Dene,52.5,-116,NAM_W,116,10,1904,1,0,1,0,0,2,0.9
+Saudia,Asia,Saudi Arabia,Afrasian,24,44,,101,4,1902,1,0,0,0,0,0,1
+"Fox,Sauk,Kikapoo",North America,United States,Algic,42.7,-84,NAM_E,128,16,1878,4,1,0,0,1,0,3.1
+Popoluca,North America,Mexico,Mixe-Zoquean,18,-95,,72,39,1928,2,0,1,0,1,0,2.8
+"Scandinavians, early written sources",Europe,Sweden,Indoeuropean,59.36,12.61,EUR_N,85,21,1853,1,1,0,0,2,0,1.2
+Scotland,Europe,United Kingdom,Indoeuropean,57,-4,EUR_N,171,38,1875,0,0,0,0,0,0,0
+"Halcomelem,Sechelt,Squamish",North America,Canada,Salishan,49.24,-123.1,NAM_W,111,14,1894,0,0,1,0,0,0,0
+Selknam,South America,Argentina,Chon,-54.06,-68.19,SAM,32,8,1917,1,1,1,0,1,2,3.1
+"Semang,Senoi",Asia,Malaysia,Austroasiatic,5,102,,69,14,1906,0,2,0,2,0,0,0
+Five Nations Iroquois,North America,United States,Iroquois,42.7,-76,NAM_E,183,32,1883,0,0,1,0,1,1,0
+Senufo,Africa,Mali,Niger-Kongo,10.5,-5.5,,25,1,2007,0,0,0,0,0,0,0
+Serbs,Europe,Serbia,Indoeuropean,44,20.5,EUR_S,285,50,1874,1,2,1,1,0,0,0.4
+Seri,North America,Mexico,Hokan,29,-112.5,NAM_W,38,9,1931,0,0,0,0,0,0,0
+Serrano,North America,United States,Uto-Aztecan,34.7,-117,NAM_W,38,2,1925,0,0,0,0,0,0,0
+Setu,Europe,Latvia,Uralic,57.5,27.35,EUR_N,179,20,1909,0,0,0,0,0,0,0
+"Shan,Khampti,Ahom",Asia,Myanmar,Tai-Kadai,22,98,,84,15,1902,1,2,0,0,1,0,1.2
+"Shasta,Chimariko",North America,United States,Hokan,42,-122.8,NAM_W,67,14,1910,0,1,0,1,0,0,0
+Shavante,South America,Brazil,Macro Ge,-14,-51.7,SAM,27,5,1971,0,0,0,1,1,0,0
+Shawnee,North America,United States,Algic,40,-83,NAM_E,24,6,1935,0,0,0,0,0,0,0
+Sherente,South America,Brazil,Macro Ge,-10.5,-48,SAM,33,6,1926,1,1,0,0,2,0,3
+Sheta,South America,Brazil,Tupian,-25.5,-51.5,SAM,6,1,1921,0,0,0,0,0,0,0
+"Anuak, Shilluk",Africa,Sudan,Nilo-Saharan,7.5,33.5,,55,17,1909,0,0,0,0,0,0,0
+Shipaya,South America,Brazil,Tupian,-4.5,-54,SAM,97,3,1915,1,0,0,2,0,1,1
+Shipibo-Conibo,South America,Peru,Pano-Tacana,-7,-75,SAM,103,18,1923,3,0,0,0,1,0,2.9
+Shona,Africa,Zimbabwe,Niger-Kongo,-18,31,,83,29,1905,0,0,3,0,0,0,0
+Shor,Asia,Russia,Altaic,53,88.5,,106,23,1883,1,1,0,0,1,0,0.9
+"Shuar,Achuar,Huambiza",South America,Peru,Jivaroan-Cahuapanan?,-3,-77,SAM,162,34,1919,3,0,0,0,1,1,1.9
+Shuswap,North America,Canada,Salishan,52,-120,NAM_W,174,12,1895,1,1,1,0,1,2,0.6
+Siberian Tatars,Asia,Russia,Altaic,54,80,,90,16,1883,0,0,0,0,0,0,0
+"Kamsa, Ingano",South America,Colombia,"Kechua, isolate",1,-77,SAM,19,3,1976,0,0,1,0,0,0,0
+Sicilia,Europe,Italy,Indoeuropean,37.5,14,EUR_S,192,21,1883,0,0,0,0,0,0,0
+Sicuani,South America,Colombia,Guajibo,5,-69,SAM,160,6,1974,1,0,1,0,1,2,0.6
+Sierra Miwok,North America,United States,Penuti,37.8,-121,NAM_W,57,9,1902,1,1,1,0,3,1,1.8
+"Nias,Simeulue",Asia,Indonesia,Austronesian,1.5,97.2,,64,14,1900,0,0,0,0,0,0,0
+Sindhi,Asia,Pakistan,Indoeuropean,25.08,69.03,,57,6,1922,0,0,0,0,0,0,0
+Sinhalese,Asia,Sri Lanka,Indoeuropean,7.5,80.5,,203,20,1883,1,2,0,0,1,0,0.5
+"Siona,Coreguaje",South America,Colombia,Tucano,0.5,-75.5,SAM,127,17,1921,1,1,0,1,0,0,0.8
+Siriono,South America,Bolivia,Tupian,-14,-65,SAM,12,6,1938,0,0,1,0,0,0,0
+Slovakians,Europe,Slovakia,Indoeuropean,48.7,19.5,EUR_S,278,30,1883,0,0,1,0,0,0,0
+Slovenians,Europe,Slovenia,Indoeuropean,46,14,EUR_S,223,33,1867,0,0,0,0,1,0,0
+"Tahiti, Society islands",Oceania,French Polynesia,Austronesian,-17.73,-149.45,,39,11,1876,0,0,0,0,0,0,0
+Soko,Africa,Congo (Democratic Republic of the),Niger-Kongo,1,24,,5,3,1893,0,0,0,0,0,0,0
+Somali,Africa,Somalia,Afrasian,4,46,,63,11,1900,0,0,0,0,0,0,0
+Songe,Africa,Congo (Democratic Republic of the),Niger-Kongo,-5.5,25.5,,28,8,1951,0,0,0,0,0,1,0
+Songhai,Africa,Mali,isolate,16.5,0,AFR_N,81,9,1936,0,0,0,0,0,0,0
+Soninke,Africa,Senegal,Niger-Kongo,14.4,-12.2,AFR_N,37,10,1905,0,0,0,0,0,0,0
+Soqotri,Asia,Yemen,Afrasian,12.4,53.8,,52,6,1902,0,0,0,0,0,0,0
+Sora,Asia,India,Austroasiatic,19.5,85,,89,4,1908,2,3,0,1,1,0,2.2
+Sorbs,Europe,Germany,Indoeuropean,51.5,14.4,EUR_N,117,24,1905,0,0,0,0,0,0,0
+SE Australia,Oceania,Australia,Australian,-34,145,,81,23,1870,0,0,1,0,0,1,0
+"Altai-Kiji, Telengit",Asia,Russia,Altaic,50,88,,256,5,1866,3,2,3,3,1,2,1.2
+"Okinawa,Miyako,Yaeyama",Asia,Japan,Altaic,26.5,127.5,,59,11,1967,1,1,0,0,1,0,1.7
+Southern Australia,Oceania,Australia,Australian,-32,134,,21,5,1870,0,0,0,0,0,0,0
+Cook Islands southern,Oceania,Cook Islands,Austronesian,-20,-158.3,,49,7,1876,0,0,0,0,0,0,0
+Southern Gur,Africa,Burkina Faso,Niger-Kongo,11,-4,,39,10,1920,0,0,0,0,0,0,0
+Southern Khanty,Asia,Russia,Uralic,60,70,,43,21,1883,0,0,0,0,0,0,0
+Southern Luzon,Asia,Philippines,Austronesian,14,120.7,,44,15,1908,1,1,0,0,0,0,2.3
+Southern Paiute,North America,United States,Uto-Aztecan,37,-114,NAM_W,91,14,1924,0,1,0,1,0,0,0
+Southern Sel'kup,Asia,Russia,Uralic,58.5,82,,154,32,1883,1,1,1,0,1,0,0.6
+Southern Solomons,Oceania,Solomon Islands,Austronesian,-9.5,161,,60,18,1881,0,1,0,0,0,0,0
+"Paiwan,Puyuma,Rukay",Asia,Taiwan,Austronesian,22.5,120.8,,83,12,1903,0,1,0,2,0,0,0
+Southern Vanuatu,Oceania,Vanuatu,Austronesian,-19.4,169.5,,23,6,1881,1,1,0,0,1,0,4.3
+Spanish,Europe,Spain,Indoeuropean,39.3,-4.5,EUR_S,387,45,1885,0,0,0,0,0,0,0
+St.Lawrence Eskimo,North America,United States,Escoaleut,63,-170,BERINGIA,45,4,1977,0,0,0,0,0,0,0
+Stavropol Turkmen,Asia,Russia,Altaic,44.95,42.54,,59,4,1930,0,0,0,0,0,0,0
+"Stieng,Chrau,Sre",Asia,Vietnam,Austroasiatic,11.5,107,,30,9,1900,1,1,0,0,1,0,3.3
+"Sulu, Mapun",Asia,Philippines,Austronesian,6,120,,11,15,1913,0,0,0,0,0,0,0
+Sumba,Asia,Indonesia,Austronesian,-9,120,,13,4,1932,0,0,0,0,0,0,0
+Sumbawa,Asia,Indonesia,Austronesian,-9,118,,12,1,1916,0,0,0,0,0,0,0
+Sumer,Asia,Iraq,isolate,31.5,46.5,ZAGROS,26,11,1954,0,0,0,0,0,0,0
+"Surui,Zoro,Arua,Cinta Larga",South America,Brazil,Tupian,-11,-61,SAM,84,10,1904,2,2,0,0,2,0,2.4
+Susu,Africa,Guinea,Niger-Kongo,9.8,-13.5,,10,2,1976,0,0,0,0,0,0,0
+"Suya,Txukarramae",South America,Brazil,Macro Ge,-13,-52,SAM,35,4,1978,1,0,0,0,0,0,2.9
+Svan,Asia,Georgia,Kartwelian,42.8,42.8,,51,18,1886,0,0,1,0,0,0,0
+"Tawang,Miji,Aka,Sherdukpen",Asia,India,Sino-Tibetan,27.2,94.5,,50,5,1926,0,1,0,1,0,0,0
+Swahili,Africa,Tanzania,Niger-Kongo,-5,40,,102,26,1894,0,0,0,0,0,0,0
+Swedes,Europe,Sweden,Indoeuropean,59,16,EUR_N,299,31,1875,0,0,0,0,1,1,0
+Aramaic (Syrians),Asia,Syria,Afrasian,33.08,36.19,LEV_S,113,7,1960,0,0,0,0,0,0,0
+Tabasaran; Aghul,Asia,Russia,North Caucasian,41.95,47.8,,94,14,1922,0,0,0,0,0,0,0
+Tacana,South America,Bolivia,Pano-Tacana,-14,-68,SAM,117,6,1924,2,1,1,1,2,0,1.7
+Tagish,North America,Canada,Na-Dene,60,-134,BERINGIA,137,9,1903,0,0,5,0,1,1,0
+Tahltan,North America,Canada,Na-Dene,57.5,-129.5,BERINGIA,135,8,1909,0,0,4,0,0,0,0
+Taino,North America,Cuba,Arawak,21,-77,,12,6,1912,1,0,0,0,0,1,8.3
+Tajik,Asia,Tajikistan,Indoeuropean,38,69.5,,291,27,1891,0,0,0,0,0,0,0
+Takelma,North America,United States,Penuti,42.4,-123.5,NAM_W,53,2,1907,0,0,0,0,0,0,0
+Talysh,Asia,Iran,Indoeuropean,38,48.5,ZAGROS,60,8,1893,0,0,0,0,0,0,0
+Tamil,Asia,India,Dravidian,12,79,,116,17,1884,0,0,2,0,0,0,0
+Tanana,North America,United States,Na-Dene,64.5,-147.5,BERINGIA,53,11,1914,0,0,3,0,0,1,0
+Tapirape,South America,Brazil,Tupian,-12.5,-51.5,SAM,35,3,1940,1,1,2,0,2,0,2.9
+Tarascan,North America,Mexico,isolate,19,-102,,16,10,1893,1,0,0,0,0,0,6.2
+Tariana,South America,Colombia,formerly Arawak,1,-69.5,SAM,70,24,1887,2,1,1,0,1,1,2.9
+Tasmania,Oceania,Australia,Australian?,-42,146.5,,5,4,1870,0,0,0,0,0,0,0
+Tats,Asia,Azerbaijan,Indoeuropean,41,48.4,,63,16,1894,0,0,0,0,0,0,0
+Teda,Africa,Chad,Niger-Kongo,18,21,AFR_N,8,1,1958,0,0,0,0,0,0,0
+"Telugu, Chenchu",Asia,India,Dravidian,16,79.5,,55,9,1905,0,0,0,0,0,0,0
+Temne,Africa,Sierra Leone,Niger-Kongo,8.5,-12.5,,43,12,1861,0,0,0,0,0,0,0
+"Tenda, Biafada, Nalu",Africa,Guinea,Niger-Kongo,12.5,-13.5,AFR_N,52,5,1917,0,0,1,0,1,0,0
+Tenetehara,South America,Brazil,Tupian,-3,-48,SAM,85,5,1915,3,1,0,0,1,1,3.5
+"Tepecano,Tepehuan",North America,Mexico,Uto-Aztecan,23,-104,,13,10,1914,1,0,0,0,0,0,7.7
+"Totonac, Tepehua",North America,Mexico,isolate,20,-97,,104,20,1945,2,0,2,0,3,2,1.9
+Tequstlatec,North America,Mexico,Hokan?,16.6,-95.8,,32,6,1960,1,0,0,0,0,1,3.1
+Terena,South America,Brazil,Arawakan,-19.5,-57,SAM,16,3,1946,0,0,0,0,0,0,0
+Teton,North America,United States,Sioux-Katawba,44,-102,NAM_W,110,22,1889,0,0,0,1,1,1,0
+"Tiwa,Tewa,Towa",North America,United States,Kiowa-Tanoan,35,-106.5,NAM_W,136,26,1916,3,2,0,0,2,2,2.2
+Thai (Thailand),Asia,Thailand,Tai-Kadai,15,101,,92,30,1872,2,2,0,0,1,0,2.2
+"Tai,Zhuang,Nung,Kho",Asia,Vietnam,Tai-Kadai,22.5,105.5,,97,39,1872,1,2,2,1,1,0,1
+Thompson,North America,Canada,Salishan,50,-121.2,NAM_W,185,17,1895,2,1,0,0,1,2,1.1
+Ticuna,South America,Peru,isolate,-4,-70.5,SAM,119,9,1952,1,1,2,0,0,0,0.8
+Tillamook,North America,United States,Salishan,45.5,-124,NAM_W,116,4,1916,1,0,1,0,0,0,0.9
+"Timor,Leti,Lomblen",Asia,Timor-Leste,Austronesian,-9,125.5,,132,30,1904,2,0,0,0,0,0,1.5
+"Tjam,Ede,Jarai",Asia,Vietnam,Austronesian,13,108.5,,68,17,1886,0,1,0,1,0,0,0
+Tlingit,North America,United States,Na-Dene,58,-136,BERINGIA,193,39,1839,1,0,4,0,1,2,0.5
+"Balantak,Loinang,Banggai",Asia,Indonesia,Austronesian,-1,122.5,,18,4,1900,0,0,0,1,0,0,0
+Toba,South America,Argentina,Guaikuru,-26,-59,SAM,138,21,1891,2,2,0,1,3,2,1.4
+"Toda,Kota,Pulaya,Nayar,Kadar",Asia,India,Dravidian,10,76.5,,44,12,1904,0,0,0,1,0,0,0
+Tofa,Asia,Russia,Altaic,53,99,,90,6,1891,0,0,0,0,0,2,0
+"Kanjobal,Chuj,Mocho",North America,Mexico,Mayan,16,-92,,58,19,1915,2,1,0,1,2,1,3.4
+Tokelau,Oceania,Tokelau,Austronesian,-9.25,-171.79,,18,8,1899,0,0,0,0,0,0,0
+Tonga,Oceania,Tonga,Austronesian,-21.1,-175.2,,29,21,1915,1,0,0,0,0,0,3.4
+"Tsonga,Soli,Sala,Lenje",Africa,Zambia,Niger-Kongo,-17.53,26.08,,45,5,1921,0,0,0,0,0,0,0
+Tonkawa,North America,United States,isolate,30,-97,NAM_W,22,2,1972,0,0,0,1,0,2,0
+"Toradja, Mori",Asia,Indonesia,Austronesian,-2.39,120.68,,148,18,1898,0,2,1,2,0,0,0
+Torricelli Papuans,Oceania,Papua New Guinea,Torricelli,-3.7,142.5,,78,4,1940,1,0,0,0,0,1,1.3
+Trans New Guinea West,Asia,Indonesia,Trans New Guinea+,-4,137,,83,21,1878,1,1,1,0,1,0,1.2
+Trans NG East Highlands,Oceania,Papua New Guinea,Trans New Guinea+,-7,143,,78,19,1932,0,0,0,0,0,0,0
+"Dhoba,Ahir,Halba,Lohar,etc.",Asia,India,Indoeuropean,21,79,,17,3,1939,1,0,0,0,0,0,5.9
+Trio,South America,Suriname,Cariban,2,-56,SAM,103,7,1893,2,1,0,0,1,0,1.9
+Truk district,Oceania,Federated States of Micronesia,Austronesian,5.3,153.7,,51,7,1916,0,0,0,0,0,0,0
+Trumai,South America,Brazil,Macro-Ge,-13.5,-53.5,SAM,56,10,1897,1,0,1,0,0,0,1.8
+Tsamai,Africa,Ethiopia,Afrasian,5.5,37,,12,1,1974,0,0,0,0,0,0,0
+Tsetsot,North America,Canada,Na-Dene,55.5,-129.8,BERINGIA,33,2,1896,0,0,0,0,0,0,0
+Tsimshian,North America,Canada,Penuti,54.5,-129,BERINGIA,147,19,1891,0,0,4,0,1,1,0
+"Sotho, Tswana",Africa,South Africa,Niger-Kongo,-27.5,26.5,,72,32,1859,0,0,0,0,0,0,0
+Tuamotu,Oceania,French Polynesia,Austronesian,-18.1,-140.9,,37,10,1928,0,0,0,0,0,0,0
+Tuareg,Africa,Algeria,Afrasian,21,5,AFR_N,49,16,1864,0,0,0,0,0,0,0
+Tubatulabal,North America,United States,Uto-Aztecan,36,-118.2,NAM_W,26,3,1935,0,0,0,0,1,1,0
+Tundra Nenets,Asia,Russia,Uralic,68.07,70.87,,194,36,1856,1,1,1,0,1,0,0.5
+Tunebo,South America,Colombia,Chibchan,6.8,-72.3,SAM,8,1,1980,0,0,0,0,0,0,0
+Baikal Evenki,Asia,Russia,Altaic,55,115,,166,58,1822,1,1,1,0,1,2,0.6
+Evenki of China,Asia,China,Altaic,51.5,123,,45,57,1822,1,0,0,2,0,0,2.2
+Far East Evenki,Asia,Russia,Altaic,54,132,,133,58,1822,1,1,0,0,2,0,0.8
+Western Evenki,Asia,Russia,Altaic,64,100,,194,57,1822,1,1,1,0,1,1,0.5
+Tunica,North America,United States,Tunican,32.8,-91.2,NAM_E,24,5,1911,2,0,0,0,0,0,8.3
+Tunisia Arabs,Africa,Tunisia,Afrasian,35.79,9.23,AFR_N,225,12,1893,0,0,0,0,0,0,0
+"Tupari,Makurap,Ajuru",South America,Bolivia,Tupian,-13,-64,SAM,32,5,1942,1,2,1,0,1,0,3.1
+Tupinamba,South America,Brazil,Tupian,-23,-42.2,SAM,19,3,1850,2,1,0,0,1,0,10.5
+"Turkana, Toposa",Africa,Kenya,Nilo-Saharan,2.8,36.8,,2,2,1991,0,0,0,0,0,0,0
+Turkmen,Asia,Turkmenistan,Altaic,39,60,,197,37,1879,0,0,0,0,0,0,0
+Tuscarora,North America,United States,Iroquois,36,-77,NAM_E,36,4,1918,0,0,0,0,0,0,0
+Tutchone,North America,Canada,Na-Dene,61.8,-137.5,BERINGIA,97,6,1970,0,0,3,0,0,1,0
+Tuvalu (Ellice),Oceania,Tuvalu,Austronesian,-8.5,179.2,,62,8,1899,0,0,0,0,0,0,0
+Tuvinians,Asia,China,Altaic,47.67,89.42,,256,41,1883,0,1,2,3,0,0,0
+Tuvinians South Altai,Asia,Russia,Altaic,51,94,,127,7,1883,0,0,1,0,0,0,0
+Twana,North America,United States,Salishan,48.1,-123.7,NAM_W,37,5,1895,0,1,0,0,0,0,0
+Tseltal,North America,Mexico,Mayan,16.5,-92.6,,48,15,1952,2,1,1,0,2,1,4.2
+Tzotzil,North America,Mexico,Mayan,17,-93,,99,29,1930,3,1,1,1,4,0,3
+Tzutujil,North America,Guatemala,Mayan,14.5,-91.7,,25,8,1958,1,0,0,0,0,0,4
+Udihe,Asia,Russia,Altaic,45,134.5,JAPAN,178,26,1929,0,1,0,2,0,0,0
+Udin,Asia,Azerbaijan,North Caucasian,41,47.5,,27,2,1904,0,0,0,0,0,0,0
+Udmurt,Asia,Russia,Uralic,57.5,52.5,,230,36,1883,2,0,0,0,1,0,0.9
+Uduk,Africa,Ethiopia,Nilo-Saharan,5.5,35.4,,7,1,2000,0,0,0,0,0,0,0
+"Ugarit, Phoenicia",Asia,Lebanon,Afrasian,33.37,35.37,LEV_S,22,10,1899,0,0,0,0,0,0,0
+Uilta,Asia,Russia,Altaic,51,142,,38,17,1929,0,0,0,0,0,0,0
+Ukrainians,Europe,Ukraine,Indoeuropean,49,29,EUR_N,587,99,1835,3,1,1,0,3,0,0.5
+"Ulithi, Ngulu",Oceania,Federated States of Micronesia,Austronesian,10,139.8,,42,4,1913,0,0,0,0,0,0,0
+Umotina,South America,Brazil,Macro Ge,-16,-58.5,SAM,40,3,1953,1,1,0,0,1,1,2.5
+"Walapai,Havasupai,Yavapai",North America,United States,Hokan,34.5,-113,NAM_W,118,17,1889,2,1,0,1,0,2,1.7
+Upper Chinook,North America,United States,Penuti,45.6,-122,NAM_W,184,18,1901,0,1,1,0,0,2,0
+Kolchan,North America,United States,Na-Dene,62.5,-155,BERINGIA,56,5,1992,1,0,0,0,0,1,1.8
+"Upper Tanana,Tanacross",North America,United States,Na-Dene,64,-142,BERINGIA,99,9,1959,0,0,3,0,0,0,0
+Urarina,South America,Peru,isolate,-4.2,-75.7,SAM,18,4,1973,3,0,0,0,0,0,16.7
+Urubu-Kaapor,South America,Brazil,Tupian,-3,-45,SAM,95,3,1915,1,2,0,0,1,0,1.1
+"Urums, Rumei",Europe,Ukraine,Altaic,47.2,37.3,,35,3,2000,0,0,0,0,0,0,0
+Ute,North America,United States,Uto-Aztecan,39,-109,NAM_W,172,18,1881,2,2,1,1,1,3,1.2
+Uyghur,Asia,China,Altaic,41,86,,169,32,1879,1,0,0,0,0,0,0.6
+Uzbek,Asia,Uzbekistan,Altaic,39,66,,273,41,1890,0,0,0,0,0,0,0
+Vepsians,Asia,Russia,Uralic,60.5,35.5,,188,25,1887,0,0,0,0,0,0,0
+Viets,Asia,Vietnam,Austroasiatic,19.13,105.65,,164,36,1886,2,1,1,0,1,0,1.2
+Vilela,South America,Argentina,Lule-Villelan,-24.66,-62.83,SAM,12,5,1925,0,0,1,0,0,0,0
+Wotians,Asia,Russia,Uralic,59.8,28.5,EUR_N,75,20,1959,0,0,0,0,0,0,0
+"Wa, Bulang",Asia,Myanmar,Austroasiatic,23,99.5,,39,10,1959,0,1,1,3,0,0,0
+"Lassik,Catho,Mattole",North America,United States,Na-Dene,40.12,-123.52,NAM_W,64,15,1906,0,0,3,1,0,1,0
+Waiwai,South America,Brazil,Cariban,-0.5,-58,SAM,59,7,1924,0,0,1,0,0,0,0
+"Wahki,Ishkashimi,Munji",Asia,Afghanistan,Indoeuropean,37,73,,121,21,1908,0,0,0,0,0,1,0
+Wales,Europe,United Kingdom,Indoeuropean,52,-4,EUR_N,56,14,1866,1,1,0,0,1,0,1.8
+"Wallis, Futuna",Oceania,Wallis and Futuna,Austronesian,-13,-176,,8,6,1914,0,0,0,0,0,0,0
+"Uanano,Tucano proper,Arapaso",South America,Brazil,Tucano,-0.2,-69,SAM,45,14,1943,0,0,0,0,0,0,0
+Waorani,South America,Ecuador,isolate,-1.1,-77,SAM,20,9,1932,1,0,0,0,0,0,5
+Wapishana,South America,Guyana,Arawak,3,-59,SAM,87,5,1918,2,0,0,0,1,2,2.3
+Wappo,North America,United States,Yukian,38.2,-122.5,NAM_W,30,4,1877,0,0,0,0,1,0,0
+Warao,South America,Venezuela,isolate,9,-61.5,SAM,166,7,1880,0,0,3,0,0,1,0
+"Tarahumara,Warihio",North America,Mexico,Uto-Aztecan,27.5,-107.6,NAM_W,54,11,1902,3,1,0,0,2,0,5.6
+Warli,Asia,India,Indoeuropean,20.2,73,,26,8,1886,0,0,0,0,0,0,0
+Washo,North America,United States,Hokan,39,-120,NAM_W,25,4,1927,0,0,0,0,1,0,0
+"Abenaki,Penobscot",North America,United States,Algic,44.5,-70.5,NAM_E,64,14,1915,0,0,1,0,0,2,0
+"Wayana, Aparai",South America,French Guiana,Cariban,3,-54,SAM,120,15,1893,3,1,0,1,2,0,2.5
+"Wayampi, Emerillon",South America,Brazil,Tupian,2.39,-52.35,SAM,111,6,1933,1,0,0,0,1,0,0.9
+West Greenland Eskimo,North America,Greenland,Escoaleut,67,-53,,91,19,1818,0,0,0,0,0,0,0
+Western Apache,North America,United States,Na-Dene,33.5,-110.5,NAM_W,103,8,1898,3,0,1,0,1,4,2.9
+Western Australia,Oceania,Australia,Australian,-27,117,,36,5,1930,1,0,0,0,0,0,2.8
+Western Keres,North America,United States,Keresan,35,-108,NAM_W,77,22,1889,0,1,0,0,1,0,0
+Durango Nahua,North America,Mexico,Uto-Aztecan,22.7,-104.6,,20,29,1925,1,0,0,0,1,0,5
+Western Sahaptin,North America,United States,Penuti,46,-120.5,NAM_W,165,19,1895,0,0,1,0,1,5,0
+Western Sahara & Mauritania,Africa,Mauritania,Afrasian,21,-13.01,AFR_N,48,1,1993,0,0,0,0,0,0,0
+Western Sami,Europe,Sweden,Uralic,67.89,19.76,,227,43,1853,0,0,0,0,1,1,0
+"Western Shoshoni,Gosiute",North America,United States,Uto-Aztecan,40,-115,NAM_W,135,18,1909,0,0,2,1,0,1,0
+Sym Evenki,Asia,Russia,Altaic,60.25,87.62,,89,57,1822,0,1,0,2,0,1,0
+Swampy Cree (Western),North America,Canada,Algic,58,-94,,93,11,1890,0,0,0,0,0,0,0
+Tibetans: Ladakh,Asia,India,Sino-Tibetan,34.1,77.34,,9,38,1886,0,0,0,0,0,0,0
+Western Wood Cree,North America,Canada,Algic,56,-112,,21,6,1929,0,0,0,0,0,0,0
+Wichita,North America,United States,Caddoan,33,-97,NAM_W,114,2,1904,0,0,0,0,1,3,0
+Winnebago,North America,United States,Sioux-Katawba,44,-89,NAM_E,94,17,1894,0,0,1,0,0,0,0
+Wintu,North America,United States,Penuti,39.5,-122.5,NAM_W,124,10,1877,2,2,2,1,2,1,1.6
+Wiyot,North America,United States,Algic,40.5,-124.2,NAM_W,36,10,1903,0,0,0,1,0,2,0
+"Witoto,Ocaina",South America,Colombia,Witoto,-2,-73,SAM,123,34,1920,0,0,0,0,1,1,0
+Highland Ecuador,South America,Ecuador,Quechua,-1,-78.5,SAM,39,25,1885,1,0,0,0,1,0,2.6
+Yabarana,South America,Venezuela,Cariban,5.5,-66.3,SAM,17,2,1959,1,1,1,0,2,0,5.9
+"Itene,Wari,other Rondonia",South America,Brazil,"Macro Ge,Chapacura",-11,-63,SAM,41,9,1900,1,1,0,0,1,0,2.4
+Yaghnobi,Asia,Tajikistan,Indoeuropean,39.3,69,,91,9,1927,0,0,0,0,0,0,0
+Yagua,South America,Peru,isolate,-3,-71.5,SAM,90,14,1943,2,0,0,0,0,0,2.2
+Yaka,Africa,Congo (Democratic Republic of the),Niger-Kongo,-7,17,,15,5,1934,0,0,0,0,0,0,0
+Yamana,South America,Chile,isolate,-55.23,-68.32,SAM,43,7,1923,0,0,0,0,0,0,0
+"Yambasa, Banen",Africa,Cameroon,Niger-Kongo,4.4,11,,30,2,1975,0,0,1,0,0,0,0
+Yami,Asia,Taiwan,Austronesian,22,121.5,,13,3,1967,0,0,0,0,0,0,0
+Yana,North America,United States,Hokan,40.12,-121.85,NAM_W,48,2,1898,0,0,0,0,0,0,0
+Yankton,North America,United States,Sioux-Katawba,45.5,-98,NAM_W,22,2,1904,0,0,0,0,0,0,0
+Yanomamo,South America,Venezuela,Yanomamo,2,-64.5,SAM,104,11,1958,0,0,1,1,0,1,0
+"Yao, Macua",Africa,Mozambique,Niger-Kongo,-12.5,37.5,,27,20,1912,0,0,0,0,0,0,0
+Yap,Oceania,Federated States of Micronesia,Austronesian,9.31,138.6,,52,10,1899,0,0,0,0,0,0,0
+Yaruro,South America,Colombia,isolate,6,-69,SAM,42,4,1939,1,0,0,0,1,0,2.4
+Yava,Asia,Indonesia,Austronesian,-7.85,111.25,,102,30,1898,1,2,0,0,0,0,1
+Yazguliami,Asia,Tajikistan,Indoeuropean,38.4,71.6,,93,6,1927,0,0,0,0,0,0,0
+Yellowknife,North America,Canada,Na-Dene,65,-110,,22,3,1886,1,0,1,0,0,0,4.5
+Yemen,Asia,Yemen,Afrasian,14,46,,126,17,1902,0,0,0,0,0,0,0
+Yeyi,Africa,Botswana,Niger-Kongo,-18.5,23,,1,1,1916,0,0,0,0,0,0,0
+Yokuts,North America,United States,Penuti,36.5,-120,NAM_W,48,11,1903,1,0,1,0,0,0,2.1
+"Yoruba,Nupe,Bini",Africa,Nigeria,Niger-Kongo,8,4.5,,89,38,1894,0,0,0,0,0,0,0
+"Yucatec, Itza",North America,Mexico,Mayan,20,-88.5,,62,46,1842,1,0,0,0,2,0,1.6
+Yuchi,North America,United States,isolate,30.5,-81.5,NAM_E,49,8,1893,1,0,0,0,0,1,2
+Yogur,Asia,China,Altaic,39,100,CHINA_N,51,5,1893,0,0,0,0,0,0,0
+Yuki,North America,United States,Yukian,39.5,-123,NAM_W,53,9,1877,0,0,2,1,0,1,0
+"Yuma,Mohave,Maricopa",North America,United States,Hokan,33,-114.6,NAM_W,83,14,1889,1,0,0,0,0,0,1.2
+Yukpa,South America,Colombia,Cariban,9.5,-76,SAM,86,4,1937,2,0,1,0,1,0,2.3
+Yuracare,South America,Bolivia,isolate,-17,-67,SAM,19,4,1844,3,1,0,0,1,0,15.8
+Yurok,North America,United States,Algic,41.5,-124,NAM_W,109,11,1920,1,0,1,1,0,2,0.9
+Zaghawa,Africa,Chad,Nilo-Saharan,16,22,AFR_N,18,3,1920,0,0,0,0,0,0,0
+"Zande,Nzakara",Africa,Congo (Democratic Republic of the),Niger-Kongo,4.5,25,,52,14,1903,0,0,0,0,0,1,0
+Zaparo,South America,Peru,Zaparoan,-2.5,-75,SAM,14,4,1921,1,0,0,0,0,0,7.1
+"Zapotec,Chatino",North America,Mexico,Oto-Mangean,16.5,-96.5,,42,20,1929,1,0,0,0,1,0,2.4
+Zoque,North America,Mexico,Mixe-Zoquean,16.75,-92.72,,55,8,1893,2,1,0,0,2,0,3.6
+Avesta; Pekhlevi texts,Asia,Iran,Indoeuropean,36,61,,55,15,1868,0,0,0,0,0,0,0
+"Zulu,Swasi",Africa,South Africa,Niger-Kongo,-28.5,30.5,,54,20,1868,0,0,0,0,0,0,0
+Zuni,North America,United States,isolate,35,-109,NAM_W,107,37,1883,0,0,0,0,2,1,0
+Central Philippines,Asia,Philippines,Austronesian,12,122.5,,58,12,1906,0,0,0,1,0,0,0
+Wallons,Europe,Belgium,Indoeuropean,50.3,5.2,EUR_N,133,15,1875,0,0,0,0,0,0,0
+Himachali Pahari,Asia,India,Indoeuropean,31,77,,76,9,1879,0,0,0,0,0,0,0
+Almora (Rangkas),Asia,India,Sino-Tibetan,29.65,79.7,,2,1,1908,0,0,0,0,0,0,0
+Japan AD 700-1700,Asia,Japan,Altaic,35,135.5,JAPAN,76,34,1904,0,0,1,0,0,0,0
+Japanese folklore,Asia,Japan,Altaic,36,140,JAPAN,210,31,1904,0,0,1,2,0,0,0
+Tundra Yukaghir (Lower Kolyma),Asia,Russia,Yukaghir,68.72,158.7,,104,22,1900,0,0,0,0,0,0,0
+Forest Yukaghir (Upper Kolyma),Asia,Russia,Yukaghir,65.49,151.07,,109,17,1900,1,0,1,0,0,0,0.9
+"Hani, Akha",Asia,China,Sino-Tibetan,22.8,104,,13,2,1959,0,1,1,3,0,0,0
+Salars,Asia,China,Altaic,35.85,102.48,CHINA_N,69,1,1893,0,0,0,0,0,0,0
+Xinca,North America,Guatemala,isolate,13.95,-90.5,,10,1,1962,0,0,0,0,1,0,0
+Wolof,Africa,Senegal,Niger-Kongo,15.2,-16.2,AFR_N,39,5,1903,0,0,0,0,0,0,0
+Fula (Pular),Africa,Senegal,Niger-Kongo,13.5,-13,AFR_N,61,19,1921,0,0,0,0,0,0,0
+Serer,Africa,Senegal,Niger-Kongo,13.7,-16.5,AFR_N,4,4,1903,0,0,0,0,0,0,0
+Trans NG East Lowlands North,Oceania,Papua New Guinea,Trans New Guinea+,-6.32,146.97,,51,14,1899,1,0,0,0,0,0,2
+Portuguese,Europe,Portugal,Indoeuropean,39,-8.5,EUR_S,368,29,1879,0,0,0,0,0,0,0
+Galicians,Europe,Spain,Indoeuropean,42.79,-8.02,EUR_S,68,6,1929,0,0,0,0,0,0,0
+Kannada; Kuruba,Asia,India,Dravidian,13.5,76.5,,95,5,1874,0,0,0,0,0,0,0
+Trans NG East Lowlands South,Oceania,Papua New Guinea,Trans New Guinea+,-8.26,142.62,,59,19,1903,0,0,0,0,0,0,0
+Tulu,Asia,India,Dravidian,12.64,75.25,,6,1,1932,0,0,0,0,0,0,0
+"NW Yakuts (Yessey,Anabar,Olenyok, Lower Lena)",Asia,Russia,Altaic,68.5,112.45,,60,4,1948,0,0,0,0,0,0,0
+Fujian Chinese,Asia,China,Sino-Tibetan,26.1,119.27,,21,7,1937,0,0,0,0,0,0,0
+Henan Chinese,Asia,China,Sino-Tibetan,34.74,113.63,CHINA_N,11,1,1990,0,1,0,3,0,0,0
+Maldives,Asia,Maldives,Indoeuropean,4.19,73.53,,24,1,2012,0,0,0,0,0,0,0
+"NE Yakuts (Yana,Indigirka,Kolyma)",Asia,Russia,Altaic,65.21,143.1,,107,10,1882,0,0,1,0,0,1,0
+Jiangsu and Zhejang Chinese,Asia,China,Sino-Tibetan,30.27,120.15,,62,2,1937,0,0,0,0,0,0,0
+Sichuan Chinese,Asia,China,Sino-Tibetan,30.63,104.07,,67,11,1914,1,1,0,4,0,0,1.5
+"Kumandin,Chelkan,Tubalar",Asia,Russia,Altaic,52,86,,112,1,1883,0,0,0,0,0,1,0
+Icelanders (after A.D. 1800),Europe,Iceland,Indoeuropean,64.5,-20,,80,10,1887,0,0,0,0,0,0,0
+"Western Yakuts (Olyokma,Vilyuy)",Asia,Russia,Altaic,60.66,120.22,,64,11,1871,0,0,0,0,0,0,0
+Tujia,Asia,China,Sino-Tibetan,27.9,108.74,,2,1,2013,0,0,0,0,0,0,0
+"Gulf: Kuwait,Bahrain,Qatar,Oman",Asia,Oman,Afrasian,23.01,56.47,,113,5,1887,0,0,0,0,0,0,0
+Teleut,Asia,Russia,Altaic,54.37,86.22,,61,11,1883,0,0,0,0,0,0,0
+Central Yakuts,Asia,Russia,Altaic,62.01,129.69,,221,11,1896,0,0,2,0,1,2,0
+Arabs: Iraq,Asia,Iraq,Afrasian,32.57,43.79,,258,10,1908,0,0,0,0,0,0,0
+Liaoning and Jilin Chinese,Asia,China,Sino-Tibetan,41.8,123.43,CHINA_N,16,1,1972,0,0,0,0,0,0,0
+"Norvegians, Faroe islanders",Europe,Norway,Indoeuropean,62,8.78,,291,5,1937,0,0,0,0,1,0,0

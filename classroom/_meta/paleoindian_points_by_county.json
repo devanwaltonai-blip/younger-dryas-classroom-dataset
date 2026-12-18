@@ -1,0 +1,72 @@
+{
+ "file": "people/paleoindian_points_by_county.csv",
+ "title": "Paleoindian points counted by county",
+ "description": "The point table summed for mapping.",
+ "rows": 540,
+ "sources": [
+  "HU38"
+ ],
+ "notes": "Counts depend heavily on how much collecting and recording was done in each county.",
+ "columns": [
+  {
+   "name": "state",
+   "description": "US state",
+   "unit": ""
+  },
+  {
+   "name": "county",
+   "description": "County",
+   "unit": ""
+  },
+  {
+   "name": "county_lat",
+   "description": "Latitude of the county centre",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "county_lon",
+   "description": "Longitude of the county centre",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "n_points",
+   "description": "All recorded points",
+   "unit": "count"
+  },
+  {
+   "name": "n_clovis",
+   "description": "Points in group: Clovis",
+   "unit": "count"
+  },
+  {
+   "name": "n_later_fluted",
+   "description": "Points in group: Later fluted points (Cumberland, Redstone, Barnes, Gainey)",
+   "unit": "count"
+  },
+  {
+   "name": "n_unfluted_lanceolate",
+   "description": "Points in group: Unfluted lance-shaped points (Quad, Beaver Lake, Suwannee, Simpson)",
+   "unit": "count"
+  },
+  {
+   "name": "n_dalton_and_related",
+   "description": "Points in group: Dalton and relatives",
+   "unit": "count"
+  },
+  {
+   "name": "n_early_archaic",
+   "description": "Points in group: Early Archaic notched points",
+   "unit": "count"
+  },
+  {
+   "name": "n_fluted_untyped",
+   "description": "Points in group: Fluted, type not given",
+   "unit": "count"
+  },
+  {
+   "name": "n_untyped_or_unknown",
+   "description": "Points in group: Type not given or unclear",
+   "unit": "count"
+  }
+ ]
+}

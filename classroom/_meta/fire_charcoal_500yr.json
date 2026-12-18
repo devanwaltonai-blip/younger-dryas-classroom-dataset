@@ -1,0 +1,57 @@
+{
+ "file": "causes/fire_charcoal_500yr.csv",
+ "title": "Fire index from charcoal, per 500 years",
+ "description": "Did burning change when the Younger Dryas began? For the world, each continent and each region: a charcoal index for every 500 years from 16,000 to 8,000 cal BP, built from hundreds of lake and bog records.",
+ "rows": 271,
+ "sources": [
+  "CL28"
+ ],
+ "notes": "Method, exactly: (1) Ages are the database's own new age models (table rpd_age_model, median age; almost all built with the IntCal20 calibration curve, a few with IntCal13), which are in calendar years BP. Records that only have the original authors' ages were NOT used, because the files do not say whether those are calendar or radiocarbon years. That leaves about half of the database. (2) Samples dated 16,000-8,000 cal BP with a charcoal value of zero or more were kept. (3) A record needed at least 10 such samples. (4) Each record's values were turned into z-scores: subtract that record's own 16,000-8,000 average and divide by its own standard deviation. So 0 is that record's normal, +1 is one standard deviation more charcoal than normal. This is needed because records count charcoal in different ways and units. (5) In each 500-year bin, a record's samples were averaged, then records at the same site, then the sites in the area, so every site counts once. Bins with no sites are absent. Limits: bins are 500 years wide and do not line up with the start of the Younger Dryas, so use fire_sites.csv for a sharper before/after test. The number of sites grows from a few dozen at 16,000 to several hundred at 8,000 and most are in North America and Europe, so early bins and other continents rest on little. An index near 0 late in the window is partly built in, because most records' own averages are dominated by their many younger samples. More charcoal means more burning near the sites, not necessarily one big fire event.",
+ "columns": [
+  {
+   "name": "area_type",
+   "description": "world, continent or region. The same records are counted at all three levels, so do not add them together",
+   "unit": ""
+  },
+  {
+   "name": "area",
+   "description": "World, a continent name, or a region_id (see regions.csv). Continents use rough boxes and include sites outside the 13 regions",
+   "unit": ""
+  },
+  {
+   "name": "bin500_calBP",
+   "description": "Midpoint of a 500-year bin: 12,750 means 13,000 to 12,500 cal BP",
+   "unit": "cal BP"
+  },
+  {
+   "name": "period",
+   "description": "Named period of the bin midpoint. Careful: the bin 12,750 straddles the start of the Younger Dryas (12,850) and 11,750 straddles its end (11,650)",
+   "unit": ""
+  },
+  {
+   "name": "charcoal_z",
+   "description": "Charcoal index: average z-score of the sites in this area and bin. 0 = normal for 16,000-8,000; above 0 = more burning than normal",
+   "unit": "z-score"
+  },
+  {
+   "name": "charcoal_z_log",
+   "description": "The same index worked out on a log scale, which stops a few huge charcoal peaks from dominating. If the two columns disagree, trust neither",
+   "unit": "z-score"
+  },
+  {
+   "name": "n_sites",
+   "description": "Sites contributing to this bin. With fewer than about 10 the index is too noisy to read",
+   "unit": "count"
+  },
+  {
+   "name": "n_records",
+   "description": "Charcoal records contributing (a site can have more than one)",
+   "unit": "count"
+  },
+  {
+   "name": "n_samples",
+   "description": "Samples contributing",
+   "unit": "count"
+  }
+ ]
+}

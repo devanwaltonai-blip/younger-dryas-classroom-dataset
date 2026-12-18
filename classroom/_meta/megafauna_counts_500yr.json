@@ -1,0 +1,42 @@
+{
+ "file": "animals/megafauna_counts_500yr.csv",
+ "title": "Dated finds of each large mammal per 500 years",
+ "description": "Counts by continent and genus. Bins with no finds are absent. A falling count can mean fewer animals, or fewer digs.",
+ "rows": 521,
+ "sources": [
+  "HU42"
+ ],
+ "notes": "",
+ "columns": [
+  {
+   "name": "continent",
+   "description": "North America, Europe or Asia",
+   "unit": ""
+  },
+  {
+   "name": "genus",
+   "description": "Genus",
+   "unit": ""
+  },
+  {
+   "name": "common_name",
+   "description": "Everyday name",
+   "unit": ""
+  },
+  {
+   "name": "bin500_calBP",
+   "description": "Midpoint of a 500-year bin (wider than the usual 100 years because dates are few)",
+   "unit": "cal BP"
+  },
+  {
+   "name": "period",
+   "description": "Named period of the bin midpoint",
+   "unit": ""
+  },
+  {
+   "name": "n_dates",
+   "description": "Dated finds whose calibrated median falls in the bin, excluding dates flagged unreliable",
+   "unit": "count"
+  }
+ ]
+}

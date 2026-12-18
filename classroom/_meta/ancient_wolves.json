@@ -1,0 +1,102 @@
+{
+ "file": "dossiers/ancient_wolves.csv",
+ "title": "Ancient wolves with sequenced genomes, 20,000-8,000 cal BP",
+ "description": "One row per ancient wolf whose genome was sequenced and whose age falls in the window. Background for asking where and when wolves became dogs.",
+ "rows": 17,
+ "sources": [
+  "HU34"
+ ],
+ "notes": "Sample information only, not genomes. These are wolves, not dogs. Ages were calibrated by the study's authors with the older IntCal13 curve, so they can differ by some decades from ages elsewhere in this dataset. Two radiocarbon ages typed in the file as 13.925 and 12.223 are read as 13,925 and 12,223. Very few animals: this shows where samples exist, not where wolves lived.",
+ "columns": [
+  {
+   "name": "sample_id",
+   "description": "The geneticists' identifier for the wolf",
+   "unit": ""
+  },
+  {
+   "name": "place",
+   "description": "Find place",
+   "unit": ""
+  },
+  {
+   "name": "world_area",
+   "description": "Broad area as labelled by the study",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "region_id",
+   "description": "Region used in this dataset (see regions.csv); blank if outside all regions",
+   "unit": ""
+  },
+  {
+   "name": "age_calBP",
+   "description": "Age of the animal used in the study",
+   "unit": "cal BP"
+  },
+  {
+   "name": "age_older_calBP",
+   "description": "Older end of the calibrated radiocarbon range, where given",
+   "unit": "cal BP"
+  },
+  {
+   "name": "age_younger_calBP",
+   "description": "Younger end of that range",
+   "unit": "cal BP"
+  },
+  {
+   "name": "period",
+   "description": "Named climate period of age_calBP",
+   "unit": ""
+  },
+  {
+   "name": "age_basis",
+   "description": "How the age was obtained: a radiocarbon date on the bone, or an estimate from the DNA itself (much less exact)",
+   "unit": ""
+  },
+  {
+   "name": "c14_age",
+   "description": "Radiocarbon age as measured, where given",
+   "unit": "radiocarbon years BP"
+  },
+  {
+   "name": "c14_error",
+   "description": "Laboratory uncertainty of that measurement",
+   "unit": "radiocarbon years"
+  },
+  {
+   "name": "lab_id",
+   "description": "Laboratory number of the radiocarbon date",
+   "unit": ""
+  },
+  {
+   "name": "bone_sampled",
+   "description": "Bone or tooth the DNA came from",
+   "unit": ""
+  },
+  {
+   "name": "sex",
+   "description": "Genetic sex: M or F",
+   "unit": ""
+  },
+  {
+   "name": "genome_coverage",
+   "description": "How many times, on average, each position of the genome was read: higher = better data",
+   "unit": "x-fold"
+  },
+  {
+   "name": "publication",
+   "description": "Where the genome was first published ('This study' = Bergstrom et al. 2022)",
+   "unit": ""
+  }
+ ]
+}

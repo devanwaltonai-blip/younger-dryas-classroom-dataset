@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cold Came Back: a classroom dataset on the Younger Dryas</title>
+<meta name="description" content="Real research data on an abrupt climate change 12,850 years ago and the people who lived through it. Cleaned tables, interactives and short films for classrooms that use AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600&family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="hero" style="background-image:url(img/art/hero.webp)">
+  <header class="wrap top">
+    <a href="#top" id="top">Younger Dryas Classroom Dataset</a>
+    <nav aria-label="Sections">
+      <a href="#map">Map</a><a href="#suspects">Suspects</a><a href="#machine">Check the AI</a><a href="#investigate">Investigate</a><a href="#data">Data</a><a href="teachers.html">Teachers</a>
+    </nav>
+  </header>
+  <div class="wrap opening">
+    <div class="stack">
+      <h1>The cold <em>came back.</em></h1>
+      <p class="lead">12,850 years ago the ice age was ending. Then, within a lifetime or two, the north fell back into deep cold for 1,200 years. Here is real research data on what that did to the people, animals and coasts of the time, ready for you and an AI to pull apart.</p>
+      <div class="row">
+        <a class="tag sun" href="#read">Start with the ice</a>
+        <a class="tag white" href="#data">Get the data</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="coreband" title="Each stripe is one century of Greenland temperature, 16,000 years ago on the left to 8,000 on the right"></div>
+
+<main id="main">
+
+<section id="read" aria-labelledby="read-h">
+  <div class="wrap stack">
+    <p class="eyebrow">Earth system</p>
+    <h2 id="read-h">Read the ice.</h2>
+    <p class="lead">Snow that fell on Greenland is still there, squashed into ice, one layer a year. Drill down and you travel back in time. Drag the core to see what the air was like.</p>
+    <div class="stage dark wide rise" id="ice">
+      <div id="ice-time"></div>
+      <div class="readouts">
+        <div class="readout"><b id="r-temp">–</b><span>Greenland air temperature, °C</span></div>
+        <div class="readout"><b id="r-ch4">–</b><span>methane in the air, parts per billion</span></div>
+        <div class="readout"><b id="r-dust">–</b><span>dust in the ice (more dust means drier, windier lands)</span></div>
+        <div class="readout"><b id="r-sea">–</b><span>global sea level, metres compared with today</span></div>
+        <div class="readout"><b id="r-sites">–</b><span>archaeological sites with a date in this century</span></div>
+      </div>
+      <div id="ice-chart"></div>
+    </div>
+    <p class="note">Blank readings mean the record has no measurement near that year. Real data has holes.</p>
+  </div>
+</section>
+
+<section class="on-sand" aria-labelledby="guess-h">
+  <div class="wrap stack">
+    <p class="eyebrow">Your turn</p>
+    <h2 id="guess-h">Draw what happens next.</h2>
+    <p class="lead">It is 13,000 years ago. Greenland has been warming, in fits and starts, for nearly two thousand years. Forests are spreading north. What does the temperature do for the next 3,000 years?</p>
+    <div class="stage wide rise">
+      <div id="guess" style="width:100%"></div>
+      <p class="says" id="guess-says">The dark line stops 13,000 years ago, in a warm spell. Drag across the chart to draw what you think came next.</p>
+      <div class="row"><button type="button" class="tag warm" id="guess-show" disabled>Show what happened</button><button type="button" class="tag ice" id="guess-again" hidden>Try again</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="on-ink" aria-labelledby="film1-h">
+  <div class="wrap stack">
+    <p class="eyebrow">One-minute film</p>
+    <h2 id="film1-h">What was the Younger Dryas?</h2>
+    <div class="film wide rise">
+      <video controls preload="none" poster="media/1_the_cold_came_back.jpg"><source src="media/1_the_cold_came_back.mp4" type="video/mp4"><track kind="captions" src="media/1_the_cold_came_back.vtt" srclang="en" label="English" default></video>
+      <p class="credit">Charts and maps in the film are drawn from the tables in this dataset. Narration is a synthetic voice.</p>
+    </div>
+  </div>
+</section>
+
+<section id="map" class="on-ice" aria-labelledby="map-h">
+  <div class="wrap stack">
+    <p class="eyebrow">Earth system meets human system</p>
+    <h2 id="map-h">Watch the world change.</h2>
+    <p class="lead">Ice sheets shrink. Dated campsites light up and go dark. Big animals appear in the fossil record and then stop. Press play, or drag the core.</p>
+    <div class="stage wide rise" id="map-stage"></div>
+    <p class="trap">A dark patch on this map is usually a place nobody has dug, not a place nobody lived. Europe, Japan and the United States are crowded with dots because that is where most of the dating has been done.</p>
+  </div>
+</section>
+
+<section aria-labelledby="people-h">
+  <div class="wrap stack">
+    <p class="eyebrow">Human system</p>
+    <h2 id="people-h">Did people leave?</h2>
+    <p class="lead">Each radiocarbon date is a trace of someone: a hearth, a bone, a burnt seed. Count the traces century by century and you get a rough signal of how much human activity there was. Pick a region.</p>
+    <div class="chips" id="people-regions" role="group" aria-label="Region"></div>
+    <div class="stage wide rise">
+      <div id="people-chart"></div>
+      <div class="legend"><span><i style="color:#E2581C"></i>dated human activity (1 = this region’s average)</span><span><i style="color:#0E2334"></i>what a population that never changed would look like</span></div>
+      <p class="says" id="people-says"></p>
+      <div class="row"><button type="button" class="tag" id="people-null" aria-pressed="false">Show the steady-population line</button></div>
+      <div class="readouts">
+        <div class="readout"><b id="p-change">–</b><span>change in dated activity, Younger Dryas compared with the 1,000 years before</span></div>
+        <div class="readout"><b id="p-carry">–</b><span>of sites used just before the cold also have a date during it</span></div>
+        <div class="readout"><b id="p-sites">–</b><span>dated sites in this region</span></div>
+      </div>
+    </div>
+    <p class="trap">Radiocarbon dating has its own bumps and dips, made by changes in the atmosphere, not by people. The dashed line shows them. A real change has to beat the dashed line.</p>
+    <div class="film wide rise">
+      <video controls preload="none" poster="media/3_people.jpg"><source src="media/3_people.mp4" type="video/mp4"><track kind="captions" src="media/3_people.vtt" srclang="en" label="English" default></video>
+      <p class="credit">One-minute film: who was alive when the cold came back?</p>
+    </div>
+  </div>
+</section>
+
+<section id="drown" class="on-cold" aria-labelledby="drown-h">
+  <div class="wrap stack">
+    <p class="eyebrow">Earth system</p>
+    <h2 id="drown-h">Drown a landscape.</h2>
+    <p class="lead">When this story starts the sea was almost 100 metres lower than today, and people lived on plains that are now sea floor. Pick one and let the water in.</p>
+    <div class="stage wide rise" id="drown-stage"></div>
+    <p class="note">Made from modern sea-floor depth maps. Near the old ice sheets the land itself has risen and sunk since then, so the true shape was a little different.</p>
+  </div>
+</section>
+
+<section id="suspects" class="on-ink" aria-labelledby="sus-h">
+  <div class="wrap stack">
+    <p class="eyebrow">The case file</p>
+    <h2 id="sus-h">Who did it?</h2>
+    <p class="lead">Something flipped a warming world back into cold. There are three main suspects, and the evidence for each one is in the tables. Watch, weigh it, then give your verdict.</p>
+    <div class="film wide rise">
+      <video controls preload="none" poster="media/2_who_did_it.jpg"><source src="media/2_who_did_it.mp4" type="video/mp4"><track kind="captions" src="media/2_who_did_it.vtt" srclang="en" label="English" default></video>
+    </div>
+    <div class="stack wide" id="suspect-cards"></div>
+    <div class="stage dark wide" id="verdict"></div>
+  </div>
+</section>
+
+<section id="look" class="on-sand" aria-labelledby="look-h">
+  <div class="wrap stack">
+    <p class="eyebrow">Evidence you can see</p>
+    <h2 id="look-h">Can you see what the sonar saw?</h2>
+    <p class="lead">This is a patch of Baltic sea floor, 21 metres down, mapped with sound. Somewhere in it is a low wall of well over a thousand stones, nearly a kilometre long, thought to have been built by Stone Age hunters when this was dry land. Click where you think it runs.</p>
+    <div class="stage wide rise" id="spot-stage"></div>
+    <h3>Older or younger?</h3>
+    <p>These are outlines of real stone points from sites in central Germany. Some were made before the Younger Dryas ended and some after. Can you tell which is which from the shape alone? Could an AI?</p>
+    <div class="stage wide rise" id="points-stage"></div>
+  </div>
+</section>
+
+<section id="lives" aria-labelledby="lives-h">
+  <div class="wrap stack">
+    <p class="eyebrow">Human system, up close</p>
+    <h2 id="lives-h">Three places, one changing world.</h2>
+    <p class="lead">Averages hide people. These tables zoom in on single sites, bone by bone and tool by tool.</p>
+    <div class="wide" id="dossiers"></div>
+  </div>
+</section>
+
+<section id="machine" class="on-ice" aria-labelledby="machine-h">
+  <div class="wrap stack">
+    <p class="eyebrow">AI in the loop</p>
+    <h2 id="machine-h">Check the machine.</h2>
+    <p class="lead">Some columns in this dataset were sorted into groups by two AI models working separately. Where they disagreed, a third AI decided. No human expert has checked them. So you can.</p>
+    <div class="chips" id="audit-tasks" role="group" aria-label="What to check"></div>
+    <div class="stage wide rise">
+      <div class="quiz" id="audit"></div>
+      <div class="row"><button type="button" class="tag warm small" id="audit-next" hidden>Next label</button></div>
+      <div class="score" id="audit-score" aria-live="polite"></div>
+    </div>
+    <div class="three wide">
+      <div class="card"><span class="k cold">95%</span><p>of the 2,541 descriptions of dated material got the same label from both models.</p></div>
+      <div class="card"><span class="k warm">81%</span><p>of the 1,062 culture names did. Lists such as “Azilian, Magdalenian” split them most.</p></div>
+      <div class="card"><span class="k">23 of 73</span><p>story motifs that <em>both</em> models tagged as a catastrophe were changed on review. Agreement is not the same as being right.</p></div>
+    </div>
+    <div id="challenge" class="wide"></div>
+  </div>
+</section>
+
+<section id="investigate" class="on-sand" aria-labelledby="inv-h">
+  <div class="wrap stack">
+    <p class="eyebrow">Now use the tables</p>
+    <h2 id="inv-h">Twelve investigations, each with a trap.</h2>
+    <p class="lead">Every one crosses from an earth system to a human one. Every one has a trap that will catch anyone, human or AI, who is not careful. Try it first, then open the trap.</p>
+    <div class="inv" id="inv"></div>
+  </div>
+</section>
+
+<section id="data" aria-labelledby="data-h">
+  <div class="wrap stack">
+    <p class="eyebrow">The dataset</p>
+    <h2 id="data-h">Get the data.</h2>
+    <p class="lead">Plain CSV files on one timescale, with shared keys so they join. The biggest is about 4 MB, so every one opens in a spreadsheet, loads in a notebook, or can be handed to an AI assistant.</p>
+    <div class="row">
+      <a class="tag" data-repo="/archive/refs/heads/main.zip" href="#">Download everything</a>
+      <a class="tag ice" data-repo="" href="#">Open the GitHub repository</a>
+      <a class="tag ice" data-repo="/blob/main/classroom/DATA_GUIDE.md" href="#">Read the data guide</a>
+    </div>
+    <label class="field"><span>Search the tables and their columns</span><input id="table-q" type="search" placeholder="Try: sea level, mammoth, barley, site_id" autocomplete="off"></label>
+    <p class="small" id="table-count" aria-live="polite"></p>
+    <div class="tables on-ice" id="tables" style="padding:14px;border-radius:14px"></div>
+
+    <h3>Five things to know first</h3>
+    <ol>
+      <li><b>Ages are in “cal BP”:</b> calendar years before 1950. Bigger numbers are older.</li>
+      <li><b>Four periods:</b> late glacial (before 14,650), the Bølling-Allerød warm period (to 12,850), the Younger Dryas (to 11,650) and the early Holocene.</li>
+      <li><b>Thirteen regions</b> such as <code>LEV_S</code> (southern Levant) and <code>EUR_N</code> (northern Europe). They are boxes on a map, not cultures.</li>
+      <li><b>Time bins:</b> <code>bin_calBP</code> is the middle of a 100-year bin.</li>
+      <li><b>A radiocarbon age is not a calendar age.</b> Use the <code>cal_</code> columns, and remember each one is a range, often 300 to 500 years wide.</li>
+    </ol>
+
+    <h3>What this dataset cannot do</h3>
+    <ul>
+      <li><b>Coverage follows research, not people.</b> Africa and most of Asia are nearly blank because few sites there have been dated.</li>
+      <li><b>Several quantities were built for teaching</b> and are not published results: the smooth sea-level curve, drowned-land areas, the habitat model and the date-density index. Each table says so.</li>
+      <li><b>AI-coded columns have not been checked by a specialist.</b> The original text sits beside every coded column.</li>
+      <li><b>Two things changing together is the start of an argument,</b> not the end of one.</li>
+    </ul>
+
+    <h3>Credit and licences</h3>
+    <p>Every table lists its sources; full citations are in <a data-repo="/blob/main/catalog/sources.csv" href="#"><code>catalog/sources.csv</code></a>. The researchers who measured, dated and published these records did the real work. Some sources allow only non-commercial reuse and a few state no licence, so check before you republish anything built from them.</p>
+    <p class="small">Illustrations on this page were made with an AI image generator and are imagined scenes, not evidence. Every chart, map and number comes from the data.</p>
+  </div>
+</section>
+
+</main>
+<div class="coreband"></div>
+<footer class="on-ink foot">
+  <div class="wrap">
+    <p><b>The Cold Came Back.</b> A classroom dataset on the Younger Dryas and early human societies.</p>
+    <p><a data-repo="" href="#">GitHub repository</a> · <a href="teachers.html">Teaching notes</a> · <a data-repo="/blob/main/classroom/ai_coding/README.md" href="#">How AI was used to build it</a></p>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/map.js"></script>
+<script src="assets/land.js"></script>
+<script src="assets/cases.js"></script>
+</body>
+</html>

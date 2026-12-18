@@ -1,0 +1,97 @@
+{
+ "file": "stories/myth_groups.csv",
+ "title": "Peoples of the world and how many catastrophe stories each tells",
+ "description": "958 peoples with the number of flood, fire, cold-and-dark and other catastrophe motifs in their recorded stories. Map it, then ask what would have to be true for a pattern to mean anything.",
+ "rows": 958,
+ "sources": [
+  "HU45"
+ ],
+ "notes": "The more a people's stories were written down, the more motifs of every kind they show: always compare with n_motifs or n_sources. Flood stories are told almost everywhere, including far from any coast.",
+ "columns": [
+  {
+   "name": "group",
+   "description": "People or oral tradition, as named in the catalogue",
+   "unit": ""
+  },
+  {
+   "name": "continent",
+   "description": "Continent",
+   "unit": ""
+  },
+  {
+   "name": "country",
+   "description": "Present-day country of the group's centre",
+   "unit": ""
+  },
+  {
+   "name": "language_family",
+   "description": "Language family",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude of the group's centre",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv); blank for most groups",
+   "unit": ""
+  },
+  {
+   "name": "n_motifs",
+   "description": "Motifs recorded for the group",
+   "unit": "count"
+  },
+  {
+   "name": "n_sources",
+   "description": "Books and articles the group's stories were taken from",
+   "unit": "count"
+  },
+  {
+   "name": "first_recorded_year",
+   "description": "Year of the earliest source",
+   "unit": "year AD"
+  },
+  {
+   "name": "n_flood",
+   "description": "Motifs the group tells that are tagged yes for: flood",
+   "unit": "count"
+  },
+  {
+   "name": "n_world_fire",
+   "description": "Motifs the group tells that are tagged yes for: world_fire",
+   "unit": "count"
+  },
+  {
+   "name": "n_cold_or_darkness",
+   "description": "Motifs the group tells that are tagged yes for: cold_or_darkness",
+   "unit": "count"
+  },
+  {
+   "name": "n_sky_object_falls",
+   "description": "Motifs the group tells that are tagged yes for: sky_object_falls",
+   "unit": "count"
+  },
+  {
+   "name": "n_earlier_world_destroyed",
+   "description": "Motifs the group tells that are tagged yes for: earlier_world_destroyed",
+   "unit": "count"
+  },
+  {
+   "name": "n_animals_vanish",
+   "description": "Motifs the group tells that are tagged yes for: animals_vanish",
+   "unit": "count"
+  },
+  {
+   "name": "flood_share_pct",
+   "description": "n_flood as a share of n_motifs",
+   "unit": "percent"
+  }
+ ]
+}

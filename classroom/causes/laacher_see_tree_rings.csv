@@ -1,0 +1,152 @@
+tree,wood,find_location,lat,lon,region_id,material,tree_ring_number,years_before_eruption,rings_in_sample,lab_number,c14_age,c14_error,cal_median_BP,cal_older_BP,cal_younger_BP,modelled_older_BP,modelled_younger_BP
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,,105,,ETH-96112,11137,22,13085,13105,12990,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,1,104,1,ETH-96617,11163,23,13100,13155,13075,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,2.5,102.5,2,ETH-96113,11176,22,13105,13155,13085,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,6,99,3,ETH-96114,11180,21,13105,13155,13085,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,8,97,1,ETH-96619,11212,23,13125,13165,13095,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,12,93,1,ETH-96621,11155,23,13095,13150,13020,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,15,90,1,ETH-96118,11153,21,13095,13145,13030,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,16,89,1,ETH-96623,11168,23,13100,13155,13080,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,20,85,1,ETH-96625,11114,23,13070,13095,12935,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,21,84,1,ETH-96121,11122,22,13080,13100,12945,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,23,82,1,ETH-96122,11180,22,13105,13155,13085,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,24,81,1,ETH-96627,11175,23,13105,13155,13085,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,25,80,1,ETH-96123,11145,22,13090,13120,13005,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,27,78,1,ETH-96124,11185,21,13110,13160,13090,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,28,77,1,ETH-96629,11161,23,13095,13155,13070,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,29,76,1,ETH-96125,11132,21,13085,13100,12975,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,32,73,1,ETH-96126,11160,22,13095,13150,13070,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,33,72,1,ETH-96631,11088,23,13025,13090,12925,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,34,71,1,ETH-96127,11115,22,13070,13095,12935,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,36,69,1,ETH-96128,11139,22,13085,13110,12995,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,37,68,1,ETH-96633,11106,23,13050,13095,12930,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,38,67,1,ETH-96129,11095,22,13030,13090,12930,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,40,65,1,ETH-96130,11117,22,13075,13095,12940,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,41,64,1,ETH-96635,11107,23,13055,13095,12930,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,42,63,1,ETH-96131,11107,22,13055,13095,12935,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,44,61,1,ETH-96132,11108,22,13060,13095,12935,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,45.5,59.5,2,ETH-96637,11090,23,13025,13090,12925,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,47,58,1,ETH-96133,11110,22,13060,13095,12935,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,49,56,1,ETH-96134,11157,23,13095,13150,13035,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,50,55,1,ETH-96639,11121,23,13075,13100,12940,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,51,54,1,ETH-96135,11138,22,13085,13110,12990,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,53,52,1,ETH-96136,11048,22,12985,13075,12895,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,54.5,50.5,2,ETH-96641,11035,23,12970,13070,12855,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,56,49,1,ETH-96137,11072,22,13010,13085,12915,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,58,47,1,ETH-96138,11060,22,13000,13080,12910,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,59,46,1,ETH-96643,11040,23,12980,13070,12860,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,60,45,1,ETH-96139,11097,22,13035,13090,12930,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,62.5,42.5,2,ETH-96140,11098,22,13035,13090,12930,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,64,41,1,ETH-96645,11082,23,13020,13085,12920,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,65,40,1,ETH-96141,11111,22,13065,13095,12935,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,67.5,37.5,2,ETH-96142,11135,22,13085,13105,12980,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,69,36,1,ETH-96647,11089,23,13025,13090,12925,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,70,35,1,ETH-96143,11102,22,13045,13095,12930,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,72,33,1,ETH-96144,11124,22,13080,13100,12945,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,73,32,1,ETH-96649,11062,23,13000,13080,12910,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,74,31,1,ETH-96145,11106,22,13055,13095,12935,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,77.5,27.5,2,ETH-96651,11143,23,13090,13115,13000,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,76,26,1,ETH-96146,11104,22,13050,13095,12930,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,79.5,25.5,2,ETH-96147,11134,23,13085,13105,12970,,
+Birch 1,birch,"Brohltal, site 1",50.4758,7.3247,EUR_N,charcoal,86.5,18.5,2,ETH-96149,11069,22,13010,13080,12915,,
+Poplar 1,poplar,unknown,,,,intact cellulose,1,95,1,ETH-92239,11200,20,13115,13160,13095,13101,13099
+Poplar 1,poplar,unknown,,,,intact cellulose,2,94,1,ETH-92240,11233,23,13135,13170,13100,13100,13098
+Poplar 1,poplar,unknown,,,,intact cellulose,4,92,1,ETH-91989,11136,21,13085,13105,12995,13098,13096
+Poplar 1,poplar,unknown,,,,intact cellulose,5,91,1,ETH-92242,11137,21,13085,13105,12995,13097,13095
+Poplar 1,poplar,unknown,,,,intact cellulose,6,90,1,ETH-92243,11164,21,13100,13155,13075,13096,13094
+Poplar 1,poplar,unknown,,,,intact cellulose,7,89,1,ETH-91990,11127,18,13085,13100,12980,13095,13093
+Poplar 1,poplar,unknown,,,,intact cellulose,8,88,1,ETH-91991,11137,21,13085,13105,12995,13094,13092
+Poplar 1,poplar,unknown,,,,intact cellulose,9,87,1,ETH-91992,11130,17,13085,13100,13000,13093,13091
+Poplar 1,poplar,unknown,,,,intact cellulose,10,86,1,ETH-91993,11109,21,13065,13095,12935,13092,13090
+Poplar 1,poplar,unknown,,,,intact cellulose,11,85,1,ETH-91994,11155,17,13095,13145,13075,13091,13089
+Poplar 1,poplar,unknown,,,,intact cellulose,12,84,1,ETH-91995,11122,21,13080,13100,12945,13090,13088
+Poplar 1,poplar,unknown,,,,intact cellulose,13,83,1,ETH-91996,11125,18,13080,13100,12975,13089,13087
+Poplar 1,poplar,unknown,,,,intact cellulose,14,82,1,ETH-91997,11090,21,13025,13090,12925,13088,13086
+Poplar 1,poplar,unknown,,,,intact cellulose,15,81,1,ETH-91998,11092,17,13035,13090,12930,13086,13084
+Poplar 1,poplar,unknown,,,,intact cellulose,16,80,1,ETH-91999,11078,21,13015,13085,12920,13085,13083
+Poplar 1,poplar,unknown,,,,intact cellulose,17.5,78.5,1,ETH-92244,11057,22,12995,13075,12905,13087,13085
+Poplar 1,poplar,unknown,,,,intact cellulose,24,70,1,ETH-92000,11081,18,13020,13085,12925,13078,13076
+Poplar 1,poplar,unknown,,,,intact cellulose,25,69,1,ETH-92001,11052,21,12990,13075,12905,13077,13075
+Poplar 1,poplar,unknown,,,,intact cellulose,26,68,1,ETH-92002,11075,18,13015,13085,12925,13076,13074
+Poplar 1,poplar,unknown,,,,intact cellulose,27,67,1,ETH-92003,11061,21,13000,13080,12910,13075,13073
+Poplar 1,poplar,unknown,,,,intact cellulose,28,66,1,ETH-92004,11083,17,13020,13085,12925,13074,13072
+Poplar 1,poplar,unknown,,,,intact cellulose,29,65,1,ETH-92005,11103,21,13050,13095,12935,13073,13071
+Poplar 1,poplar,unknown,,,,intact cellulose,30,64,1,ETH-92006,11072,17,13015,13080,12920,13072,13070
+Poplar 1,poplar,unknown,,,,intact cellulose,31,63,1,ETH-92007,11088,21,13025,13090,12925,13071,13069
+Poplar 1,poplar,unknown,,,,intact cellulose,32,62,1,ETH-92008,11091,17,13030,13090,12930,13070,13068
+Poplar 1,poplar,unknown,,,,intact cellulose,33,61,1,ETH-92009,11056,21,12995,13075,12905,13069,13067
+Poplar 1,poplar,unknown,,,,intact cellulose,34,60,1,ETH-92010,11073,17,13015,13080,12920,13068,13066
+Poplar 1,poplar,unknown,,,,intact cellulose,35,59,1,ETH-92011,11033,21,12970,13065,12855,13067,13065
+Poplar 1,poplar,unknown,,,,intact cellulose,36,58,1,ETH-92012,11041,17,12980,13070,12895,13066,13064
+Poplar 1,poplar,unknown,,,,intact cellulose,37,57,1,ETH-92013,11065,21,13005,13080,12915,13065,13063
+Poplar 1,poplar,unknown,,,,intact cellulose,38,56,1,ETH-92245,11080,22,13015,13085,12920,13064,13062
+Poplar 1,poplar,unknown,,,,intact cellulose,39,55,1,ETH-92246,11090,21,13025,13090,12925,13063,13061
+Poplar 1,poplar,unknown,,,,intact cellulose,40,54,1,ETH-92247,11066,22,13005,13080,12910,13062,13060
+Poplar 1,poplar,unknown,,,,intact cellulose,41,53,1,ETH-92248,11089,21,13025,13090,12925,13061,13059
+Poplar 1,poplar,unknown,,,,intact cellulose,42,52,1,ETH-92249,11124,22,13080,13100,12945,13060,13058
+Poplar 1,poplar,unknown,,,,intact cellulose,43,51,1,ETH-92250,11122,21,13080,13100,12945,13059,13057
+Poplar 1,poplar,unknown,,,,intact cellulose,44,50,1,ETH-92251,11082,22,13020,13085,12920,13058,13056
+Poplar 1,poplar,unknown,,,,intact cellulose,45,49,1,ETH-92252,10999,21,12900,13050,12840,13057,13055
+Poplar 1,poplar,unknown,,,,intact cellulose,46,48,1,ETH-92253,11032,22,12965,13065,12855,13056,13054
+Poplar 1,poplar,unknown,,,,intact cellulose,47,47,1,ETH-92254,10992,21,12890,13045,12835,13055,13053
+Poplar 1,poplar,unknown,,,,intact cellulose,48,46,1,ETH-92255,11008,22,12920,13055,12840,13054,13052
+Poplar 1,poplar,unknown,,,,intact cellulose,49,45,1,ETH-92256,11006,20,12915,13055,12840,13053,13051
+Poplar 1,poplar,unknown,,,,intact cellulose,50,44,1,ETH-92257,11036,22,12975,13070,12855,13052,13050
+Poplar 1,poplar,unknown,,,,intact cellulose,51,43,1,ETH-92258,11055,21,12995,13075,12905,13051,13049
+Poplar 1,poplar,unknown,,,,intact cellulose,52,42,1,ETH-92259,11088,22,13025,13090,12925,13050,13048
+Poplar 1,poplar,unknown,,,,intact cellulose,53,41,1,ETH-92014,11065,17,13005,13080,12915,13049,13047
+Poplar 1,poplar,unknown,,,,intact cellulose,54,40,1,ETH-94005,11054,32,12990,13080,12860,13048,13046
+Poplar 1,poplar,unknown,,,,intact cellulose,55,39,1,ETH-94006,11047,30,12985,13075,12860,13047,13045
+Poplar 1,poplar,unknown,,,,intact cellulose,56,38,1,ETH-94007,11033,32,12970,13070,12850,13046,13044
+Poplar 1,poplar,unknown,,,,intact cellulose,57,37,1,ETH-94008,11048,30,12985,13075,12860,13045,13043
+Poplar 1,poplar,unknown,,,,intact cellulose,58,36,1,ETH-94009,11021,32,12955,13070,12845,13044,13042
+Poplar 1,poplar,unknown,,,,intact cellulose,59,35,1,ETH-94010,11070,30,13005,13085,12905,13043,13041
+Poplar 1,poplar,unknown,,,,intact cellulose,60,34,1,ETH-94011,11059,32,12995,13080,12880,13042,13040
+Poplar 1,poplar,unknown,,,,intact cellulose,61,33,1,ETH-94012,11072,30,13005,13085,12905,13041,13039
+Poplar 1,poplar,unknown,,,,intact cellulose,62,32,1,ETH-94013,11070,32,13005,13085,12900,13040,13038
+Poplar 1,poplar,unknown,,,,intact cellulose,63,31,1,ETH-92015,11046,21,12985,13070,12895,13039,13037
+Poplar 1,poplar,unknown,,,,intact cellulose,65,30,1,ETH-94015,11057,32,12995,13080,12870,13037,13035
+Poplar 1,poplar,unknown,,,,intact cellulose,66,29,1,ETH-94016,11073,30,13010,13085,12905,13036,13034
+Poplar 1,poplar,unknown,,,,intact cellulose,67,28,1,ETH-94017,11105,32,13030,13095,12925,13035,13033
+Poplar 1,poplar,unknown,,,,intact cellulose,68,27,1,ETH-94018,11108,30,13040,13095,12925,13034,13032
+Poplar 1,poplar,unknown,,,,intact cellulose,69,26,1,ETH-94019,11121,33,13060,13105,12930,13033,13031
+Poplar 1,poplar,unknown,,,,intact cellulose,70,25,1,ETH-94020,11105,31,13035,13095,12925,13032,13030
+Poplar 1,poplar,unknown,,,,intact cellulose,71,24,1,ETH-94021,11089,32,13020,13090,12915,13031,13029
+Poplar 1,poplar,unknown,,,,intact cellulose,72,23,1,ETH-94022,11111,31,13040,13095,12925,13030,13028
+Poplar 1,poplar,unknown,,,,intact cellulose,73,22,1,ETH-92016,11086,17,13025,13085,12930,13029,13027
+Poplar 1,poplar,unknown,,,,intact cellulose,74,21,1,ETH-94023,11037,32,12975,13075,12850,13028,13026
+Poplar 1,poplar,unknown,,,,intact cellulose,75,20,1,ETH-92260,11092,21,13030,13090,12930,13027,13025
+Poplar 1,poplar,unknown,,,,intact cellulose,76,19,1,ETH-92261,11087,22,13020,13090,12925,13026,13024
+Poplar 1,poplar,unknown,,,,intact cellulose,77,18,1,ETH-92262,11056,21,12995,13075,12905,13025,13023
+Poplar 1,poplar,unknown,,,,intact cellulose,78,17,1,ETH-92263,11104,22,13050,13095,12930,13024,13022
+Poplar 1,poplar,unknown,,,,intact cellulose,79,16,1,ETH-92264,11057,21,12995,13075,12905,13023,13021
+Poplar 1,poplar,unknown,,,,intact cellulose,80,15,1,ETH-92265,11085,22,13020,13085,12925,13022,13020
+Poplar 1,poplar,unknown,,,,intact cellulose,81,14,1,ETH-92266,11070,21,13010,13080,12915,13021,13019
+Poplar 1,poplar,unknown,,,,intact cellulose,82,13,1,ETH-92267,11116,22,13070,13095,12940,13020,13018
+Poplar 1,poplar,unknown,,,,intact cellulose,83,12,1,ETH-92017,11102,21,13045,13095,12930,13019,13017
+Poplar 1,poplar,unknown,,,,intact cellulose,84.5,10.5,1,ETH-92268,11066,21,13005,13080,12915,13018,13016
+Poplar 1,poplar,unknown,,,,intact cellulose,86,9,1,ETH-92269,11060,21,13000,13075,12910,13016,13014
+Poplar 1,poplar,unknown,,,,intact cellulose,87,8,1,ETH-92270,11054,22,12995,13075,12905,13015,13013
+Poplar 1,poplar,unknown,,,,intact cellulose,88,7,1,ETH-92271,11072,22,13010,13085,12915,13014,13012
+Poplar 1,poplar,unknown,,,,intact cellulose,89,6,1,ETH-92272,11044,22,12985,13070,12885,13013,13011
+Poplar 1,poplar,unknown,,,,intact cellulose,90,5,1,ETH-92273,11100,22,13040,13090,12930,13012,13010
+Poplar 1,poplar,unknown,,,,intact cellulose,91,4,1,ETH-92274,11051,21,12990,13075,12900,13011,13009
+Poplar 1,poplar,unknown,,,,intact cellulose,92,3,1,ETH-92275,11092,22,13025,13090,12925,13010,13008
+Poplar 1,poplar,unknown,,,,intact cellulose,93,2,1,ETH-92018,11002,21,12905,13055,12840,13009,13007
+Poplar 1,poplar,unknown,,,,intact cellulose,94,1,1,ETH-92276,11068,21,13010,13080,12915,13008,13006
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,6,51,1,ETH-96602,11019,23,12950,13065,12845,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,9,48,1,ETH-96153,10963,22,12865,12945,12775,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,10,47,1,ETH-96604,10987,22,12885,13035,12830,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,11,46,1,ETH-96154,11033,22,12970,13065,12855,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,13,44,1,ETH-96155,11012,22,12930,13060,12845,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,14,43,1,ETH-96606,11016,23,12940,13060,12845,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,15,42,1,ETH-96156,11054,22,12995,13075,12905,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,17,40,1,ETH-96157,11017,22,12945,13060,12845,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,19,38,1,ETH-96158,11072,22,13010,13085,12915,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,20,37,1,ETH-96609,11047,23,12985,13075,12890,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,21,36,1,ETH-96159,11064,22,13005,13080,12910,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,24,33,3,ETH-96160,11081,22,13020,13085,12920,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,26,31,1,ETH-96611,11059,23,13000,13080,12905,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,27,30,1,ETH-96161,11048,22,12985,13075,12895,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,29.5,27.5,2,ETH-96613,11071,23,13010,13085,12915,,
+Poplar 2,poplar,Romerbergwerk Meurin,50.3963,7.3531,EUR_N,charcoal,33.5,23.5,2,ETH-96616,11086,23,13020,13090,12925,,

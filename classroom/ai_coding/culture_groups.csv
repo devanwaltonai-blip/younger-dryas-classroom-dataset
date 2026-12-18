@@ -1,0 +1,1063 @@
+text,n_rows,openai_label,openai_confidence,gemini_label,gemini_confidence,models_agree,final_label,decided_by,review_note
+federmesser,490,federmesser_azilian,1.000,federmesser_azilian,0.996,yes,federmesser_azilian,both models agree,
+magdalenian,476,magdalenian,0.990,magdalenian,0.995,yes,magdalenian,both models agree,
+upper magdalenian,279,magdalenian,1.000,magdalenian,0.996,yes,magdalenian,both models agree,
+upper palaeolithic,277,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.986,yes,generic_late_palaeolithic,both models agree,
+late palaeolithic,260,generic_late_palaeolithic,0.920,generic_late_palaeolithic,0.992,yes,generic_late_palaeolithic,both models agree,
+azilian,217,federmesser_azilian,1.000,federmesser_azilian,0.996,yes,federmesser_azilian,both models agree,
+ahrensburgian,205,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.995,yes,ahrensburgian_swiderian,both models agree,
+final magdalenian,134,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+mesolithic,121,mesolithic,1.000,mesolithic,0.988,yes,mesolithic,both models agree,
+epipalaeolithic,103,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.986,yes,generic_late_palaeolithic,both models agree,
+early mesolithic,90,mesolithic,0.970,mesolithic,0.977,yes,mesolithic,both models agree,
+late? upper palaeolithic (creswellian),90,hamburgian_creswellian,0.990,hamburgian_creswellian,0.965,yes,hamburgian_creswellian,both models agree,
+epigravettian,81,epigravettian,1.000,epigravettian,0.995,yes,epigravettian,both models agree,
+final palaeolithic,71,generic_late_palaeolithic,0.960,generic_late_palaeolithic,0.992,yes,generic_late_palaeolithic,both models agree,
+late magdalenian,61,magdalenian,1.000,magdalenian,0.996,yes,magdalenian,both models agree,
+swiderian,59,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.995,yes,ahrensburgian_swiderian,both models agree,
+final epigravettian,59,epigravettian,1.000,epigravettian,0.994,yes,epigravettian,both models agree,
+late epigravettian,51,epigravettian,1.000,epigravettian,0.996,yes,epigravettian,both models agree,
+"palaeolithic, final",51,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.992,yes,generic_late_palaeolithic,both models agree,
+unspecified,49,unknown_or_other,1.000,unknown_or_other,0.987,yes,unknown_or_other,both models agree,
+late palaeolithic (probably federmesser),49,federmesser_azilian,1.000,federmesser_azilian,0.978,yes,federmesser_azilian,both models agree,
+late? upper palaeolithic,41,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.985,yes,generic_late_palaeolithic,both models agree,
+palaeolithic,39,generic_late_palaeolithic,0.870,generic_late_palaeolithic,0.922,yes,generic_late_palaeolithic,both models agree,
+late palaeolithic/mesolithic,38,generic_late_palaeolithic,0.540,generic_late_palaeolithic,0.699,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+late upper palaeolithic,36,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.989,yes,generic_late_palaeolithic,both models agree,
+federmesser (?),35,federmesser_azilian,0.990,federmesser_azilian,0.994,yes,federmesser_azilian,both models agree,
+middle magdalenian,34,magdalenian,1.000,magdalenian,0.996,yes,magdalenian,both models agree,
+undetermined mesolithic,32,mesolithic,0.880,mesolithic,0.965,yes,mesolithic,both models agree,
+final palaeolithic / federmesser gruppen,30,federmesser_azilian,0.990,federmesser_azilian,0.979,yes,federmesser_azilian,both models agree,
+brommean,27,bromme,1.000,bromme,0.993,yes,bromme,both models agree,
+hamburgian,25,hamburgian_creswellian,1.000,hamburgian_creswellian,0.994,yes,hamburgian_creswellian,both models agree,
+gravettian,24,earlier_palaeolithic,0.990,earlier_palaeolithic,0.979,yes,earlier_palaeolithic,both models agree,
+sauveterrian,24,mesolithic,1.000,mesolithic,0.989,yes,mesolithic,both models agree,
+?,23,unknown_or_other,0.980,unknown_or_other,0.949,yes,unknown_or_other,both models agree,
+magdalenian upper,23,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+classic hamburgian,21,hamburgian_creswellian,0.990,hamburgian_creswellian,0.994,yes,hamburgian_creswellian,both models agree,
+palaeolithic art,21,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.974,yes,generic_late_palaeolithic,both models agree,
+late palaeolithic with ceramics,21,neolithic_or_later,0.790,generic_late_palaeolithic,0.793,no,generic_late_palaeolithic,third review,decided on the label's meaning
+ahrensburgien,19,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.992,yes,ahrensburgian_swiderian,both models agree,
+upper epigravettian,18,epigravettian,1.000,epigravettian,0.995,yes,epigravettian,both models agree,
+upper palaeolithic art,18,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.968,yes,generic_late_palaeolithic,both models agree,
+late palaeolithic/mesolithic magdalenian,18,magdalenian,0.850,magdalenian,0.922,yes,magdalenian,both models agree,
+spatpalaolithikum,18,generic_late_palaeolithic,0.970,generic_late_palaeolithic,0.991,yes,generic_late_palaeolithic,both models agree,
+mousterian,17,earlier_palaeolithic,0.990,earlier_palaeolithic,0.994,yes,earlier_palaeolithic,both models agree,
+magdalenian (v?),17,magdalenian,1.000,magdalenian,0.989,yes,magdalenian,both models agree,
+ancient azilian,17,federmesser_azilian,1.000,federmesser_azilian,0.989,yes,federmesser_azilian,both models agree,
+brommean ?,17,bromme,0.980,bromme,0.990,yes,bromme,both models agree,
+epipalaolithikum,17,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.987,yes,generic_late_palaeolithic,both models agree,
+"epigravettian (epigravettian, final), recent",17,epigravettian,1.000,epigravettian,0.991,yes,epigravettian,both models agree,
+"late palaeolithic, most probably federmesser",17,federmesser_azilian,0.970,federmesser_azilian,0.984,yes,federmesser_azilian,both models agree,
+probably late palaeolithic (federmesser?),17,federmesser_azilian,0.990,federmesser_azilian,0.971,yes,federmesser_azilian,both models agree,
+federmesser (abp),17,federmesser_azilian,1.000,federmesser_azilian,0.992,yes,federmesser_azilian,both models agree,
+final epigravettian 2,16,epigravettian,0.990,epigravettian,0.993,yes,epigravettian,both models agree,
+tci,15,unknown_or_other,0.710,unknown_or_other,0.778,yes,unknown_or_other,both models agree,
+creswellian,15,hamburgian_creswellian,1.000,hamburgian_creswellian,0.992,yes,hamburgian_creswellian,both models agree,
+recent azilian,14,federmesser_azilian,0.990,federmesser_azilian,0.991,yes,federmesser_azilian,both models agree,
+endpalaolithikum,14,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.992,yes,generic_late_palaeolithic,both models agree,
+cypro-epipalaeolithic,13,unknown_or_other,0.480,unknown_or_other,0.630,yes,unknown_or_other,both models agree,
+belloisian,13,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.990,yes,ahrensburgian_swiderian,both models agree,
+epi ahrensburgian,13,mesolithic,1.000,mesolithic,0.921,yes,mesolithic,both models agree,
+late palaeolithic b (probably federmesser),13,federmesser_azilian,0.970,federmesser_azilian,0.975,yes,federmesser_azilian,both models agree,
+late palaeolithic?,12,generic_late_palaeolithic,0.960,generic_late_palaeolithic,0.991,yes,generic_late_palaeolithic,both models agree,
+solutrean,12,earlier_palaeolithic,0.990,earlier_palaeolithic,0.992,yes,earlier_palaeolithic,both models agree,
+romanellian,12,generic_late_palaeolithic,0.080,epigravettian,0.932,no,epigravettian,third review,decided on the label's meaning
+middle palaeolithic,12,earlier_palaeolithic,0.990,earlier_palaeolithic,0.987,yes,earlier_palaeolithic,both models agree,
+"magdalenian, late upper magdalenian",12,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+"final magdalenian, late upper magdalenian",12,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+"magdalenian, upper magdalenian",12,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+laborian,12,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.989,yes,ahrensburgian_swiderian,both models agree,
+magdalenian final,11,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+"late palaeolithic, ahrensburgian",11,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.989,yes,ahrensburgian_swiderian,both models agree,
+hamburgian or federmesser,11,several_cultures,0.830,several_cultures,0.927,yes,several_cultures,both models agree,
+"late palaeolithic, bromme? federmesser?",11,several_cultures,0.380,several_cultures,0.737,yes,several_cultures,both models agree,
+magdalenian final palaeolithic,11,magdalenian,0.990,magdalenian,0.974,yes,magdalenian,both models agree,
+"azilian, federemesser",11,federmesser_azilian,1.000,federmesser_azilian,0.991,yes,federmesser_azilian,both models agree,
+with pottery,11,neolithic_or_later,0.750,neolithic_or_later,0.678,yes,neolithic_or_later,both models agree,
+ruckenspitzenkreis,11,federmesser_azilian,0.990,federmesser_azilian,0.978,yes,federmesser_azilian,both models agree,
+"late or final palaeolithic, endpalaolithikum",11,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.991,yes,generic_late_palaeolithic,both models agree,
+tjonger (federmesser),11,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+final upper palaeolithic,10,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.993,yes,generic_late_palaeolithic,both models agree,
+tcz,10,unknown_or_other,0.440,unknown_or_other,0.759,yes,unknown_or_other,both models agree,
+magdalenian?,10,magdalenian,0.980,magdalenian,0.993,yes,magdalenian,both models agree,
+old federmesser,10,federmesser_azilian,0.960,federmesser_azilian,0.975,yes,federmesser_azilian,both models agree,
+"late palaeolithic, federmesser",10,federmesser_azilian,1.000,federmesser_azilian,0.989,yes,federmesser_azilian,both models agree,
+tjongerian,10,federmesser_azilian,1.000,federmesser_azilian,0.995,yes,federmesser_azilian,both models agree,
+"ahrensburgian, swiderian",10,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.983,yes,ahrensburgian_swiderian,both models agree,
+art,10,generic_late_palaeolithic,0.920,generic_late_palaeolithic,0.701,yes,generic_late_palaeolithic,both models agree,
+western blade technology,10,ahrensburgian_swiderian,0.350,ahrensburgian_swiderian,0.534,yes,ahrensburgian_swiderian,both models agree,
+eastern blade technology,10,ahrensburgian_swiderian,0.520,unknown_or_other,0.351,no,unknown_or_other,third review,decided on the label's meaning
+upper palaeolithic (40-10k),10,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.979,yes,generic_late_palaeolithic,both models agree,
+recent epigravettian,10,epigravettian,1.000,epigravettian,0.994,yes,epigravettian,both models agree,
+early azilian,10,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+late azilian,10,federmesser_azilian,1.000,federmesser_azilian,0.987,yes,federmesser_azilian,both models agree,
+"late palaeolithic, osipovckaya neolithic",10,neolithic_or_later,0.420,neolithic_or_later,0.538,yes,neolithic_or_later,both models agree,
+swidry-ahrensburgian,10,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.981,yes,ahrensburgian_swiderian,both models agree,
+"magdalenian, epi-magdalenian",9,magdalenian,0.830,magdalenian,0.948,yes,magdalenian,both models agree,
+"late palaeolithic, creswellian",9,hamburgian_creswellian,1.000,hamburgian_creswellian,0.986,yes,hamburgian_creswellian,both models agree,
+very final upper magdalenian,9,magdalenian,1.000,magdalenian,0.988,yes,magdalenian,both models agree,
+"azilian, magdalenian",9,several_cultures,0.950,several_cultures,0.949,yes,several_cultures,both models agree,
+mesolithic [sauveterrian],9,mesolithic,0.990,mesolithic,0.991,yes,mesolithic,both models agree,
+early ceramics,9,unknown_or_other,0.390,neolithic_or_later,0.527,no,unknown_or_other,third review,decided on the label's meaning
+(epipalaeolithic),9,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.985,yes,generic_late_palaeolithic,both models agree,
+late laborian,9,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.982,yes,ahrensburgian_swiderian,both models agree,
+epi-gravettian,8,epigravettian,1.000,epigravettian,0.994,yes,epigravettian,both models agree,
+abp (federmesser),8,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+late palaeolithic long blade industry,8,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.960,yes,ahrensburgian_swiderian,both models agree,
+"hamburgian, havelte type",8,hamburgian_creswellian,1.000,hamburgian_creswellian,0.995,yes,hamburgian_creswellian,both models agree,
+final gravettian romanellian,8,earlier_palaeolithic,0.780,epigravettian,0.948,no,epigravettian,third review,decided on the label's meaning
+"late palaeolithic, late epigravettian",8,epigravettian,1.000,epigravettian,0.993,yes,epigravettian,both models agree,
+final upper magdalenian,8,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+magdalenian vi,8,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+"magdalenian, techno-assemblage e",8,magdalenian,0.970,magdalenian,0.986,yes,magdalenian,both models agree,
+pottery,8,neolithic_or_later,0.920,neolithic_or_later,0.899,yes,neolithic_or_later,both models agree,
+older magdalenian,7,magdalenian,1.000,magdalenian,0.979,yes,magdalenian,both models agree,
+"federmesser, azilian",7,federmesser_azilian,1.000,federmesser_azilian,0.990,yes,federmesser_azilian,both models agree,
+"early mesolithic, long blade",7,ahrensburgian_swiderian,0.970,ahrensburgian_swiderian,0.688,yes,several_cultures,third review,both models agreed on ahrensburgian_swiderian; changed after a consistency check because the label spans more than one group
+epi-ahrensburgian,7,mesolithic,0.990,mesolithic,0.936,yes,mesolithic,both models agree,
+ahrensburgian?,7,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.994,yes,ahrensburgian_swiderian,both models agree,
+"late? upper palaeolithic, long blade",7,ahrensburgian_swiderian,0.930,ahrensburgian_swiderian,0.928,yes,ahrensburgian_swiderian,both models agree,
+adriatic epigravettian,7,epigravettian,1.000,epigravettian,0.993,yes,epigravettian,both models agree,
+early-middle mesolithic phases,7,mesolithic,0.990,mesolithic,0.983,yes,mesolithic,both models agree,
+"final magdalenian, upper magdalenian",7,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+"final palaeolithic, azilian",7,federmesser_azilian,1.000,federmesser_azilian,0.985,yes,federmesser_azilian,both models agree,
+initial and early neolithic,7,neolithic_or_later,1.000,neolithic_or_later,0.979,yes,neolithic_or_later,both models agree,
+ceramics,7,neolithic_or_later,0.890,neolithic_or_later,0.885,yes,neolithic_or_later,both models agree,
+"federmesser, swidry-ahrensburgian",7,several_cultures,0.450,several_cultures,0.925,yes,several_cultures,both models agree,
+"federmesser, ahrensburgian",7,several_cultures,0.560,several_cultures,0.935,yes,several_cultures,both models agree,
+"epigravettian, final",7,epigravettian,1.000,epigravettian,0.994,yes,epigravettian,both models agree,
+ppna,6,mesolithic,0.470,unknown_or_other,0.955,no,neolithic_or_later,third review,decided on the label's meaning
+late mesolithic,6,mesolithic,0.920,mesolithic,0.983,yes,mesolithic,both models agree,
+magdaleniaan,6,magdalenian,0.980,magdalenian,0.991,yes,magdalenian,both models agree,
+federmesser i,6,federmesser_azilian,0.990,federmesser_azilian,0.989,yes,federmesser_azilian,both models agree,
+creswellien,6,hamburgian_creswellian,0.990,hamburgian_creswellian,0.989,yes,hamburgian_creswellian,both models agree,
+"late palaeolithic, magdalenian",6,magdalenian,1.000,magdalenian,0.989,yes,magdalenian,both models agree,
+"upper magdalenian, magdalenian v, final magdalenian",6,magdalenian,0.990,magdalenian,0.992,yes,magdalenian,both models agree,
+"curve backed point groups, federmesser",6,federmesser_azilian,1.000,federmesser_azilian,0.990,yes,federmesser_azilian,both models agree,
+hamburgian classic,6,hamburgian_creswellian,0.980,hamburgian_creswellian,0.993,yes,hamburgian_creswellian,both models agree,
+"hamburgian, havelte group",6,hamburgian_creswellian,1.000,hamburgian_creswellian,0.994,yes,hamburgian_creswellian,both models agree,
+palaeolithic rock art,6,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.955,yes,generic_late_palaeolithic,both models agree,
+"epipalaeolithic, epipaleolitico microlaminar",6,generic_late_palaeolithic,0.950,generic_late_palaeolithic,0.950,yes,generic_late_palaeolithic,both models agree,
+"palaeolithic art, final magdalenian",6,magdalenian,0.950,magdalenian,0.964,yes,magdalenian,both models agree,
+epipalaeolithic microlaminar,6,generic_late_palaeolithic,0.970,generic_late_palaeolithic,0.953,yes,generic_late_palaeolithic,both models agree,
+final magdalenain,6,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+epipaleolithic,6,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.988,yes,generic_late_palaeolithic,both models agree,
+(early) azilian,6,federmesser_azilian,1.000,federmesser_azilian,0.994,yes,federmesser_azilian,both models agree,
+"final magdalenian, art",6,magdalenian,1.000,magdalenian,0.987,yes,magdalenian,both models agree,
+azilian?,6,federmesser_azilian,1.000,federmesser_azilian,0.994,yes,federmesser_azilian,both models agree,
+"magdalenian, azilian",6,several_cultures,0.970,several_cultures,0.955,yes,several_cultures,both models agree,
+late upper magdalenian,6,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+laborien,6,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.987,yes,ahrensburgian_swiderian,both models agree,
+"upper palaeolithic, jankovichian",6,unknown_or_other,0.920,generic_late_palaeolithic,0.402,no,earlier_palaeolithic,third review,decided on the label's meaning
+"federmesser upper, azilian",6,federmesser_azilian,1.000,federmesser_azilian,0.979,yes,federmesser_azilian,both models agree,
+"with pottery, middle osipovskaya",6,neolithic_or_later,0.900,unknown_or_other,0.628,no,unknown_or_other,third review,decided on the label's meaning
+early neolithic,6,neolithic_or_later,0.980,neolithic_or_later,0.983,yes,neolithic_or_later,both models agree,
+"magdalenian, upper",6,magdalenian,1.000,magdalenian,0.996,yes,magdalenian,both models agree,
+late or final palaeolithic,6,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.986,yes,generic_late_palaeolithic,both models agree,
+"epigravettian, recent",6,epigravettian,1.000,epigravettian,0.994,yes,epigravettian,both models agree,
+"swiderian, mesolithic",6,ahrensburgian_swiderian,1.000,several_cultures,0.604,no,several_cultures,third review,names cultures from more than one group: MES+AHR
+"final palaeolithic, federmesser",5,federmesser_azilian,0.980,federmesser_azilian,0.987,yes,federmesser_azilian,both models agree,
+mesolithic burial,5,mesolithic,0.960,mesolithic,0.976,yes,mesolithic,both models agree,
+aurignacian,5,earlier_palaeolithic,0.990,earlier_palaeolithic,0.993,yes,earlier_palaeolithic,both models agree,
+"upper palaeolithic, gravettian",5,earlier_palaeolithic,0.980,earlier_palaeolithic,0.973,yes,earlier_palaeolithic,both models agree,
+"magdalenian, federmessergruppen",5,several_cultures,0.660,several_cultures,0.953,yes,several_cultures,both models agree,
+late palaeolithic/early mesolithic,5,generic_late_palaeolithic,0.740,generic_late_palaeolithic,0.778,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+"tjongerian, federmesser",5,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+ahrensburgian ?,5,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.992,yes,ahrensburgian_swiderian,both models agree,
+"witowian, final palaeolithic, fundcomplex a, tanged point complex",5,ahrensburgian_swiderian,0.710,ahrensburgian_swiderian,0.595,yes,ahrensburgian_swiderian,both models agree,
+mesolithic-late palaeolithic,5,generic_late_palaeolithic,0.950,generic_late_palaeolithic,0.660,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+late palaeolithic (bromme? ahrensburgian?),5,several_cultures,0.870,several_cultures,0.756,yes,several_cultures,both models agree,
+"epipalaeolithic, microlaminar azilian, epigravettian",5,several_cultures,0.610,several_cultures,0.668,yes,several_cultures,both models agree,
+"final magdalenian, azilian",5,federmesser_azilian,0.450,several_cultures,0.858,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+upper magadalenian,5,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+"upper magdalenian, late upper magdalenian",5,magdalenian,0.990,magdalenian,0.994,yes,magdalenian,both models agree,
+romanellian.,5,epigravettian,0.470,epigravettian,0.912,yes,epigravettian,both models agree,
+"epipalaeolithic, terminal epigravettian",5,epigravettian,0.900,epigravettian,0.975,yes,epigravettian,both models agree,
+upper magdalenian vi,5,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+northern badegoulian,5,earlier_palaeolithic,0.980,earlier_palaeolithic,0.941,yes,earlier_palaeolithic,both models agree,
+veretye,5,unknown_or_other,0.200,mesolithic,0.768,no,mesolithic,third review,decided on the label's meaning
+"late palaeolithic, swiderian",5,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.990,yes,ahrensburgian_swiderian,both models agree,
+"kamennobalkovskaia, late palaeolithic",5,generic_late_palaeolithic,0.380,generic_late_palaeolithic,0.687,yes,generic_late_palaeolithic,both models agree,
+"late palaeolithic, non ceramic",5,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.973,yes,generic_late_palaeolithic,both models agree,
+late palaeolithic eastern blade technology,5,ahrensburgian_swiderian,0.480,generic_late_palaeolithic,0.783,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"brommean, ahrensburgian",5,bromme,0.310,several_cultures,0.928,no,several_cultures,third review,names cultures from more than one group: BRO+AHR
+"magdalenian, azilian, laborian",5,several_cultures,0.830,several_cultures,0.981,yes,several_cultures,both models agree,
+federmesser/early mesolithic,5,federmesser_azilian,0.970,several_cultures,0.778,no,several_cultures,third review,names cultures from more than one group: MES+FED
+late or epi-ahrensburgian,5,mesolithic,0.980,mesolithic,0.559,yes,mesolithic,both models agree,
+"creswellian, late ?, palaeolithic, upper",5,hamburgian_creswellian,1.000,hamburgian_creswellian,0.971,yes,hamburgian_creswellian,both models agree,
+"young magdalenian, )epigravettian)",4,magdalenian,0.390,magdalenian,0.520,yes,several_cultures,third review,both models agreed on magdalenian; changed after a consistency check because the label spans more than one group
+magdalenian and later,4,magdalenian,1.000,magdalenian,0.813,yes,magdalenian,both models agree,
+mesolithic?,4,mesolithic,0.980,mesolithic,0.986,yes,mesolithic,both models agree,
+"federmesser, late magdalenian",4,federmesser_azilian,1.000,several_cultures,0.894,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"late palaeolithic, creswellian?",4,hamburgian_creswellian,0.970,hamburgian_creswellian,0.965,yes,hamburgian_creswellian,both models agree,
+"ahrensburgian, geldrop-callenahardt-gruppe",4,ahrensburgian_swiderian,0.920,ahrensburgian_swiderian,0.957,yes,ahrensburgian_swiderian,both models agree,
+early federmesser,4,federmesser_azilian,0.990,federmesser_azilian,0.989,yes,federmesser_azilian,both models agree,
+"abp, federmesser, witowian",4,federmesser_azilian,0.990,federmesser_azilian,0.942,yes,federmesser_azilian,both models agree,
+tanged points (undetermined),4,ahrensburgian_swiderian,0.530,ahrensburgian_swiderian,0.381,yes,ahrensburgian_swiderian,both models agree,
+tanged point technocomplex (sviderian/ahrensburgan),4,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.963,yes,ahrensburgian_swiderian,both models agree,
+probalby only a carnivore den,4,unknown_or_other,0.680,unknown_or_other,0.969,yes,unknown_or_other,both models agree,
+upper solutrean - late/final magdalenian,4,magdalenian,0.330,several_cultures,0.613,no,several_cultures,third review,names cultures from more than one group: MAG+OLD
+evidence strongluy sgguests that human setlements of mallorca post-dates c. 3000 cal bc,4,neolithic_or_later,0.770,unknown_or_other,0.644,no,unknown_or_other,third review,decided on the label's meaning
+middle/upper magdalenian,4,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+early magdalenian,4,magdalenian,1.000,magdalenian,0.978,yes,magdalenian,both models agree,
+microlaminar epipalaeolithic,4,generic_late_palaeolithic,0.970,generic_late_palaeolithic,0.957,yes,generic_late_palaeolithic,both models agree,
+final epigravettian 1,4,epigravettian,1.000,epigravettian,0.993,yes,epigravettian,both models agree,
+microlaminar magdalenian,4,magdalenian,0.750,magdalenian,0.978,yes,magdalenian,both models agree,
+"upper magdalenian, magdalenian v, vi",4,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+final palaeolithic/epipalaeolithic,4,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.990,yes,generic_late_palaeolithic,both models agree,
+tardigravettian,4,epigravettian,0.410,epigravettian,0.962,yes,epigravettian,both models agree,
+"gravettian, epigravettian",4,earlier_palaeolithic,0.880,several_cultures,0.527,no,several_cultures,third review,names cultures from more than one group: EPI+OLD
+"magdalenian, ancient azilian",4,federmesser_azilian,0.530,several_cultures,0.838,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"epipalaeolithic, lower azilian",4,federmesser_azilian,1.000,federmesser_azilian,0.978,yes,federmesser_azilian,both models agree,
+final epigravettian2,4,epigravettian,1.000,epigravettian,0.992,yes,epigravettian,both models agree,
+"late palaeolithic, early mesolithic",4,generic_late_palaeolithic,0.640,generic_late_palaeolithic,0.714,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+"epipalaeolithic, late palaeolithic",4,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.988,yes,generic_late_palaeolithic,both models agree,
+"mesolithic head burials""""",4,mesolithic,0.950,mesolithic,0.944,yes,mesolithic,both models agree,
+"federmesser intermediaire, azilian",4,federmesser_azilian,1.000,federmesser_azilian,0.979,yes,federmesser_azilian,both models agree,
+federmesser lower (azilien),4,federmesser_azilian,1.000,federmesser_azilian,0.986,yes,federmesser_azilian,both models agree,
+zadnepilevo culture,4,unknown_or_other,0.910,unknown_or_other,0.373,yes,unknown_or_other,both models agree,
+"late palaeolithic, early butovo",4,unknown_or_other,0.390,mesolithic,0.660,no,mesolithic,third review,decided on the label's meaning
+"late palaeolithic, duyktai cultural complex",4,unknown_or_other,0.900,unknown_or_other,0.889,yes,unknown_or_other,both models agree,
+"federmesser, palaeolithic, final",4,federmesser_azilian,1.000,federmesser_azilian,0.988,yes,federmesser_azilian,both models agree,
+"endpalaolithikum, spatpalaolithikum",4,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.991,yes,generic_late_palaeolithic,both models agree,
+"federmesser, bromme, ahrensburgian",4,several_cultures,0.840,several_cultures,0.951,yes,several_cultures,both models agree,
+"ahrensburgian, swiderian, mesolithic",4,ahrensburgian_swiderian,0.860,several_cultures,0.828,no,several_cultures,third review,names cultures from more than one group: MES+AHR
+final palaeolithic (long blade site),4,ahrensburgian_swiderian,0.960,ahrensburgian_swiderian,0.902,yes,ahrensburgian_swiderian,both models agree,
+late palaeolithic laborien,3,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.984,yes,ahrensburgian_swiderian,both models agree,
+"micoquian bockstein type, aurignacian mousterian",3,earlier_palaeolithic,0.990,earlier_palaeolithic,0.970,yes,earlier_palaeolithic,both models agree,
+late palaeolithic and mesolithic,3,mesolithic,0.770,generic_late_palaeolithic,0.581,no,several_cultures,third review,names cultures from more than one group: MES+GEN
+unspecific,3,unknown_or_other,1.000,unknown_or_other,0.937,yes,unknown_or_other,both models agree,
+late palaeolithic magdalenian,3,magdalenian,0.990,magdalenian,0.991,yes,magdalenian,both models agree,
+young federmesser,3,federmesser_azilian,0.960,federmesser_azilian,0.971,yes,federmesser_azilian,both models agree,
+final palaeolithic federmesser,3,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+"upper palaeolithic, magdalenian",3,magdalenian,1.000,magdalenian,0.985,yes,magdalenian,both models agree,
+mesolithic [teverener gruppe],3,mesolithic,0.990,mesolithic,0.932,yes,mesolithic,both models agree,
+"ahrensburgian, swiderian, tanged point complex",3,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.973,yes,ahrensburgian_swiderian,both models agree,
+late paleolithic,3,generic_late_palaeolithic,0.960,generic_late_palaeolithic,0.992,yes,generic_late_palaeolithic,both models agree,
+"final palaeolithic, early federmesser",3,federmesser_azilian,1.000,federmesser_azilian,0.983,yes,federmesser_azilian,both models agree,
+late glacial site ahrensburgian,3,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.989,yes,ahrensburgian_swiderian,both models agree,
+no information,3,unknown_or_other,1.000,unknown_or_other,0.985,yes,unknown_or_other,both models agree,
+mesolithic [maglemosian],3,mesolithic,1.000,mesolithic,0.992,yes,mesolithic,both models agree,
+?federmesser,3,federmesser_azilian,0.950,federmesser_azilian,0.988,yes,federmesser_azilian,both models agree,
+ahrensburgian? federmesser (rissen group)?,3,federmesser_azilian,0.680,several_cultures,0.785,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"hamburgian, havelte phase",3,hamburgian_creswellian,1.000,hamburgian_creswellian,0.995,yes,hamburgian_creswellian,both models agree,
+none,3,unknown_or_other,0.990,unknown_or_other,0.962,yes,unknown_or_other,both models agree,
+mesolithic [svaerdborg c],3,mesolithic,1.000,mesolithic,0.980,yes,mesolithic,both models agree,
+maglemose,3,mesolithic,0.980,mesolithic,0.988,yes,mesolithic,both models agree,
+neolithic,3,neolithic_or_later,1.000,neolithic_or_later,0.991,yes,neolithic_or_later,both models agree,
+epimagdalenian,3,magdalenian,0.920,magdalenian,0.814,yes,magdalenian,both models agree,
+"gravettian, magdalenian",3,earlier_palaeolithic,0.540,several_cultures,0.850,no,several_cultures,third review,names cultures from more than one group: MAG+OLD
+"magdalenian, epimagdalenian",3,magdalenian,0.800,magdalenian,0.938,yes,magdalenian,both models agree,
+"final epigravettian, palaeolithic rock art",3,epigravettian,0.910,epigravettian,0.983,yes,epigravettian,both models agree,
+acheulean,3,earlier_palaeolithic,0.680,earlier_palaeolithic,0.916,yes,earlier_palaeolithic,both models agree,
+microlaminar,3,unknown_or_other,0.480,generic_late_palaeolithic,0.521,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"magdalenian final, epipaleolitico microlaminar",3,magdalenian,1.000,magdalenian,0.864,yes,magdalenian,both models agree,
+"mesolithic, flake industry",3,mesolithic,0.990,mesolithic,0.973,yes,mesolithic,both models agree,
+badegoulian,3,earlier_palaeolithic,1.000,earlier_palaeolithic,0.987,yes,earlier_palaeolithic,both models agree,
+"azilian, upper magdalenian",3,magdalenian,0.350,several_cultures,0.906,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"final azilian, epi-magdalenian",3,federmesser_azilian,1.000,several_cultures,0.538,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"magdalenian vi, upper magdalenian",3,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+? epigravettian,3,epigravettian,0.990,epigravettian,0.992,yes,epigravettian,both models agree,
+"magdalenian vi,uppermagdalenian",3,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+magdalenian upper /final,3,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+"late magdalenian, upper magdalenian",3,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+lower magdalenian,3,magdalenian,1.000,magdalenian,0.982,yes,magdalenian,both models agree,
+final solutrean,3,earlier_palaeolithic,0.990,earlier_palaeolithic,0.967,yes,earlier_palaeolithic,both models agree,
+"late gravettian, tardigravettian",3,earlier_palaeolithic,0.730,epigravettian,0.906,no,epigravettian,third review,decided on the label's meaning
+magdalenian middle,3,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+"magdalenian, recent azilian",3,federmesser_azilian,0.650,several_cultures,0.856,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+final magdalenian/azilian,3,federmesser_azilian,0.610,several_cultures,0.821,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"protomagdalenian, final gravettian",3,earlier_palaeolithic,0.720,earlier_palaeolithic,0.334,yes,earlier_palaeolithic,both models agree,
+"middle (?) magdalenian, upper magdalennian",3,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+"azilian, laborian",3,ahrensburgian_swiderian,0.560,several_cultures,0.949,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"late upper palaeolithic, late epigrvettian",3,epigravettian,0.960,epigravettian,0.983,yes,epigravettian,both models agree,
+"early mesolithic, epigravettian",3,epigravettian,0.980,several_cultures,0.781,no,several_cultures,third review,names cultures from more than one group: MES+EPI
+ancient mesolithic,3,mesolithic,0.960,mesolithic,0.966,yes,mesolithic,both models agree,
+final magdalenian - azilian,3,federmesser_azilian,0.600,several_cultures,0.779,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"final magdalenian, upper magdalenian,",3,magdalenian,0.980,magdalenian,0.991,yes,magdalenian,both models agree,
+epigravettian 2,3,epigravettian,1.000,epigravettian,0.994,yes,epigravettian,both models agree,
+"epipallaeolithic, upper magdalenian",3,magdalenian,0.990,magdalenian,0.956,yes,magdalenian,both models agree,
+azilian federmesser,3,federmesser_azilian,1.000,federmesser_azilian,0.992,yes,federmesser_azilian,both models agree,
+"azilian or late magdalenian, upper magdalenian",3,magdalenian,0.560,several_cultures,0.660,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"azilian, curve backed point",3,federmesser_azilian,1.000,federmesser_azilian,0.990,yes,federmesser_azilian,both models agree,
+"azilian, late palaeolithic, curve backed point",3,federmesser_azilian,1.000,federmesser_azilian,0.986,yes,federmesser_azilian,both models agree,
+"epipalaeolithic, late palaeolithic, curve backed point",3,federmesser_azilian,0.980,federmesser_azilian,0.899,yes,federmesser_azilian,both models agree,
+"gravettian ""venus"" figurine]",3,earlier_palaeolithic,1.000,earlier_palaeolithic,0.944,yes,earlier_palaeolithic,both models agree,
+mesolithic head burials,3,mesolithic,0.980,mesolithic,0.950,yes,mesolithic,both models agree,
+"azilian, federmesser",3,federmesser_azilian,1.000,federmesser_azilian,0.991,yes,federmesser_azilian,both models agree,
+"ceramics, neolithic,late gromatukhinskaya",3,neolithic_or_later,0.980,neolithic_or_later,0.951,yes,neolithic_or_later,both models agree,
+"upper magdalenian, cantabrian solutrean",3,magdalenian,0.590,several_cultures,0.702,no,several_cultures,third review,names cultures from more than one group: MAG+OLD
+"late palaeolithic, neolithic",3,neolithic_or_later,0.410,generic_late_palaeolithic,0.506,no,several_cultures,third review,names cultures from more than one group: NEO+GEN
+afontova,3,unknown_or_other,0.500,unknown_or_other,0.582,yes,unknown_or_other,both models agree,
+creswellian-tjongerian,3,hamburgian_creswellian,0.560,several_cultures,0.797,no,federmesser_azilian,third review,decided on the label's meaning
+lyngby points,3,bromme,1.000,bromme,0.973,yes,bromme,both models agree,
+"magdalenian, upper, azilian",3,several_cultures,0.530,several_cultures,0.822,yes,several_cultures,both models agree,
+laborian early,3,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.979,yes,ahrensburgian_swiderian,both models agree,
+"bromme, ahrensburgian",3,several_cultures,0.500,several_cultures,0.939,yes,several_cultures,both models agree,
+long blades,3,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.980,yes,ahrensburgian_swiderian,both models agree,
+ahrensburgian/mesolithic/neolithic,3,several_cultures,0.330,several_cultures,0.845,yes,several_cultures,both models agree,
+"late palaeolithic, endpalaolithikum",3,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.993,yes,generic_late_palaeolithic,both models agree,
+late/final magdalenian,3,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+"final palaeolithic, endpalaolithikum",3,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.993,yes,generic_late_palaeolithic,both models agree,
+final magdalenien or late palaolithic,3,magdalenian,0.980,magdalenian,0.929,yes,magdalenian,both models agree,
+"palaeolithic, final, long blades",3,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.937,yes,ahrensburgian_swiderian,both models agree,
+"epigravettian (er3b), recent",3,epigravettian,1.000,epigravettian,0.994,yes,epigravettian,both models agree,
+"epigravettian (er2), recent",3,epigravettian,1.000,epigravettian,0.994,yes,epigravettian,both models agree,
+federmesser (predominantly),3,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+"late palaeolithic, most probably ahrensburgian",3,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.984,yes,ahrensburgian_swiderian,both models agree,
+"swiderian, meolithic",3,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.485,yes,ahrensburgian_swiderian,both models agree,
+"swiderian, allerd, younger dryas",3,ahrensburgian_swiderian,0.960,ahrensburgian_swiderian,0.953,yes,ahrensburgian_swiderian,both models agree,
+"allerd, younger dryas, sviderian culture",3,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.942,yes,ahrensburgian_swiderian,both models agree,
+"magdalenian, late",3,magdalenian,1.000,magdalenian,0.996,yes,magdalenian,both models agree,
+epimagdalenien,3,magdalenian,0.950,magdalenian,0.794,yes,magdalenian,both models agree,
+epipalaeolithic phase iii,2,generic_late_palaeolithic,0.980,generic_late_palaeolithic,0.967,yes,generic_late_palaeolithic,both models agree,
+"federmesser, witow group",2,federmesser_azilian,1.000,federmesser_azilian,0.958,yes,federmesser_azilian,both models agree,
+magdalenian/epimagdalenian,2,magdalenian,0.960,magdalenian,0.928,yes,magdalenian,both models agree,
+? upper magdalenian,2,magdalenian,1.000,magdalenian,0.991,yes,magdalenian,both models agree,
+jerzmanowician,2,unknown_or_other,0.310,earlier_palaeolithic,0.669,no,earlier_palaeolithic,third review,decided on the label's meaning
+[late mesolithic],2,mesolithic,0.950,mesolithic,0.987,yes,mesolithic,both models agree,
+mesolithic [beuronian c],2,mesolithic,1.000,mesolithic,0.991,yes,mesolithic,both models agree,
+mesolithic middle,2,mesolithic,0.950,mesolithic,0.980,yes,mesolithic,both models agree,
+magdalenian (iv?),2,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+upper magdalenian ( (cfr. v),2,magdalenian,1.000,magdalenian,0.986,yes,magdalenian,both models agree,
+epi-magdalenian,2,magdalenian,0.920,magdalenian,0.782,yes,magdalenian,both models agree,
+? upper palaeolithic],2,generic_late_palaeolithic,0.830,generic_late_palaeolithic,0.966,yes,generic_late_palaeolithic,both models agree,
+federmesser / tjongerien,2,federmesser_azilian,1.000,federmesser_azilian,0.995,yes,federmesser_azilian,both models agree,
+later palaeolithic? creswellian,2,hamburgian_creswellian,0.980,hamburgian_creswellian,0.963,yes,hamburgian_creswellian,both models agree,
+tanged point technocomplex,2,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.807,yes,ahrensburgian_swiderian,both models agree,
+undetermied mesolithic,2,mesolithic,0.990,mesolithic,0.968,yes,mesolithic,both models agree,
+late palaeolithic (ahrensburgian?) or mesolithic,2,ahrensburgian_swiderian,0.380,ahrensburgian_swiderian,0.756,yes,several_cultures,third review,both models agreed on ahrensburgian_swiderian; changed after a consistency check because the label spans more than one group
+late palaeolthic,2,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.992,yes,generic_late_palaeolithic,both models agree,
+early mesolithic [maglemosian],2,mesolithic,1.000,mesolithic,0.990,yes,mesolithic,both models agree,
+"mazovian, premasovian, swiderian",2,ahrensburgian_swiderian,0.960,ahrensburgian_swiderian,0.979,yes,ahrensburgian_swiderian,both models agree,
+"swiderian mazovian, undetermined mesolithic",2,ahrensburgian_swiderian,0.910,ahrensburgian_swiderian,0.695,yes,several_cultures,third review,both models agreed on ahrensburgian_swiderian; changed after a consistency check because the label spans more than one group
+old tp (bromme?) federmesser?,2,bromme,0.250,federmesser_azilian,0.494,no,several_cultures,third review,names cultures from more than one group: FED+BRO
+"ahrensburgian, epi-ahrensburgian",2,mesolithic,0.650,ahrensburgian_swiderian,0.496,no,ahrensburgian_swiderian,third review,decided on the label's meaning
+"hamburgian, federmesser",2,several_cultures,0.440,several_cultures,0.948,yes,several_cultures,both models agree,
+mesolithic collective burial,2,mesolithic,0.910,mesolithic,0.972,yes,mesolithic,both models agree,
+boreal mesolithic,2,mesolithic,0.980,mesolithic,0.981,yes,mesolithic,both models agree,
+federmesser?,2,federmesser_azilian,0.990,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+final palaeolithic ?,2,generic_late_palaeolithic,0.980,generic_late_palaeolithic,0.991,yes,generic_late_palaeolithic,both models agree,
+mesolitic,2,mesolithic,0.980,mesolithic,0.986,yes,mesolithic,both models agree,
+no informatian,2,unknown_or_other,0.990,unknown_or_other,0.986,yes,unknown_or_other,both models agree,
+upper solutrean,2,earlier_palaeolithic,0.970,earlier_palaeolithic,0.986,yes,earlier_palaeolithic,both models agree,
+"upper magdalenian, final upper magdalenian",2,magdalenian,0.980,magdalenian,0.994,yes,magdalenian,both models agree,
+magdalenian (lower or middle),2,magdalenian,0.980,magdalenian,0.986,yes,magdalenian,both models agree,
+"magdalenian, final magdalenian",2,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+upper eppgravettian,2,epigravettian,0.920,epigravettian,0.985,yes,epigravettian,both models agree,
+magdaelnian,2,magdalenian,0.960,magdalenian,0.993,yes,magdalenian,both models agree,
+undifferentiated epipalaeolithic,2,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.979,yes,generic_late_palaeolithic,both models agree,
+romenellian,2,unknown_or_other,0.160,epigravettian,0.877,no,epigravettian,third review,decided on the label's meaning
+epipalaeolitihc,2,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.992,yes,generic_late_palaeolithic,both models agree,
+"epipalaeolithic, epimagdalenian",2,magdalenian,0.810,magdalenian,0.657,yes,magdalenian,both models agree,
+"solurean in reworked deposits 2a end 2b between dated levels,mixed with mousterian",2,earlier_palaeolithic,0.990,earlier_palaeolithic,0.953,yes,earlier_palaeolithic,both models agree,
+upper palaeolithic?? no prehistory (email a. alday ruiz 29/03/20),2,generic_late_palaeolithic,0.870,generic_late_palaeolithic,0.553,yes,generic_late_palaeolithic,both models agree,
+late upper palaeolithic/epipalaeolithic epipaleolitico microlaminar,2,generic_late_palaeolithic,0.430,generic_late_palaeolithic,0.966,yes,generic_late_palaeolithic,both models agree,
+middle or upper magdalenian,2,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+sauveterroide,2,mesolithic,1.000,mesolithic,0.946,yes,mesolithic,both models agree,
+epipaleolitico microlaminar,2,federmesser_azilian,0.440,generic_late_palaeolithic,0.958,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"microlaminar azilian, epipalaeolithic",2,federmesser_azilian,0.960,federmesser_azilian,0.965,yes,federmesser_azilian,both models agree,
+"magdalenian, paleolitico superior final",2,magdalenian,0.990,magdalenian,0.979,yes,magdalenian,both models agree,
+middle palaeolithic ?,2,earlier_palaeolithic,0.890,earlier_palaeolithic,0.973,yes,earlier_palaeolithic,both models agree,
+"epipalaeolithic, microlaminar azilian",2,federmesser_azilian,0.850,federmesser_azilian,0.976,yes,federmesser_azilian,both models agree,
+terminal epigravettian,2,epigravettian,0.990,epigravettian,0.990,yes,epigravettian,both models agree,
+"epigravettian, berton",2,epigravettian,0.890,epigravettian,0.962,yes,epigravettian,both models agree,
+magdalenian (iv-v),2,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+upper-final magdalenian,2,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+microleminar epipaleolithic,2,generic_late_palaeolithic,0.810,generic_late_palaeolithic,0.936,yes,generic_late_palaeolithic,both models agree,
+"final magdalenian, epipalaeolithic",2,magdalenian,0.990,magdalenian,0.941,yes,magdalenian,both models agree,
+microlaminar epiipalaeolthic,2,generic_late_palaeolithic,0.890,generic_late_palaeolithic,0.951,yes,generic_late_palaeolithic,both models agree,
+"sauveterrain, microlaminar epipalaeolithic",2,mesolithic,0.980,mesolithic,0.931,yes,mesolithic,both models agree,
+"final magdalenian, azilian, ancient azilian",2,federmesser_azilian,0.730,several_cultures,0.767,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+azilian sauveterrian,2,federmesser_azilian,0.400,several_cultures,0.877,no,several_cultures,third review,names cultures from more than one group: MES+FED
+"magdalenian, late middle magdalenian",2,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+final azilian,2,federmesser_azilian,1.000,federmesser_azilian,0.989,yes,federmesser_azilian,both models agree,
+epilaborian,2,ahrensburgian_swiderian,0.740,ahrensburgian_swiderian,0.911,yes,ahrensburgian_swiderian,both models agree,
+"magdalenian, final middle magdalenian",2,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+"azilian, uppper magdalenian",2,federmesser_azilian,0.530,several_cultures,0.910,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"upper magdalenian, middle magdalenian",2,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+upper cantabrian magdalenian,2,magdalenian,0.990,magdalenian,0.993,yes,magdalenian,both models agree,
+"upper magdalenian, azilian",2,several_cultures,0.380,several_cultures,0.934,yes,several_cultures,both models agree,
+late magdalenian?,2,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+aurignacian iv,2,earlier_palaeolithic,1.000,earlier_palaeolithic,0.964,yes,earlier_palaeolithic,both models agree,
+"solutrean, lower magdalenian",2,earlier_palaeolithic,0.840,several_cultures,0.598,no,several_cultures,third review,names cultures from more than one group: MAG+OLD
+magdalenian azilian,2,federmesser_azilian,0.570,several_cultures,0.916,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+asturian,2,mesolithic,1.000,mesolithic,0.989,yes,mesolithic,both models agree,
+early upper magdalenian,2,magdalenian,1.000,magdalenian,0.991,yes,magdalenian,both models agree,
+ancient cantabiran azilian,2,federmesser_azilian,1.000,federmesser_azilian,0.983,yes,federmesser_azilian,both models agree,
+"recent gravettian, azlian, late epigravetian",2,several_cultures,0.870,several_cultures,0.866,yes,several_cultures,both models agree,
+"epibouverien, er2",2,unknown_or_other,0.450,unknown_or_other,0.642,yes,unknown_or_other,both models agree,
+salpetrian,2,unknown_or_other,0.290,unknown_or_other,0.377,yes,unknown_or_other,both models agree,
+"magdalenian middle, upper magdalenian",2,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+late-epigravettian,2,epigravettian,1.000,epigravettian,0.993,yes,epigravettian,both models agree,
+"romanellian middle, final magdalenian",2,magdalenian,0.950,several_cultures,0.744,no,several_cultures,third review,names cultures from more than one group: EPI+MAG
+"romanellian, epipalaeolithic",2,epigravettian,0.750,epigravettian,0.827,yes,epigravettian,both models agree,
+"final epigravettian, sauverterrian",2,epigravettian,0.360,several_cultures,0.863,no,several_cultures,third review,names cultures from more than one group: MES+EPI
+"epipalaeolithi, laborienc",2,ahrensburgian_swiderian,0.650,ahrensburgian_swiderian,0.954,yes,ahrensburgian_swiderian,both models agree,
+"azilian, recent epigravettian, er3",2,federmesser_azilian,0.560,several_cultures,0.770,no,several_cultures,third review,names cultures from more than one group: EPI+FED
+"late palaeolithic, epipalaeolithic",2,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.990,yes,generic_late_palaeolithic,both models agree,
+magdalenian iii,2,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+"ancient? azilian, laborian",2,ahrensburgian_swiderian,0.420,several_cultures,0.903,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+gravettian ?,2,earlier_palaeolithic,0.990,earlier_palaeolithic,0.969,yes,earlier_palaeolithic,both models agree,
+magdalenian aiv,2,magdalenian,1.000,magdalenian,0.984,yes,magdalenian,both models agree,
+"upper magdalenian, epipalaeolithic",2,magdalenian,1.000,magdalenian,0.934,yes,magdalenian,both models agree,
+"azilian, late upper magdalenian",2,federmesser_azilian,0.990,several_cultures,0.872,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+upper azilian,2,federmesser_azilian,0.990,federmesser_azilian,0.991,yes,federmesser_azilian,both models agree,
+aeilian,2,unknown_or_other,0.770,unknown_or_other,0.704,yes,unknown_or_other,both models agree,
+"ancient mesolithic, younger dryas industry",2,ahrensburgian_swiderian,0.470,mesolithic,0.623,no,mesolithic,third review,decided on the label's meaning
+magdalenian- azilian,2,federmesser_azilian,0.660,several_cultures,0.863,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+late epi-gravettian,2,epigravettian,0.980,epigravettian,0.991,yes,epigravettian,both models agree,
+"upper palaeolithic, epigravettian",2,epigravettian,0.980,epigravettian,0.990,yes,epigravettian,both models agree,
+"ancient mesolithic, phase 1",2,mesolithic,0.950,mesolithic,0.975,yes,mesolithic,both models agree,
+ancient mesolilthic phase 2,2,mesolithic,0.780,mesolithic,0.978,yes,mesolithic,both models agree,
+"upper magdalenian, magdalenian vi",2,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+"final palaeolithic, epigravettian",2,epigravettian,0.960,epigravettian,0.989,yes,epigravettian,both models agree,
+last gravettian blade industry,2,earlier_palaeolithic,0.730,epigravettian,0.864,no,earlier_palaeolithic,third review,decided on the label's meaning
+"late palaeolithic, azilian type?",2,federmesser_azilian,0.980,federmesser_azilian,0.973,yes,federmesser_azilian,both models agree,
+magdalenian (jungeren magdalenien),2,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+magdalenien,2,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+mesolithic beuronien c ?,2,mesolithic,1.000,mesolithic,0.990,yes,mesolithic,both models agree,
+early curved backed point,2,federmesser_azilian,1.000,federmesser_azilian,0.957,yes,federmesser_azilian,both models agree,
+diminished curve backed point late paleolithic,2,federmesser_azilian,0.960,federmesser_azilian,0.897,yes,federmesser_azilian,both models agree,
+magdalenian burial,2,magdalenian,1.000,magdalenian,0.991,yes,magdalenian,both models agree,
+mixed palaeolithic,2,generic_late_palaeolithic,0.550,generic_late_palaeolithic,0.723,yes,generic_late_palaeolithic,both models agree,
+magdalenian v (single barbed harpoon),2,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+lat upper palaeolithic,2,generic_late_palaeolithic,0.970,generic_late_palaeolithic,0.990,yes,generic_late_palaeolithic,both models agree,
+"late upper palaeolithic, early epigravettian",2,epigravettian,0.990,epigravettian,0.987,yes,epigravettian,both models agree,
+epipalaeolithic?,2,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.984,yes,generic_late_palaeolithic,both models agree,
+shpan-koba culture,2,unknown_or_other,0.520,epigravettian,0.377,no,unknown_or_other,third review,decided on the label's meaning
+upper palaeolithic late mesolithic,2,generic_late_palaeolithic,0.650,generic_late_palaeolithic,0.556,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+late neolithic,2,neolithic_or_later,0.730,neolithic_or_later,0.970,yes,neolithic_or_later,both models agree,
+"ceramics, neolithic",2,neolithic_or_later,0.970,neolithic_or_later,0.978,yes,neolithic_or_later,both models agree,
+epipalaeolithictlithic,2,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.985,yes,generic_late_palaeolithic,both models agree,
+no unequivocal archaeological material was recovered,2,unknown_or_other,0.980,unknown_or_other,0.971,yes,unknown_or_other,both models agree,
+"upper epigravettian, epigravettian",2,epigravettian,1.000,epigravettian,0.994,yes,epigravettian,both models agree,
+late paleolithic megafaunal locality dominated by the mammoth remain,2,generic_late_palaeolithic,0.600,generic_late_palaeolithic,0.824,yes,generic_late_palaeolithic,both models agree,
+"federmesser, tjongerien",2,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+"federmesser, brommean ?",2,federmesser_azilian,0.480,several_cultures,0.767,no,several_cultures,third review,names cultures from more than one group: FED+BRO
+"azilian, magdalenian, magdalenian, upper",2,magdalenian,0.510,several_cultures,0.634,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+final paleolithic,2,generic_late_palaeolithic,0.950,generic_late_palaeolithic,0.991,yes,generic_late_palaeolithic,both models agree,
+"magdalenian, azilian?",2,several_cultures,0.960,several_cultures,0.904,yes,several_cultures,both models agree,
+"magdalenian, final",2,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+"azilian, magdalenian, final",2,several_cultures,0.310,several_cultures,0.830,yes,several_cultures,both models agree,
+federmesser ?,2,federmesser_azilian,0.990,federmesser_azilian,0.992,yes,federmesser_azilian,both models agree,
+middle/late allerd,2,federmesser_azilian,0.960,generic_late_palaeolithic,0.713,no,generic_late_palaeolithic,third review,decided on the label's meaning
+dryas 2,2,generic_late_palaeolithic,0.470,generic_late_palaeolithic,0.585,yes,generic_late_palaeolithic,both models agree,
+federmesser (malaurie-spitzen),2,federmesser_azilian,1.000,federmesser_azilian,0.986,yes,federmesser_azilian,both models agree,
+"ahrensburgian, federmesser",2,several_cultures,0.330,several_cultures,0.940,yes,several_cultures,both models agree,
+megaloceros antler artefact,2,magdalenian,0.430,unknown_or_other,0.403,no,unknown_or_other,third review,decided on the label's meaning
+federmesser/ahrensburgian,2,several_cultures,0.670,several_cultures,0.918,yes,several_cultures,both models agree,
+"spatpalaolithikum, late or final palaeolithic",2,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.991,yes,generic_late_palaeolithic,both models agree,
+"federmesser, ahrensburgian, lyngby point",2,several_cultures,0.490,several_cultures,0.897,yes,several_cultures,both models agree,
+ahrenburgian/mesolithic,2,ahrensburgian_swiderian,0.770,several_cultures,0.542,no,several_cultures,third review,names cultures from more than one group: MES+AHR
+"federmesser, lyngby point",2,bromme,0.920,several_cultures,0.837,no,several_cultures,third review,names cultures from more than one group: FED+BRO
+azilien ancien,2,federmesser_azilian,0.970,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+"palaeolithic, final, federmesser",2,federmesser_azilian,0.990,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+"ahrensburgian ?, federmesser (rissen group)?",2,several_cultures,0.330,several_cultures,0.793,yes,several_cultures,both models agree,
+long blade,2,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.982,yes,ahrensburgian_swiderian,both models agree,
+"federmesser, ahrensburgian, lyngby points",2,several_cultures,0.440,several_cultures,0.906,yes,several_cultures,both models agree,
+"ahrensburgian, lyngby points",2,bromme,0.790,several_cultures,0.458,no,several_cultures,third review,names cultures from more than one group: BRO+AHR
+epigravettien,2,epigravettian,1.000,epigravettian,0.993,yes,epigravettian,both models agree,
+"federmesser, late",2,federmesser_azilian,1.000,federmesser_azilian,0.987,yes,federmesser_azilian,both models agree,
+"late palaeolithic, probably federmesser",2,federmesser_azilian,1.000,federmesser_azilian,0.985,yes,federmesser_azilian,both models agree,
+probably ahrensburgian,2,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.995,yes,ahrensburgian_swiderian,both models agree,
+ahrensburgian or late (epi-) ahrensburgian,2,ahrensburgian_swiderian,0.910,ahrensburgian_swiderian,0.730,yes,ahrensburgian_swiderian,both models agree,
+late or epi-ahrensburgian (preboreal),2,mesolithic,0.900,mesolithic,0.676,yes,mesolithic,both models agree,
+hintersee,2,unknown_or_other,0.500,federmesser_azilian,0.478,no,unknown_or_other,third review,decided on the label's meaning
+"swiderian, ahrensburgien",2,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.984,yes,ahrensburgian_swiderian,both models agree,
+"federmesser, swiderian",2,ahrensburgian_swiderian,0.960,several_cultures,0.943,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"ahrensburgian, masowian",2,ahrensburgian_swiderian,0.970,ahrensburgian_swiderian,0.975,yes,ahrensburgian_swiderian,both models agree,
+wokusz culture,2,unknown_or_other,0.640,unknown_or_other,0.641,yes,unknown_or_other,both models agree,
+magadlenian,2,magdalenian,0.990,magdalenian,0.991,yes,magdalenian,both models agree,
+"magdalenian, final, azilian",2,magdalenian,0.470,several_cultures,0.654,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"palaeolithic, final, cresswellian",2,hamburgian_creswellian,1.000,hamburgian_creswellian,0.967,yes,hamburgian_creswellian,both models agree,
+"palaeolithic, final (?) upper",2,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.990,yes,generic_late_palaeolithic,both models agree,
+"federmesser (?), palaeolithic, final (?) upper",2,federmesser_azilian,0.990,federmesser_azilian,0.977,yes,federmesser_azilian,both models agree,
+"federmesser (?), palaeolithic, final",2,federmesser_azilian,0.970,federmesser_azilian,0.968,yes,federmesser_azilian,both models agree,
+"federmesser (?), palaeolithic, final (?) upper, (cresswellian)",2,hamburgian_creswellian,0.470,federmesser_azilian,0.599,no,several_cultures,third review,names cultures from more than one group: FED+HAM
+cypro-chalcolithic,1,neolithic_or_later,0.870,neolithic_or_later,0.750,yes,neolithic_or_later,both models agree,
+akrotiri phase (or even earlier)/early ppna,1,neolithic_or_later,0.370,unknown_or_other,0.846,no,unknown_or_other,third review,decided on the label's meaning
+akrotiri phase/late ppna,1,unknown_or_other,0.360,unknown_or_other,0.726,yes,unknown_or_other,both models agree,
+late ppna/early ppnb (mixed),1,neolithic_or_later,0.790,unknown_or_other,0.965,no,neolithic_or_later,third review,decided on the label's meaning
+mesolithic beuronian c,1,mesolithic,1.000,mesolithic,0.994,yes,mesolithic,both models agree,
+"epipalaeolithic, early azilian, final upper palaeolithic",1,federmesser_azilian,0.960,federmesser_azilian,0.942,yes,federmesser_azilian,both models agree,
+micoquian,1,earlier_palaeolithic,0.650,earlier_palaeolithic,0.972,yes,earlier_palaeolithic,both models agree,
+taubachian,1,unknown_or_other,0.530,earlier_palaeolithic,0.921,no,earlier_palaeolithic,third review,decided on the label's meaning
+"gravettian, pavlovian",1,earlier_palaeolithic,0.990,earlier_palaeolithic,0.983,yes,earlier_palaeolithic,both models agree,
+tci et tcz,1,unknown_or_other,0.320,unknown_or_other,0.309,yes,unknown_or_other,both models agree,
+federmesser ii,1,federmesser_azilian,0.990,federmesser_azilian,0.988,yes,federmesser_azilian,both models agree,
+undiagnostic upper palaeolithic,1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.958,yes,generic_late_palaeolithic,both models agree,
+initial mesolithic,1,mesolithic,0.930,mesolithic,0.937,yes,mesolithic,both models agree,
+"late palaeolithic, late magddalenian",1,magdalenian,0.990,magdalenian,0.991,yes,magdalenian,both models agree,
+"long blade technology, belloisian",1,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.986,yes,ahrensburgian_swiderian,both models agree,
+upper palaeolithic badegoulian aurignacian?,1,earlier_palaeolithic,0.800,earlier_palaeolithic,0.964,yes,earlier_palaeolithic,both models agree,
+eastern gravettian,1,earlier_palaeolithic,0.950,earlier_palaeolithic,0.837,yes,earlier_palaeolithic,both models agree,
+middle magdalenian with navettes,1,magdalenian,0.990,magdalenian,0.991,yes,magdalenian,both models agree,
+palaeolithic burial,1,generic_late_palaeolithic,0.930,generic_late_palaeolithic,0.867,yes,generic_late_palaeolithic,both models agree,
+"late upper palaeolithic, lithic artefacts and cut-marked bones",1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.978,yes,generic_late_palaeolithic,both models agree,
+mesolithic initial (burial),1,mesolithic,0.990,mesolithic,0.970,yes,mesolithic,both models agree,
+"magdalenian?, federmesser?",1,several_cultures,0.650,several_cultures,0.902,yes,several_cultures,both models agree,
+mesolithic from? upper stalagmite floor,1,mesolithic,0.980,mesolithic,0.961,yes,mesolithic,both models agree,
+late palaeolithic hamburgian,1,hamburgian_creswellian,1.000,hamburgian_creswellian,0.993,yes,hamburgian_creswellian,both models agree,
+creswello-tjongerian,1,federmesser_azilian,0.800,several_cultures,0.706,no,federmesser_azilian,third review,decided on the label's meaning
+final magdalenian of the grzybowa gora facies,1,magdalenian,1.000,magdalenian,0.964,yes,magdalenian,both models agree,
+aurignacian? badegoulian ?,1,earlier_palaeolithic,0.980,earlier_palaeolithic,0.970,yes,earlier_palaeolithic,both models agree,
+"tanged points (undetermined), swiderian",1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.963,yes,ahrensburgian_swiderian,both models agree,
+eipalaeolithic,1,generic_late_palaeolithic,0.970,generic_late_palaeolithic,0.980,yes,generic_late_palaeolithic,both models agree,
+unspecified mesolithic,1,unknown_or_other,0.630,mesolithic,0.949,no,mesolithic,third review,decided on the label's meaning
+late palaeolthic/early mesolithic,1,mesolithic,0.410,generic_late_palaeolithic,0.763,no,several_cultures,third review,names cultures from more than one group: MES+GEN
+late palaeolithic-early mesolithic,1,generic_late_palaeolithic,0.690,generic_late_palaeolithic,0.787,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+? found from disturbed context on neolithic site,1,unknown_or_other,0.590,unknown_or_other,0.692,yes,unknown_or_other,both models agree,
+"tjongerian"" (mesolithic?)""",1,federmesser_azilian,1.000,federmesser_azilian,0.939,yes,federmesser_azilian,both models agree,
+superior palaeolithicum,1,generic_late_palaeolithic,0.900,generic_late_palaeolithic,0.966,yes,generic_late_palaeolithic,both models agree,
+"unspecified, middle palaeolithic",1,unknown_or_other,0.880,earlier_palaeolithic,0.928,no,earlier_palaeolithic,third review,decided on the label's meaning
+ahrensburgian or early mesolithic,1,ahrensburgian_swiderian,0.640,several_cultures,0.530,no,several_cultures,third review,names cultures from more than one group: MES+AHR
+middle limburgian mesolithic,1,mesolithic,1.000,mesolithic,0.973,yes,mesolithic,both models agree,
+late palaeolithic / earliest mesolithic ahrensburgian,1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.976,yes,ahrensburgian_swiderian,both models agree,
+long blade industry,1,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.982,yes,ahrensburgian_swiderian,both models agree,
+tongerian federmesser,1,federmesser_azilian,1.000,federmesser_azilian,0.989,yes,federmesser_azilian,both models agree,
+"late? upper palaeolithic, undetermined mesolithic",1,generic_late_palaeolithic,0.950,generic_late_palaeolithic,0.770,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+mesolithic (in early neolithic cairn),1,mesolithic,1.000,mesolithic,0.795,yes,mesolithic,both models agree,
+(creswellian),1,hamburgian_creswellian,1.000,hamburgian_creswellian,0.986,yes,hamburgian_creswellian,both models agree,
+"late palaeolithic? mesolithic, epipalaeolithic",1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.706,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+"unspecified, epipalaeolithic",1,unknown_or_other,0.610,generic_late_palaeolithic,0.962,no,generic_late_palaeolithic,third review,decided on the label's meaning
+mesolithic late beuronian,1,mesolithic,1.000,mesolithic,0.990,yes,mesolithic,both models agree,
+"mesolithic [narrow blade"" industry]""",1,mesolithic,0.960,mesolithic,0.978,yes,mesolithic,both models agree,
+swicerian,1,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.933,yes,ahrensburgian_swiderian,both models agree,
+"hamburgian, classic tanged point complex",1,hamburgian_creswellian,1.000,hamburgian_creswellian,0.961,yes,hamburgian_creswellian,both models agree,
+swiderian?,1,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.994,yes,ahrensburgian_swiderian,both models agree,
+"federmesser, rissener gruppe",1,federmesser_azilian,0.990,federmesser_azilian,0.990,yes,federmesser_azilian,both models agree,
+federmes,1,federmesser_azilian,0.800,federmesser_azilian,0.990,yes,federmesser_azilian,both models agree,
+terminal palaeolithic (undetermined),1,generic_late_palaeolithic,0.890,generic_late_palaeolithic,0.957,yes,generic_late_palaeolithic,both models agree,
+"upper palaeolithic, creswellian",1,hamburgian_creswellian,1.000,hamburgian_creswellian,0.981,yes,hamburgian_creswellian,both models agree,
+"hamburgian""""",1,hamburgian_creswellian,0.990,hamburgian_creswellian,0.993,yes,hamburgian_creswellian,both models agree,
+mesolithic / lupper palaeolithic,1,mesolithic,0.560,generic_late_palaeolithic,0.629,no,several_cultures,third review,names cultures from more than one group: MES+GEN
+long blade industry?,1,ahrensburgian_swiderian,0.960,ahrensburgian_swiderian,0.979,yes,ahrensburgian_swiderian,both models agree,
+shouldered-point complex / hamburgian,1,hamburgian_creswellian,1.000,hamburgian_creswellian,0.969,yes,hamburgian_creswellian,both models agree,
+(not) ahrensburgian,1,ahrensburgian_swiderian,0.870,ahrensburgian_swiderian,0.526,yes,ahrensburgian_swiderian,both models agree,
+lata palaeolithic,1,generic_late_palaeolithic,0.870,generic_late_palaeolithic,0.979,yes,generic_late_palaeolithic,both models agree,
+"mesolithic, long blade",1,ahrensburgian_swiderian,0.930,ahrensburgian_swiderian,0.675,yes,several_cultures,third review,both models agreed on ahrensburgian_swiderian; changed after a consistency check because the label spans more than one group
+"early ahrensburgian, federmesser?",1,ahrensburgian_swiderian,0.610,several_cultures,0.719,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"hamburgian, havelte type, late havelte",1,hamburgian_creswellian,1.000,hamburgian_creswellian,0.992,yes,hamburgian_creswellian,both models agree,
+ahrensburgian ? bromme?,1,several_cultures,0.420,several_cultures,0.772,yes,several_cultures,both models agree,
+"federmesser, late paleodlithic",1,federmesser_azilian,0.990,federmesser_azilian,0.987,yes,federmesser_azilian,both models agree,
+maglemosian,1,mesolithic,0.990,mesolithic,0.992,yes,mesolithic,both models agree,
+early mesolithic [late maglemosian],1,mesolithic,1.000,mesolithic,0.985,yes,mesolithic,both models agree,
+mesolithic [late maglemosian],1,mesolithic,1.000,mesolithic,0.992,yes,mesolithic,both models agree,
+"ahrensburgian ? (single find), bromme?",1,bromme,0.630,several_cultures,0.494,no,several_cultures,third review,names cultures from more than one group: BRO+AHR
+mesolithic / obanian,1,mesolithic,1.000,mesolithic,0.977,yes,mesolithic,both models agree,
+lyngby bijl,1,bromme,1.000,bromme,0.960,yes,bromme,both models agree,
+late palaeolithic????????,1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.979,yes,generic_late_palaeolithic,both models agree,
+late glacial hunters,1,generic_late_palaeolithic,0.690,generic_late_palaeolithic,0.943,yes,generic_late_palaeolithic,both models agree,
+possible hearth without lithic industry (hensbacka?),1,unknown_or_other,0.560,unknown_or_other,0.465,yes,unknown_or_other,both models agree,
+"middle palaeolithic, mousterian",1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.993,yes,earlier_palaeolithic,both models agree,
+middle palaeolithic mode 3,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.972,yes,earlier_palaeolithic,both models agree,
+epipalaeolilthic-magdalenian,1,magdalenian,0.590,magdalenian,0.931,yes,magdalenian,both models agree,
+ancient neolithic,1,neolithic_or_later,0.320,neolithic_or_later,0.952,yes,neolithic_or_later,both models agree,
+(lower) solutrean,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.989,yes,earlier_palaeolithic,both models agree,
+"upper magdalenian, magdalenian",1,magdalenian,0.990,magdalenian,0.993,yes,magdalenian,both models agree,
+evolved epigravettian,1,epigravettian,1.000,epigravettian,0.994,yes,epigravettian,both models agree,
+"protosolutrean, solutrean",1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.989,yes,earlier_palaeolithic,both models agree,
+"final epipalaeolithic, final epmigravettian",1,epigravettian,0.990,epigravettian,0.927,yes,epigravettian,both models agree,
+recent prehistory,1,generic_late_palaeolithic,0.600,unknown_or_other,0.647,no,neolithic_or_later,third review,decided on the label's meaning
+final epipalaeolithic,1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.986,yes,generic_late_palaeolithic,both models agree,
+magdalenian/epimadalenian,1,magdalenian,0.960,magdalenian,0.929,yes,magdalenian,both models agree,
+early gravettian/aurignacian,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.975,yes,earlier_palaeolithic,both models agree,
+epigravettian palaeolithic rock art,1,epigravettian,0.890,epigravettian,0.985,yes,epigravettian,both models agree,
+epigravettian?,1,epigravettian,1.000,epigravettian,0.993,yes,epigravettian,both models agree,
+mesolithic ?,1,mesolithic,0.990,mesolithic,0.989,yes,mesolithic,both models agree,
+late middle neolithic,1,neolithic_or_later,0.640,neolithic_or_later,0.984,yes,neolithic_or_later,both models agree,
+evolved aurignacian,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.963,yes,earlier_palaeolithic,both models agree,
+"gravettian epi, epipalaeolithic, solutrean inf.",1,earlier_palaeolithic,0.950,several_cultures,0.371,no,several_cultures,third review,names cultures from more than one group: EPI+OLD
+aurignacian 5,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.962,yes,earlier_palaeolithic,both models agree,
+late gravettian ?,1,earlier_palaeolithic,0.920,epigravettian,0.502,no,earlier_palaeolithic,third review,decided on the label's meaning
+early gravettian,1,earlier_palaeolithic,0.930,earlier_palaeolithic,0.983,yes,earlier_palaeolithic,both models agree,
+proto-solutrean,1,earlier_palaeolithic,0.960,earlier_palaeolithic,0.970,yes,earlier_palaeolithic,both models agree,
+sauveterrain,1,mesolithic,0.900,mesolithic,0.987,yes,mesolithic,both models agree,
+indifferentiated epipalaeolithic,1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.976,yes,generic_late_palaeolithic,both models agree,
+sauveterroid,1,mesolithic,0.900,mesolithic,0.939,yes,mesolithic,both models agree,
+"epipaleaeolithic, epimagdalenian",1,magdalenian,0.950,magdalenian,0.673,yes,magdalenian,both models agree,
+solutrean749 artefacts not in situ,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.961,yes,earlier_palaeolithic,both models agree,
+early epigravettian,1,epigravettian,1.000,epigravettian,0.995,yes,epigravettian,both models agree,
+"recent epimadalenian, sauveterroid",1,mesolithic,0.330,several_cultures,0.505,no,several_cultures,third review,names cultures from more than one group: MES+MAG
+"upper palaeolithic cave art, msf",1,generic_late_palaeolithic,0.960,generic_late_palaeolithic,0.643,yes,generic_late_palaeolithic,both models agree,
+"early mesolithic, romanellian",1,mesolithic,0.950,epigravettian,0.727,no,several_cultures,third review,names cultures from more than one group: MES+EPI
+"early mesolithic, final epigravettian 5",1,epigravettian,0.680,epigravettian,0.475,yes,several_cultures,third review,both models agreed on epigravettian; changed after a consistency check because the label spans more than one group
+"early mesolithic, final epigravettian 2",1,epigravettian,0.790,several_cultures,0.429,no,several_cultures,third review,names cultures from more than one group: MES+EPI
+"final epigravettian, romanellian",1,epigravettian,0.850,epigravettian,0.974,yes,epigravettian,both models agree,
+epipaleolithic microlaminar,1,federmesser_azilian,0.300,generic_late_palaeolithic,0.963,no,generic_late_palaeolithic,third review,decided on the label's meaning
+epipaleolithic miicrolaminar,1,generic_late_palaeolithic,0.450,generic_late_palaeolithic,0.962,yes,generic_late_palaeolithic,both models agree,
+gravettian iii,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.809,yes,earlier_palaeolithic,both models agree,
+"final azilian, magdalenian",1,magdalenian,0.360,several_cultures,0.824,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"final azilian, madalenian",1,magdalenian,0.510,several_cultures,0.831,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+fiinal late magdalenian,1,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+epipalaoelithic,1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.985,yes,generic_late_palaeolithic,both models agree,
+eppigraettian,1,epigravettian,1.000,epigravettian,0.990,yes,epigravettian,both models agree,
+late middle magdalenian,1,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+epmipalaeolithic,1,generic_late_palaeolithic,0.980,generic_late_palaeolithic,0.971,yes,generic_late_palaeolithic,both models agree,
+"final middle palaeolithic, quina mousterian",1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.961,yes,earlier_palaeolithic,both models agree,
+"late epigravettion, romanellian",1,epigravettian,1.000,epigravettian,0.984,yes,epigravettian,both models agree,
+"late upper palaeolithic, final epigravettian",1,epigravettian,0.980,epigravettian,0.989,yes,epigravettian,both models agree,
+"early mesolithic? late palaeolithic, sauveterrian",1,mesolithic,1.000,mesolithic,0.912,yes,mesolithic,both models agree,
+"solutrean iberique (points a cran), upper solutrean",1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.990,yes,earlier_palaeolithic,both models agree,
+gravettian? magdalenian?,1,earlier_palaeolithic,0.410,several_cultures,0.759,no,several_cultures,third review,names cultures from more than one group: MAG+OLD
+azilian / epipalaeolithic microlaminar,1,federmesser_azilian,0.900,federmesser_azilian,0.945,yes,federmesser_azilian,both models agree,
+"mousterian acheulean tradition a, upper magdalenian",1,magdalenian,0.560,several_cultures,0.613,no,several_cultures,third review,names cultures from more than one group: MAG+OLD
+"mode 1, developped oldowan, no handaxes, no cleavers,",1,unknown_or_other,0.510,unknown_or_other,0.663,yes,unknown_or_other,both models agree,
+sauveterroid? epipalaeolithic microlaminar,1,mesolithic,0.970,mesolithic,0.639,yes,mesolithic,both models agree,
+"azilian, sauveterrian",1,mesolithic,0.680,several_cultures,0.927,no,several_cultures,third review,names cultures from more than one group: MES+FED
+"final magdalenian, early azilian",1,magdalenian,0.450,several_cultures,0.812,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"final upper palaeolithic, azilian",1,federmesser_azilian,0.980,federmesser_azilian,0.981,yes,federmesser_azilian,both models agree,
+"bachokirian, aurignacian, initial upper palaeolithic",1,earlier_palaeolithic,0.980,earlier_palaeolithic,0.957,yes,earlier_palaeolithic,both models agree,
+"final magdalenian, middle magdalenian",1,magdalenian,1.000,magdalenian,0.991,yes,magdalenian,both models agree,
+magdalenien middle,1,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+"upper magdalenian, magdalenian iv",1,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+palaeolithic cave art,1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.942,yes,generic_late_palaeolithic,both models agree,
+"laborian, early upper palaeolithic, aurignacian? typical aurignacian",1,earlier_palaeolithic,0.740,earlier_palaeolithic,0.658,yes,several_cultures,third review,both models agreed on earlier_palaeolithic; changed after a consistency check because the label spans more than one group
+"aurignacian and mousterian, aurignacian",1,earlier_palaeolithic,0.990,earlier_palaeolithic,0.982,yes,earlier_palaeolithic,both models agree,
+final middle magdalenian,1,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+"upper palaeolithic, aurignacian",1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.977,yes,earlier_palaeolithic,both models agree,
+"magdalenian iii, lower cantabrian magdalenian",1,magdalenian,1.000,magdalenian,0.989,yes,magdalenian,both models agree,
+magddaelnnian,1,magdalenian,0.980,magdalenian,0.994,yes,magdalenian,both models agree,
+rock art,1,unknown_or_other,0.520,generic_late_palaeolithic,0.564,no,generic_late_palaeolithic,third review,decided on the label's meaning
+occupation by carnivores,1,unknown_or_other,0.880,unknown_or_other,0.953,yes,unknown_or_other,both models agree,
+azilian ?,1,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+azilian iii,1,federmesser_azilian,1.000,federmesser_azilian,0.985,yes,federmesser_azilian,both models agree,
+azilian i,1,federmesser_azilian,1.000,federmesser_azilian,0.992,yes,federmesser_azilian,both models agree,
+paleolithique final,1,generic_late_palaeolithic,0.980,generic_late_palaeolithic,0.993,yes,generic_late_palaeolithic,both models agree,
+magdalenian iv lower?,1,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+upper magdaleian?,1,magdalenian,0.900,magdalenian,0.995,yes,magdalenian,both models agree,
+classical azilian,1,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+middle-upper magadalenian,1,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+middle and upper magadalenian,1,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+"?mousterian, chatelperronian",1,earlier_palaeolithic,0.860,earlier_palaeolithic,0.876,yes,earlier_palaeolithic,both models agree,
+tcz ?,1,unknown_or_other,0.850,unknown_or_other,0.829,yes,unknown_or_other,both models agree,
+magdalenian iv,1,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+middle to late magdalenian,1,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+contaminated ?,1,unknown_or_other,0.930,unknown_or_other,0.969,yes,unknown_or_other,both models agree,
+aurignacian iii,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.978,yes,earlier_palaeolithic,both models agree,
+mesolithic [asturian],1,mesolithic,1.000,mesolithic,0.989,yes,mesolithic,both models agree,
+upper magdalenian/azilian,1,federmesser_azilian,0.420,several_cultures,0.864,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"lower magdalenian, cantabrian",1,magdalenian,1.000,magdalenian,0.988,yes,magdalenian,both models agree,
+solutrean/magdalenian,1,several_cultures,0.490,several_cultures,0.693,yes,several_cultures,both models agree,
+"bouverien, late palaeolithic",1,generic_late_palaeolithic,0.620,generic_late_palaeolithic,0.676,yes,generic_late_palaeolithic,both models agree,
+indeferentiated magdalenian,1,magdalenian,0.930,magdalenian,0.988,yes,magdalenian,both models agree,
+magdalenian languedocien,1,magdalenian,0.990,magdalenian,0.975,yes,magdalenian,both models agree,
+azilian tradition,1,federmesser_azilian,1.000,federmesser_azilian,0.994,yes,federmesser_azilian,both models agree,
+"bouverian, recent epigravettian",1,epigravettian,0.860,epigravettian,0.955,yes,epigravettian,both models agree,
+aurignacian lower/protoaurignacian/ primitive aurignacian/ initail aurignacian,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.987,yes,earlier_palaeolithic,both models agree,
+upper salpetrian,1,unknown_or_other,0.170,unknown_or_other,0.450,yes,unknown_or_other,both models agree,
+salpetrien,1,unknown_or_other,0.280,magdalenian,0.358,no,earlier_palaeolithic,third review,decided on the label's meaning
+upper magdelenian with harpoons,1,magdalenian,1.000,magdalenian,0.990,yes,magdalenian,both models agree,
+"salpetrian, salpetrian tardisolutrean",1,earlier_palaeolithic,0.800,magdalenian,0.414,no,earlier_palaeolithic,third review,decided on the label's meaning
+"upper magdalenian, tardigravettian, magdalenian via",1,magdalenian,0.730,several_cultures,0.613,no,several_cultures,third review,names cultures from more than one group: EPI+MAG
+romanellien azilian,1,federmesser_azilian,1.000,several_cultures,0.576,no,several_cultures,third review,names cultures from more than one group: EPI+FED
+"romanellian middle, epipalaeolithic",1,generic_late_palaeolithic,0.510,epigravettian,0.887,no,epigravettian,third review,decided on the label's meaning
+"romanellian, azilian, epipalaeolithic",1,federmesser_azilian,0.810,several_cultures,0.663,no,several_cultures,third review,names cultures from more than one group: EPI+FED
+egf2,1,unknown_or_other,0.510,unknown_or_other,0.287,yes,unknown_or_other,both models agree,
+middle magdalenian iv/v,1,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+"palaeolithic rock art, magdalenian",1,magdalenian,0.960,magdalenian,0.966,yes,magdalenian,both models agree,
+final epigravettian.,1,epigravettian,1.000,epigravettian,0.994,yes,epigravettian,both models agree,
+"sauveterrian, mesolithic",1,mesolithic,1.000,mesolithic,0.993,yes,mesolithic,both models agree,
+"middle palaeolithic, unspecified",1,unknown_or_other,0.900,earlier_palaeolithic,0.969,no,earlier_palaeolithic,third review,decided on the label's meaning
+upper palaeolithic azilian,1,federmesser_azilian,1.000,federmesser_azilian,0.984,yes,federmesser_azilian,both models agree,
+solutrean upper,1,earlier_palaeolithic,0.990,earlier_palaeolithic,0.979,yes,earlier_palaeolithic,both models agree,
+tcz (c. 16 a 15 (montclusien a trapezes symetrique),1,unknown_or_other,0.300,mesolithic,0.828,no,mesolithic,third review,decided on the label's meaning
+lower/middle magdalenian,1,magdalenian,1.000,magdalenian,0.979,yes,magdalenian,both models agree,
+magdalenien final,1,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+late palaeolithic/epipalaeolithic,1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.992,yes,generic_late_palaeolithic,both models agree,
+"epipalaeolithic, laborien ancien",1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.975,yes,ahrensburgian_swiderian,both models agree,
+early magdalenian [a raclettes] badegoulian,1,magdalenian,0.990,magdalenian,0.833,yes,magdalenian,both models agree,
+"lower (?) azilian, initial magdalenian, hiatus, azilian1",1,several_cultures,0.530,several_cultures,0.666,yes,several_cultures,both models agree,
+[azilien],1,federmesser_azilian,1.000,federmesser_azilian,0.995,yes,federmesser_azilian,both models agree,
+laborian?,1,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.984,yes,ahrensburgian_swiderian,both models agree,
+epipaleolitic,1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.987,yes,generic_late_palaeolithic,both models agree,
+"valorguien, azilian",1,federmesser_azilian,1.000,federmesser_azilian,0.941,yes,federmesser_azilian,both models agree,
+magdalenian iii-iv,1,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+perigordian,1,earlier_palaeolithic,0.800,earlier_palaeolithic,0.942,yes,earlier_palaeolithic,both models agree,
+"gravettian final (protomagdalenian"") / perigordien vii""",1,earlier_palaeolithic,0.680,earlier_palaeolithic,0.794,yes,earlier_palaeolithic,both models agree,
+middle palaeolithi,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.981,yes,earlier_palaeolithic,both models agree,
+lower neolithic,1,neolithic_or_later,0.450,neolithic_or_later,0.894,yes,neolithic_or_later,both models agree,
+old mesolithic,1,mesolithic,0.910,mesolithic,0.913,yes,mesolithic,both models agree,
+aurignacian iv gravettian,1,earlier_palaeolithic,0.950,earlier_palaeolithic,0.929,yes,earlier_palaeolithic,both models agree,
+magdalenian v,1,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+magdalenian-azilian,1,federmesser_azilian,0.910,several_cultures,0.895,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+upper ? magdalenian,1,magdalenian,1.000,magdalenian,0.985,yes,magdalenian,both models agree,
+"magdalenian,badegoulian",1,magdalenian,0.810,magdalenian,0.777,yes,magdalenian,both models agree,
+indirect,1,unknown_or_other,0.720,unknown_or_other,0.684,yes,unknown_or_other,both models agree,
+"magdalenian final, upper magdalenian",1,magdalenian,1.000,magdalenian,0.994,yes,magdalenian,both models agree,
+final palaeolithic/eipalaeolithic,1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.986,yes,generic_late_palaeolithic,both models agree,
+final palaeolithic/ epipalaeolithic,1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.988,yes,generic_late_palaeolithic,both models agree,
+epipale,1,generic_late_palaeolithic,0.890,generic_late_palaeolithic,0.926,yes,generic_late_palaeolithic,both models agree,
+tci+tcz,1,unknown_or_other,0.510,unknown_or_other,0.190,yes,unknown_or_other,both models agree,
+"upper azilian, epipalaeolithic, magdalenian",1,federmesser_azilian,0.880,several_cultures,0.782,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"epipalaeolithic, ancient mesolithic, younger dryas industry",1,generic_late_palaeolithic,0.640,generic_late_palaeolithic,0.684,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+"epipalaeolithic, ancient mesolithic",1,generic_late_palaeolithic,0.550,generic_late_palaeolithic,0.584,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+middle mesolthic,1,mesolithic,1.000,mesolithic,0.985,yes,mesolithic,both models agree,
+a mixture of palaolithic and later pre- and proto-historic artefacts,1,unknown_or_other,0.370,unknown_or_other,0.783,yes,unknown_or_other,both models agree,
+adriatic tardigravettian,1,epigravettian,0.930,epigravettian,0.977,yes,epigravettian,both models agree,
+magdalenain,1,magdalenian,0.990,magdalenian,0.992,yes,magdalenian,both models agree,
+"early mesolithic , sauveterrian",1,mesolithic,1.000,mesolithic,0.992,yes,mesolithic,both models agree,
+solutrean -badegoulian,1,earlier_palaeolithic,0.990,earlier_palaeolithic,0.977,yes,earlier_palaeolithic,both models agree,
+dryas,1,generic_late_palaeolithic,0.530,generic_late_palaeolithic,0.599,yes,generic_late_palaeolithic,both models agree,
+allerod,1,federmesser_azilian,1.000,federmesser_azilian,0.492,yes,federmesser_azilian,both models agree,
+suveterrian,1,mesolithic,0.990,mesolithic,0.984,yes,mesolithic,both models agree,
+mesolithic [sauveterrian with triangles and microburins],1,mesolithic,1.000,mesolithic,0.991,yes,mesolithic,both models agree,
+"upper magdalenian, magdalenian v",1,magdalenian,1.000,magdalenian,0.996,yes,magdalenian,both models agree,
+below epi-gravettian,1,epigravettian,0.870,epigravettian,0.641,yes,epigravettian,both models agree,
+final middle palaeolithic,1,earlier_palaeolithic,0.990,earlier_palaeolithic,0.823,yes,earlier_palaeolithic,both models agree,
+"magdalenian, middle magdalenian",1,magdalenian,0.990,magdalenian,0.996,yes,magdalenian,both models agree,
+"magdalenian-azilian, upper magdalenian",1,magdalenian,0.780,magdalenian,0.551,yes,several_cultures,third review,both models agreed on magdalenian; changed after a consistency check because the label spans more than one group
+middle (?) solutrean,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.984,yes,earlier_palaeolithic,both models agree,
+chatelperronian,1,unknown_or_other,0.530,earlier_palaeolithic,0.950,no,earlier_palaeolithic,third review,decided on the label's meaning
+magdalenian with navettes,1,magdalenian,1.000,magdalenian,0.985,yes,magdalenian,both models agree,
+middle magdalenian a navette,1,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+"tci, 4eme phase occupation",1,unknown_or_other,0.290,unknown_or_other,0.781,yes,unknown_or_other,both models agree,
+"gravettian, gravettian iii",1,earlier_palaeolithic,0.990,earlier_palaeolithic,0.954,yes,earlier_palaeolithic,both models agree,
+"earmy mesolithic, maglemosian",1,mesolithic,1.000,mesolithic,0.986,yes,mesolithic,both models agree,
+recent / final mesolithic,1,mesolithic,0.990,mesolithic,0.974,yes,mesolithic,both models agree,
+"epipalaeolithic, late azilian",1,federmesser_azilian,1.000,federmesser_azilian,0.974,yes,federmesser_azilian,both models agree,
+[middle mesolithic],1,mesolithic,0.980,mesolithic,0.987,yes,mesolithic,both models agree,
+azlian,1,federmesser_azilian,0.990,federmesser_azilian,0.986,yes,federmesser_azilian,both models agree,
+[azilian],1,federmesser_azilian,1.000,federmesser_azilian,0.995,yes,federmesser_azilian,both models agree,
+"gravettian, rayssian",1,earlier_palaeolithic,0.970,earlier_palaeolithic,0.972,yes,earlier_palaeolithic,both models agree,
+aurignacian ii,1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.988,yes,earlier_palaeolithic,both models agree,
+aurignacian? magdalenian?,1,earlier_palaeolithic,0.480,several_cultures,0.773,no,several_cultures,third review,names cultures from more than one group: MAG+OLD
+mesolithic beuronien c,1,mesolithic,1.000,mesolithic,0.992,yes,mesolithic,both models agree,
+solutrean lower,1,earlier_palaeolithic,0.990,earlier_palaeolithic,0.990,yes,earlier_palaeolithic,both models agree,
+szeletian,1,unknown_or_other,0.480,earlier_palaeolithic,0.919,no,earlier_palaeolithic,third review,decided on the label's meaning
+mesolithic beuronian c?,1,mesolithic,1.000,mesolithic,0.992,yes,mesolithic,both models agree,
+mesolithic [late mesolithic],1,mesolithic,1.000,mesolithic,0.991,yes,mesolithic,both models agree,
+early(?) magdalenian,1,magdalenian,1.000,magdalenian,0.981,yes,magdalenian,both models agree,
+"late gravettian, pavlovian",1,earlier_palaeolithic,0.990,earlier_palaeolithic,0.908,yes,earlier_palaeolithic,both models agree,
+nd,1,unknown_or_other,0.890,unknown_or_other,0.667,yes,unknown_or_other,both models agree,
+middle palaeolithic (oly faunal remains),1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.965,yes,earlier_palaeolithic,both models agree,
+"aurignacian ii, aurignacian? magdalenian ? gravettian?",1,earlier_palaeolithic,0.970,several_cultures,0.421,no,several_cultures,third review,names cultures from more than one group: MAG+OLD
+last gravettian,1,earlier_palaeolithic,0.880,epigravettian,0.763,no,earlier_palaeolithic,third review,decided on the label's meaning
+"late upper palaeolithic, shouldered point horizon, late gravettian",1,earlier_palaeolithic,1.000,epigravettian,0.673,no,earlier_palaeolithic,third review,decided on the label's meaning
+"lower layer (kaufertsberg 1),magdalenian v,?",1,magdalenian,0.990,magdalenian,0.975,yes,magdalenian,both models agree,
+"upper palaeolithic, magdalenian, epigravettian",1,epigravettian,0.680,several_cultures,0.919,no,several_cultures,third review,names cultures from more than one group: EPI+MAG
+magdalenian v (2 layers) above middle? upper palaeolithic,1,magdalenian,0.990,magdalenian,0.954,yes,magdalenian,both models agree,
+early maglemosian,1,mesolithic,1.000,mesolithic,0.990,yes,mesolithic,both models agree,
+magadalenian,1,magdalenian,0.970,magdalenian,0.992,yes,magdalenian,both models agree,
+terminal paleolithic,1,generic_late_palaeolithic,0.900,generic_late_palaeolithic,0.977,yes,generic_late_palaeolithic,both models agree,
+"upper palaeolithic, late palaeolithic",1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.986,yes,generic_late_palaeolithic,both models agree,
+hamburgian et meso,1,hamburgian_creswellian,0.860,several_cultures,0.785,no,several_cultures,third review,names cultures from more than one group: MES+HAM
+magdalenian/azilian,1,several_cultures,0.730,several_cultures,0.915,yes,several_cultures,both models agree,
+shpan culture,1,unknown_or_other,0.400,unknown_or_other,0.701,yes,unknown_or_other,both models agree,
+aurignacian/micoquian,1,earlier_palaeolithic,0.810,earlier_palaeolithic,0.970,yes,earlier_palaeolithic,both models agree,
+evolved aurignacian (krems-dufour facies),1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.978,yes,earlier_palaeolithic,both models agree,
+"the? upper palaeolithic thickness? upper siuren culure, the final palaeolithic one-shanrobien (eastern azilian)",1,federmesser_azilian,0.990,federmesser_azilian,0.701,yes,generic_late_palaeolithic,third review,"both models agreed on federmesser_azilian; changed on spot check (a Crimean site layer, not a named culture)"
+"final palaeolithic, late palaeolithic",1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.991,yes,generic_late_palaeolithic,both models agree,
+early neolithic late neolithic,1,neolithic_or_later,0.920,neolithic_or_later,0.981,yes,neolithic_or_later,both models agree,
+late palaeolithic late neolithic,1,generic_late_palaeolithic,0.640,generic_late_palaeolithic,0.470,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+withpotery,1,neolithic_or_later,0.300,neolithic_or_later,0.815,yes,neolithic_or_later,both models agree,
+upper epigravettian ?,1,epigravettian,1.000,epigravettian,0.992,yes,epigravettian,both models agree,
+late gravettian,1,earlier_palaeolithic,0.900,epigravettian,0.543,no,earlier_palaeolithic,third review,decided on the label's meaning
+upper palaeolithic - gravettian,1,earlier_palaeolithic,0.980,earlier_palaeolithic,0.978,yes,earlier_palaeolithic,both models agree,
+"middle palaeolithic, keilmessergruppen, micoquian",1,earlier_palaeolithic,1.000,earlier_palaeolithic,0.983,yes,earlier_palaeolithic,both models agree,
+upper palaeolilthic,1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.987,yes,generic_late_palaeolithic,both models agree,
+"kokorevo, upper palaeolithic",1,generic_late_palaeolithic,0.350,generic_late_palaeolithic,0.463,yes,generic_late_palaeolithic,both models agree,
+"art: camel on ammuth tuskj, late sartanian, upper palaeoloithic",1,generic_late_palaeolithic,0.850,generic_late_palaeolithic,0.908,yes,generic_late_palaeolithic,both models agree,
+artefacts including bones of reindeer and bison (concentrations 2 and 5),1,generic_late_palaeolithic,0.250,unknown_or_other,0.490,no,unknown_or_other,third review,decided on the label's meaning
+middle mesolithic,1,mesolithic,0.950,mesolithic,0.986,yes,mesolithic,both models agree,
+"late palaeolithic, western blade technology",1,generic_late_palaeolithic,0.730,generic_late_palaeolithic,0.833,yes,generic_late_palaeolithic,both models agree,
+early mesoloithic,1,mesolithic,0.990,mesolithic,0.985,yes,mesolithic,both models agree,
+"fosna, komsa, western blade technology",1,mesolithic,0.450,mesolithic,0.625,yes,mesolithic,both models agree,
+"late palaeolithic, western blade technolgy",1,generic_late_palaeolithic,0.370,generic_late_palaeolithic,0.777,yes,generic_late_palaeolithic,both models agree,
+"fosna, komsa",1,unknown_or_other,0.300,mesolithic,0.639,no,mesolithic,third review,decided on the label's meaning
+"azilian, sauveterrien, sauveterroid?, epipalaeolithic microlaminar, magdalenian",1,several_cultures,0.630,several_cultures,0.790,yes,several_cultures,both models agree,
+"palaeolithic, upper, allerd",1,federmesser_azilian,0.570,generic_late_palaeolithic,0.819,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"magdalenian, ahrensburgian",1,several_cultures,0.930,several_cultures,0.946,yes,several_cultures,both models agree,
+ahrensburgian/ pb em,1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.944,yes,ahrensburgian_swiderian,both models agree,
+"federmesser, ahrensburgian?",1,several_cultures,0.630,several_cultures,0.871,yes,several_cultures,both models agree,
+federmesser assemblage with creswellian-like featues,1,federmesser_azilian,0.910,federmesser_azilian,0.881,yes,federmesser_azilian,both models agree,
+tjongerien,1,federmesser_azilian,1.000,federmesser_azilian,0.991,yes,federmesser_azilian,both models agree,
+culture?,1,unknown_or_other,0.790,unknown_or_other,0.960,yes,unknown_or_other,both models agree,
+"ahrensburgian, atypical, epiahrensburgian",1,mesolithic,0.450,ahrensburgian_swiderian,0.817,no,ahrensburgian_swiderian,third review,decided on the label's meaning
+ahrensburgian/pb em,1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.890,yes,ahrensburgian_swiderian,both models agree,
+(epi)ahrensburgian,1,mesolithic,0.910,mesolithic,0.491,yes,mesolithic,both models agree,
+"federmesser assemblage with creswellian-like featues, palaeolithic, final",1,federmesser_azilian,0.990,federmesser_azilian,0.894,yes,federmesser_azilian,both models agree,
+"tjongerian, cresswello-",1,federmesser_azilian,0.600,several_cultures,0.641,no,federmesser_azilian,third review,decided on the label's meaning
+"federmesser, early, palaeolithic, final",1,federmesser_azilian,1.000,federmesser_azilian,0.981,yes,federmesser_azilian,both models agree,
+"magdalenian, epimagdalenian (layer 10)",1,magdalenian,0.990,magdalenian,0.940,yes,magdalenian,both models agree,
+magdalenian and epimagdalenian,1,magdalenian,0.870,magdalenian,0.919,yes,magdalenian,both models agree,
+magdalenian (too old?),1,magdalenian,0.880,magdalenian,0.964,yes,magdalenian,both models agree,
+"ahrensburgian ?, brommean?",1,bromme,0.300,several_cultures,0.718,no,several_cultures,third review,names cultures from more than one group: BRO+AHR
+"ahrensburgian, brommean, federmesser",1,several_cultures,0.520,several_cultures,0.949,yes,several_cultures,both models agree,
+several large tanged points have been collected,1,bromme,0.930,bromme,0.912,yes,bromme,both models agree,
+lbt,1,unknown_or_other,0.430,ahrensburgian_swiderian,0.839,no,ahrensburgian_swiderian,third review,decided on the label's meaning
+"federmesser bromme, ahrensburgian",1,several_cultures,0.830,several_cultures,0.924,yes,several_cultures,both models agree,
+"azilian, early, magdalenian, final",1,federmesser_azilian,0.650,several_cultures,0.624,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+final palaeolithic (long blade site) late laborian,1,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.973,yes,ahrensburgian_swiderian,both models agree,
+"epigravettian, early laborian ?",1,ahrensburgian_swiderian,0.680,several_cultures,0.685,no,several_cultures,third review,names cultures from more than one group: EPI+AHR
+"federmesser, final palaeolithic (long blade site)",1,ahrensburgian_swiderian,0.480,federmesser_azilian,0.606,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"magdalenian, azilian, final paleolithic",1,several_cultures,0.760,several_cultures,0.894,yes,several_cultures,both models agree,
+azilian early & recent,1,federmesser_azilian,1.000,federmesser_azilian,0.994,yes,federmesser_azilian,both models agree,
+"laborian, sauveterrian",1,ahrensburgian_swiderian,0.470,several_cultures,0.915,no,several_cultures,third review,names cultures from more than one group: MES+AHR
+"magdalenian middle , upper",1,magdalenian,1.000,magdalenian,0.996,yes,magdalenian,both models agree,
+"early azilian, late azilian",1,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+magdalenian middle/upper,1,magdalenian,1.000,magdalenian,0.996,yes,magdalenian,both models agree,
+"magdalenian lower, middle, upper",1,magdalenian,1.000,magdalenian,0.989,yes,magdalenian,both models agree,
+"epigravettian, early azilian ?",1,epigravettian,0.960,several_cultures,0.650,no,several_cultures,third review,names cultures from more than one group: EPI+FED
+laborian-sauveterrian,1,ahrensburgian_swiderian,0.960,several_cultures,0.870,no,several_cultures,third review,names cultures from more than one group: MES+AHR
+"azilian, sauvetterrian",1,mesolithic,0.590,several_cultures,0.910,no,several_cultures,third review,names cultures from more than one group: MES+FED
+"magdalenian, undifferentiated",1,magdalenian,1.000,magdalenian,0.990,yes,magdalenian,both models agree,
+"magdalenian upper, azilian",1,federmesser_azilian,0.410,several_cultures,0.844,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"azilian, late, azilian, early,",1,federmesser_azilian,1.000,federmesser_azilian,0.991,yes,federmesser_azilian,both models agree,
+"magdalenian, upper, azilian, laborian",1,several_cultures,0.600,several_cultures,0.917,yes,several_cultures,both models agree,
+"magdalenian,, middle, laborian",1,ahrensburgian_swiderian,0.470,several_cultures,0.845,no,several_cultures,third review,names cultures from more than one group: MAG+AHR
+"azilian, federmesser, belloisian",1,ahrensburgian_swiderian,0.540,several_cultures,0.876,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+azilian early,1,federmesser_azilian,1.000,federmesser_azilian,0.992,yes,federmesser_azilian,both models agree,
+"magdalenian, late, sauveterrian",1,mesolithic,0.750,several_cultures,0.828,no,several_cultures,third review,names cultures from more than one group: MES+MAG
+belloisien,1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.987,yes,ahrensburgian_swiderian,both models agree,
+"federmessergruppen, belloisian",1,ahrensburgian_swiderian,0.800,several_cultures,0.837,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"azilian, belloisian",1,ahrensburgian_swiderian,0.720,several_cultures,0.899,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"magdalenian, midddle",1,magdalenian,0.990,magdalenian,0.995,yes,magdalenian,both models agree,
+"azilian, late,",1,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+"magdalenian, palaeolithic rock art",1,magdalenian,0.770,magdalenian,0.973,yes,magdalenian,both models agree,
+"late epigravettian, terminal epigravettian",1,epigravettian,1.000,epigravettian,0.992,yes,epigravettian,both models agree,
+"magdalenian, middle/upper",1,magdalenian,1.000,magdalenian,0.995,yes,magdalenian,both models agree,
+"magdalenian, upper azilian, laborian",1,several_cultures,0.930,several_cultures,0.950,yes,several_cultures,both models agree,
+"azilian, sauvetterian, magdalenian, final",1,federmesser_azilian,0.380,several_cultures,0.880,no,several_cultures,third review,names cultures from more than one group: MES+MAG+FED
+late azilian/late laborian,1,ahrensburgian_swiderian,0.730,several_cultures,0.897,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"magdalenian, azilian, sauveterrian",1,several_cultures,0.560,several_cultures,0.964,yes,several_cultures,both models agree,
+"azilian, recent",1,federmesser_azilian,1.000,federmesser_azilian,0.992,yes,federmesser_azilian,both models agree,
+"magdalenian, upper, middle",1,magdalenian,0.980,magdalenian,0.993,yes,magdalenian,both models agree,
+"azilian, late paleolithic",1,federmesser_azilian,1.000,federmesser_azilian,0.986,yes,federmesser_azilian,both models agree,
+"azilian, final",1,federmesser_azilian,1.000,federmesser_azilian,0.983,yes,federmesser_azilian,both models agree,
+"azilian, magdalenian, magdalenian, final",1,magdalenian,0.490,several_cultures,0.669,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+federmeser,1,federmesser_azilian,0.990,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+"azilian, azilian, recent, magdalenian, upper",1,federmesser_azilian,0.990,federmesser_azilian,0.418,yes,several_cultures,third review,both models agreed on federmesser_azilian; changed after a consistency check because the label spans more than one group
+"azilian, recent, magdalenian, upper, laborian",1,ahrensburgian_swiderian,0.690,several_cultures,0.907,no,several_cultures,third review,names cultures from more than one group: MAG+FED+AHR
+"sauveterrian, final palaeolithic",1,mesolithic,0.960,mesolithic,0.915,yes,mesolithic,both models agree,
+late laborian?,1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.986,yes,ahrensburgian_swiderian,both models agree,
+azilian? epigravettian?,1,several_cultures,0.400,several_cultures,0.884,yes,several_cultures,both models agree,
+late and final palaeolithic,1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.987,yes,generic_late_palaeolithic,both models agree,
+"azilian, spatpalaolithikum",1,federmesser_azilian,0.620,federmesser_azilian,0.970,yes,federmesser_azilian,both models agree,
+late palaeolithic - allerd and possibly younger dryas,1,generic_late_palaeolithic,0.550,generic_late_palaeolithic,0.961,yes,generic_late_palaeolithic,both models agree,
+early and late allerd and younger dryas,1,federmesser_azilian,0.310,generic_late_palaeolithic,0.769,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"ahrensburgian (la 121), ahrensburgian, early (la 123), federmesser, early (la 120a)",1,ahrensburgian_swiderian,0.960,several_cultures,0.664,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+ii: azilien ancien/ fruhesbzw. mittleres allerod,1,federmesser_azilian,0.990,federmesser_azilian,0.989,yes,federmesser_azilian,both models agree,
+"spatpalaolithikum, final palaeolithic",1,generic_late_palaeolithic,0.980,generic_late_palaeolithic,0.991,yes,generic_late_palaeolithic,both models agree,
+federmesser- inventar oberhalb laacher seevulkan- ablagerungen um 10850 v. chr,1,federmesser_azilian,0.990,federmesser_azilian,0.981,yes,federmesser_azilian,both models agree,
+"ahrensburgian, mesolithic, early",1,ahrensburgian_swiderian,0.450,ahrensburgian_swiderian,0.793,yes,several_cultures,third review,both models agreed on ahrensburgian_swiderian; changed after a consistency check because the label spans more than one group
+"federmesser (i), magdalenian (ix)",1,several_cultures,0.480,federmesser_azilian,0.493,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+federmesser/ahrensburgian/early mesolithic,1,several_cultures,0.740,several_cultures,0.934,yes,several_cultures,both models agree,
+federmesser (borneck-west,1,federmesser_azilian,1.000,federmesser_azilian,0.967,yes,federmesser_azilian,both models agree,
+"bromme, ahrenburgian?, federmesser?",1,several_cultures,0.560,several_cultures,0.843,yes,several_cultures,both models agree,
+"final palaeolithic, younger dryas",1,generic_late_palaeolithic,0.540,generic_late_palaeolithic,0.934,yes,generic_late_palaeolithic,both models agree,
+ahrensburger,1,ahrensburgian_swiderian,0.950,ahrensburgian_swiderian,0.990,yes,ahrensburgian_swiderian,both models agree,
+"allerd (palynology, ams)",1,federmesser_azilian,0.860,unknown_or_other,0.649,no,generic_late_palaeolithic,third review,decided on the label's meaning
+ahrensburgien/,1,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.976,yes,ahrensburgian_swiderian,both models agree,
+federmesser/early mesolithic/late mesolithic/neolithic,1,federmesser_azilian,0.720,several_cultures,0.839,no,several_cultures,third review,names cultures from more than one group: MES+FED+NEO
+"final palaeolithic,",1,generic_late_palaeolithic,0.950,generic_late_palaeolithic,0.993,yes,generic_late_palaeolithic,both models agree,
+final palaeolithic/earliest mesolithic,1,mesolithic,0.640,generic_late_palaeolithic,0.790,no,several_cultures,third review,names cultures from more than one group: MES+GEN
+"ahrensburgien, lyngby points",1,ahrensburgian_swiderian,0.490,several_cultures,0.488,no,several_cultures,third review,names cultures from more than one group: BRO+AHR
+"federmesser, lyngby points",1,bromme,0.950,several_cultures,0.870,no,several_cultures,third review,names cultures from more than one group: FED+BRO
+"bromme, federmesser",1,federmesser_azilian,0.360,several_cultures,0.935,no,several_cultures,third review,names cultures from more than one group: FED+BRO
+spates jungpalaolithikum or spatpalaolithikum,1,generic_late_palaeolithic,0.900,generic_late_palaeolithic,0.976,yes,generic_late_palaeolithic,both models agree,
+"final palaeolithic, atzenhofer gruppe",1,generic_late_palaeolithic,0.930,generic_late_palaeolithic,0.714,yes,generic_late_palaeolithic,both models agree,
+einzelnes fragment ruckenspitze,1,federmesser_azilian,0.990,federmesser_azilian,0.913,yes,federmesser_azilian,both models agree,
+"ahrensburgian, palaeolithic, final",1,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.987,yes,ahrensburgian_swiderian,both models agree,
+"final magdalenian, endpalaolithikum",1,magdalenian,0.990,magdalenian,0.960,yes,magdalenian,both models agree,
+"final palaeolithic, late magdalenian, endpalaolithikum",1,magdalenian,0.800,magdalenian,0.906,yes,magdalenian,both models agree,
+federmesser / ahrensburgian,1,several_cultures,0.490,several_cultures,0.925,yes,several_cultures,both models agree,
+late or final magdalenian,1,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+"federmesser, ahrensburgian, lyngby-point",1,several_cultures,0.350,several_cultures,0.887,yes,several_cultures,both models agree,
+federmesser/mesolithic/neolithic,1,federmesser_azilian,0.500,several_cultures,0.905,no,several_cultures,third review,names cultures from more than one group: MES+FED+NEO
+federmesser/late mesolithic/neolithic,1,federmesser_azilian,0.550,several_cultures,0.757,no,several_cultures,third review,names cultures from more than one group: MES+FED+NEO
+federmesser/epilaborien/early mesolithic,1,federmesser_azilian,0.470,several_cultures,0.883,no,several_cultures,third review,names cultures from more than one group: MES+FED+AHR
+"late palaeolithic, younger dryas",1,ahrensburgian_swiderian,0.560,generic_late_palaeolithic,0.914,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"ruckenspitzenkreis, late palaeolithic",1,federmesser_azilian,0.830,federmesser_azilian,0.978,yes,federmesser_azilian,both models agree,
+"transition spatpalaolithikum-mesolithikum, spatpalaolithikum vermischt mit fruhmesolithikum",1,generic_late_palaeolithic,0.300,generic_late_palaeolithic,0.662,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+final magdalenian or late palaeolithic,1,magdalenian,0.930,magdalenian,0.877,yes,magdalenian,both models agree,
+late/final magdalenian or late palaeolithic,1,magdalenian,0.890,magdalenian,0.883,yes,magdalenian,both models agree,
+"late palaeolithic, endpalaolithikum, spatpalaolithikum",1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.991,yes,generic_late_palaeolithic,both models agree,
+younger dryas,1,generic_late_palaeolithic,0.290,generic_late_palaeolithic,0.622,yes,generic_late_palaeolithic,both models agree,
+ahrensburgian without tanged points,1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.897,yes,ahrensburgian_swiderian,both models agree,
+final magdalenian (ca. 14.000-13500 calbp),1,magdalenian,1.000,magdalenian,0.992,yes,magdalenian,both models agree,
+final pal./federmesser,1,federmesser_azilian,1.000,federmesser_azilian,0.969,yes,federmesser_azilian,both models agree,
+lyngby-type antler artefact,1,bromme,1.000,bromme,0.944,yes,bromme,both models agree,
+"federmesser (la 37), ahrensburger (la 2",1,several_cultures,0.430,several_cultures,0.793,yes,several_cultures,both models agree,
+"palaeolithic, upper, magdalenian",1,magdalenian,0.990,magdalenian,0.991,yes,magdalenian,both models agree,
+"beuronien b, spatpalaolithikum mixed with fruhmesolithikum",1,mesolithic,0.860,mesolithic,0.823,yes,mesolithic,both models agree,
+"federmesser, maybe one ahrensburg tang point",1,federmesser_azilian,0.960,federmesser_azilian,0.896,yes,federmesser_azilian,both models agree,
+"late or final palaeolithic, palaeolithic",1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.987,yes,generic_late_palaeolithic,both models agree,
+spitze,1,hamburgian_creswellian,0.230,federmesser_azilian,0.865,no,unknown_or_other,third review,decided on the label's meaning
+"widerhakenspitze, keine ruckenspitzen",1,federmesser_azilian,0.570,magdalenian,0.527,no,unknown_or_other,third review,decided on the label's meaning
+epilaborien,1,ahrensburgian_swiderian,0.370,ahrensburgian_swiderian,0.948,yes,ahrensburgian_swiderian,both models agree,
+federmesser/ahrensburgian (with fragment of barbed point),1,federmesser_azilian,0.570,several_cultures,0.861,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"hamburgian, classic",1,hamburgian_creswellian,1.000,hamburgian_creswellian,0.996,yes,hamburgian_creswellian,both models agree,
+federmesser/neolithic,1,several_cultures,0.430,several_cultures,0.522,yes,several_cultures,both models agree,
+spates jungpalaolithikum und epipalaolithikum,1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.982,yes,generic_late_palaeolithic,both models agree,
+"11040 +/-220 & 11460 +/- 100 (baales & street 1996, 287) / ii: federmesser",1,federmesser_azilian,1.000,federmesser_azilian,0.988,yes,federmesser_azilian,both models agree,
+"spatpalaolithikum, spatpalaolithikum",1,generic_late_palaeolithic,0.980,generic_late_palaeolithic,0.989,yes,generic_late_palaeolithic,both models agree,
+"epipalaolithikum, endpalaolithikum",1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.992,yes,generic_late_palaeolithic,both models agree,
+federmesser abp,1,federmesser_azilian,1.000,federmesser_azilian,0.992,yes,federmesser_azilian,both models agree,
+"1 federmesser, 1 zonhovenspitze",1,federmesser_azilian,0.980,federmesser_azilian,0.890,yes,federmesser_azilian,both models agree,
+federmesser/ahrensburgian in fupunet,1,several_cultures,0.540,several_cultures,0.857,yes,several_cultures,both models agree,
+federmesser/ahrenburgian,1,several_cultures,0.530,several_cultures,0.871,yes,several_cultures,both models agree,
+"mesolithikum, spat- bis endpalaolithikum",1,mesolithic,0.430,generic_late_palaeolithic,0.625,no,several_cultures,third review,names cultures from more than one group: MES+GEN
+altere dryas/allerod,1,federmesser_azilian,0.950,generic_late_palaeolithic,0.749,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"epipalaolithikum, jungere altsteinzeit",1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.966,yes,generic_late_palaeolithic,both models agree,
+yd (or preboreal),1,ahrensburgian_swiderian,0.610,unknown_or_other,0.433,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"epipalaolithikum, spat- bis endpalaolithikum",1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.990,yes,generic_late_palaeolithic,both models agree,
+"epipalaolithikum, spatpalaaolithikum",1,generic_late_palaeolithic,1.000,generic_late_palaeolithic,0.990,yes,generic_late_palaeolithic,both models agree,
+"dryas 1, younger dryas",1,ahrensburgian_swiderian,0.520,generic_late_palaeolithic,0.526,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"azilien/federmesser, late allerd to younger dryas",1,federmesser_azilian,0.990,federmesser_azilian,0.966,yes,federmesser_azilian,both models agree,
+"atzenhofer gruppe, final palaeolithic, younger dryas",1,generic_late_palaeolithic,0.330,generic_late_palaeolithic,0.617,yes,generic_late_palaeolithic,both models agree,
+"allerd, early/midlle",1,federmesser_azilian,0.950,federmesser_azilian,0.541,yes,federmesser_azilian,both models agree,
+"allerd, late, younger dryas",1,federmesser_azilian,0.310,generic_late_palaeolithic,0.924,no,generic_late_palaeolithic,third review,decided on the label's meaning
+dryas iii/fruhes praeboreal,1,mesolithic,0.260,generic_late_palaeolithic,0.723,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"late magdalenian and final palaeolithic (younger dryas, layers b 3 and b2)",1,magdalenian,0.980,magdalenian,0.777,yes,magdalenian,both models agree,
+"ahrensburgian, long blades",1,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.983,yes,ahrensburgian_swiderian,both models agree,
+federmesser (teltwisch 5,1,federmesser_azilian,0.990,federmesser_azilian,0.983,yes,federmesser_azilian,both models agree,
+"""late""/""middle"" allrod / unspecific",1,unknown_or_other,0.400,unknown_or_other,0.449,yes,unknown_or_other,both models agree,
+"final palaeolithic, endpalaolithikum, spatpalaolithikum",1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.992,yes,generic_late_palaeolithic,both models agree,
+ahrensburgian/ long blade,1,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.985,yes,ahrensburgian_swiderian,both models agree,
+"final palaeolithic, epipalaeolithic, late and final palaeolithic - allerd and younger dryas",1,generic_late_palaeolithic,0.900,generic_late_palaeolithic,0.969,yes,generic_late_palaeolithic,both models agree,
+federmesser/late mesolithic,1,federmesser_azilian,0.990,several_cultures,0.792,no,several_cultures,third review,names cultures from more than one group: MES+FED
+mittleres allrod,1,federmesser_azilian,0.870,federmesser_azilian,0.805,yes,federmesser_azilian,both models agree,
+"federmesser, swidry-ahrensburgian, lyngby points",1,several_cultures,0.840,several_cultures,0.924,yes,several_cultures,both models agree,
+spatpalaolithikum und endpalaolithikum,1,generic_late_palaeolithic,0.980,generic_late_palaeolithic,0.990,yes,generic_late_palaeolithic,both models agree,
+"federmesser / palaeolithic, late",1,federmesser_azilian,1.000,federmesser_azilian,0.985,yes,federmesser_azilian,both models agree,
+fruh-allerodzeitlich,1,federmesser_azilian,0.790,generic_late_palaeolithic,0.621,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"federmesser, rissen, allerd, early",1,federmesser_azilian,1.000,federmesser_azilian,0.980,yes,federmesser_azilian,both models agree,
+maybe gi1e?,1,unknown_or_other,0.550,unknown_or_other,0.691,yes,unknown_or_other,both models agree,
+"final palaeolithic, mesolithic, early curved backed point",1,federmesser_azilian,0.800,federmesser_azilian,0.685,yes,federmesser_azilian,both models agree,
+"epigravettian, recent, epigravettian, final",1,epigravettian,1.000,epigravettian,0.993,yes,epigravettian,both models agree,
+"epigravettian (epigravettian, terminal), recent , epigravettian, recent",1,epigravettian,1.000,epigravettian,0.992,yes,epigravettian,both models agree,
+"epigravettian (er3a), recent, epigravettian (er2), recent",1,epigravettian,0.990,epigravettian,0.992,yes,epigravettian,both models agree,
+"epigravettian (er2a), recent",1,epigravettian,1.000,epigravettian,0.993,yes,epigravettian,both models agree,
+bouverian,1,unknown_or_other,0.320,unknown_or_other,0.716,yes,unknown_or_other,both models agree,
+"epigravettian (er3b), recent, sauveterrian",1,epigravettian,0.570,several_cultures,0.620,no,several_cultures,third review,names cultures from more than one group: MES+EPI
+epigravettian recent,1,epigravettian,1.000,epigravettian,0.995,yes,epigravettian,both models agree,
+"epigravettian (er3a), recent",1,epigravettian,1.000,epigravettian,0.993,yes,epigravettian,both models agree,
+"epigravettian, late, epigravettian (epigravettian, final), recent",1,epigravettian,0.990,epigravettian,0.992,yes,epigravettian,both models agree,
+"epigravettian, upper, epigravettian, final 2, epigravettian, recent, epigravettian (er2), recent",1,epigravettian,1.000,epigravettian,0.989,yes,epigravettian,both models agree,
+federmesser (or creswellian?) and possibly ahrensburgian,1,several_cultures,0.540,federmesser_azilian,0.546,no,several_cultures,third review,names cultures from more than one group: FED+HAM+AHR
+"late palaeolithic, probably ahrensburgian",1,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.985,yes,ahrensburgian_swiderian,both models agree,
+"palaeolithic, final, (late) federmesser",1,federmesser_azilian,1.000,federmesser_azilian,0.989,yes,federmesser_azilian,both models agree,
+"late palaeolithic, including federmesser",1,federmesser_azilian,1.000,federmesser_azilian,0.917,yes,federmesser_azilian,both models agree,
+federmesser (mainly) + hamburgian?,1,federmesser_azilian,0.590,federmesser_azilian,0.942,yes,federmesser_azilian,both models agree,
+federmesser (and hamburgian),1,federmesser_azilian,0.550,federmesser_azilian,0.582,yes,federmesser_azilian,both models agree,
+federmesser and ahrensburgian,1,several_cultures,0.600,several_cultures,0.952,yes,several_cultures,both models agree,
+"federmesser, ahrensburgian, epi- or late ahrensburgian",1,ahrensburgian_swiderian,0.310,several_cultures,0.733,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+federmesser (and ahrensburgian?),1,federmesser_azilian,0.560,federmesser_azilian,0.896,yes,federmesser_azilian,both models agree,
+federmesser or creswellian,1,hamburgian_creswellian,0.530,several_cultures,0.875,no,several_cultures,third review,names cultures from more than one group: FED+HAM
+"upper/late palaeolithic , tjonger",1,federmesser_azilian,1.000,federmesser_azilian,0.988,yes,federmesser_azilian,both models agree,
+"late palaeolithic, probably epi-ahrensburgian",1,mesolithic,0.950,mesolithic,0.897,yes,mesolithic,both models agree,
+"late palaeolithic, classified as late ahrensburgian but maybe older",1,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.962,yes,ahrensburgian_swiderian,both models agree,
+"federmesser, allerd, middle",1,federmesser_azilian,0.990,federmesser_azilian,0.978,yes,federmesser_azilian,both models agree,
+"late palaeolithic, probably federmesser & epi-ahrensburgian",1,federmesser_azilian,0.760,several_cultures,0.740,no,several_cultures,third review,names cultures from more than one group: MES+FED
+"federmesser (?) and ahrensburgian / probably federmesser, definitely ahrensburgian but not dated.",1,ahrensburgian_swiderian,0.840,ahrensburgian_swiderian,0.886,yes,ahrensburgian_swiderian,both models agree,
+late palaeolithic (federmesser or ahrensburgian),1,several_cultures,0.440,several_cultures,0.901,yes,several_cultures,both models agree,
+tjonger (federmesser) and hamburgian,1,federmesser_azilian,0.790,several_cultures,0.936,no,several_cultures,third review,names cultures from more than one group: FED+HAM
+federmesser and possibly creswellian,1,federmesser_azilian,0.560,federmesser_azilian,0.920,yes,federmesser_azilian,both models agree,
+"late palaeolithic, ahrensburgian?",1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.975,yes,ahrensburgian_swiderian,both models agree,
+"late palaeolithic, federmesser or ahrensburgian",1,several_cultures,0.490,several_cultures,0.929,yes,several_cultures,both models agree,
+tjonger (federmesser) and creswellian?,1,federmesser_azilian,0.620,several_cultures,0.781,no,several_cultures,third review,names cultures from more than one group: FED+HAM
+federmesser (with malaurie points),1,federmesser_azilian,0.990,federmesser_azilian,0.979,yes,federmesser_azilian,both models agree,
+"federmesser, curve backed point groups",1,federmesser_azilian,1.000,federmesser_azilian,0.991,yes,federmesser_azilian,both models agree,
+ahrensburgian or federmesser,1,several_cultures,0.670,several_cultures,0.916,yes,several_cultures,both models agree,
+"swiderian, ahrensburgian",1,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.983,yes,ahrensburgian_swiderian,both models agree,
+perstunian,1,unknown_or_other,0.380,unknown_or_other,0.696,yes,unknown_or_other,both models agree,
+"swiderian, younger dryas",1,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.991,yes,ahrensburgian_swiderian,both models agree,
+"federmesser (abp, tpa)",1,federmesser_azilian,1.000,federmesser_azilian,0.974,yes,federmesser_azilian,both models agree,
+"swiderian, mesol.",1,ahrensburgian_swiderian,1.000,several_cultures,0.660,no,several_cultures,third review,names cultures from more than one group: MES+AHR
+"hamburgian, federmesser, sviderian culture, allerd, bolling, younger dryas",1,several_cultures,0.310,several_cultures,0.892,yes,several_cultures,both models agree,
+"brommean, feddermesser",1,bromme,0.870,several_cultures,0.917,no,several_cultures,third review,names cultures from more than one group: FED+BRO
+swidrien,1,ahrensburgian_swiderian,0.980,ahrensburgian_swiderian,0.989,yes,ahrensburgian_swiderian,both models agree,
+s+i825widerian,1,ahrensburgian_swiderian,1.000,ahrensburgian_swiderian,0.984,yes,ahrensburgian_swiderian,both models agree,
+"federmesser, witowian",1,federmesser_azilian,1.000,federmesser_azilian,0.894,yes,federmesser_azilian,both models agree,
+"swiderian, ahrensburgian, mesolithic, neolithic, bronze age",1,ahrensburgian_swiderian,0.870,several_cultures,0.745,no,several_cultures,third review,names cultures from more than one group: MES+AHR+NEO
+"federmesser (abp), younger dryas, preboreal, early",1,federmesser_azilian,0.780,federmesser_azilian,0.913,yes,federmesser_azilian,both models agree,
+"swiderian, ahrensburgian, palaeolithic (undetermined)",1,ahrensburgian_swiderian,0.990,several_cultures,0.710,no,ahrensburgian_swiderian,third review,one culture named
+"federmesser, federmesser, abp, ahrensburgian",1,federmesser_azilian,0.980,several_cultures,0.552,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"federmesser, abp, ahrensburgian",1,federmesser_azilian,0.670,several_cultures,0.885,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"federmesser, swiderian, mesolithic",1,ahrensburgian_swiderian,0.600,several_cultures,0.925,no,several_cultures,third review,names cultures from more than one group: MES+FED+AHR
+"ahrensburgian, swiderian, mesolithic, neolithic",1,ahrensburgian_swiderian,0.980,several_cultures,0.868,no,several_cultures,third review,names cultures from more than one group: MES+AHR+NEO
+"federmesser (abp), swiderian",1,federmesser_azilian,0.530,several_cultures,0.906,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"swiderian, palaeolithic, final",1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.990,yes,ahrensburgian_swiderian,both models agree,
+"swiderian, hamburgian, mesolithic",1,ahrensburgian_swiderian,0.910,several_cultures,0.920,no,several_cultures,third review,names cultures from more than one group: MES+HAM+AHR
+"federmesser, magdalenian, witowian",1,several_cultures,0.630,several_cultures,0.899,yes,several_cultures,both models agree,
+"ahrensburgian, federmesser (abp)",1,federmesser_azilian,0.630,several_cultures,0.883,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"ahrensburgian, jermanowian, masowian",1,ahrensburgian_swiderian,0.880,ahrensburgian_swiderian,0.958,yes,ahrensburgian_swiderian,both models agree,
+"ahrensburgian, swiderian, mesolithic, bronze age, iron age",1,ahrensburgian_swiderian,0.600,several_cultures,0.770,no,several_cultures,third review,names cultures from more than one group: MES+AHR+NEO
+"federmesser abp, swiderian",1,federmesser_azilian,0.750,several_cultures,0.923,no,several_cultures,third review,names cultures from more than one group: FED+AHR
+"ahrensburgian, swiderian, brommean?",1,ahrensburgian_swiderian,0.490,several_cultures,0.876,no,several_cultures,third review,names cultures from more than one group: BRO+AHR
+"federmesser abp, hamburgian",1,federmesser_azilian,0.890,several_cultures,0.920,no,several_cultures,third review,names cultures from more than one group: FED+HAM
+"hamburgian, sviderian culture, allerd, bolling, younger dryas",1,ahrensburgian_swiderian,0.900,several_cultures,0.840,no,several_cultures,third review,names cultures from more than one group: HAM+AHR
+"ahrensburgian, brommean",1,bromme,0.510,several_cultures,0.939,no,several_cultures,third review,names cultures from more than one group: BRO+AHR
+"federmesser (abp), magdalenian",1,federmesser_azilian,1.000,several_cultures,0.910,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"ahrensburgian, mazovian, (brommean) old tp",1,ahrensburgian_swiderian,0.420,ahrensburgian_swiderian,0.611,yes,ahrensburgian_swiderian,both models agree,
+"ahrensburgian, tanged points (undetermined)",1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.956,yes,ahrensburgian_swiderian,both models agree,
+"swiderian, mesolithic+i825",1,ahrensburgian_swiderian,0.860,several_cultures,0.455,no,several_cultures,third review,names cultures from more than one group: MES+AHR
+"allerd, younger dryas",1,federmesser_azilian,0.420,generic_late_palaeolithic,0.679,no,generic_late_palaeolithic,third review,decided on the label's meaning
+"ahrensburgian, mesolithic",1,ahrensburgian_swiderian,0.950,ahrensburgian_swiderian,0.492,yes,several_cultures,third review,both models agreed on ahrensburgian_swiderian; changed after a consistency check because the label spans more than one group
+"final palaeolithic, allerd-younger dryas transition",1,generic_late_palaeolithic,0.590,generic_late_palaeolithic,0.972,yes,generic_late_palaeolithic,both models agree,
+"swiderian, ahrensburgien, federmesser",1,several_cultures,0.420,several_cultures,0.945,yes,several_cultures,both models agree,
+"federmesser, swiderian, ahrensburgien, mesol",1,ahrensburgian_swiderian,0.510,several_cultures,0.893,no,several_cultures,third review,names cultures from more than one group: MES+FED+AHR
+terminal magdalenian,1,magdalenian,1.000,magdalenian,0.984,yes,magdalenian,both models agree,
+"magdalenian, lower, late, terminal",1,magdalenian,0.960,magdalenian,0.976,yes,magdalenian,both models agree,
+"magadlenian, azilian",1,several_cultures,0.960,several_cultures,0.956,yes,several_cultures,both models agree,
+"epipalaeolithic, mesolithic, neolithic, bronze age",1,generic_late_palaeolithic,0.900,generic_late_palaeolithic,0.346,yes,several_cultures,third review,both models agreed on generic_late_palaeolithic; changed after a consistency check because the label spans more than one group
+"azilian, epipalaeolithic",1,federmesser_azilian,0.950,federmesser_azilian,0.972,yes,federmesser_azilian,both models agree,
+"epigravettian, early",1,epigravettian,1.000,epigravettian,0.995,yes,epigravettian,both models agree,
+"azilian, magdalenian, final, magdalenian, upper",1,magdalenian,0.570,several_cultures,0.668,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"solutrean, final magdalenian, azilian",1,several_cultures,0.740,several_cultures,0.897,yes,several_cultures,both models agree,
+"epipalaeolithic, microlaminar",1,generic_late_palaeolithic,0.630,generic_late_palaeolithic,0.958,yes,generic_late_palaeolithic,both models agree,
+"azilian ?, magdalenian, upper",1,magdalenian,0.710,magdalenian,0.797,yes,magdalenian,both models agree,
+"epimagdalenian, recent",1,magdalenian,0.990,magdalenian,0.735,yes,magdalenian,both models agree,
+"palaeolithic, final, epipalaeolithic",1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.992,yes,generic_late_palaeolithic,both models agree,
+"solutrean, magdalenian, final, magdalenian, upper",1,magdalenian,0.730,magdalenian,0.691,yes,several_cultures,third review,both models agreed on magdalenian; changed after a consistency check because the label spans more than one group
+"azilian, palaeolithic art, magdalenian, upper",1,federmesser_azilian,0.770,several_cultures,0.828,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"azilian, magdalenian, final, magdalenian, upper, art",1,magdalenian,0.850,several_cultures,0.625,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"azilian, magdalenian, late, magdalenian, upper",1,magdalenian,0.500,several_cultures,0.732,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"azilian, magdalenian, upper, magdalenian, evolved",1,magdalenian,0.370,several_cultures,0.693,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"azilian, azilian ?",1,federmesser_azilian,1.000,federmesser_azilian,0.995,yes,federmesser_azilian,both models agree,
+azilien,1,federmesser_azilian,1.000,federmesser_azilian,0.994,yes,federmesser_azilian,both models agree,
+"magdalenian, magdalenian, upper, magdalenian iii, lower cantabrian",1,magdalenian,0.990,magdalenian,0.987,yes,magdalenian,both models agree,
+"epimagdalenien, microlaminar",1,magdalenian,0.290,magdalenian,0.862,yes,magdalenian,both models agree,
+"epigravettian, late",1,epigravettian,1.000,epigravettian,0.995,yes,epigravettian,both models agree,
+"azilian, microlaminar, epipalaeolithic",1,federmesser_azilian,1.000,federmesser_azilian,0.966,yes,federmesser_azilian,both models agree,
+"azilian, azilian, early",1,federmesser_azilian,1.000,federmesser_azilian,0.993,yes,federmesser_azilian,both models agree,
+"magdalenian, cantabrian lower",1,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+"azilian, classical, azilian",1,federmesser_azilian,1.000,federmesser_azilian,0.986,yes,federmesser_azilian,both models agree,
+"azilian, final magdalenian",1,federmesser_azilian,0.570,several_cultures,0.856,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"mesolithic, recent",1,mesolithic,0.990,mesolithic,0.982,yes,mesolithic,both models agree,
+"final magdalenian (bolling, allerd), azilian",1,federmesser_azilian,0.760,several_cultures,0.736,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"magdalenian, late final",1,magdalenian,1.000,magdalenian,0.993,yes,magdalenian,both models agree,
+"epipalaeolithic, epigravettian",1,epigravettian,0.990,epigravettian,0.967,yes,epigravettian,both models agree,
+"magdalenian, upper, magdalenian, late, epimagdalenien",1,magdalenian,1.000,magdalenian,0.978,yes,magdalenian,both models agree,
+"magdalenian, magdalenian, upper, epimagdalenien",1,magdalenian,0.960,magdalenian,0.972,yes,magdalenian,both models agree,
+"solutrean, epipalaeolithic, magdalenian, upper",1,earlier_palaeolithic,0.380,several_cultures,0.615,no,several_cultures,third review,names cultures from more than one group: MAG+OLD
+final magdalenian and azilian,1,federmesser_azilian,0.480,several_cultures,0.892,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"epipalaeolithic, sauvetteroid, magdalenian, very final upper, magdalenian,azilian, microlaminar, epipalaeolithic, epigravettian",1,several_cultures,0.730,several_cultures,0.651,yes,several_cultures,both models agree,
+"magdalenian, microlaminar",1,magdalenian,0.850,magdalenian,0.981,yes,magdalenian,both models agree,
+"final upper magdalenien, epipal",1,magdalenian,0.970,magdalenian,0.874,yes,magdalenian,both models agree,
+"azilian, final, madalenian",1,magdalenian,0.420,several_cultures,0.772,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"azilian, azilian i, azilian iii",1,federmesser_azilian,1.000,federmesser_azilian,0.992,yes,federmesser_azilian,both models agree,
+"epipalaeolithic, villaverde et al 2012",1,generic_late_palaeolithic,0.990,generic_late_palaeolithic,0.982,yes,generic_late_palaeolithic,both models agree,
+"azilian, magdalenian upper",1,federmesser_azilian,0.330,several_cultures,0.900,no,several_cultures,third review,names cultures from more than one group: MAG+FED
+"epimagdalenian, microlamellaire, sauveterroide",1,mesolithic,0.430,magdalenian,0.449,no,several_cultures,third review,names cultures from more than one group: MES+MAG
+"epimagdalenian, azilian, azilian, final",1,federmesser_azilian,1.000,federmesser_azilian,0.702,yes,several_cultures,third review,both models agreed on federmesser_azilian; changed after a consistency check because the label spans more than one group
+"brommean ?, federmesser ?",1,several_cultures,0.570,several_cultures,0.849,yes,several_cultures,both models agree,
+"palaeolithic, final, azilian",1,federmesser_azilian,1.000,federmesser_azilian,0.991,yes,federmesser_azilian,both models agree,
+dryas 1,1,generic_late_palaeolithic,0.690,generic_late_palaeolithic,0.820,yes,generic_late_palaeolithic,both models agree,
+"palaeolithic, final, younger dryas-praboreal transition",1,generic_late_palaeolithic,0.510,generic_late_palaeolithic,0.961,yes,generic_late_palaeolithic,both models agree,
+"ahrensburgian, long blade, belloisian",1,ahrensburgian_swiderian,0.990,ahrensburgian_swiderian,0.983,yes,ahrensburgian_swiderian,both models agree,
+creswellian ?,1,hamburgian_creswellian,0.990,hamburgian_creswellian,0.992,yes,hamburgian_creswellian,both models agree,
+"palaeolithic, final ? upper palaeolithic, creswellian",1,hamburgian_creswellian,0.990,hamburgian_creswellian,0.960,yes,hamburgian_creswellian,both models agree,
+federmesser-type artifacts.,1,federmesser_azilian,1.000,federmesser_azilian,0.982,yes,federmesser_azilian,both models agree,
+federmesser-type artifacts,1,federmesser_azilian,1.000,federmesser_azilian,0.982,yes,federmesser_azilian,both models agree,
+"brommean ?, palaeolithic, upper",1,bromme,1.000,bromme,0.976,yes,bromme,both models agree,
+"creswellian, palaeolithic, final ?, upper, palaeolithic, upper",1,hamburgian_creswellian,0.990,hamburgian_creswellian,0.967,yes,hamburgian_creswellian,both models agree,
+"federmesser (?), mesolithic, obanian",1,mesolithic,0.270,mesolithic,0.546,yes,mesolithic,both models agree,
+"federmesser, creswellian, palaeolithic, final (?) upper",1,hamburgian_creswellian,0.610,several_cultures,0.799,no,several_cultures,third review,names cultures from more than one group: FED+HAM
+"creswellian, palaeolithic, final ?, upper",1,hamburgian_creswellian,1.000,hamburgian_creswellian,0.981,yes,hamburgian_creswellian,both models agree,
+creswellian (?),1,hamburgian_creswellian,0.990,hamburgian_creswellian,0.988,yes,hamburgian_creswellian,both models agree,
+"federmesser, palaeolithic, final (?) upper",1,federmesser_azilian,0.990,federmesser_azilian,0.986,yes,federmesser_azilian,both models agree,
+"federmesser ?, palaeolithic, final (?) upper",1,federmesser_azilian,0.990,federmesser_azilian,0.975,yes,federmesser_azilian,both models agree,

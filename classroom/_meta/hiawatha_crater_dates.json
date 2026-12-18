@@ -1,0 +1,92 @@
+{
+ "file": "causes/hiawatha_crater_dates.csv",
+ "title": "Hiawatha crater, Greenland: the measurements that dated the impact",
+ "description": "Each row is one age measurement on a mineral grain or zircon crystal collected at the Hiawatha impact crater, which lies under the Greenland ice. The crater was once proposed as the scar of an impact that set off the Younger Dryas. Students can check for themselves whether any measurement is close to 12,850 years.",
+ "rows": 509,
+ "sources": [
+  "CL65"
+ ],
+ "notes": "Ages are in MILLIONS of years: 12,850 years is 0.01285 Ma. An impact melts and resets rock clocks, but often only partly, so ages scatter between the age of the original rock (about 1,900 million years) and the age of the impact; the youngest well-behaved group marks the impact. The file gives the individual measurements only: it does not state the final published age, so none is quoted here. The file does mark which uranium-lead spots were used for the 'younger' age. Columns that apply to one method are blank for the other. Reference-material measurements (Data S3) and the spreadsheet's plotting sheets are left out.",
+ "columns": [
+  {
+   "name": "measurement_id",
+   "description": "Row identifier",
+   "unit": ""
+  },
+  {
+   "name": "method",
+   "description": "Dating method: argon-argon or uranium-lead. Both are clocks based on slow radioactive decay",
+   "unit": ""
+  },
+  {
+   "name": "material",
+   "description": "What was measured",
+   "unit": ""
+  },
+  {
+   "name": "sample",
+   "description": "Sample label as given in the file (the file does not describe the samples further)",
+   "unit": ""
+  },
+  {
+   "name": "grain_or_crystal",
+   "description": "The single grain or crystal measured. Argon: laboratory number without the step letter. Uranium-lead: sample plus crystal number",
+   "unit": ""
+  },
+  {
+   "name": "analysis_id",
+   "description": "Laboratory label of this one measurement (a heating step, or a spot on a crystal)",
+   "unit": ""
+  },
+  {
+   "name": "age_Ma",
+   "description": "Age given by this measurement",
+   "unit": "million years (Ma)"
+  },
+  {
+   "name": "age_error_Ma",
+   "description": "One-sigma uncertainty of the age, as given in the file",
+   "unit": "million years"
+  },
+  {
+   "name": "age_type",
+   "description": "Which kind of age this is",
+   "unit": ""
+  },
+  {
+   "name": "laser_power_W",
+   "description": "Argon only: laser power of the heating step. Low-power first steps release loosely held gas and often give odd ages",
+   "unit": "watts"
+  },
+  {
+   "name": "pct_radiogenic_argon",
+   "description": "Argon only: share of the argon-40 that came from radioactive decay rather than from air. Higher is more trustworthy",
+   "unit": "%"
+  },
+  {
+   "name": "pb207_pb206_age_Ma",
+   "description": "Uranium-lead only: a second age from the same spot, from the ratio of two kinds of lead. Good for very old crystals; for young ones it is so imprecise that it can even come out below zero",
+   "unit": "million years (Ma)"
+  },
+  {
+   "name": "pb207_pb206_error_Ma",
+   "description": "Uranium-lead only: its one-sigma uncertainty",
+   "unit": "million years"
+  },
+  {
+   "name": "texture",
+   "description": "Uranium-lead only: what the crystal looks like. 'Recrystallized' and 'Porous' crystals were altered by the impact; 'Unaffected' ones kept their original structure",
+   "unit": ""
+  },
+  {
+   "name": "used_for_final_age",
+   "description": "Uranium-lead only: whether the researchers used this spot for the 'younger' age (the impact) or the 'older' age (the original rock), in the file's words; 'no' if not marked",
+   "unit": ""
+  },
+  {
+   "name": "younger_dryas_would_be_Ma",
+   "description": "For comparison: the start of the Younger Dryas (12,850 years ago) in the same unit",
+   "unit": "million years (Ma)"
+  }
+ ]
+}

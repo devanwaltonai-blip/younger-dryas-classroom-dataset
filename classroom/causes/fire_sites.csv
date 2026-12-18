@@ -1,0 +1,305 @@
+record_id,site_name,record_name,lat,lon,continent,region_id,deposit,charcoal_measure,unit,n_samples,oldest_age_calBP,youngest_age_calBP,mean_z_before_YD,n_before,mean_z_during_YD,n_during,mean_z_after_YD,n_after,mean_z_500yr_before_onset,mean_z_500yr_after_onset
+RPD0987,Lake Ifrah,Lake Ifrah core,33.559,-4.931,Africa,AFR_N,,concentration,fragments >5um g-1,13,15769,8354,-0.56,3,-0.87,2,0.85,6,-0.3,-0.79
+RPD0990,Lake Sidi Ali,Lake Sidi Ali composite core,33.068,-4.998,Africa,AFR_N,lake sediment,influx,fragments cm-2 yr-1,66,12360,8160,,0,-0.09,24,0.05,42,,-0.85
+RPD2153,GeoB1023-5,GeoB1023-5 core,-17.157,11.012,Africa,,marine sediment,concentration,fragments 20-60um ml-1,30,15811,8173,-0.28,9,-0.62,6,0.75,10,0.05,-0.71
+RPD2219,Mobutu Sese Seko Lake Albert,Lake Albert core,1.83,31.16,Africa,,lake sediment,concentration,fragments cm-3,24,13046,8862,1.87,4,-0.09,9,-0.61,11,1.87,0.09
+RPD2154,ODP1078C,ODP1078C core,-11.91,13.4,Africa,,marine sediment,concentration,fragments ml-1,29,15915,8043,0.61,5,-0.27,6,-0.43,14,-0.21,-0.2
+RPD2160,Rumuiku Swamp,Rumuiku Swamp core,-0.186,37.919,Africa,,lake sediment,other,% dry weight,14,15204,8336,-0.77,4,1.31,2,0.38,6,-0.77,0.39
+RPD2228,Rusaka Swamp,Rusaka Swamp core,-3.43,29.61,Africa,,bog sediment,other,% dry weight,19,15420,8064,1.99,1,0.82,2,-0.4,15,,1.05
+RPD2229,Sacred Lake,SL1,0.04,37.52,Africa,,lake sediment,concentration,area 45-95um um-2 cm-3,16,15251,9242,-0.25,9,0.99,2,0.87,3,-0.06,0.47
+RPD2072,Wonderkrater,Wonderkrater borehole 3,-24.434,28.752,Africa,,lake sediment,concentration,concentration,22,15972,8329,0.46,3,,0,-0.28,17,1.1,
+RPD0819,Ackgol,Ackgol core (AGL95A),37.3,33.44,Asia,ANAT,lake sediment,concentration,fragments g-1,86,14724,9506,-0.19,34,0.45,27,-0.23,23,-0.28,1.07
+RPD1925,Anyang Huanhe River 01,Wangjiadian profile,36.1,114.4,Asia,CHINA_N,fluvial/alluvial sediment,concentration,fragments g-1,28,11645,8052,,0,,0,-0,28,,
+RPD1926,Anyang Huanhe River 02,Zhangjiadian profile,36.16,114.16,Asia,CHINA_N,fluvial/alluvial sediment,concentration,fragments g-1,24,12061,8014,,0,0.08,3,-0.01,21,,
+RPD1991,Chang Cheng Cun,Chang Cheng Cun profile_25,35.87,106.78,Asia,CHINA_N,loess,concentration,fragments <25um cm-2,23,14947,8187,0.91,7,-0.17,4,-0.62,11,0.32,0.75
+RPD1992,Chang Cheng Cun,Chang Cheng Cun profile_100,35.87,106.78,Asia,CHINA_N,loess,concentration,fragments >100um cm-2,23,14989,8190,-0.37,6,0.09,4,0.28,11,-0.6,0.78
+RPD2001,Daihai Lake,Daihai Lake Core DH99a,40.53,112.67,Asia,CHINA_N,lake sediment,concentration,mg-1 g-1,23,11720,8097,,0,-0.32,2,0.03,21,,
+RPD1948,Dongxiafeng South,Dongxiafeng South profile,35.15,111.35,Asia,CHINA_N,loess,concentration,fragments g-1,21,10634,8008,,0,,0,-0,21,,
+RPD1949,Ertangcun,Ertangcun profile,35.15,107.8,Asia,CHINA_N,loess,concentration,fragments g-1,27,13733,8340,0.28,5,-0.46,7,0.12,15,0.68,-0.32
+RPD1983,Fargesia die-off soil profile,FD soil profile,33.66,107.795,Asia,CHINA_N,soil,concentration,mg-1 g-1,12,11482,8433,,0,,0,0,12,,
+RPD1950,Jiangyangcun,Jiangyangcun profile,34.47,107.88,Asia,CHINA_N,loess,concentration,fragments g-1,26,13337,8004,-0.38,1,-0.1,6,0.05,19,-0.38,0.11
+RPD1989,Liang Jia Yao,Liang Jia Yao profile,34.45,107.67,Asia,CHINA_N,loess,concentration,fragments g-1,12,11205,8031,,0,,0,0,12,,
+RPD1988,Liupanshan Mountain,Chang Cheng Yuan,35.87,106.78,Asia,CHINA_N,loess,concentration,fragments cm-3,17,15048,8064,0.68,5,0.44,2,-0.52,9,0.11,0.85
+RPD1928,Subei Basin,Gangxi profile,33.4,119.55,Asia,CHINA_N,soil,other,% BC concentration,59,12897,8043,-1.34,1,-1.14,10,0.26,48,-1.34,-1.37
+RPD1979,Xinwopu Village,Wengniute County section,34.57,109.53,Asia,CHINA_N,loess,concentration,% BC concentration,38,11722,8037,,0,-1.28,2,0.07,36,,
+RPD1951,Xujiannian,Xujiannian profile,35.4,105.8,Asia,CHINA_N,loess,concentration,fragments g-1,20,10685,8124,,0,,0,-0,20,,
+RPD2018,Zoige Basin,Zoige Basin core ZB18-C1,33.45,102.63,Asia,CHINA_N,bog sediment,concentration,fragments ml-1,30,10068,8018,,0,,0,0,30,,
+RPD2223,Mizorogaike Pond,Mizorogaike core,35.058,135.769,Asia,JAPAN,lake sediment,concentration,fragments >180um ml-1,11,14719,8265,-0.44,1,2.79,1,-0.39,8,-0.44,2.79
+RPD2209,Ghab,Ghab core,35.65,36.25,Asia,LEV_N,lake sediment,concentration,fragments,19,15796,8229,-0.48,4,-0.55,3,0.53,9,-0.36,-0.64
+RPD1586,Akkol Lake,Akkol Lake core,50.25,89.625,Asia,,lake sediment,concentration,fragments >6um,25,11413,8017,,0,,0,-0,25,,
+RPD2003,Caihe Town,Yue Liang Lake,47.51,120.87,Asia,,lake sediment,concentration,fragments g-1,103,15956,10827,0.08,42,-0.02,26,0.66,19,0.95,-0.12
+RPD1985,Chengjiang River,Fuxian Lake,24.42,102.87,Asia,,lake sediment,influx,fragments cm-2 yr-1,15,13146,8532,0,2,-0.35,5,0.22,8,0,0.1
+RPD2015,Daiyunshan Mountain 01,Daiyunshan-I section,25.84,118.27,Asia,,bog sediment,concentration,fragments g-1,13,10054,8023,,0,,0,-0,13,,
+RPD1929,Dingnan County,Dingnan,24.75,115.03,Asia,,bog sediment,other,% of pollen sum 5-150um,22,12687,8055,,0,1.15,6,-0.43,16,,0.92
+RPD2012,Gushantun bogs,Gushantun profile,42,126,Asia,,bog sediment,concentration,cm-2 cm-3,24,12397,8040,,0,-0.84,4,0.17,20,,-0.5
+RPD2210,Horton Plains,Horton Plains core,6.8,80.49,Asia,,bog sediment,pollen concentration,% of pollen sum >25um,41,15953,8616,-0.06,6,-0.39,5,0.07,24,-0.88,-1.34
+RPD1597,Kendegelukol Lake Ulagan Plateau,Kendegelukol Lake Core,50.506,87.642,Asia,,lake sediment,concentration,fragments >6um,30,15944,8273,0.23,4,0.51,2,0.35,7,,1.02
+RPD1715,Lake Kharinei,Lake Kharinei core_macro,67.37,62.75,Asia,,lake sediment,concentration,presence absence,33,12684,8018,,0,0.37,5,-0.07,28,,-0.31
+RPD1977,Long Gang Volcanic Field,Gushantun peatland,42.31,126.28,Asia,,bog sediment,concentration,fragments g-1,21,11984,8038,,0,0.97,3,-0.16,18,,
+RPD2225,Nong Pa Kho,Nong Pa Kho core,17.01,102.93,Asia,,bog sediment,concentration,fragments >10um cm-3,11,15638,8001,-0.29,3,,0,-0.33,3,,
+RPD2007,Qinghai Lake,Qinghai Lake Core TCQH1_greater125,25.13,98.57,Asia,,lake sediment,concentration,fragments >125um cm-3,109,15986,8051,-0.48,28,1.48,25,-0.62,43,-0.21,1.39
+RPD2008,Qinghai Lake,Qinghai Lake Core TCQH1_less125,25.13,98.57,Asia,,lake sediment,concentration,fragments <125um cm-2 cm-3,111,15977,8047,-0.4,28,0.62,24,-0.5,42,-0.15,0.84
+RPD2230,SONNE95,SONNE95 core 17940,20.11,117.38,Asia,,marine sediment,concentration,fragments cm-3,31,15932,8268,0.36,6,0.25,3,-0.37,19,-0.04,0.85
+RPD1930,Shuangchi Lake,Shuangchi Maar Lake core BL2,19.94,110.19,Asia,,lake sediment,concentration,cm-2 cm-3,11,11873,8166,,0,2.63,1,-0.26,10,,
+RPD2467,Sugun Lake,Sugun Lake core,62.08,129.48,Asia,,lake sediment,concentration,fragments >180um ml-1,27,11504,8128,,0,,0,0,27,,
+RPD2282,Sungai Buluh,SB-B core,-1.236,103.62,Asia,,bog sediment,count,fragments,80,13376,8033,-0.2,11,0.84,19,-0.28,50,-0.18,1.12
+RPD1960,Taihu Lake,Pingwang core,30.98,120.58,Asia,,soil,concentration,fragments g-1,26,10752,8053,,0,,0,0,26,,
+RPD1600,Tashkol Lake Ulagan plateau,Tashkol Lake core,50.45,87.671,Asia,,lake sediment,concentration,fragments >6um,37,15976,8445,-0.27,12,-0.06,7,0.51,10,-0.81,-0.87
+RPD1410,Tsogtoo Nuur,Tsogtoo Nuur Core,51.346,98.897,Asia,,lake sediment,concentration,fragments >180um,21,9722,8022,,0,,0,-0,21,,
+RPD2119,Uzunkol Lake,Uzunkol Lake core,50.483,87.108,Asia,,lake sediment,concentration,fragments >6um,32,15870,8050,0.07,8,0.15,3,-0.06,12,1.47,1.59
+RPD0216,Xindi Lake,Xindi core,67.112,152.492,Asia,,lake sediment,influx,fragments >125um cm-2 yr-1,352,15995,8057,0.08,108,0.42,70,-0.06,108,-0.14,0.38
+RPD1476,Altar Lough,Altar Lough core,55.017,-8.4,Europe,EUR_N,lake sediment,pollen concentration,point count mm-2 cm-3,18,12146,8041,,0,-0.69,2,0.09,16,,
+RPD1529,Black Loch,Black Loch IV,56.321,-3.195,Europe,EUR_N,lake sediment,concentration,fragments cm-2 yr-1,24,14826,8018,1.25,2,-0.36,2,-0.37,18,-0.36,
+RPD1587,Bogdanowka-Belo,B-BII_2014_micro,49.754,19.794,Europe,EUR_N,bog sediment,concentration,fragments >10um cm-2 yr-1,53,11313,8092,,0,,0,0,53,,
+RPD1583,Bricu lake,Bricu lake (LVmac),57.115,25.871,Europe,EUR_N,lake sediment,raw count,fragments cm-3,145,10762,8019,,0,,0,0,145,,
+RPD2199,Cepkeliai,Cepkeliai core,54.01,24.617,Europe,EUR_N,bog sediment,pollen concentration,% of pollen sum,119,14106,8031,0.06,32,0.19,29,-0.13,58,0.17,0.39
+RPD2261,Dalane,Dalane core,58.244,8.004,Europe,EUR_N,lake sediment,count,fragments,13,11242,8284,,0,,0,-0,13,,
+RPD0631,Dallican Water,Dallican Water core,60.392,-1.1,Europe,EUR_N,lake sediment,concentration,fragments ml-1,20,11237,8071,,0,,0,0,20,,
+RPD0279,Etu-Mustajarvi,Etu-Mustajarvi core,60.98,25,Europe,EUR_N,lake sediment,concentration,fragments >5um (concentration),11,10835,8022,,0,,0,-0,11,,
+RPD2264,Flotatjonn,Flotatjonn core,59.67,7.541,Europe,EUR_N,lake sediment,count,fragments,10,10209,8079,,0,,0,0,10,,
+RPD2172,Gasak II,Gasak II profile,52.46,19.391,Europe,EUR_N,bog sediment,concentration,fragments 10-100um cm-3,19,12553,8107,,0,-1.17,2,0.14,17,,-1.4
+RPD2201,Ginkunai Lake,Ginkunai core,55.95,23.339,Europe,EUR_N,lake sediment,raw count,fragments,131,15989,9325,-0.15,59,-0.41,13,0.36,52,0.34,-0.19
+RPD2173,Golebiewo I,Golebiewo I core,54.45,18.5,Europe,EUR_N,bog sediment,influx,,16,9571,8121,,0,,0,0,16,,
+RPD2270,Grauthelleren,Grauthelleren core,58.144,7.914,Europe,EUR_N,lake sediment,count,fragments,27,10076,8097,,0,,0,0,27,,
+RPD2174,Grosser Krebssee,Grosser Krebssee composite,52.85,14.099,Europe,EUR_N,lake sediment,concentration,,42,9873,8048,,0,,0,-0,42,,
+RPD1758,Hasseldala Port,Hasseldala Core 5,56.267,15.017,Europe,EUR_N,bog sediment,raw count,fragments,49,14102,9619,-0.2,23,-0.2,13,0.57,13,-0.2,-0.2
+RPD2202,Juodonys,Juodonys core,55.74,25.44,Europe,EUR_N,bog sediment,pollen concentration,% of pollen sum,21,15011,8208,0.38,7,-0.52,4,0.1,7,1.56,-0.93
+RPD1729,Kahala,Kahala_lake core,59.487,25.532,Europe,EUR_N,lake sediment,concentration,fragments cm-3,23,11627,8073,,0,,0,0,23,,
+RPD2271,Kinnshaugen,Kinnshaugen core,61.108,10.359,Europe,EUR_N,lake sediment,count,fragments,25,10804,8080,,0,,0,-0,25,,
+RPD2379,Lake Skogstjern,Lake Skogstjern core,59.007,9.639,Europe,EUR_N,lake sediment,concentration,fragments cm-3,37,10128,8006,,0,,0,0,37,,
+RPD2465,Lake Suchar IV,Suchar IV core,54.09,23.025,Europe,EUR_N,lake sediment,concentration,pollen slide,55,15375,8236,-0.41,24,0.03,4,0.67,20,-0.24,0.05
+RPD2454,Lake Svarcenberk,SVARCENB,49.146,14.705,Europe,EUR_N,lake sediment,count,fragments,83,15946,8097,-0.51,27,-0.37,16,0.98,28,-0.5,-0.2
+RPD2263,Lille Kjelavatn,Lille Kjelavatn core,59.796,7.002,Europe,EUR_N,lake sediment,count,fragments,17,8844,8108,,0,,0,-0,17,,
+RPD0621,Lough Maumeen,MAMIII core,53.406,-10.023,Europe,EUR_N,lake sediment,pollen concentration,% of pollen sum,20,11976,8135,,0,1.82,2,-0.2,18,,
+RPD1379,Lough Mullaghlahan,Lough Mullaghlahan core,54.775,-8.467,Europe,EUR_N,lake sediment,concentration,point count mm-2 cm-3,31,12629,8083,,0,-0.35,7,0.1,24,,-0.23
+RPD1471,Lough Nabraddan,Lough Nabraddan core,55.017,-8.35,Europe,EUR_N,lake sediment,concentration,point count mm-2 cm-3,20,12669,8011,,0,-0.19,4,0.05,16,,-0.08
+RPD1479,Luka,Luka_micro,49.197,24.513,Europe,EUR_N,lake sediment,concentration,fragments >10um cm-3,65,12899,10228,-0.14,2,-0.18,24,0.12,39,-0.14,-0.15
+RPD2274,Masatjornet,Masatjornet core,61.562,10.268,Europe,EUR_N,lake sediment,count,fragments,13,12749,8125,,0,-0.42,6,0.36,7,,-0.46
+RPD2273,Morttjern,Morttjern core,59.06,11.618,Europe,EUR_N,lake sediment,count,fragments,25,11326,8091,,0,,0,0,25,,
+RPD1745,Nakri,Nakri_lake_less100,57.895,26.273,Europe,EUR_N,lake sediment,concentration,fragments <100um cm-3,71,14143,9031,-0.11,16,-0.47,20,0.32,35,-0.22,-0.32
+RPD1746,Nakri,Nakri_lake_gtr100,57.895,26.273,Europe,EUR_N,lake sediment,concentration,fragments >100um cm-3,71,14158,9018,-0.28,16,-0.19,20,0.23,35,-0.28,-0.17
+RPD2280,Oygardtjonn,Oygardtjonn core,59.626,7.987,Europe,EUR_N,lake sediment,count,fragments,16,11573,8016,,0,,0,-0,16,,
+RPD1678,Parika,Parika_bog,58.49,25.774,Europe,EUR_N,bog sediment,raw count,fragments,13,11962,8084,,0,-1.05,1,0.09,12,,
+RPD2253,Petresiunai,Petresiunai core,55.85,25.703,Europe,EUR_N,lake sediment,raw count,fragments,74,13064,8027,0.52,16,-0.58,11,-0.04,47,0.52,-0.51
+RPD2194,Prasilske Jezero,Prasilske composite,49.06,13.4,Europe,EUR_N,lake sediment,influx,,137,11360,8009,,0,,0,0,137,,
+RPD2248,Raseliniste Jizery,Raseliniste Jizery core,50.862,15.302,Europe,EUR_N,bog sediment,concentration,fragments >125um cm-3,219,11319,8019,,0,,0,-0,219,,
+RPD2275,Reiarsdalsvatn,Reiarsdalsvatn core,58.326,7.786,Europe,EUR_N,lake sediment,count,fragments,15,10756,8096,,0,,0,-0,15,,
+RPD2426,Rojkov,Rojkov core,49.15,19.155,Europe,EUR_N,bog sediment,concentration,fragments >15um cm-3,32,11817,8262,,0,0.19,4,-0.03,28,,
+RPD2453,Rynholec,Rynholec core,50.129,13.93,Europe,EUR_N,bog sediment,count,fragments,29,12447,8044,,0,0.01,7,-0,22,,-0.77
+RPD2249,Stara jimka,Stara jimka SJH,49.069,13.403,Europe,EUR_N,lake sediment,concentration,fragments >125um cm-3,94,11376,8022,,0,,0,-0,94,,
+RPD1480,Stubno-Naklo,S-N 1b_micro,49.863,22.969,Europe,EUR_N,lake sediment,concentration,fragments >10um cm-3,69,11488,9839,,0,,0,-0,69,,
+RPD1450,Sudenpesa Hollow,Sudenpesa Hollow core,61.183,25.15,Europe,EUR_N,small hollow,concentration,fragments >250um cm-3,21,9685,8006,,0,,0,-0,21,,
+RPD2254,Tajga,Tajga core,50.026,12.68,Europe,EUR_N,bog sediment,concentration,fragments >125um cm-3,103,13947,8030,-0.24,24,-0.23,22,0.19,57,-0.24,-0.24
+RPD1685,Velise,Velise_bog,58.757,24.46,Europe,EUR_N,bog sediment,raw count,fragments,20,10501,8102,,0,,0,-0,20,,
+RPD2083,Viitna Pikkjarv,Viitna_Pikkjarv core 55_less100,59.446,26.011,Europe,EUR_N,lake sediment,concentration,fragments <100um,16,12612,8069,,0,-0.16,3,0.04,13,,0.45
+RPD2084,Viitna Pikkjarv,Viitna_Pikkjarv core 55_gtr100,59.446,26.011,Europe,EUR_N,lake sediment,concentration,fragments >100um,16,12620,8068,,0,0.42,3,-0.1,13,,-0.45
+RPD2251,Vlcek,Vlcek core,50.04,12.732,Europe,EUR_N,bog sediment,concentration,fragments >125um cm-3,37,9098,8015,,0,,0,-0,37,,
+RPD1694,Basa de la Mora,BSM08,42.545,0.326,Europe,EUR_S,lake sediment,concentration,um-2 g-1,54,9826,8018,,0,,0,0,54,,
+RPD1724,Beliya Kanton,BK-2C,41.73,24.14,Europe,EUR_S,bog sediment,raw count,fragments,11,10655,8675,,0,,0,-0,11,,
+RPD2484,Buchensee,BUC,47.766,8.984,Europe,EUR_S,lake sediment,raw count,fragments,41,8597,8002,,0,,0,0,41,,
+RPD1612,Campo Lameiro,PRD4,42.533,-8.517,Europe,EUR_S,soil,per unit weight,weight >2mm kg-1,17,13181,8196,-0.16,2,0.06,4,0.01,11,-0.16,-0.75
+RPD1614,Cha das Lameiras,Cha das Lameiras soil profile_macro,40.943,-7.676,Europe,EUR_S,soil,concentration,fragments >125um cm-3,36,15793,8031,-0.32,11,0.05,7,0.25,16,-0.3,0.01
+RPD1615,Cha das Lameiras,Cha das Lameiras soil profile_micro,40.943,-7.676,Europe,EUR_S,soil,concentration,fragments <120um cm-3,36,15793,8031,-0.34,11,0,7,0.29,16,-0.31,0.04
+RPD0977,Charco da Candieira,Candieira (Charco da Candieira) core,40.344,-7.578,Europe,EUR_S,lake sediment,concentration,fragments 50-250um cm-3,139,14205,8010,-0.8,48,-0.15,22,0.61,69,-0.58,-0.54
+RPD1591,Durchenbergried,Durchenbergried core,47.783,8.983,Europe,EUR_S,bog sediment,concentration,fragments cm-3,89,15488,8038,-0.28,13,-0.28,20,0.36,39,-0.28,-0.28
+RPD1692,El Portalet,PORTALET_macro,42.799,-0.399,Europe,EUR_S,bog sediment,concentration,fragments cm-3,279,14333,8008,0.41,71,0.99,17,-0.24,191,0.6,0.82
+RPD1693,El Portalet,PORTALET_micro,42.799,-0.399,Europe,EUR_S,bog sediment,raw count,fragments <150um,111,14478,8037,-0.51,30,0.29,9,0.18,72,-0.41,0.35
+RPD0980,Espinosa de Cerrato,Espinosa de Cerrato core,41.957,-3.935,Europe,EUR_S,other,influx,fragments cm-2 yr-1,58,11679,8019,,0,-0.85,1,0.01,57,,
+RPD1593,Griblje,Griblje GRIB1,45.568,15.282,Europe,EUR_S,bog sediment,concentration,point count <10um cm-2 cm-3,83,15708,9091,-0.18,21,0.17,26,0.12,27,-0.05,0.75
+RPD2437,Herrenwieser See,HES1_long,48.669,8.296,Europe,EUR_S,lake sediment,count,fragments,35,11094,8042,,0,,0,0,35,,
+RPD0696,Hoya del Castillo,Hoya del Castillo N-CAS,41.482,-0.158,Europe,EUR_S,lake sediment,concentration,mm-2 100g-1,59,10541,8007,,0,,0,-0,59,,
+RPD0697,Hoya del Castillo,Hoya del Castillo N-CAS macro,41.482,-0.158,Europe,EUR_S,lake sediment,concentration,mm-2 g-1,20,10740,8112,,0,,0,-0,20,,
+RPD2438,Huzenbacher See,HUZ1,48.575,8.348,Europe,EUR_S,lake sediment,count,fragments,10,10881,8501,,0,,0,0,10,,
+RPD2439,Huzenbacher See,HUZ2,48.575,8.348,Europe,EUR_S,lake sediment,count,fragments,23,10235,8012,,0,,0,0,23,,
+RPD0554,Lac Miroir,Lac Miroir core,44.63,6.79,Europe,EUR_S,,influx,mm-2 cm-2 yr-1,80,15558,8104,0.37,17,-0.07,26,-0.11,34,0.78,-0.15
+RPD2149,Lagaccione,Lagaccione composite core,42.567,11.85,Europe,EUR_S,lake sediment,concentration,fragments cm-2 g-1,25,15516,8066,-0.43,7,0.71,4,0.17,11,-0.47,1.81
+RPD2218,Lago di Pergusa,Lago di Pergusa core,37.51,14.3,Europe,EUR_S,lake sediment,pollen concentration,fragments 50-125um g-1,29,15315,8233,-0.61,2,-0.59,4,0.19,22,,
+RPD0646,Laguna Guallar,N-GUA_macro,41.408,-0.228,Europe,EUR_S,lake sediment,concentration,mm-2 100g-1,69,10686,8056,,0,,0,-0,69,,
+RPD0647,Laguna Guallar,N-GUA_micro,41.408,-0.228,Europe,EUR_S,lake sediment,concentration,mm-2 g-1,30,10654,8056,,0,,0,-0,30,,
+RPD0981,Laguna de Rio Seco,Laguna de Rio Seco core,37.045,-3.349,Europe,EUR_S,lake sediment,concentration,fragments >125um cm-3,34,10001,8046,,0,,0,-0,34,,
+RPD1705,Laguna de la Mosca,LdlMo composite,37.06,-3.315,Europe,EUR_S,lake sediment,count,fragments,15,8364,8008,,0,,0,-0,15,,
+RPD0978,Lake Banyoles,Banyoles SB2,42.129,2.752,Europe,EUR_S,lake sediment,concentration,fragments >150um cm-3,18,8888,8046,,0,,0,0,18,,
+RPD2178,Lake Brazi,TDB-1,45.4,22.902,Europe,EUR_S,lake sediment,influx,fragments >160um cm-2 yr-1,132,11304,8004,,0,,0,0,132,,
+RPD2179,Lake Bucura,BUK-5,45.36,22.874,Europe,EUR_S,lake sediment,influx,fragments >160um cm-2 yr-1,43,10302,8070,,0,,0,0,43,,
+RPD1655,Lake Stiucii,Lake Stiucii core,46.97,23.9,Europe,EUR_S,lake sediment,concentration,fragments >150um cm-3,194,11461,8013,,0,,0,-0,194,,
+RPD2423,Lanzhot,Lanzhot core,48.71,16.951,Europe,EUR_S,buried organic sediment,concentration,fragments >15um cm-3,20,14913,13168,0.13,17,,0,,0,2.29,
+RPD0488,Las Pardillas,Las Pardillas core,42.033,-3.033,Europe,EUR_S,lake sediment,concentration,area >180um mm-2 cm-3,29,10954,8045,,0,,0,-0,29,,
+RPD1691,Marbore,Marbore composite,42.696,0.04,Europe,EUR_S,lake sediment,concentration,um-2 g-1,40,15982,8253,0.26,8,-0.29,5,0.01,22,0.32,-0.19
+RPD2183,Miticka slatina,Miticka slatina core,48.81,18.108,Europe,EUR_S,bog sediment,concentration,fragments cm-3,20,12918,8054,0.03,1,-0.41,9,0.37,10,0.03,-0.3
+RPD1599,Na mahu,Na mahu core,45.97,14.539,Europe,EUR_S,lake sediment,concentration,fragments cm-3,38,15550,8230,-0.36,5,0.55,9,-0.11,21,-0.39,-0.29
+RPD2293,Nataloup,Nataloup core,47.227,4.035,Europe,EUR_S,bog sediment,count,fragments,13,15628,9614,0.64,4,-0.05,3,-0.4,2,0.64,-1.44
+RPD1652,Navamuno,Navamuno_S3,40.321,-5.779,Europe,EUR_S,bog sediment,concentration,area mm-2 g-1,44,14466,10677,-0.58,15,0.45,20,-0.04,9,-0.32,0.34
+RPD0555,Navarres,NAVARRE3,39.1,-0.683,Europe,EUR_S,bog sediment,influx,mm-2 cm-2 yr-1,58,14659,8128,-0.18,27,-0.39,11,0.43,19,-0.26,-0.31
+RPD0556,Ojos del Tremendal,Ojos del Tremendal core,40.542,-2.045,Europe,EUR_S,bog sediment,influx,fragments cm-2 yr-1,13,12121,8308,,0,-0.86,2,0.16,11,,
+RPD2186,Parizske Mire,PM1,47.89,18.461,Europe,EUR_S,bog sediment,concentration,fragments cm-3,22,10988,8519,,0,,0,0,22,,
+RPD1650,Poiana Stiol,Poiana Stiol core,47.59,24.812,Europe,EUR_S,bog sediment,concentration,fragments >150um cm-3,191,12691,8010,,0,1.45,35,-0.32,156,,2.55
+RPD0275,Siles Lake,Siles Lake core,38.4,-2.5,Europe,EUR_S,lake sediment,concentration,fragments g-1,19,15824,8018,-0.59,3,-0.92,2,0.45,12,0.2,-0.84
+RPD2463,Torbiera del Biecai,BIECAI core,44.2,7.7,Europe,EUR_S,bog sediment,count,fragments,21,15808,8112,0.36,2,0.8,3,-0.04,13,,1.01
+RPD1647,Vapsko-2,Vapsko-2 core,42.07,23.524,Europe,EUR_S,bog sediment,concentration,fragments >150um cm-3,96,12131,8038,,0,-0.57,10,0.07,86,,
+RPD0533,Villaverde,Villaverde core,38.8,-2.367,Europe,EUR_S,bog sediment,concentration,fragments g-1,13,9182,8065,,0,,0,-0,13,,
+RPD1416,Wildseemoor bei Kaltenbronn,Wildseemoor core KWI1,48.72,8.459,Europe,EUR_S,lake sediment,concentration,fragments cm-3,11,8739,8009,,0,,0,-0,11,,
+RPD1501,Dalmutladdo,Dalmutladdo core,69.167,20.717,Europe,,lake sediment,influx,fragments cm-3,19,10662,8079,,0,,0,-0,19,,
+RPD2384,Lake Pikku Harkajarvi,Lake Pikku Harkajarvi (FImic),68.853,28.645,Europe,,lake sediment,concentration,fragments <120um cm-3,34,9513,8034,,0,,0,-0,34,,
+RPD2385,Lake Rosalia,Lake Rosalia (Fimic),68.913,28.369,Europe,,lake sediment,concentration,fragments <120um cm-3,86,11099,8024,,0,,0,0,86,,
+RPD1433,Larix Hollow,Larix Hollow core,61.846,37.757,Europe,,small hollow,concentration,fragments >40um (concentration),67,9279,8011,,0,,0,-0,67,,
+RPD2266,Litlvatnet,Litlvatnet core,68.527,14.931,Europe,,lake sediment,count,fragments,14,12500,8060,,0,1.21,3,-0.33,11,,0.2
+RPD2146,MD95-2042,MD95-2042 core_area,37.75,-10.16,Europe,,marine sediment,concentration,um-2 g-1,28,15795,8289,0.28,6,0.64,3,0.34,12,1.23,1.02
+RPD2147,MD95-2042,MD95-2042 core_count,37.75,-10.16,Europe,,marine sediment,concentration,fragments g-1,28,15849,8422,0.07,5,0.75,4,0.37,12,0.29,1.05
+RPD2267,Myrvatnet,Myrvatnet core,68.661,16.381,Europe,,lake sediment,count,fragments,13,10753,8045,,0,,0,0,13,,
+RPD1444,Olga Hollow,Olga Hollow core,61.202,37.59,Europe,,small hollow,concentration,fragments >40um (concentration),12,10337,8023,,0,,0,-0,12,,
+RPD2277,Storsandvatnet,Storsandvatnet core,63.458,8.454,Europe,,lake sediment,count,fragments,31,11614,8118,,0,,0,-0,31,,
+RPD2279,Tiavatnet,Tiavatnet core,63.06,9.417,Europe,,lake sediment,count,fragments,16,12184,8161,,0,0.22,3,-0.05,13,,
+RPD2269,Vuoskkujarvi,Vuoskkujarvi core,68.346,19.1,Europe,,lake sediment,count,fragments,18,10317,8035,,0,,0,-0,18,,
+RPD1720,Yaksha2,Yak2B,61.697,55.575,Europe,,bog sediment,count,fragments >160um cm-2 yr-1,42,9015,8014,,0,,0,-0,42,,
+RPD2054,Dragonfly Lake,Dragonfly Lake Core A,60.812,-135.34,North America,BERINGIA,lake sediment,concentration,fragments 125-250um cm-3,93,10514,8015,,0,,0,0,93,,
+RPD2239,Dune Lake,Dune Lake Core A,64.417,-149.9,North America,BERINGIA,lake sediment,concentration,area 65-180um mm-2 cm-3,22,9931,8036,,0,,0,-0,22,,
+RPD1425,E5,E5 core,68.64,-149.46,North America,BERINGIA,lake sediment,concentration,fragments >150um cm-3,101,15981,8166,-0.26,43,0.06,7,0.38,28,-0.29,-0.29
+RPD2076,Jan Lake,Jan Lake core_gtr125,63.567,-143.9,North America,BERINGIA,lake sediment,concentration,fragments >125um cm-3,21,9890,8034,,0,,0,0,21,,
+RPD2077,Jan Lake,Jan Lake core_gtr250,63.567,-143.9,North America,BERINGIA,lake sediment,concentration,fragments >250um cm-3,20,9881,8035,,0,,0,0,20,,
+RPD1431,Keche Lake,Keche Lake core,68.017,-146.924,North America,BERINGIA,lake sediment,concentration,fragments >125um,380,11480,8000,,0,,0,0,380,,
+RPD1446,Perch Lake,Perch Lake core,68.941,-150.499,North America,BERINGIA,lake sediment,concentration,fragments >125um,113,9383,8024,,0,,0,0,113,,
+RPD0215,Ruppert Lake,Ruppert core,67.07,-154.24,North America,BERINGIA,lake sediment,influx,fragments >125um cm-2 yr-1,566,14561,8006,0.07,131,0.36,147,-0.21,288,0.89,0.5
+RPD1554,Salmo Lake,Salmo Lake Core A count,60.446,-133.561,North America,BERINGIA,lake sediment,count,fragments 125-250um,96,11605,8025,,0,,0,-0,96,,
+RPD2089,Sands of Time,SoT Core Z,66.028,-147.549,North America,BERINGIA,lake sediment,concentration,area cm-3,10,15451,8116,0.08,2,0.24,1,-0.51,6,0.03,0.24
+RPD1451,Tungak Lake,Tungak Lake core,61.427,-164.201,North America,BERINGIA,lake sediment,concentration,fragments >125um,233,15996,8014,-0.15,86,-0.11,37,0.43,43,-0.07,-0.09
+RPD1453,Upper Capsule Lake,Upper Capsule Lake core,68.629,-149.414,North America,BERINGIA,lake sediment,concentration,fragments >125um,87,11548,8042,,0,,0,0,87,,
+RPD1831,UpperFly (Yukon),Upper Fly core_macro,61.04,-138.09,North America,BERINGIA,lake sediment,influx,fragments >100um cm-2 yr-1,43,11299,8060,,0,,0,0,43,,
+RPD1864,Appleman Lake,Appleman Lake core,41.623,-85.213,North America,NAM_E,lake sediment,concentration,fragments >125um,244,15977,8031,-0.71,52,-0.69,44,0.67,125,-0.61,-0.64
+RPD1490,Aurelie Lake,Aurelie core,50.419,-74.235,North America,NAM_E,lake sediment,concentration,area >150um mm-2 cm-3,115,8810,8005,,0,,0,0,115,,
+RPD1335,Avril Lake,Avril Lake Core,49.369,-89.418,North America,NAM_E,lake sediment,influx,mm-2 cm-2 yr-1,86,9805,8011,,0,,0,0,86,,
+RPD1338,"Beaver Lake, Ontario",Beaver Lake Core,49.534,-90.4,North America,NAM_E,lake sediment,influx,mm-2 cm-2 yr-1,73,11447,8000,,0,,0,-0,73,,
+RPD1339,Ben Lake,Ben Lake Core,49.357,-89.77,North America,NAM_E,lake sediment,influx,mm-2 cm-2 yr-1,61,10340,8031,,0,,0,0,61,,
+RPD2070,Berry East Pond,Berry East core,42.62,-71.087,North America,NAM_E,lake sediment,concentration,fragments >125um cm-3,27,14705,8054,-0.7,6,0.01,3,0.26,17,-0.97,0.26
+RPD1785,Big Fish Lake,Big Fish Lake core_fine,42.884,-83.392,North America,NAM_E,lake sediment,count,fragments >125um,178,15966,8599,0.55,45,0.94,26,-0.38,74,0.19,1.3
+RPD2206,Binnewater Pond,Binnewater core,41.41,-74.552,North America,NAM_E,lake sediment,concentration,um-2 cm-3,28,15901,8021,0.35,5,-0.73,2,0.09,18,-0.83,-0.72
+RPD2093,Black HF,Black HF core,41.328,-70.792,North America,NAM_E,lake sediment,concentration,fragments >200um cm-3,22,9886,8147,,0,,0,-0,22,,
+RPD2094,Blaneys Pond HF,Blaneys Pond HF core,41.472,-70.765,North America,NAM_E,lake sediment,concentration,fragments >200um,62,13576,8018,0.02,5,0.31,14,-0.1,43,-0.39,0.2
+RPD2127,Blood Pond HF,Blood HF core,42.08,-71.962,North America,NAM_E,lake sediment,concentration,fragments >200um,205,15929,8066,-0.14,22,-0.41,9,0.12,160,-0.62,-0
+RPD0825,Butler Lake,Butler Lake core,43.662,-88.134,North America,NAM_E,lake sediment,concentration,fragments >125um cm-3,361,15061,8019,0.06,97,1.08,63,-0.32,181,0.53,1.31
+RPD1500,Chasseur Lake,Chasseur core,47.746,-79.087,North America,NAM_E,lake sediment,concentration,area >160um mm-2 cm-3,30,8917,8016,,0,,0,0,30,,
+RPD0481,Chatsworth Bog,Chatsworth Bog core,40.676,-88.323,North America,NAM_E,lake sediment,influx,fragments >180um cm-2 yr-1,21,9838,8028,,0,,0,-0,21,,
+RPD1786,Copper Falls Lake,Copper Falls Lake core,47.417,-88.192,North America,NAM_E,lake sediment,count,fragments >125um,129,11736,8001,,0,0.48,2,-0.01,127,,
+RPD2196,Deep Pond Falmouth,Deep Pond_Falmouth core,41.564,-70.636,North America,NAM_E,lake sediment,concentration,fragments >180um,32,14048,8075,-1.24,3,-0.49,3,0.2,26,-1.22,-1.29
+RPD2099,Deep Taunton,Deep_Taunton core,41.882,-71.011,North America,NAM_E,lake sediment,concentration,fragments >200um cm-3,40,15754,8116,-0.21,3,-0.48,2,0.14,32,-0.38,-0.51
+RPD2102,Doe HF,Doe HF core,42.175,-72.702,North America,NAM_E,lake sediment,concentration,fragments >200um cm-3,51,15390,8018,-0.63,6,-0.29,5,0.29,34,-0.73,-0.68
+RPD1914,Duck Pond Wellfleet,Duck Pond Wellfleet core,41.932,-70.001,North America,NAM_E,lake sediment,influx,g-1 cm-2 yr-1,14,14024,9297,-1.07,3,-0.87,2,0.55,9,-0.96,-0.75
+RPD0265,ELA-320 Lake,ELA-320 Lake core_area,49.5,-93.5,North America,NAM_E,lake sediment,concentration,fragments >125um cm-2 yr-1,31,8703,8019,,0,,0,-0,31,,
+RPD1352,Folly,Folly Core,45.458,-75.778,North America,NAM_E,bog sediment,influx,mm-2 cm-2 yr-1,149,12043,8004,,0,-0.6,20,0.09,129,,
+RPD2167,Fresh Pond Falmouth HF,Fresh Pond Falmouth HF core,41.593,-70.534,North America,NAM_E,lake sediment,concentration,fragments >200um,64,12052,8091,,0,-0.53,6,0.05,58,,
+RPD1502,Fur Lake,Fur core,46.71,-78.79,North America,NAM_E,lake sediment,concentration,area >160um mm-2 cm-3,71,9232,8006,,0,,0,0,71,,
+RPD2104,Green HF,Green HF core,42.567,-72.511,North America,NAM_E,lake sediment,concentration,fragments >200um cm-3,31,15486,8227,-1,6,0.26,3,0.58,18,-0.68,0.15
+RPD1508,Jack Pine Lake,Jack Pine core,50.271,-86.963,North America,NAM_E,lake sediment,concentration,area >160um mm-2 cm-3,112,11058,8005,,0,,0,0,112,,
+RPD2136,Knob Hill Pond HF,Knob Hill Pond HF core,44.361,-72.374,North America,NAM_E,lake sediment,other,fragments:pollen (C:P ratio),11,14321,8190,0.84,3,-0.07,2,-0.39,6,,-0.16
+RPD1511,Labelle Lake,Labelle core,48.18,-79.457,North America,NAM_E,lake sediment,concentration,area >160um mm-2 cm-3,81,10314,8019,,0,,0,-0,81,,
+RPD0999,Lac Bride,Lac Bride core,47.315,-74.497,North America,NAM_E,lake sediment,concentration,mm-2 cm-3,10,10522,8410,,0,,0,0,10,,
+RPD1366,Lac Christelle,Lac Christelle Core,49.732,-84.255,North America,NAM_E,lake sediment,influx,mm-2 cm-2 yr-1,23,8725,8003,,0,,0,0,23,,
+RPD1533,Lac a la Tortue,TOR-LT5,46.542,-72.615,North America,NAM_E,bog sediment,concentration,fragments >150um,12,12722,8003,,0,-0.54,4,0.27,8,,-0.57
+RPD1572,Lake Innu,Innu lake core,50.069,-68.812,North America,NAM_E,lake sediment,concentration,mm-2 cm-2,32,8951,8024,,0,,0,-0,32,,
+RPD2163,Lake Tulane,Lake Tulane TFG,29.83,-81.95,North America,NAM_E,lake sediment,pollen concentration,mm-2 ml-1,29,15790,8169,0.45,8,-0.71,10,0.28,7,-0.26,-0.69
+RPD1535,Lili Lake,Lili core,49.174,-79.374,North America,NAM_E,lake sediment,concentration,area >160um mm-2 cm-3,21,8508,8011,,0,,0,-0,21,,
+RPD1916,Mansell Pond,Mansell Pond core MS660,45.042,-68.733,North America,NAM_E,lake sediment,concentration,fragments:pollen (C:P ratio),37,10002,8386,,0,,0,0,37,,
+RPD0271,Northwest Lake,Northwest Lake core,52.5,-92.5,North America,NAM_E,lake sediment,concentration,mm-2 cm-3,18,8685,8010,,0,,0,-0,18,,
+RPD1518,Richard Lake,Richard core,50.619,-74.686,North America,NAM_E,lake sediment,concentration,area >160um mm-2 cm-3,14,8384,8001,,0,,0,-0,14,,
+RPD2107,Sears HF,Sears HF core,40.885,-72.578,North America,NAM_E,lake sediment,concentration,fragments >200um cm-3,12,12085,8302,,0,-0.94,2,0.19,10,,
+RPD0826,Seven Lake,Seven Lake core,43.614,-88.144,North America,NAM_E,lake sediment,concentration,fragments >125um cm-3,179,10786,8014,,0,,0,0,179,,
+RPD1402,"Small Lake, Ontario",Small Lake Core SML,49.581,-90.386,North America,NAM_E,lake sediment,influx,mm-2 cm-2 yr-1,65,9728,8019,,0,,0,0,65,,
+RPD1921,Spruce Pond,Spruce Pond core,41.239,-74.204,North America,NAM_E,lake sediment,influx,mm-2 cm-2 yr-1,78,12847,8006,,0,-1.07,8,0.12,70,,-1.34
+RPD1521,Steeve Lake,Steeve core,51.94,-68.155,North America,NAM_E,lake sediment,concentration,area >160um mm-2 cm-3,73,9045,8000,,0,,0,0,73,,
+RPD1922,Sutherland Pond,Sutherland Pond core,41.391,-74.038,North America,NAM_E,lake sediment,influx,mm-2 cm-2 yr-1,43,11269,8050,,0,,0,-0,43,,
+RPD1801,Swift Lake Michigan,Swift Lake MI core,42.885,-83.623,North America,NAM_E,lake sediment,count,fragments >125um,142,12204,8004,,0,-1.24,19,0.19,123,,
+RPD1523,Twin Lake,Twin Lake core,50.952,-74.575,North America,NAM_E,lake sediment,concentration,area >160um mm-2 cm-3,14,8774,8034,,0,,0,0,14,,
+RPD2117,Umpawaug HF,Umpawaug core,41.306,-73.45,North America,NAM_E,lake sediment,concentration,fragments >200um cm-3,81,9564,8015,,0,,0,0,81,,
+RPD2118,Uncle Seth's HF,Uncle Seth's core,41.433,-70.665,North America,NAM_E,lake sediment,concentration,fragments >200um cm-3,26,14385,8077,-0.87,8,-0.57,2,0.51,16,-0.83,-0.7
+RPD2120,Ware HF,Ware core,42.483,-70.882,North America,NAM_E,lake sediment,concentration,fragments >200um cm-3,22,12190,8037,,0,-1.26,3,0.2,19,,
+RPD2121,Westside HF,Westside core,41.856,-73.257,North America,NAM_E,lake sediment,concentration,fragments >200um cm-3,57,15978,8002,-0.16,13,1.42,3,0.32,25,0.79,4.25
+RPD2485,Alamo Bog,Alamo Bog core_125,35.91,-106.58,North America,NAM_W,lake sediment,count,fragments >125um cm-3,25,8879,8023,,0,,0,-0,25,,
+RPD2486,Alamo Bog,Alamo Bog core_total,35.91,-106.58,North America,NAM_W,lake sediment,count,fragments cm-3,25,8879,8023,,0,,0,-0,25,,
+RPD0792,Barrett Lake,Barrett Lake core,37.589,-118.996,North America,NAM_W,lake sediment,influx,fragments cm-2 yr-1,21,9171,8022,,0,,0,0,21,,
+RPD0015,Bluff Lake CA,Bluff core,41.346,-122.56,North America,NAM_W,lake sediment,concentration,fragments >125um cm-3,143,14943,8008,-0.57,49,-0.63,33,0.98,54,-0.78,-0.8
+RPD0013,Bolan Lake,Bolan core,41.023,-122.458,North America,NAM_W,lake sediment,concentration,fragments >125um cm-3,279,14464,8006,-0.77,70,-0.43,31,0.38,178,-0.62,-0.49
+RPD2097,"Coldwater Lake, McIntosh County",Coldwater Lake core,46.017,-99.067,North America,NAM_W,lake sediment,concentration,fragments >125um cm-3,33,10034,8028,,0,,0,0,33,,
+RPD0037,Como Lake,Como core,37.55,-105.5,North America,NAM_W,lake sediment,concentration,fragments,17,14528,8174,-0.83,4,0.57,2,0.2,11,-0.86,1
+RPD0001,Cygnet Lake,Cygnet core,44.66,-110.61,North America,NAM_W,lake sediment,concentration,fragments >125um cm-3,366,15736,8006,-0.56,76,-0.21,60,0.47,191,-0.36,0.2
+RPD0351,Deming Lake Minnesota,Deming core,47.17,-95.168,North America,NAM_W,lake sediment,concentration,mm-2 cm-3,15,9654,8109,,0,,0,-0,15,,
+RPD0321,Enos Lake,Enos core,49.28,-124.15,North America,NAM_W,lake sediment,concentration,fragments >125um cm-3,43,15890,8043,-0.59,11,0.62,5,0.49,18,-0.58,0.14
+RPD0007,Hoodoo Lake,Hoodoo core,46.32,-114.652,North America,NAM_W,lake sediment,influx,fragments >125um cm-2 yr-1,94,9861,8003,,0,,0,-0,94,,
+RPD2025,"Little Lake, Oregon",Little Lake core 93,44.168,-123.582,North America,NAM_W,bog sediment,influx,fragments >125um cm-2 yr-1,67,8688,8009,,0,,0,0,67,,
+RPD2026,"Little Lake, Oregon",Little Lake core 91,44.168,-123.582,North America,NAM_W,lake sediment,concentration,fragments >125um cm-3,134,10239,8003,,0,,0,0,134,,
+RPD0791,Lower Gaylor Lake,Lower Gaylor Lake core,37.909,-119.286,North America,NAM_W,lake sediment,influx,fragments cm-2 yr-1,141,11319,8016,,0,,0,-0,141,,
+RPD0048,Montezuma Well,Montezuma Well core,34,-112,North America,NAM_W,lake sediment,concentration,fragments,30,12959,8120,-0.52,1,-0.53,11,0.35,18,-0.52,-0.53
+RPD2157,ODP893A,ODP hole 893A,34.28,-120.03,North America,NAM_W,marine sediment,concentration,fragments g-1,39,15982,8021,-0.17,13,0.34,4,-0.01,19,-0.14,0.37
+RPD2483,Ocate Bog,Ocate core,36.242,-105.15,North America,NAM_W,bog sediment,concentration,fragments,13,10384,8037,,0,,0,0,13,,
+RPD0193,Pixie Lake,Pixie core,48.595,-124.197,North America,NAM_W,lake sediment,concentration,fragments 150-500um (concentration),52,14122,8279,-0.63,19,-0.02,14,0.64,19,-0.51,0.17
+RPD0195,Porphyry,Porphyry core,48.901,-123.835,North America,NAM_W,lake sediment,concentration,fragments >125um cm-3,25,14659,8018,-0.86,6,-0.19,3,0.47,15,-0.22,-0.85
+RPD2098,Rice Lake Ward county,Rice lake core,48,-101.533,North America,NAM_W,lake sediment,concentration,fragments >125um cm-3,64,11036,8114,,0,,0,-0,64,,
+RPD2232,Swamp Lake Yosemite,Swamp Lake core,37.95,-119.817,North America,NAM_W,lake sediment,concentration,cm-2 ml-1,16,15809,9070,-0.53,3,-0.33,3,0.75,7,0.02,-0.76
+RPD0822,Three Creeks Lake,Three Creeks core,44.09,-121.62,North America,NAM_W,lake sediment,concentration,fragments >125um cm-3,193,11826,8026,,0,-0.39,9,0.02,184,,
+RPD2066,Wentworth Lake,Wentworth Lake core,48.017,-124.533,North America,NAM_W,lake sediment,count,fragments >500um,20,13835,8040,0.99,5,-0.25,2,-0.34,13,2.47,
+RPD2067,Yahoo Lake,Yahoo Lake core,47.683,-124.017,North America,NAM_W,lake sediment,count,fragments 150-500um,177,14525,8026,-0.03,37,0.26,26,-0.05,114,0.19,0.52
+RPD2115,785,785 core,59.119,-97.409,North America,,lake sediment,concentration,area >180um mm-2 cm-3,10,9261,8120,,0,,0,0,10,,
+RPD0484,Lake Chignahuapan,Lake Chignahuapan core,19.16,-99.53,North America,,lake sediment,concentration,fragments <50um (concentration),17,15716,8081,-0.51,4,-0.55,1,0.34,10,,
+RPD2344,Lake Miragoane,Lake Miragoane core,18.4,-73.05,North America,,lake sediment,concentration,fragments cm-3,19,11901,8051,,0,-0.22,1,0.01,18,,
+RPD2345,Lake Nicaragua,Lake Nicaragua core LC-4,11.763,-85.873,North America,,lake sediment,concentration,fragments >150um cm-3,33,8785,8007,,0,,0,-0,33,,
+RPD2302,Boulder Flat,Boulder Flat core,-37.45,148.92,Oceania,,bog sediment,concentration,area ml-1,13,15744,8312,0.25,3,-0.13,2,0.29,5,1.12,
+RPD2151,Caledonia Fen,Caledonia Fen core,-37.333,146.733,Oceania,,bog sediment,pollen concentration,fragments cm-3,26,15528,8090,-0.84,2,-0.82,3,0.24,20,,-0.8
+RPD2312,Fred South Swamp,Fred South Swamp core,-38.13,141.78,Oceania,,bog sediment,concentration,fragments >15um cm-3,13,15680,8108,-0.47,3,1.73,2,-0.13,6,-0.52,3.12
+RPD2314,Galway Tarn,Galway Tarn core,-43.408,169.873,Oceania,,lake sediment,concentration,mm-2 cm-3,42,15917,12508,-0.2,22,-0.44,3,,0,0.22,-0.44
+RPD0443,Kaipo,Kaipo core,-38.4,177.1,Oceania,,bog sediment,pollen concentration,% of pollen sum,113,15951,10497,0.69,38,-0.24,36,-0.42,24,0.64,-0.12
+RPD2145,Kohuora,Kohuora B,-36.979,174.843,Oceania,,lake sediment,pollen concentration,% of pollen sum,38,15900,8829,0.02,14,-0.53,5,-0.53,4,-0.53,-0.53
+RPD2340,Lake Euramoo,Lake Euramoo core,-17.15,145.62,Oceania,,lake sediment,influx,fragments >125um cm-2 yr-1,16,15845,8004,0.4,2,-0.25,2,-0.18,10,,-0.63
+RPD2341,Lake Eyre,Lake Eyre Core LE 82-2,-28.5,137.25,Oceania,,lake sediment,concentration,mm-2 cm-3,10,11339,8066,,0,,0,0,10,,
+RPD2342,Lake Frome,Lake Frome core,-30.68,139.78,Oceania,,lake sediment,concentration,mm-2 cm-3,55,15551,8078,0.08,13,0.37,7,-0.07,32,0.19,0.87
+RPD0604,Lake Hordorli,Lake Hordorli_B,-2.53,140.55,Oceania,,lake sediment,concentration,mm-2 ml-1,13,15665,8369,-0.6,2,-0.63,2,0.42,8,-0.25,-0.38
+RPD2349,Lake Surprise,Lake Surprise core,-38.06,141.92,Oceania,,lake sediment,concentration,charcoal concentration,14,15801,8152,-0.74,1,-0.47,2,0.36,9,-0.74,-0.31
+RPD0620,Main Lake Tower Hill,Main Lake Tower Hill core,-38.31,142.36,Oceania,,lake sediment,concentration,fragments cm-3,17,14697,8008,0.68,3,-0.45,3,-0.16,10,-1.21,-0.8
+RPD2162,Native Companion Lagoon,NCL core,-27.67,153.41,Oceania,,lake sediment,concentration,fragments >10um cm-3,10,15709,8474,1.67,1,-0.56,2,0.14,5,,-0.48
+RPD2355,Northwest Crater Tower Hill,Northwest Crater Tower Hill core,-38.31,142.36,Oceania,,lake sediment,concentration,fragments >125um cm-3,19,15333,8161,0.99,4,-0.31,3,-0.23,11,-0.09,-0.44
+RPD2143,ODP Site 820,ODP Site 820 core,-16.63,146.3,Oceania,,marine sediment,concentration,fragments cm-3,13,15872,8012,-2.07,1,-1.58,1,0.45,10,,-1.58
+RPD2359,Pine Camp,Pine Camp core,-34.75,141.13,Oceania,,lake sediment,concentration,mm-2 cm-3,15,15788,8055,0.01,3,-0.66,4,0.51,7,0.08,-1
+RPD0608,Plum Swamp,Plum Swamp core,-22.26,166.61,Oceania,,bog sediment,concentration,cm-2 cm-3,10,15489,8707,-0.42,5,-0.44,1,-0.45,2,-0.43,
+RPD2360,Poley Creek,Poley Creek core,-37.4,145.21,Oceania,,bog sediment,concentration,point count mm-2 cm-3,11,15850,8097,-0.26,2,0,1,0.72,5,,0
+RPD2367,Storm Creek,Storm Creek core,-37.444,145.801,Oceania,,bog sediment,pollen concentration,fragments:pollen (C:P ratio),14,15410,8033,-0.86,2,-0.42,1,0.32,10,-0.7,
+RPD0511,Waruid,Waruid core_count,-10.4,142.09,Oceania,,soil,concentration,fragments,14,15247,8803,1.64,2,0.05,4,-0.71,7,,0.17
+RPD2235,Xere Wapo,XW-C,-22.29,166.97,Oceania,,lake sediment,concentration,fragments cm-3,10,15371,8149,1.06,2,-0.49,2,-0.11,5,,-0.6
+RPD2299,Aracatuba,Aracatuba charcoal concentration,-25.91,-48.98,South America,SAM,bog sediment,concentration,fragments 50-250um cm-3,12,14635,8018,0.4,4,0.34,2,-0.38,6,0.3,0.78
+RPD2140,Cambara do Sul,Cambara do Sul core,-29.052,-50.101,South America,SAM,bog sediment,concentration,fragments cm-3,10,15177,8541,-0.96,1,-0.73,2,0.49,6,,-0.96
+RPD2207,Canal de la Puntilla,Canal de la Puntilla core,-40.953,-72.905,South America,SAM,bog sediment,influx,fragments <120um cm-2 yr-1,29,15778,9248,-0.67,5,-0.11,8,0.37,14,-0.65,-0.18
+RPD2042,Cerro Toledo,Cerro Toledo CT core,-4.375,-79.112,South America,SAM,bog sediment,raw count,fragments  5-150um,15,15862,8218,0.65,4,-1.03,1,-0.86,5,0.05,
+RPD2310,El Patia,El Patia core,2.03,-77,South America,SAM,lake sediment,other,% dry weight,29,9675,8087,,0,,0,0,29,,
+RPD2208,El Tiro Bog,El Tiro Bog core,-3.84,-79.14,South America,SAM,bog sediment,pollen concentration,% of pollen sum 25-80um,22,15845,8047,-0.32,4,-0.38,4,0.35,11,-0.36,-0.36
+RPD2221,Lago Lepue,Lepue core,-42.805,-73.712,South America,SAM,lake sediment,concentration,fragments >125um cm-3,438,15995,8008,-0.2,68,-0.18,42,0.13,272,-0.04,-0.18
+RPD0974,Lago Theobald,Lago Theobald core,-43.438,-71.562,South America,SAM,,influx,fragments >180um cm-2 yr-1,164,11603,8009,,0,,0,0,164,,
+RPD2325,Lago do Pires,Lago do Pires core,-17.95,-42.21,South America,SAM,lake sediment,pollen concentration,% of pollen sum 5-50um,15,10921,8233,,0,,0,-0,15,,
+RPD2327,Lagoa Nova,Lagoa Nova core,-17.95,-42.2,South America,SAM,lake sediment,concentration,fragments 5-50um (concentration),11,10796,8070,,0,,0,-0,11,,
+RPD2141,Lagoa do Caco,Caco MA97-1,-2.97,-43.268,South America,SAM,lake sediment,concentration,fragments cm-2 g-1,33,12723,8083,,0,-0.18,12,0.1,21,,-0.41
+RPD2138,Laguna Bella Vista,Laguna Bella Vista core,-13.617,-61.55,South America,SAM,lake sediment,concentration,fragments >53um,10,11351,8672,,0,,0,0,10,,
+RPD2328,Laguna Chorreras,Laguna Chorreras microcharcoal,-2.75,-79.16,South America,SAM,lake sediment,concentration,fragments 30-100um (concentration),30,15890,8295,-0.56,9,0.1,3,0.97,9,-0.55,-0.12
+RPD2329,Laguna Chorreras,Laguna Chorreras macrocharcoal,-2.75,-79.16,South America,SAM,lake sediment,concentration,fragments >100um cm-3,30,15886,8265,-0.49,9,0.67,4,0.7,8,-0.47,0.28
+RPD2331,Laguna Las Margaritas,Laguna Las Margaritas core,3.38,-73.43,South America,SAM,lake sediment,concentration,fragments >10um (concentration),55,11100,8088,,0,,0,-0,55,,
+RPD2334,Laguna Pallcacocha,Laguna Pallcacocha core,-2.75,-79.16,South America,SAM,lake sediment,concentration,fragments >100um cm-3,29,14682,9675,-0.21,24,0.52,1,1.73,3,2.28,
+RPD2046,Laguna Rabadilla de Vaca,Laguna Rabadilla de Vaca core,-4.255,-79.112,South America,SAM,lake sediment,influx,fragments 10-150um cm-2 yr-1,12,11153,8223,,0,,0,-0,12,,
+RPD2330,Laguna de Chochos,Laguna de Chochos core,-7.63,-77.47,South America,SAM,lake sediment,concentration,fragments <50um (concentration),39,15936,8004,-0.69,9,-0.24,5,0.42,22,-0.47,-0.11
+RPD0973,Laguna la Zeta,Laguna la Zeta core,-42.89,-71.349,South America,SAM,,influx,fragments >180um cm-2 yr-1,135,15997,8056,-0.53,12,-0.31,8,1.09,42,-0.53,-0.46
+RPD2053,Lagunas Natosas Bosque,Lagunas Natosas Bosque core,-4.73,-79.424,South America,SAM,bog sediment,raw count,fragments  5-150um,11,14355,8395,-0.5,5,-0.17,1,0.53,5,-0.49,
+RPD2038,Lake Acarabixi,Lake Acarabixi core_micro,-0.346,-64.499,South America,SAM,fluvial/alluvial sediment,influx,fragments >10um cm-2 yr-1,11,10886,9275,,0,,0,-0,11,,
+RPD2039,Lake Acarabixi,Lake Acarabixi core_macro,-0.346,-64.499,South America,SAM,fluvial/alluvial sediment,influx,fragments >100um cm-2 yr-1,11,10889,9319,,0,,0,0,11,,
+RPD2338,Lake Chalalan,Lake Chalalan core,-14.42,-67.92,South America,SAM,lake sediment,concentration,mm-2 cm-3,11,15985,8266,-0.42,1,-0.42,1,0.35,6,,-0.42
+RPD2306,Lake Comprida,Comprida core,-1.62,-53.99,South America,SAM,lake sediment,concentration,fragments >5um (concentration),12,10613,8515,,0,,0,-0,12,,
+RPD2161,Lake Pacucha,PAC-E,-13.607,-73.495,South America,SAM,lake sediment,concentration,mm-2 cm-3,37,15734,8041,-0.52,7,-0.37,7,0.47,18,-0.77,-0.59
+RPD2347,Lake Santa Rosa,Lake Santa Rosa core,-14.47,-67.87,South America,SAM,lake sediment,concentration,mm-2 cm-3,31,15763,8212,-0.54,6,-0.53,3,0.44,17,-0.54,-0.53
+RPD0417,Pontes e Lacerda,Pontes e Lacerda core,-15.26,-59.21,South America,SAM,soil,other,% dry weight,10,12694,8279,,0,-0.32,3,0.14,7,,-0.32
+RPD1736,Puerto Octay,PM13_less25,-40.933,-72.9,South America,SAM,bog sediment,concentration,fragments 0-25um ml-1,24,15807,8414,-0.66,6,-0.12,6,0.56,10,-0.63,-0.07
+RPD1737,Puerto Octay,PM13_more100,-40.933,-72.9,South America,SAM,bog sediment,concentration,fragments 100-150um ml-1,24,15814,8215,-0.47,6,0.28,6,0.21,10,-0.48,-0.23
+RPD1738,Puerto Octay,PM13_25_50,-40.933,-72.9,South America,SAM,bog sediment,concentration,fragments 25-50um ml-1,24,15828,8113,-0.58,6,0.2,6,0.33,10,-0.67,-0.01
+RPD1739,Puerto Octay,PM13-50_100,-40.933,-72.9,South America,SAM,bog sediment,concentration,fragments 50-100um ml-1,24,15809,8278,-0.58,6,0.68,6,0.05,10,-0.58,0.2
+RPD2227,Puerto del Hambre,Puerto del Hambre core,-53.6,-70.91,South America,SAM,bog sediment,concentration,fragments  10-150um cm-3,30,15749,8129,-0.7,8,-0.43,5,0.96,12,-0.66,-0.6
+RPD2362,Quilichao,Quilichao core,3.1,-76.51,South America,SAM,lake sediment,other,% dry weight,33,14547,8651,-1.24,9,1.1,5,0.3,19,0.5,0.67
+RPD0159,Rio Rubens Bog,Rio Rubens core,-52.13,-71.88,South America,SAM,bog sediment,concentration,fragments >125um cm-3,456,15993,8021,0.04,112,-0.34,31,-0.34,254,-0.27,-0.34
+RPD0130,Sao Francisco de Assis,Sao Francisco de Assis core,-29.58,-55.21,South America,SAM,bog sediment,concentration,fragments  5-200um cm-3,19,15893,8863,-0.7,4,-0.38,4,0.76,8,-0.81,-0.58
+RPD2366,Saquinho,Saquinho core,-10.4,-43.21,South America,SAM,fluvial/alluvial sediment,pollen concentration,% concentration of pollen sum >20um,12,13063,8356,-0.99,2,-0.98,1,0.33,9,-0.99,-0.98
+RPD0097,Serra Campos Gerais,Serra Campos Gerais core_less50,-24.66,-50.21,South America,SAM,lake sediment,concentration,fragments <50um (concentration),15,14554,8435,-0.4,5,-0.37,3,0.44,7,-0.17,-0.52
+RPD0098,Serra Campos Gerais,Serra Campos Gerais core over 50,-24.66,-50.21,South America,SAM,lake sediment,concentration,fragments 5-50um (concentration),15,14554,8420,-0.6,5,-0.48,3,0.63,7,-0.62,-0.74
+RPD2368,Surucucho,Surucucho core under25micron,-3.06,-78,South America,SAM,lake sediment,concentration,fragments <25um,33,15775,8534,-0.54,9,0.27,6,1.17,8,-0.66,-0.3
+RPD2369,Surucucho,Surucucho core over25micron,-3.06,-78,South America,SAM,lake sediment,concentration,fragments >25um,26,15611,8647,-0.63,7,0.46,5,0.85,7,-0.94,-0.27
+RPD2233,Trebol Lake,Trebol Lake core,-41.07,-71.49,South America,SAM,lake sediment,concentration,fragments >250um cm-3,129,15523,8012,-0.11,28,0.58,22,-0.06,64,0.8,0.29
+RPD2159,Core Trident 163 31B,Core Trident 163 31B-1,-3.61,-83.96,South America,,marine sediment,other,% dry weight,15,15351,8848,-0.88,3,-0.76,2,0.53,9,-0.88,-0.76

@@ -1,0 +1,139 @@
+{
+ "file": "people/radiocarbon_dates.csv",
+ "title": "Archaeological radiocarbon dates, 16,000-8,000 cal BP",
+ "description": "Every dated sample from an archaeological site in seven open databases whose calibrated age falls in the window. Each row is one laboratory measurement.",
+ "rows": 22062,
+ "sources": [
+  "HU01",
+  "HU02",
+  "HU03",
+  "HU04",
+  "HU09",
+  "HU27",
+  "HU36",
+  "CL21"
+ ],
+ "notes": "Calibrated with IntCal20 for all rows, including the Southern Hemisphere, where the proper curve would make dates about 40 years younger. Sites are matched by rounded position and name, so one site can appear under two ids if databases spell it differently.",
+ "columns": [
+  {
+   "name": "date_id",
+   "description": "Row identifier",
+   "unit": ""
+  },
+  {
+   "name": "site_id",
+   "description": "Site the sample came from (see dated_sites.csv)",
+   "unit": ""
+  },
+  {
+   "name": "site_name",
+   "description": "Site name as given by the database, accents removed",
+   "unit": ""
+  },
+  {
+   "name": "country",
+   "description": "Country",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude. United States and Canadian sites in p3k14c are moved to the county centre to protect them",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv); blank if outside all regions",
+   "unit": ""
+  },
+  {
+   "name": "lab_id",
+   "description": "Laboratory number of the measurement",
+   "unit": ""
+  },
+  {
+   "name": "c14_age",
+   "description": "Radiocarbon age as measured (NOT a calendar age)",
+   "unit": "radiocarbon years BP"
+  },
+  {
+   "name": "c14_error",
+   "description": "One-sigma laboratory uncertainty",
+   "unit": "radiocarbon years"
+  },
+  {
+   "name": "cal_median_BP",
+   "description": "Middle of the calibrated calendar-age distribution (IntCal20)",
+   "unit": "cal BP"
+  },
+  {
+   "name": "cal_older_BP",
+   "description": "Older end of the 95% calendar-age range",
+   "unit": "cal BP"
+  },
+  {
+   "name": "cal_younger_BP",
+   "description": "Younger end of the 95% calendar-age range",
+   "unit": "cal BP"
+  },
+  {
+   "name": "period",
+   "description": "Named period of cal_median_BP. If the 95% range crosses a boundary this label is uncertain",
+   "unit": ""
+  },
+  {
+   "name": "material",
+   "description": "What was dated, as written in the database (lower case)",
+   "unit": ""
+  },
+  {
+   "name": "material_group",
+   "description": "material sorted into one of eleven groups by two AI models, disagreements settled by a third review (see ai_coding/README.md)",
+   "unit": ""
+  },
+  {
+   "name": "taxon",
+   "description": "Species or other label given by the database",
+   "unit": ""
+  },
+  {
+   "name": "culture_label",
+   "description": "Archaeological culture as written in the European Palaeolithic database (blank for other databases)",
+   "unit": ""
+  },
+  {
+   "name": "culture_group",
+   "description": "culture_label sorted into one of twelve groups by two AI models, disagreements settled by a third review (see ai_coding/README.md)",
+   "unit": ""
+  },
+  {
+   "name": "site_phase",
+   "description": "Dates at one site within 200 radiocarbon years of each other share a phase and count once in date_density_100yr.csv",
+   "unit": ""
+  },
+  {
+   "name": "usable",
+   "description": "yes, or the reason the date is left out of density counts",
+   "unit": ""
+  },
+  {
+   "name": "source_db",
+   "description": "Database the row was taken from",
+   "unit": ""
+  },
+  {
+   "name": "n_databases",
+   "description": "How many of the seven databases list this measurement",
+   "unit": "count"
+  },
+  {
+   "name": "source_id",
+   "description": "Row in catalog/sources.csv",
+   "unit": ""
+  }
+ ]
+}

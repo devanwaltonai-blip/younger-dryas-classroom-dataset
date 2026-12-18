@@ -1,0 +1,142 @@
+{
+ "file": "dossiers/obsidian_links.csv",
+ "title": "Obsidian exchange: which volcano each site's obsidian came from",
+ "description": "One row per link between an archaeological site (in a given period) and an obsidian source. Obsidian is volcanic glass that can be chemically matched to the volcano it came from, so each row is evidence that stone travelled, hand to hand, from that volcano to that site.",
+ "rows": 284,
+ "sources": [
+  "HU35"
+ ],
+ "notes": "Filter: ASPRO periods 0 to 7 only (Epipalaeolithic to the Pottery Neolithic, ending 5400 BC = 7,350 cal BP); later periods and two undated records are left out. Ages are those of the whole ASPRO period, from the database's chronology table, not dates of the artefacts; as given there, periods 1 and 2 overlap. Counts are artefacts that were chemically analysed, not all the obsidian at a site, and old studies analysed very few pieces. Source coordinates come from the database's own list of 19 sources; 'Gollu Dag East' uses the single Gollu Dag point, 'Aragats / Arteni' the Arteni point, 'Kojun Dag / Chikiani' the Kojun Dag point and 'Gutanasar' the point spelled Gutansar. Sources with no listed coordinates (West Anatolia, the Aegean islands, unnamed chemical groups, Unknown) have no distance.",
+ "columns": [
+  {
+   "name": "link_id",
+   "description": "Row identifier made here",
+   "unit": ""
+  },
+  {
+   "name": "record_id",
+   "description": "The database's identifier for the site-and-period record (several links can share one)",
+   "unit": ""
+  },
+  {
+   "name": "site_name",
+   "description": "Archaeological site where the obsidian was found",
+   "unit": ""
+  },
+  {
+   "name": "country",
+   "description": "Country",
+   "unit": ""
+  },
+  {
+   "name": "site_area",
+   "description": "The database's own name for the site's area",
+   "unit": ""
+  },
+  {
+   "name": "region_id",
+   "description": "Region used in this dataset (see regions.csv); blank if outside all regions (Cyprus, Armenia and two sites in eastern Turkey)",
+   "unit": ""
+  },
+  {
+   "name": "site_lat",
+   "description": "Latitude of the site",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "site_lon",
+   "description": "Longitude of the site",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "aspro_period",
+   "description": "Period number in the ASPRO scheme used by the database (0 = oldest). '2 or 3' means the record could not be placed more exactly",
+   "unit": ""
+  },
+  {
+   "name": "aspro_label_levant",
+   "description": "What that period is called in the Levant, from the database's chronology table. Other areas use other names (see period_as_written)",
+   "unit": ""
+  },
+  {
+   "name": "period_as_written",
+   "description": "The layer or period as the database describes it for this site",
+   "unit": ""
+  },
+  {
+   "name": "older_calBP",
+   "description": "Start of the ASPRO period (database's BC year + 1950). Blank for period 0, which has no stated start",
+   "unit": "cal BP"
+  },
+  {
+   "name": "younger_calBP",
+   "description": "End of the ASPRO period",
+   "unit": "cal BP"
+  },
+  {
+   "name": "vs_younger_dryas",
+   "description": "Whether the whole ASPRO period falls before, after, or overlaps the Younger Dryas (12,850-11,650). The periods are thousands of years long, so 'overlaps' does not mean the obsidian itself dates to the cold spell",
+   "unit": ""
+  },
+  {
+   "name": "source_name",
+   "description": "The volcano or chemical group the obsidian was matched to, as named in the database. 'Unknown' = no match found",
+   "unit": ""
+  },
+  {
+   "name": "source_area",
+   "description": "Area of the source volcano, from the database's source list (Cappadocia = central Turkey; Van = eastern Turkey; Northwest; Transcaucasia)",
+   "unit": ""
+  },
+  {
+   "name": "source_point_used",
+   "description": "Which entry of the database's source list supplied the coordinates. For 'Nemrut Dag / Bingol A' (two volcanoes with matching chemistry) the nearer one is used",
+   "unit": ""
+  },
+  {
+   "name": "source_lat",
+   "description": "Latitude of the source",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "source_lon",
+   "description": "Longitude of the source",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "n_artefacts",
+   "description": "Obsidian artefacts from this site and period matched to this source",
+   "unit": "count"
+  },
+  {
+   "name": "n_sourced_in_record",
+   "description": "All artefacts in the record, added up over every source column",
+   "unit": "count"
+  },
+  {
+   "name": "share_pct",
+   "description": "n_artefacts as a share of n_sourced_in_record",
+   "unit": "percent"
+  },
+  {
+   "name": "n_analysed_as_written",
+   "description": "The database's own 'obsidian analyzed' figure. It differs slightly from n_sourced_in_record in a few records",
+   "unit": "count"
+  },
+  {
+   "name": "distance_km",
+   "description": "Straight-line (great-circle) distance from source to site, calculated here. Blank if the source has no coordinates. People walked further than this: routes go round mountains",
+   "unit": "km"
+  },
+  {
+   "name": "distance_km_other_candidate",
+   "description": "Only for 'Nemrut Dag / Bingol A': the distance if the obsidian came from the further of the two volcanoes",
+   "unit": "km"
+  },
+  {
+   "name": "studies",
+   "description": "The chemical sourcing studies behind the record",
+   "unit": ""
+  }
+ ]
+}

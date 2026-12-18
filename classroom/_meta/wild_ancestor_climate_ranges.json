@@ -1,0 +1,88 @@
+{
+ "file": "plants_and_prey/wild_ancestor_climate_ranges.csv",
+ "title": "Climate comfort range of each wild ancestor",
+ "description": "The span of present-day climate each species lives in, from the middle 90% of its home-region grid cells. A first estimate of what it can tolerate.",
+ "rows": 18,
+ "sources": [
+  "BI01",
+  "CL57"
+ ],
+ "notes": "Where a species lives today also reflects farming, grazing and competition, not climate alone.",
+ "columns": [
+  {
+   "name": "species",
+   "description": "Scientific name",
+   "unit": ""
+  },
+  {
+   "name": "common_name",
+   "description": "Everyday name",
+   "unit": ""
+  },
+  {
+   "name": "role",
+   "description": "Why the species matters to the story",
+   "unit": ""
+  },
+  {
+   "name": "n_cells",
+   "description": "Grid cells with records anywhere",
+   "unit": "count"
+  },
+  {
+   "name": "n_home_cells",
+   "description": "Grid cells in the home region, used for the ranges",
+   "unit": "count"
+  },
+  {
+   "name": "envelope_usable",
+   "description": "yes, or why no range is given",
+   "unit": ""
+  },
+  {
+   "name": "temp_low",
+   "description": "Mean annual temperature that 95% of home cells are warmer than",
+   "unit": "deg C"
+  },
+  {
+   "name": "temp_middle",
+   "description": "Middle (median) home cell",
+   "unit": "deg C"
+  },
+  {
+   "name": "temp_high",
+   "description": "Mean annual temperature that 95% of home cells are cooler than",
+   "unit": "deg C"
+  },
+  {
+   "name": "wintertemp_low",
+   "description": "The same for the coldest three months: low end",
+   "unit": "deg C"
+  },
+  {
+   "name": "wintertemp_middle",
+   "description": "Median",
+   "unit": "deg C"
+  },
+  {
+   "name": "wintertemp_high",
+   "description": "High end",
+   "unit": "deg C"
+  },
+  {
+   "name": "precip_low",
+   "description": "The same for yearly precipitation: low end",
+   "unit": "mm"
+  },
+  {
+   "name": "precip_middle",
+   "description": "Median",
+   "unit": "mm"
+  },
+  {
+   "name": "precip_high",
+   "description": "High end",
+   "unit": "mm"
+  }
+ ]
+}

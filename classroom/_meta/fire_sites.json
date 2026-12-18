@@ -1,0 +1,117 @@
+{
+ "file": "causes/fire_sites.csv",
+ "title": "Charcoal records used for the fire index",
+ "description": "One row per charcoal record (a sediment core from a lake or bog). More charcoal in the mud means more burning nearby. Each row gives the record's average charcoal level, relative to its own normal, before, during and after the Younger Dryas.",
+ "rows": 304,
+ "sources": [
+  "CL28"
+ ],
+ "notes": "Method, exactly: (1) Ages are the database's own new age models (table rpd_age_model, median age; almost all built with the IntCal20 calibration curve, a few with IntCal13), which are in calendar years BP. Records that only have the original authors' ages were NOT used, because the files do not say whether those are calendar or radiocarbon years. That leaves about half of the database. (2) Samples dated 16,000-8,000 cal BP with a charcoal value of zero or more were kept. (3) A record needed at least 10 such samples. (4) Each record's values were turned into z-scores: subtract that record's own 16,000-8,000 average and divide by its own standard deviation. So 0 is that record's normal, +1 is one standard deviation more charcoal than normal. This is needed because records count charcoal in different ways and units. A blank average means the record has no samples in that time; many records only begin after the ice age. Because 0 is each record's own average over whatever part of 16,000-8,000 it covers, a record that only covers the last few thousand years says nothing about the Younger Dryas. Sample ages are uncertain by a century or more, so a sample near 12,850 may sit on the wrong side of the line.",
+ "columns": [
+  {
+   "name": "record_id",
+   "description": "Record identifier: RPD plus the database's entity number",
+   "unit": ""
+  },
+  {
+   "name": "site_name",
+   "description": "Lake, bog or other site",
+   "unit": ""
+  },
+  {
+   "name": "record_name",
+   "description": "Name of the core or sample series at that site (a site can have more than one)",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "continent",
+   "description": "Continent, from the coordinates using rough boxes (Greenland and Central America count as North America; Turkey and the Near East as Asia)",
+   "unit": ""
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv); blank if outside all regions",
+   "unit": ""
+  },
+  {
+   "name": "deposit",
+   "description": "Kind of sediment the charcoal was in",
+   "unit": ""
+  },
+  {
+   "name": "charcoal_measure",
+   "description": "How charcoal was counted: concentration, influx, raw count and so on",
+   "unit": ""
+  },
+  {
+   "name": "unit",
+   "description": "Unit of the original values (um = micrometres)",
+   "unit": ""
+  },
+  {
+   "name": "n_samples",
+   "description": "Samples between 16,000 and 8,000 cal BP",
+   "unit": "count"
+  },
+  {
+   "name": "oldest_age_calBP",
+   "description": "Age of the oldest of those samples",
+   "unit": "cal BP"
+  },
+  {
+   "name": "youngest_age_calBP",
+   "description": "Age of the youngest",
+   "unit": "cal BP"
+  },
+  {
+   "name": "mean_z_before_YD",
+   "description": "Average charcoal z-score in the warm period before the Younger Dryas (14,650-12,850 cal BP)",
+   "unit": "z-score"
+  },
+  {
+   "name": "n_before",
+   "description": "Samples in that average",
+   "unit": "count"
+  },
+  {
+   "name": "mean_z_during_YD",
+   "description": "Average charcoal z-score during the Younger Dryas (12,850-11,650 cal BP)",
+   "unit": "z-score"
+  },
+  {
+   "name": "n_during",
+   "description": "Samples in that average",
+   "unit": "count"
+  },
+  {
+   "name": "mean_z_after_YD",
+   "description": "Average charcoal z-score after the Younger Dryas (11,650-8,000 cal BP)",
+   "unit": "z-score"
+  },
+  {
+   "name": "n_after",
+   "description": "Samples in that average",
+   "unit": "count"
+  },
+  {
+   "name": "mean_z_500yr_before_onset",
+   "description": "Average z-score in the 500 years just before the cold began (13,350-12,850 cal BP)",
+   "unit": "z-score"
+  },
+  {
+   "name": "mean_z_500yr_after_onset",
+   "description": "Average z-score in the first 500 years of the cold (12,850-12,350 cal BP)",
+   "unit": "z-score"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+region_id,map_period,map_years,temp_annual_C,temp_warmest_quarter_C,temp_coldest_quarter_C,precip_annual_mm,precip_driest_quarter_mm,n_land_cells
+LEV_S,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",15.1,24,5.6,241.9,0,419
+LEV_S,bolling_allerod,"14,700-12,900 cal BP",17.5,27.7,7.7,222.8,0,415
+LEV_S,younger_dryas,"12,900-11,700 cal BP",16.6,26.8,6.9,226.3,0,415
+LEV_S,early_holocene,"11,700-8,300 cal BP",17.6,27.8,7.7,215.2,0,411
+LEV_S,present,AD 1979-2013,18.8,26.8,9.8,195.9,0,421
+LEV_N,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",10.8,26.2,-5.8,481.6,8.6,1589
+LEV_N,bolling_allerod,"14,700-12,900 cal BP",15,30.3,0.9,467.2,6.8,1588
+LEV_N,younger_dryas,"12,900-11,700 cal BP",14.5,30.9,-0.9,454,7.6,1587
+LEV_N,early_holocene,"11,700-8,300 cal BP",15.7,31.7,0.9,448.8,7.8,1585
+LEV_N,present,AD 1979-2013,17.3,29.7,5.2,405.5,4.9,1599
+ANAT,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",9,21.1,-2.4,615.4,45.2,1606
+ANAT,bolling_allerod,"14,700-12,900 cal BP",11.1,23.1,0.7,652.1,42.5,1588
+ANAT,younger_dryas,"12,900-11,700 cal BP",10.8,23.7,-0.5,619.6,39.6,1582
+ANAT,early_holocene,"11,700-8,300 cal BP",11.6,24.2,0.8,609.9,38.8,1563
+ANAT,present,AD 1979-2013,13,23.6,3.3,586.8,35.5,1596
+ZAGROS,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",10.4,25.8,-6.8,376.9,10.8,3766
+ZAGROS,bolling_allerod,"14,700-12,900 cal BP",14.8,29.9,-0.1,362.4,10.9,3755
+ZAGROS,younger_dryas,"12,900-11,700 cal BP",14.2,30.3,-1.7,345.8,11.3,3737
+ZAGROS,early_holocene,"11,700-8,300 cal BP",15.4,31.5,-0,348.2,12.7,3683
+ZAGROS,present,AD 1979-2013,17.4,29.5,4.9,332.3,11.8,3881
+EUR_N,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-4.5,9.9,-17.6,689.4,110,17875
+EUR_N,bolling_allerod,"14,700-12,900 cal BP",0.3,14.8,-13.2,712.2,108.5,16592
+EUR_N,younger_dryas,"12,900-11,700 cal BP",0.3,13.5,-12.2,681.2,102.3,15919
+EUR_N,early_holocene,"11,700-8,300 cal BP",3.7,15.8,-8,689.1,106.6,14795
+EUR_N,present,AD 1979-2013,7.4,16.7,-1.3,765.4,127.5,13166
+EUR_S,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",5.6,18,-5.4,777.4,93.7,13513
+EUR_S,bolling_allerod,"14,700-12,900 cal BP",8.7,20.2,-1.8,827.1,103,13054
+EUR_S,younger_dryas,"12,900-11,700 cal BP",8.3,20.7,-2.9,749.4,94.9,12846
+EUR_S,early_holocene,"11,700-8,300 cal BP",9.9,21.7,-0.7,761.5,101.6,12512
+EUR_S,present,AD 1979-2013,12.1,21.4,3.6,772.4,104.1,12496
+AFR_N,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",21,28.6,12.9,100.5,0.8,40516
+AFR_N,bolling_allerod,"14,700-12,900 cal BP",22.3,30.5,13.8,159.7,0.8,40302
+AFR_N,younger_dryas,"12,900-11,700 cal BP",21.9,30.7,12.7,165.9,0.9,40175
+AFR_N,early_holocene,"11,700-8,300 cal BP",22.6,31.5,13.4,199,1.1,39919
+AFR_N,present,AD 1979-2013,25.2,32.5,16.6,140.3,1.1,39751
+CHINA_N,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",3.2,19.9,-13.3,461.3,3.2,11700
+CHINA_N,bolling_allerod,"14,700-12,900 cal BP",5.3,22.7,-11.6,518.2,3.6,11678
+CHINA_N,younger_dryas,"12,900-11,700 cal BP",5.2,22.6,-11.4,523.9,3.9,11468
+CHINA_N,early_holocene,"11,700-8,300 cal BP",6.1,23.3,-10.3,564.6,4.5,11186
+CHINA_N,present,AD 1979-2013,8.2,22.2,-7.5,467.5,13.7,10463
+JAPAN,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",4.5,17.6,-8.4,1274.5,112.7,3909
+JAPAN,bolling_allerod,"14,700-12,900 cal BP",6.8,20.6,-6.8,1243.2,118.5,3632
+JAPAN,younger_dryas,"12,900-11,700 cal BP",7,20.7,-6.4,1210.3,125.7,3513
+JAPAN,early_holocene,"11,700-8,300 cal BP",7.7,21.3,-5.6,1211.3,125.2,3370
+JAPAN,present,AD 1979-2013,9.5,22.3,-3.8,1321.1,144.9,3306
+BERINGIA,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-1.5,12.7,-14.6,530.8,58.2,22299
+BERINGIA,bolling_allerod,"14,700-12,900 cal BP",-2.1,14.5,-16.8,562.2,62,21762
+BERINGIA,younger_dryas,"12,900-11,700 cal BP",-4.3,11.8,-18.9,522.2,54.8,21251
+BERINGIA,early_holocene,"11,700-8,300 cal BP",-4,12.5,-18.4,556,60.9,19191
+BERINGIA,present,AD 1979-2013,-3.5,11.5,-17.2,617.4,76.3,16576
+NAM_W,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",1.4,15.1,-10.3,499.9,34.9,27855
+NAM_W,bolling_allerod,"14,700-12,900 cal BP",5.4,19,-6.1,516.3,42.2,27697
+NAM_W,younger_dryas,"12,900-11,700 cal BP",7.6,21.3,-4.1,540.6,53.2,27622
+NAM_W,early_holocene,"11,700-8,300 cal BP",9.5,22.9,-2.3,547.1,54.1,27479
+NAM_W,present,AD 1979-2013,10.9,22.2,-0.5,523.8,50.9,27485
+NAM_E,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-9.5,6.3,-24.2,944,138,25035
+NAM_E,bolling_allerod,"14,700-12,900 cal BP",-3.1,11.3,-16.2,959.7,149,24648
+NAM_E,younger_dryas,"12,900-11,700 cal BP",0.8,15,-12.4,941.7,158.5,24384
+NAM_E,early_holocene,"11,700-8,300 cal BP",4.5,18.9,-9.3,995.4,170.5,23713
+NAM_E,present,AD 1979-2013,8.4,20.7,-4.8,1022.1,171.6,22317
+SAM,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",18.1,20.6,15.5,1541.7,160.7,64234
+SAM,bolling_allerod,"14,700-12,900 cal BP",19,21.3,16.4,1590.8,155.9,62474
+SAM,younger_dryas,"12,900-11,700 cal BP",19.4,21.7,16.9,1587.2,164.9,61430
+SAM,early_holocene,"11,700-8,300 cal BP",20.1,22.6,17.5,1614.9,163.1,59957
+SAM,present,AD 1979-2013,21.3,23.7,18.6,1589,140.9,57604

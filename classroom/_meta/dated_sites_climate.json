@@ -1,0 +1,87 @@
+{
+ "file": "places/dated_sites_climate.csv",
+ "title": "Modelled climate change at every dated site",
+ "description": "One row per dated site with the model's climate before, during and after the Younger Dryas. Join to dated_sites.csv to test whether sites facing bigger changes were more often abandoned.",
+ "rows": 6235,
+ "sources": [
+  "CL57"
+ ],
+ "notes": "Model output. Sites that share an 18 km grid cell get identical values.",
+ "columns": [
+  {
+   "name": "site_id",
+   "description": "Site (join to dated_sites.csv for name, position and dates)",
+   "unit": ""
+  },
+  {
+   "name": "region_id",
+   "description": "Region",
+   "unit": ""
+  },
+  {
+   "name": "periods_present",
+   "description": "Which periods have dates at the site (copied from dated_sites.csv)",
+   "unit": ""
+  },
+  {
+   "name": "temp_BA",
+   "description": "Modelled mean annual temperature, Bolling-Allerod",
+   "unit": "deg C"
+  },
+  {
+   "name": "wintertemp_BA",
+   "description": "Modelled mean temperature of the coldest three months, Bolling-Allerod",
+   "unit": "deg C"
+  },
+  {
+   "name": "precip_BA",
+   "description": "Modelled yearly precipitation, Bolling-Allerod",
+   "unit": "mm"
+  },
+  {
+   "name": "temp_YD",
+   "description": "Modelled mean annual temperature, Younger Dryas",
+   "unit": "deg C"
+  },
+  {
+   "name": "wintertemp_YD",
+   "description": "Modelled mean temperature of the coldest three months, Younger Dryas",
+   "unit": "deg C"
+  },
+  {
+   "name": "precip_YD",
+   "description": "Modelled yearly precipitation, Younger Dryas",
+   "unit": "mm"
+  },
+  {
+   "name": "temp_EH",
+   "description": "Modelled mean annual temperature, early Holocene",
+   "unit": "deg C"
+  },
+  {
+   "name": "wintertemp_EH",
+   "description": "Modelled mean temperature of the coldest three months, early Holocene",
+   "unit": "deg C"
+  },
+  {
+   "name": "precip_EH",
+   "description": "Modelled yearly precipitation, early Holocene",
+   "unit": "mm"
+  },
+  {
+   "name": "temp_change_into_YD",
+   "description": "temp_YD minus temp_BA",
+   "unit": "deg C"
+  },
+  {
+   "name": "wintertemp_change_into_YD",
+   "description": "wintertemp_YD minus wintertemp_BA",
+   "unit": "deg C"
+  },
+  {
+   "name": "precip_change_into_YD_pct",
+   "description": "Change in yearly precipitation from BA to YD",
+   "unit": "percent"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "task": "material_groups",
+ "labels": 2541,
+ "decisions": 2541,
+ "how_decided": {
+  "both models agree": 2414,
+  "third review": 127
+ },
+ "input_tokens": {
+  "gemini": 1253690,
+  "openai": 1334058
+ },
+ "models": {
+  "openai": "gpt-6-luna",
+  "gemini": "gemini-decision-2"
+ },
+ "prompt": "What was radiocarbon dated, as written in an archaeological database: \"{}\"",
+ "instructions": "Sort the dated material into one group. Go by what the sample physically is, not by where it was found.",
+ "categories": {
+  "charcoal": "Charcoal or charred wood of any kind, including 'charbon', hearth charcoal and unspecified 'charred material'.",
+  "wood": "Uncharred wood, bark, twigs, branches, roots, wooden objects.",
+  "short_lived_plant": "Seeds, grains, cereals, nuts and nutshell, fruit stones, grass, reeds, leaves, tubers and other plant parts that grew in a single year, charred or not. Includes named crop or wild food plants.",
+  "plant_other": "Other or unspecified plant matter: plant remains, macrofossils, fibres, textile, cordage, basketry, matting, resin.",
+  "human_bone": "Bone, tooth or collagen stated to be human (Homo sapiens, burial, skeleton, cranium of a person).",
+  "animal_bone": "Bone, tooth, antler, horn, ivory or collagen from an animal or of unstated origin, including burnt bone, bone tools and land or freshwater animals. Fish and marine mammals go under marine_animal.",
+  "marine_animal": "Bone or tissue of sea animals: whale, seal, walrus, narwhal, sea fish, sea birds.",
+  "shell_marine": "Shell of marine molluscs (marine shell, mussel, oyster, limpet, Dentalium, named sea shells), or coral.",
+  "shell_other": "Land-snail shell, freshwater shell, ostrich or other eggshell, or shell with no indication of where it came from.",
+  "sediment": "Soil, sediment, peat, gyttja, humic acids, organic mud, bulk organic matter, carbonate, tufa, ash layers.",
+  "other_or_unknown": "Anything else or not stated: blank, unknown, pottery residue or food crust, dung, coprolite, feces, hair, hide, organic residue, mixed materials."
+ }
+}

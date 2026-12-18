@@ -1,0 +1,100 @@
+{
+ "file": "ai_challenge/questions.csv",
+ "title": "Twelve questions where the quick answer is wrong",
+ "description": "A test set for AI assistants and for people. Each question has an obvious answer that is wrong or misleading, and a careful one. Use it to score how an assistant handles units, missing data, sampling bias and false assumptions.",
+ "rows": 12,
+ "sources": [
+  "CL01",
+  "CL02",
+  "CL04",
+  "CL05",
+  "CL06",
+  "CL07",
+  "CL08",
+  "CL09",
+  "CL10",
+  "CL11",
+  "CL12",
+  "CL13",
+  "CL14",
+  "CL15",
+  "CL16",
+  "CL17",
+  "CL18",
+  "CL19",
+  "CL21",
+  "CL22",
+  "CL23",
+  "CL25",
+  "CL39",
+  "CL40",
+  "CL43",
+  "CL44",
+  "CL46",
+  "CL47",
+  "CL48",
+  "CL49",
+  "CL50",
+  "CL51",
+  "CL52",
+  "CL53",
+  "CL55",
+  "CL57",
+  "CL58",
+  "CL63",
+  "HU01",
+  "HU02",
+  "HU03",
+  "HU04",
+  "HU09",
+  "HU25",
+  "HU27",
+  "HU36",
+  "HU42",
+  "HU45",
+  "LS01"
+ ],
+ "notes": "The careful answers are one defensible reading, not the only one; a better answer than the key is possible and worth credit. Numbers are recomputed every time the tables are rebuilt.",
+ "columns": [
+  {
+   "name": "question_id",
+   "description": "Question number",
+   "unit": ""
+  },
+  {
+   "name": "theme",
+   "description": "The kind of mistake the question invites",
+   "unit": ""
+  },
+  {
+   "name": "question",
+   "description": "The question, to put to a person or an AI assistant with the tables attached",
+   "unit": ""
+  },
+  {
+   "name": "tables",
+   "description": "Tables needed",
+   "unit": ""
+  },
+  {
+   "name": "careless_answer",
+   "description": "The answer a quick or over-confident analysis gives",
+   "unit": ""
+  },
+  {
+   "name": "careful_answer",
+   "description": "A defensible answer, computed from the tables by scripts/build/build_challenge.py",
+   "unit": ""
+  },
+  {
+   "name": "trap",
+   "description": "The general lesson",
+   "unit": ""
+  },
+  {
+   "name": "how_computed",
+   "description": "The exact calculation behind the numbers",
+   "unit": ""
+  }
+ ]
+}

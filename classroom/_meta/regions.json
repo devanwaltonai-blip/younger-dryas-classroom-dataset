@@ -1,0 +1,75 @@
+{
+ "file": "regions.csv",
+ "title": "The thirteen study regions",
+ "description": "Rectangular boxes used to group every table. A place belongs to the first box that contains it.",
+ "rows": 13,
+ "sources": [],
+ "notes": "The boxes are a convenience chosen for this collection, not natural or cultural units. Places outside every box have a blank region_id.",
+ "columns": [
+  {
+   "name": "region_id",
+   "description": "Short code used in every table",
+   "unit": ""
+  },
+  {
+   "name": "region_name",
+   "description": "Name",
+   "unit": ""
+  },
+  {
+   "name": "lon_min",
+   "description": "Western edge of the box",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lat_min",
+   "description": "Southern edge",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon_max",
+   "description": "Eastern edge",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lat_max",
+   "description": "Northern edge",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "why_included",
+   "description": "What makes the region interesting for the Younger Dryas",
+   "unit": ""
+  },
+  {
+   "name": "n_usable_dates",
+   "description": "Usable archaeological radiocarbon dates, 16,000-8,000 cal BP",
+   "unit": "count"
+  },
+  {
+   "name": "n_dated_sites",
+   "description": "Sites they come from",
+   "unit": "count"
+  },
+  {
+   "name": "n_fauna_dates",
+   "description": "Large-mammal dates in the region",
+   "unit": "count"
+  },
+  {
+   "name": "n_adna_individuals",
+   "description": "People with ancient DNA",
+   "unit": "count"
+  },
+  {
+   "name": "climate_records_inside",
+   "description": "Climate records located inside the box",
+   "unit": ""
+  },
+  {
+   "name": "local_record_id",
+   "description": "Record used for local_climate_index in region_timeline_100yr.csv (may lie just outside the box)",
+   "unit": ""
+  }
+ ]
+}

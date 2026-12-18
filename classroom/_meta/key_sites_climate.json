@@ -1,0 +1,77 @@
+{
+ "file": "places/key_sites_climate.csv",
+ "title": "Modelled climate at 69 key sites in five periods",
+ "description": "Five rows per site, one per climate map. Compare a site's Younger Dryas row with its Bolling-Allerod row to see what the model says changed there.",
+ "rows": 345,
+ "sources": [
+  "CL57"
+ ],
+ "notes": "Model output on an 18 km grid, not a measurement at the site. Blank where the site falls in the sea on the model's coastline. The maps average over a whole period, so they cannot show how fast the change came.",
+ "columns": [
+  {
+   "name": "site_id",
+   "description": "Site (see curated/sites.csv for dates, culture and evidence)",
+   "unit": ""
+  },
+  {
+   "name": "site_name",
+   "description": "Site name",
+   "unit": ""
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "yd_relation",
+   "description": "Whether the site's occupation falls before, during or after the Younger Dryas (from curated/sites.csv)",
+   "unit": ""
+  },
+  {
+   "name": "map_period",
+   "description": "Which climate map the row is read from: late_glacial, bolling_allerod, younger_dryas, early_holocene or present",
+   "unit": ""
+  },
+  {
+   "name": "map_years",
+   "description": "Years the map averages over",
+   "unit": ""
+  },
+  {
+   "name": "temp_annual_C",
+   "description": "Mean annual temperature in that period, from the PaleoClim model maps",
+   "unit": "deg C"
+  },
+  {
+   "name": "temp_warmest_quarter_C",
+   "description": "Mean temperature of the warmest three months in that period, from the PaleoClim model maps",
+   "unit": "deg C"
+  },
+  {
+   "name": "temp_coldest_quarter_C",
+   "description": "Mean temperature of the coldest three months in that period, from the PaleoClim model maps",
+   "unit": "deg C"
+  },
+  {
+   "name": "precip_annual_mm",
+   "description": "Total yearly precipitation in that period, from the PaleoClim model maps",
+   "unit": "mm"
+  },
+  {
+   "name": "precip_driest_quarter_mm",
+   "description": "Precipitation of the driest three months in that period, from the PaleoClim model maps",
+   "unit": "mm"
+  }
+ ]
+}

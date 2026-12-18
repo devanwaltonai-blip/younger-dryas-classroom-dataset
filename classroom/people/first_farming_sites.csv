@@ -1,0 +1,766 @@
+farm_site_id,site_name,country,area,lat,lon,region_id,culture_or_period,lab_id,c14_age,c14_error,cal_BP,cal_error,material,distance_from_abu_hureyra_km
+NF001,Abu Hureyra,Syria,Near East,35.87,38.4,LEV_N,PPNB,OxA-1228,9680,90,10987,166,,0
+NF002,Mureybet,Syria,Near East,36.05,38.2,LEV_N,PPNA,P-1217,10215,117,11855,251,charcoal,27
+NF003,Jerf el Ahmar,Syria,Near East,36.4,38.2,LEV_N,PPNA,Ly-10651,9965,55,11405,122,.,62
+NF004,Halula,Syria,Near East,36.42,38.17,LEV_N,PPNB,Beta-58928,8700,60,9699,107,,64
+NF005,Dja'de,Syria,Near East,36.5,38.3,LEV_N,EPPNB,Ly-8842,9370,75,10577,110,,71
+NF006,Sinn,Syria,Near East,36.22,37.4,LEV_N,LPPNB,GrN-9833,8650,50,9625,62,,98
+NF007,Ghorafie,Syria,Near East,35.83,37.25,LEV_N,Pottery Neolithic,Gif-3372,8150,190,9056,273,charcoal,104
+NF008,Akarcay Tepe,Turkey,Anatolia,36.92,38.02,LEV_N,PPN,Beta-138548,8750,40,9754,104,,121
+NF009,Damishliyah,Syria,Near East,36.87,39.05,LEV_N,Pottery Neolithic,UtC-1094/,7920,110,8782,162,organic ma,125
+NF010,Assouad,Syria,Near East,36.95,39.03,LEV_N,Pottery Neolithic,MC-864,8450,120,9412,119,charcoal,133
+NF011,Gobekli,Turkey,Anatolia,37.22,38.92,LEV_N,PPNB,Hd-20036,9559,53,10909,143,,157
+NF012,Aray 2,Syria,Near East,35.92,36.47,LEV_N,Pottery Neolithic,N-5976,8290,145,9253,170,charcoal,174
+NF013,Hayaz Hoyuk,Turkey,Anatolia,37.4,37.95,LEV_N,PPNB,GrN-12510,8300,60,9292,110,,175
+NF014,Kumartepe,Turkey,Anatolia,37.48,38.48,LEV_N,Pottery Neolithic,GrN-12652,7930,80,8798,139,charcoal,180
+NF015,Gritille,Turkey,Anatolia,37.55,38.57,LEV_N,PPNB,Beta-13216,8610,90,9636,102,,187
+NF016,Nevali Cori,Turkey,Anatolia,37.58,38.65,LEV_N,PPNB,OxA-8303,9280,55,10434,103,,192
+NF017,Bouqras,Syria,Near East,35.15,40.43,LEV_N,PPNB,GrN-8262,8380,45,9394,69,,201
+NF018,Kashkashok II,Syria,Near East,36.64,40.66,LEV_N,Cypro-PPN,TK-859,7880,110,8744,176,,220
+NF019,Sabi Abyad II,Syria,Near East,36.93,40.57,LEV_N,LPPNB,GrN-21319,8530,60,9518,36,,227
+NF020,Ras Shamra,Syria,Near East,35.58,35.75,LEV_N,PPNB,P-460,8364,101,9333,128,,241
+NF021,Cayonu,Turkey,Anatolia,38.23,39.65,LEV_N,PPNA,GrN-8103,10430,80,12300,200,charcoal,285
+NF022,Cafer Hoyuk,Turkey,Anatolia,38.46,38.78,LEV_N,EPPNB,Ly-4437,8950,80,10049,122,,290
+NF023,Ard Tlaili,Lebanon,Near East,33.96,36.16,LEV_N,Pottery Neolithic,K-1432,6870,130,7723,113,charcoal,295
+NF024,Girikihacian,Turkey,Anatolia,38.25,39.97,LEV_N,Neolithic,Grn-6246,6950,45,7766,48,charcoal,299
+NF025,Mezraa Teleilat,Turkey,Anatolia,38.48,37.42,LEV_N,PPN,AA-49102,9324,59,10511,96,,303
+NF026,Qermez Dere,Iraq,Near East,36.4,41.79,LEV_N,PPN,OxA-3755,9710,85,11012,162,charred seeds,310
+NF027,Aswad,Syria,Near East,33.59,36.38,LEV_N,PPNA,Gif-2633,9730,120,11025,187,charcoal,314
+NF028,Labwe,Lebanon,Near East,34.12,35.67,LEV_N,PPNC?,K-1430,7990,140,8854,196,,316
+NF029,Byblos,Lebanon,Near East,34.12,35.65,LEV_N,Pottery Neolithic,GrN-1544,7360,70,8171,102,charcoal,317
+NF030,El Kowm 2,Syria,Near East,38.85,39.17,,LPPNB,Ly-4400,8030,80,8882,135,,338
+NF031,Ramad,Syria,Near East,33.45,36.08,LEV_S,Pottery Neolithic,GrN-4823,7880,55,8748,126,charcoal,342
+NF032,Cape - Andreas-Kastros,Cyprus,Europe,35.7,34.58,AFR_N,Cypro-PPNB,MC-805,7775,125,8636,180,,345
+NF033,Yumuktepe,Turkey,Anatolia,36.78,34.57,ANAT,Pottery Neolithic,Rome-467,7920,90,8787,147,charcoal,358
+NF034,Hallan Cemi Tepsi,Turkey,Anatolia,38.31,41.27,LEV_N,PPNA,BETA-55052,10590,170,12429,268,charcoal,372
+NF035,Magzalia,Turkey,Anatolia,36.66,42.5,LEV_N,Neolithic,IGAN-772,8010,50,8878,99,charcoal,378
+NF036,Thalathat II,Iraq,Near East,36.45,42.63,LEV_N,Pottery Neolithic,TK-24,7520,120,8302,106,charcoal,385
+NF037,Nemrik 9,Iraq,Near East,36.72,42.88,LEV_N,PPNA,GD-6148,10070,120,11592,225,charcoal,412
+NF038,Horvat Galil,Israel,Near East,33.05,35.25,LEV_S,PPNB,RT-1397,9340,70,10533,110,,426
+NF039,Rahub,Jordan,Near East,32.62,35.93,LEV_S,Pottery Neolithic,GrN-14539,7480,90,8277,81,charcoal,427
+NF040,Sotto,Iraq,Near East,36.36,43.12,LEV_N,Pottery Neolithic,IGAN-769,7470,60,8278,65,.,427
+NF041,Betzet 1,Israel,Near East,33.07,35.14,LEV_S,PPN,RT-1394,8330,100,9302,136,,432
+NF042,Hassuna,Turkey,Anatolia,36.1,43.2,LEV_N,Pottery Neolithic,W-660,7040,200,7877,182,charcoal,433
+NF043,Kaletepe,Turkey,Anatolia,38.28,34.57,ANAT,Aceramic,GifA-100396,9030,80,10122,128,,433
+NF044,Shaar Hagolan,Israel,Near East,32.68,35.6,LEV_S,Pottery Neolithic,OxA-7919*,7495,50,8290,65,charcoal,438
+NF045,Munhata,Israel,Near East,32.62,35.55,LEV_S,Pottery Neolithic,Ly-4927,7330,70,8128,78,charcoal,446
+NF046,Gesher,Israel,Near East,32.62,35.55,LEV_S,PPNA,Pta-4553,10020,100,11507,178,charcoal,446
+NF047,Yiftahel,Israel,Near East,32.69,35.31,LEV_S,PPNB,Pta-4242,8870,90,9948,167,,453
+NF048,Tabaqat al-Buma,Jordan,Near East,32.5,35.58,LEV_S,Pottery Neolithic,TO-1407,7800,70,8584,100,bone,456
+NF049,Sabha,Jordan,Near East,32.38,35.73,LEV_S,PPNB,TO-3987,8430,70,9422,82,,459
+NF050,Dhali-Agridhi,Cyprus,Europe,35.03,33.43,AFR_N,Cypro-PPNB,P-2775,7990,80,8839,132,,460
+NF051,Khirbet Hammam,Jordan,Near East,32.08,36.37,LEV_S,LPPNB,GrN-26147,8370,40,9388,66,,461
+NF052,M'lefaat,Iraq,Near East,36.33,43.5,LEV_N,Mlefatian,Gd-6150,10890,140,12811,75,charcoal,461
+NF053,Asikli Hoyuk,Turkey,Anatolia,38.37,34.25,ANAT,Aceramic,GrN-19116,8920,50,10047,101,,461
+NF054,Musular,Turkey,Anatolia,38.34,34.22,ANAT,Neolithic,,8420,0,9395,105,,461
+NF055,Samir,Israel,Near East,32.8,34.95,LEV_S,Pottery Neolithic,Pta-3821,6830,60,7668,50,charcoal,466
+NF056,Dhuweila,Jordan,Near East,32.05,36.23,LEV_S,MPPNB,,8910,60,10031,109,,469
+NF057,Ain Ghazal,Jordan,Near East,32.08,36.1,LEV_S,MPPNB-1,GrN-12966,9200,110,10389,126,,471
+NF058,Azraq 31,Jordan,Near East,31.83,36.82,LEV_S,LPPNB,OxA-2412,8275,80,9262,126,,472
+NF059,Megadim,Israel,Near East,32.72,34.95,LEV_S,Pottery Neolithic,Pta-3652,7060,70,7870,66,soil,473
+NF060,Atlit-Yam,Israel,Near East,32.75,34.9,LEV_S,PPNC?,Pta-3950,8000,90,8848,141,,473
+NF061,Canhasan III,Turkey,Anatolia,37.5,33.5,ANAT,Aceramic,HU-11,8584,65,9585,67,,473
+NF062,Khirokitia/Shillourokambos,Cyprus,Europe,34.8,33.35,AFR_N,Cypro-PPN,Ly-4307,7930,130,8788,178,,473
+NF063,Qanah,Israel,Near East,32.12,35.88,LEV_S,Pottery Neolithic,RT-1544,7050,78,7860,75,charcoal,477
+NF064,Kalavasos-Tenta,Cyprus,Europe,34.75,33.3,AFR_N,Cypro-LPPNB,P-2974,8020,90,8870,145,,479
+NF065,Parekklisha-Shillourokambos,Cyprus,Europe,34.75,33.16,AFR_N,Cypro-EPPNB,Ly-290,9310,80,10481,128,,492
+NF066,Bawwab al-Ghazal,Jordan,Near East,31.97,35.73,LEV_S,PPNB,KN-5454,8273,59,9265,114,,499
+NF067,Netiv Hagdud,Israel,Near East,32,35.42,LEV_S,PPNA,RT-762C,9970,150,11497,226,,511
+NF068,Pinarbasi Site A,Turkey,Anatolia,37.48,33.03,ANAT,PPNB,OxA-5500,9290,80,10452,126,,511
+NF069,Jilat 7,Jordan,Near East,31.5,36.42,LEV_S,EPPNB,OxA-2413,8390,80,9385,92,,519
+NF070,Jericho,Israel,Near East,31.88,35.45,LEV_S,PPNA,P-378,9775,110,11086,186,charcoal,521
+NF071,Gilgal,Israel,Near East,32.16,34.95,LEV_S,PPNA,Pta-4588,9920,70,11377,134,charcoal,521
+NF072,Ghassul,Jordan,Near East,31.8,35.6,LEV_S,Pottery Neolithic,SUA-734,6370,105,7276,113,charcoal,521
+NF073,Sawwan I,Iraq,Near East,34.17,43.83,LEV_N,Pottery Neolithic,P-855,7456,73,8267,71,charcoal,530
+NF074,Catal Hoyuk,Turkey,Anatolia,37.65,32.82,ANAT,Pottery Neolithic,OxA-9775,8090,55,9011,92,seeds,535
+NF075,Kritou-Marottou,Cyprus,Europe,34.93,32.56,AFR_N,Cypro-EPPNB,Beta-183650,8600,40,9577,44,,539
+NF076,Shimshara,Iraq,Near East,35.47,44.39,LEV_N,PPN,K-981,10030,160,11582,264,,543
+NF077,Hatoula,Israel,Near East,31.78,35.15,LEV_S,PPNA,GifA-91139,10170,120,11731,247,bone,545
+NF078,Gawra,Iraq,Near East,36.78,44.45,LEV_N,Pottery Neolithic,P-1494,7002,82,7824,84,soil,551
+NF079,Kissonerga-Mylouthkia,Cyprus,Europe,34.83,32.42,AFR_N,Cypro-EPPNB,OxA-7460,9315,60,10494,97,,555
+NF080,Shu'eib,Jordan,Near East,31.46,35.57,LEV_S,LPPNB,Bta-35087,9100,140,10237,210,,556
+NF081,Sang-i-Chakhmak Oues,Iran,Near East,35.29,44.73,ZAGROS,Pottery Neolithic,,7270,125,8090,122,.,576
+NF082,Dhra,Jordan,Near East,31.25,35.57,LEV_S,PPNA,AA-38142,10059,73,11535,160,charcoal,577
+NF083,Nizzanim,Israel,Near East,31.72,34.63,LEV_S,Pottery Neolithic,Hv-8509,6740,90,7592,76,bone,578
+NF084,Iraq el-Barud,Israel,Near East,31.6,34.78,LEV_S,PPNB,Hv-3368,9120,85,10314,99,,581
+NF085,Ghwair,Jordan,Near East,31.13,35.75,LEV_S,MPPNB,DRI-3253,9027,116,10133,181,,581
+NF086,Ashkelon,Israel,Near East,31.67,34.53,LEV_S,PPNC,OxA-7882,8000,110,8851,161,,588
+NF087,Iraq ed-Dubb,Jordan,Near East,31.09,35.64,LEV_S,PPNA,OxA-2567,9950,100,11428,159,charcoal,590
+NF088,Jarmo,Iraq,Near East,35.55,44.95,ZAGROS,PPN,H-551/-491,8525,175,9552,235,,592
+NF089,Hemar,Israel,Near East,31.14,35.37,LEV_S,PPNB,Pta-3625,8850,90,9929,173,,596
+NF090,Tel Ali,Israel,Near East,31.07,35.5,LEV_S,PPNC,OxA-7886*,7975,70,8830,126,,598
+NF091,Suberde,Turkey,Anatolia,37.34,31.95,ANAT,PPNB,P-1391,8249,91,9237,135,,598
+NF092,Mezad Mazal,Israel,Near East,31.05,35.37,LEV_S,PPNB,B-2737,8480,70,9477,51,,605
+NF093,Erbaba,Turkey,Anatolia,37.77,31.68,ANAT,Pottery Neolithic,I-5151,7730,120,8565,141,charcoal,634
+NF094,Reu'el,Israel,Near East,31,34.8,LEV_S,PPNB,Pta-3137,8720,70,9734,127,,636
+NF095,Feinan,Jordan,Near East,30.67,35.47,LEV_S,Pottery Neolithic,HD-12335,6360,45,7308,52,charcoal,639
+NF096,Wadi Faynan 16,Jordan,Near East,30.63,35.45,LEV_S,PPNA,Beta-120210,10220,60,11851,103,charcoal,645
+NF097,Hajji Firuz,Iran,Near East,37,45.5,ZAGROS,Pottery Neolithic,P-455,7269,86,8079,82,charcoal,647
+NF098,Divshon,Israel,Near East,30.83,34.78,LEV_S,PPNB,SMU-3,8900,180,9955,234,,653
+NF099,Beidha,Jordan,Near East,30.37,35.43,LEV_S,PPNB,GrN-5062,9030,50,10178,50,,671
+NF100,Ba?ja,Jordan,Near East,30.32,35.48,LEV_S,LPPNB,Bln-5123,8100,33,9050,42,,675
+NF101,Basta,Jordan,Near East,30.23,35.53,LEV_S,LPPNB,GrN-14538,8155,50,9127,85,,681
+NF102,Qadesh Barnea 3,Egypt,Near East,30.65,34.4,LEV_S,Pottery Neolithic,SMU-662,7530,100,8308,91,charcoal,689
+NF103,Burqu 35,Jordan,Near East,30.15,35.22,LEV_S,Pottery Neolithic,OxA-2770,8270,80,9258,125,charcoal,702
+NF104,Karain B,Turkey,Anatolia,37.07,30.55,ANAT,Pottery Neolithic,HD-10818,7420,70,8240,79,charcoal,714
+NF105,Hoyucek,Turkey,Anatolia,37.45,30.57,ANAT,Pottery Neolithic,HD-14219,7556,45,8358,37,charcoal,720
+NF106,Bademagaci,Turkey,Anatolia,37.4,30.5,ANAT,Pottery Neolithic,Hd-20910,7546,41,8353,38,.,725
+NF107,Uvda Valley,Israel,Near East,29.94,34.94,LEV_S,Pottery Neolithic,,6560,90,7458,86,,734
+NF108,Nahal Issaron,Israel,Near East,29.9,35.01,LEV_S,Pottery Neolithic,Pta-2999,6460,80,7369,67,,736
+NF109,Issaron,Israel,Near East,29.92,34.95,LEV_S,PPNC?,Pta-2999,8460,80,9440,81,,736
+NF110,Ayn Abu Nukhayla,Jordan,Near East,29.55,35.4,LEV_S,PPNB,,8509,64,9503,39,,757
+NF111,Kurucay Hoyuk,Turkey,Anatolia,37.62,30.15,ANAT,Pottery Neolithic,HD-12915,7310,70,8108,70,bone,760
+NF112,Hacilar Aceramic,Turkey,Anatolia,37.58,30.08,ANAT,Aceramic,BM-127,8700,180,9805,238,,765
+NF113,Asiab,Iran,Near East,34.3,47.15,ZAGROS,PPN,GrN-6434,9755,85,11058,162,,815
+NF114,Sarab,Iran,Near East,34.5,47.25,ZAGROS,Pottery Neolithic,P-466,7956,98,8812,147,charcoal,818
+NF115,Arukhlo 1,Georgia,Asia,41.47,44.69,,Pottery Neolithic,TB-300,7135,70,7937,68,,828
+NF116,Shomu Tepe,Turkmenistan,Asia,41.12,45.45,,Neolithic,,7510,,8293,105,,846
+NF117,Shomu,Azerbijan,Asia,41.32,45.27,,Pottery Neolithic,LE-629,7510,70,8297,73,,850
+NF118,Ganj Dareh,Iran,Near East,38.83,47.83,,PPN,SI-4741,8950,70,10057,115,,896
+NF119,Ali Kosh,Iran,Near East,32.42,47.25,ZAGROS,PPN,I-1419,9950,190,11501,291,,900
+NF120,Abu Madi I,Egypt,Near East,28.55,33.97,AFR_N,PPNA,Pta-2669,10110,100,11629,213,charcoal,914
+NF121,Mentese,Turkey,Anatolia,40.27,29.52,ANAT,Pottery Neolithic,GrN-25819,7550,50,8331,61,charcoal,918
+NF122,Ilipinar,Turkey,Anatolia,40.47,29.3,ANAT,Pottery Neolithic,GrN-19351,7195,40,7995,32,charcoal,945
+NF123,Ujrat el-Mehed 1,Egypt,Near East,28.21,34,AFR_N,LPPNB,Pta-2703,8220,80,9205,124,,947
+NF124,Guran,Iran,Near East,33.5,48.67,ZAGROS,PPN,K-1006,8410,200,9368,237,,974
+NF125,Chagha Sefid,Iran,Near East,33.67,49.63,ZAGROS,PPN,UCLA-295,9690,100,10991,172,,1054
+NF126,Knossos,Greece,Europe,35.51,25.16,AFR_N,Early Neolithic,BM-124,8050,180,8946,263,,1195
+NF127,Hoca Cesme,Turkey,Europe,40.7,26.12,ANAT,Pottery Neolithic,Bln-4609,7637,43,8422,35,.,1198
+NF128,Saliagos,Greece,Europe,37,25.05,EUR_S,Neolithic,P-1311,6172,74,7065,108,.,1200
+NF129,Goljamo Del?evo,Bulgaria,Europe,43,27.37,EUR_S,Karanovo V,,5940,,6773,121,,1233
+NF130,Proskinites,Greece,Europe,40.95,25.46,EUR_S,Neolithic,DEM-23,6368,63,7313,67,charcoal,1259
+NF131,Bikovo-Don?ova Mogila,Bulgaria,Europe,42.43,26.33,EUR_S,Karanovo VI,,5590,,6392,83,,1269
+NF132,Hamangia-Baia 1,Romania,Europe,44.7,28.66,EUR_S,Hamangia,GrN-1986,5880,70,6682,86,charcoal,1281
+NF133,Polyanista- Platoto 1,Bulgaria,Europe,43.15,26.76,EUR_S,Early Neolithic,,7333,167,8145,160,,1283
+NF134,Ov?arovo,Bulgaria,Europe,43.2,26.75,EUR_S,Poljanica,,5908,101,6727,129,,1287
+NF135,Poljanica,Bulgaria,Europe,43.2,26.67,EUR_S,Poljanica,,6343,74,7274,88,,1293
+NF136,Karanovo,Bulgaria,Europe,42.5,25.93,EUR_S,Karanovo II,Bln-201,6573,100,7465,90,charcoal,1301
+NF137,Tharrounia,Greece,Europe,38.52,23.98,EUR_S,Neolithic,DEM-171-137,6246,49,7142,85,anthrakas,1309
+NF138,Azmak,Bulgaria,Europe,42.45,25.76,EUR_S,Karanovo I,Bln-203,6880,100,7725,90,charcoal,1310
+NF139,Kyklopas Cave,Greece,Europe,39.36,24.16,EUR_S,Early Neolithic,DEM-636,7780,32,8538,51,charcoal,1311
+NF140,Vougliameni Limni,Greece,Europe,37.9,23.86,EUR_S,Neolithic,Ly-6946,6940,60,7766,61,limestone,1311
+NF141,Abu Khamis,Saudi Arabia,Arabia,27.9,48.7,,Obeid 4,UGa-315,5750,65,7700,79,,1314
+NF142,Ayios Petros,Greece,Europe,37.33,23.5,EUR_S,Neolithic,BM-2020,6400,80,7328,71,.,1339
+NF143,Dikili Tash,Greece,Europe,41,24.25,EUR_S,Early Neolithic,Gif-2628,7020,170,7849,150,.,1356
+NF144,Gurtelhole III,Iran,Near East,36.63,53.57,ZAGROS,Neolithic,,7250,,8066,94,,1362
+NF145,Sitagroi,Greece,Europe,41.15,24.2,EUR_S,Early Neolithic,Bln-779,6625,170,7497,144,charcoal,1366
+NF146,Jasatepe I,Bulgaria,Europe,42.15,24.74,EUR_S,Karanovo II/III,,6080,,6952,130,,1369
+NF147,Hotnica,Bulgaria,Europe,43.13,25.47,EUR_S,Karanovo,,5560,,6355,113,,1369
+NF148,Franchthi Cave,Greece,Europe,37.43,23.13,EUR_S,Early Neolithic,P-2095,7980,110,8831,158,charcoal,1372
+NF149,Theopetra Cave,Greece,Europe,38.46,23.23,EUR_S,Neolithic,DEM-455,6890,43,7721,42,charcoal,1373
+NF150,Belt Cave,Iran,Near East,36.75,53.75,ZAGROS,Pottery Neolithic,P-19a,7395,195,8191,178,.,1377
+NF151,Hotu,Iran,Near East,35.81,53.9,ZAGROS,PPN,L-182,9500,200,10792,278,,1396
+NF152,Elateia,Greece,Europe,38.61,22.73,EUR_S,Early Neolithic,GrN-3039,8240,110,9226,150,charcoal,1418
+NF153,Sesklo,Greece,Europe,39.38,22.81,EUR_S,Initial Neolithic,P-1681,7755,97,8566,118,charcoal,1425
+NF154,Korykisch Cave Level 4,Greece,Europe,38.48,22.5,EUR_S,Early Neolithic,,7370,,8181,111,,1436
+NF155,Eleshnitsa 2,Bulgaria,Europe,41.85,23.62,EUR_S,Karanovo I,,6865,109,7715,96,,1439
+NF156,Dosariyah,Saudi Arabia,Arabia,27,49.6,,Obeid 3,I-5786,6135,120,8085,160,,1448
+NF157,Trestiana,Romania,Europe,46.09,27.47,EUR_S,Star?evo-Cri?,,6665,0,7539,83,,1458
+NF158,Argissa PPN,Greece,Europe,39.63,22.47,EUR_S,Early Neolithic,BB,8060,99,8938,173,,1459
+NF159,Achilleion,Greece,Europe,39.28,22.38,EUR_S,Early Neolithic,LJ-3180,7750,60,8518,66,charcoal,1460
+NF160,Kastria,Greece,Europe,38.95,22.13,EUR_S,Early Neolithic,DEM-272,6528,55,7429,65,charcoal,1475
+NF161,Kremenik 4,Bulgaria,Europe,42.29,23.28,EUR_S,Early Neolithic,,6450,100,7362,85,,1484
+NF162,Gulubnik,Bulgaria,Europe,42.4,23.25,EUR_S,Struma Period,,7020,190,7855,169,,1492
+NF163,Mushki,Iran,Near East,29.85,52.75,ZAGROS,Pottery Neolithic,TK-34,8640,120,9706,156,soil,1496
+NF164,Bulgarchevo 4,Thrace,Europe,42.18,23,EUR_S,Topolnista,,6100,,6979,142,,1501
+NF165,Nea Nikomedeia,Greece,Europe,40.6,22.25,EUR_S,Early Neolithic,Q-655,8180,150,9115,225,charcoal,1503
+NF166,Vrsnik-Tarinci,Republic of Macedon,Europe,41.75,22.15,EUR_S,Early Neolithic,Bln-339,6950,100,7787,95,cereal,1549
+NF167,Anza,Republic of Macedon,Europe,41.7,22,EUR_S,Star?evo,LJ-2519,7560,70,8327,78,charcoal,1559
+NF168,Topolnita 2b,Romania,Europe,41.45,21.82,EUR_S,Neolithic,,6135,191,6998,222,,1564
+NF169,Berettyoujfalu-Szilhal,Hungary,Europe,41.21,21.65,EUR_S,Esztar Group,,6340,,7248,117,,1570
+NF170,Porodin,Yugoslavia,Europe,40.88,21.48,EUR_S,Neolithic,KN-I.596,7240,55,8059,70,carbonised cereal,1573
+NF171,Valea-R?ii,Romania,Europe,45.08,24.2,EUR_S,Star?evo-Cri?,,6480,0,7387,73,,1574
+NF172,Drakaina Cave,Greece,Europe,38.15,20.76,EUR_S,Early Neolithic,DEM-628,6500,66,7401,68,charcoal,1584
+NF173,Cuka,Bosnia?,Europe,41.27,21.47,EUR_S,Neolithic,,7680,160,8525,193,,1586
+NF174,Dispilio,Greece,Europe,40.5,21.16,EUR_S,Neolithic,DEM-657,6338,29,7273,28,wood,1589
+NF175,Tirpe?ti,Romania,Europe,47.17,26.33,EUR_S,LBK,,6240,71,7133,97,,1605
+NF176,Tumba or Veluska,Republic of Macedon,Europe,41.9,21.36,EUR_S,Early Neolithic,TX-1785,6950,120,7788,108,charcoal,1616
+NF177,Yarim Tepe I,Iraq,Near East,36.72,56.82,,Pottery Neolithic,LE-1086,7150,90,7959,93,.,1651
+NF178,Pristina,Yugoslavia,Europe,42.65,21.15,EUR_S,Neolithic,Bln-435,6280,80,7167,109,charcoal,1661
+NF179,Velu?ka IV,Greece,Europe,40.9,20.35,EUR_S,Neolithic,,6913,32,7734,37,,1666
+NF180,Khor 2 (M et D),Qatar,Arabia,25.68,51.51,,Neolithic,,6560,120,8510,106,,1685
+NF181,Sidari,Greece,Europe,39.78,19.73,EUR_S,Early Neolithic,GXO-771,7670,120,8479,117,,1693
+NF182,Zorlentu Mare,Romania,Europe,45.31,21.81,EUR_S,Vinca,GrN-10316,6070,40,6908,66,seeds,1745
+NF183,Shagra A,Qatar,Arabia,24.83,51.39,,Neolithic,Gif-5938,7520,90,9470,84,,1747
+NF184,Togolok,Turkmenistan,Asia,38.12,57.95,,Pottery Neolithic,Bln-719,7320,100,8140,112,charcoal,1751
+NF185,Jeitun,Turkmenistan,Asia,38.1,58.22,,Pottery Neolithic,OxA-2914,7270,100,8082,94,seeds,1774
+NF186,Porto Badisco,Italy,Europe,40.07,18.48,EUR_S,Cardial,F-97,6465,185,7332,189,charcoal,1803
+NF187,Grotta di Porto Badisc,Italy,Europe,40.08,18.48,EUR_S,Neolithic,R-1225,5850,55,6646,71,carbonised grain,1803
+NF188,Scaloria,Italy,Europe,40.55,18.05,EUR_S,Cardial,LJ-4649,6720,100,7578,83,charcoal,1848
+NF189,Basaroga,Hungary,Europe,46.25,21,EUR_S,Koros,BM-1862,6580,60,7490,55,charcoal,1853
+NF190,Dalma 11,U.A.E.,Arabia,24,52,,Obeid,AA-52544,6395,60,8345,60,,1856
+NF191,Chagylly,Turkmenistan,Asia,37.44,59.51,,Pottery Neolithic,LE-592,7000,110,7821,100,charcoal,1888
+NF192,Grotta S. Angelo di Os,Italy,Europe,40.73,17.58,EUR_S,Cardial,GIF-6724,6980,70,7807,78,seeds,1890
+NF193,Desyk-Olajkut,Hungary,Europe,46.22,20.25,EUR_S,Koros,,6570,,7453,127,,1901
+NF194,Tape-Lebo 1,Hungary,Europe,46.27,20.28,EUR_S,Koros,,6109,124,6984,167,,1901
+NF195,Torre Canne,Italy,Europe,40.85,17.47,EUR_S,Early Neolithic,Gif-6725,6900,80,7738,74,charcoal,1902
+NF196,Devavanya-Sarto,Hungary,Europe,47.04,20.97,EUR_S,Koros,,6268,,7156,103,,1903
+NF197,Oszentivan,Hungary,Europe,46.2,20.18,EUR_S,Early Vinca,Bln-479,6460,80,7369,68,charcoal,1904
+NF198,Hodmezovasarhely-Kotacpart,Hungary,Europe,46.41,20.31,EUR_S,Koros,,6450,,7313,195,,1908
+NF199,Endrod,Hungary,Europe,47.91,21.83,EUR_S,Koros,GrN-10319,6945,50,7765,53,charcoal,1909
+NF200,Katalszeg,Hungary,Europe,46.21,20.08,EUR_S,Koros,Bln-86,6370,100,7281,107,,1911
+NF201,Gyalaret,Hungary,Europe,46.22,20.08,EUR_S,Koros,,7090,,7895,95,,1912
+NF202,Bapska,Croatia,Europe,45.18,19.27,EUR_S,Lengyel,,5955,,6795,134,,1912
+NF203,Praia di Mare,Italy,Europe,40.42,17.23,EUR_S,Early Neolithic,R-285,7555,85,8324,86,charcoal,1914
+NF204,Gornja Tuzla,Bosnia-Herzegovina,Europe,44.45,18.76,EUR_S,Star?evo,GrN-2059,6640,75,7519,60,charcoal,1915
+NF205,Marawah Site 1,U.A.E.,Arabia,24.3,53.33,,Early Neolithic,Hd-20756,7036,30,8986,47,,1924
+NF206,Donja Branjevina,Serbia,Europe,45.46,19.15,EUR_S,Early Neolithic,,7083,111,7890,106,,1935
+NF207,Szamossalyi,Hungary,Europe,48.88,22.6,EUR_S,LBK,Bln-404,6136,100,7016,141,charcoal,1936
+NF208,Veszto-Magory,Hungary,Europe,46.94,20.23,EUR_S,Tisza,,6133,126,7006,166,,1944
+NF209,Bevilacqua,Italy,Europe,38.92,16.61,EUR_S,Stentinello,P-3047,6430,90,7346,74,,1950
+NF210,Acconia,Italy,Europe,38.9,16.58,EUR_S,Early Neolithic,P-2949,6710,80,7571,71,.,1952
+NF211,Obre,Bosnia-Herzegovina,Europe,44.18,18.1,EUR_S,Star?evo,UCLA-1605.I,7240,60,8059,71,bone,1953
+NF212,Scamuso,Italy,Europe,41.1,16.89,EUR_S,Cardial,Gif-6339,7290,110,8108,112,charcoal,1955
+NF213,Apatin,Yugoslavia,Europe,45.66,18.98,EUR_S,Star?evo,GrN-15973,7130,60,7932,61,bone,1957
+NF214,Kiskore,Hungary,Europe,47.5,20.5,EUR_S,Neolithic,,5942,74,6774,89,,1962
+NF215,Magareci Mlin-Apatin,Serbia,Europe,45.8,18.97,EUR_S,Proto-Star?evo,,7018,110,7834,101,,1964
+NF216,Trasano 1,Italy,Europe,40.67,16.6,EUR_S,Cardial,TAN-88248,6980,130,7809,114,.,1971
+NF217,Korlat,Hungary,Europe,48.36,21.25,EUR_S,Bukk,Bln-119,6440,100,7353,84,,1974
+NF218,S. Marco,Italy,Europe,40.5,16.5,EUR_S,Cardial,OxA-1853,6430,80,7347,66,seeds,1976
+NF219,Szarvas,Hungary,Europe,47.83,20.58,EUR_S,Koros,BM-1866,6620,60,7509,53,charcoal,1978
+NF220,Marcianese,Italy,Europe,42.2,16.91,EUR_S,Impressed Ware,BM-2250,6290,60,7183,89,charcoal,1978
+NF221,Piana di Curingia,Italy,Europe,38.82,16.25,EUR_S,Cardial,P-2946,6930,60,7758,59,charcoal,1980
+NF222,Bekesszentandras,Hungary,Europe,47.83,20.5,EUR_S,Late LBK,BM-1860,6080,60,6931,95,charcoal,1983
+NF223,Tarnabod,Hungary,Europe,47.68,20.21,EUR_S,LBK,Bln-123,6280,100,7167,127,,1991
+NF224,Sandorresze,Hungary,Europe,47.65,20.15,EUR_S,LBK,Bln-676,6155,80,7044,118,,1993
+NF225,al-Madar (Point 69),U.A.E.,Arabia,25.57,55.55,,ABT,Ly-3280,5890,170,7840,207,,1995
+NF226,Ile d? Akab,U.A.E.,Arabia,25.57,55.56,,ABT,Ly-5172,5695,90,7645,106,,1996
+NF227,Al Qassimiya,U.A.E.,Arabia,25.36,55.39,,ABT,Ly-3953,5960,120,7910,149,,1997
+NF228,"Mesocco, Tec Nev",Italy,Europe,39.93,16.04,EUR_S,Early Neolithic,-,5950,110,6788,134,.,2008
+NF229,Tiszavasvari-Keresztfa,Hungary,Europe,48.96,21.38,EUR_S,LBK,Bln-505,6305,100,7194,132,charcoal,2009
+NF230,Jazirat al-Hamra 1,U.A.E.,Arabia,25.81,55.95,,ABT,Hv-13192,5955,100,7905,120,,2009
+NF231,Ras al-Jins 37,Oman,Arabia,25.88,56.02,,ABT,Gif-9819,6070,70,8020,106,,2011
+NF232,Rendina,Italy,Europe,41,16,EUR_S,Early Neolithic,LJ-4548,7110,140,7928,141,charcoal,2026
+NF233,Domica Cave,Slovakia,Europe,48.48,20.48,EUR_S,Bukk,GrN-2435,6080,75,6949,124,charcoal,2027
+NF234,"Kecovo, Domica-Hohle",Solvakia,Europe,48.5,20.48,EUR_S,LBK,GrN-2435,6080,75,6949,124,bone,2028
+NF235,Defensola,Italy,Europe,41.9,16.16,EUR_S,Early Neolithic,Utc-1342,6990,80,7815,84,charcoal,2032
+NF236,ar-Ramlah 6,U.A.E.,Arabia,25.36,56.04,,ABT,Bln-4735*,6181,50,8131,80,,2048
+NF237,Ostoros,Hungary,Europe,48.86,20.43,EUR_S,LBK,Bln-549,6180,100,7063,132,,2056
+NF238,Coppa Nevigata,Italy,Europe,41.5,15.75,EUR_S,Cardial,OxA-1475,6880,90,7722,82,cereal,2056
+NF239,Scaramella,Italy,Europe,41.5,15.68,EUR_S,Masseria la Quercia,R-350,7000,100,7821,95,charcoal,2062
+NF240,Pepelane,Croatia,Europe,45.73,17.5,EUR_S,Neolithic,,5850,,6679,200,,2063
+NF241,Santa Tecchia,Italy,Europe,41.5,15.66,EUR_S,Early Neolithic,BM-2414,6520,70,7421,76,"collagen, hum",2064
+NF242,"Castelgrande, Bellinzo",Italy,Europe,40.79,15.43,EUR_S,Early Neolithic,B-4564,6270,40,7175,69,.,2070
+NF243,Grotta Scaloria,Italy,Europe,41.45,15.57,EUR_S,Early Neolithic,LJ-4649,6720,100,7578,83,charcoal,2070
+NF244,Masseria Candelaro,Italy,Europe,41.46,15.54,EUR_S,Early Neolithic,OxA-3684,6640,95,7520,72,bone,2072
+NF245,Villa Communale,Italy,Europe,41.45,15.53,EUR_S,Early/Middle Neolithic,MC-2290,6850,130,7706,112,.,2073
+NF246,Torre Sabea,Italy,Europe,40.25,15.18,EUR_S,Cardial,,6960,130,7796,115,.,2084
+NF247,Ripa Tetta,Italy,Europe,41.5,15.33,EUR_S,Early Neolithic,CAMS-2681,6890,60,7723,56,.,2090
+NF248,Sturovo,Slovakia,Europe,47.8,18.73,EUR_S,LBK,Bln-559,6260,100,7146,123,charcoal,2091
+NF249,Colle del Fico,Italy,Europe,38.15,14.93,EUR_S,Early/Middle Neolithic,OxA-654,5840,70,6633,84,.,2094
+NF250,?karin Samograd Cave,Greece,Europe,43.89,16,EUR_S,Cardial,,6718,80,7576,71,,2100
+NF251,Fontanarosa Uliveto,Italy,Europe,41.02,15.02,EUR_S,Cardial,BM-2415,6490,150,7387,136,.,2108
+NF252,Cmielow,Poland,Europe,51.17,22.58,EUR_N,TRB_East,GrN-5089,4775,40,5517,54,charcoal,2116
+NF253,Zalavar,Hungary,Europe,46.66,17.16,EUR_S,Early LBK,Bln-87,6180,100,7063,132,,2132
+NF254,Bukovnica,Croatia,Europe,45.65,16.37,EUR_S,Neolithic,,5650,,6443,92,,2140
+NF255,Monte Maulo,Italy,Europe,41.57,14.64,EUR_S,Early Neolithic,OxA-651,6540,80,7442,85,cow radius,2149
+NF256,Horne Lefantovce,Slovakia,Europe,48.41,18.16,EUR_S,Bukk/SBK,Bln-304,5775,140,6580,150,charcoal,2163
+NF257,Qummah-3,Yemen,Arabia,16.7,42.12,,Neolithic,Beta-23578,5730,90,7680,101,,2163
+NF258,Bronocice,Poland,Europe,50.33,20.35,EUR_N,TRB_East,DIC-719,5060,110,5800,113,bone,2164
+NF259,Olszanica,Poland,Europe,50.1,19.83,EUR_N,LBK,GrN-5384,6430,75,7348,63,charcoal,2176
+NF260,Fonterossi (Lama dei P,Italy,Europe,42.06,14.21,EUR_S,Cardial,OxA-1958,6540,80,7442,85,human,2193
+NF261,Piano Vento,Italy,Europe,37.18,13.77,EUR_S,Cardial,A-4474,6130,90,7014,134,charcoal,2200
+NF262,Grotta dei Piccioni,Italy,Europe,42.47,14.22,EUR_S,Impressed Ware,PI-46,6247,130,7123,156,,2201
+NF263,Unterpullendorf,Austria,Europe,47.5,16.5,EUR_S,Early painted Ware,VRI-42,6130,140,7001,178,charcoal,2219
+NF264,Frankenau,Austria,Europe,47.5,16.5,EUR_S,LBK,VRI-207,5660,100,6464,113,charcoal,2219
+NF265,Neckenmarkt,Austria,Europe,47.6,16.55,EUR_S,LBK,OxA-1536,6210,80,7104,106,grain,2221
+NF266,Winden am See,Austria,Europe,47.95,16.83,EUR_S,LBK,Bln-55,5940,100,6773,121,organic tempe,2221
+NF267,Penne,Italy,Europe,42.47,13.93,EUR_S,Neolithic,,6580,,7486,64,,2224
+NF268,"Stretto, Partanna",Italy,Europe,38.12,13.36,EUR_S,Neolithic,Rome-291,6630,120,7511,92,,2231
+NF269,S. Stefano di Ortucchi,Italy,Europe,41.95,13.63,EUR_S,Cardial,R-468,6575,80,7480,70,.,2238
+NF270,Grotta Continenza,Italy,Europe,41.96,13.54,EUR_S,Cardial,R-1411,6590,75,7493,62,.,2246
+NF271,Zopy,Czech Republic,Europe,49.33,17.58,EUR_N,Early LBK,Bln-57,6430,100,7344,84,,2254
+NF272,NoWodWorce I,Poland,Europe,53.33,23.42,EUR_N,Neolithic,,6000,,6853,138,,2265
+NF273,Brunn am Gebirge,Austria,Europe,48.1,16.28,EUR_S,LBK,ETH-11148,6785,75,7637,55,charcoal,2265
+NF274,Arma dell'Aquila,Italy,Europe,42.37,13.37,EUR_S,Cardial,Bln-3450,6240,90,7129,113,charcoal,2267
+NF275,Grotta Podosojna,Croatia,Europe,45.25,14.23,EUR_S,Neolithic,Z-198,6470,95,7381,84,charcoal,2281
+NF276,Villagio Leopardi,Italy,Europe,42.75,13.27,EUR_S,Cardial,Pi-101,6578,135,7461,115,charcoal,2283
+NF277,Vela Spilja cave,Croatia,Europe,48.97,16.73,EUR_S,Early Neolithic,,7100,283,7942,258,,2285
+NF278,Schletz,Austria,Europe,48.75,16.47,EUR_S,LBK,ETH-13289,6175,65,7073,98,grain,2288
+NF279,Nowy Browiniec,Poland,Europe,50.37,17.87,EUR_N,LBK,Bln-?,6185,55,7089,85,bone,2304
+NF280,Ras al-Hamra 7,Oman,Arabia,23.12,57.28,,ABT?,Hv-10926,7065,105,9015,98,,2305
+NF281,Maddalena di Muccia,Italy,Europe,43.06,13.06,EUR_S,Cardial,R-643a,6580,75,7486,64,charcoal,2307
+NF282,Grotta dell'Uzzo,Italy,Europe,38.02,12.48,EUR_S,Aceramic Neolithic,P-2734,7910,70,8786,140,charcoal,2308
+NF283,Nieborowa,Poland,Europe,52.06,20.08,EUR_N,LBK,KN-2514,6550,65,7461,68,bone,2308
+NF284,Ripabianca di Monterad,Italy,Europe,43.71,13.1,EUR_S,Fiorano,R-599,6260,85,7148,110,charcoal,2319
+NF285,Vilnius,Lithuania,Europe,54.68,25.3,EUR_N,Neolithic,Vs-420,4840,100,5562,119,wood,2320
+NF286,Lagnano da Piede,Italy,Europe,38,12.33,EUR_S,Early Neolithic,UCLA-2148,6700,100,7563,82,collagen from,2322
+NF287,Mohelnice,Czech Republic,Europe,49.78,16.91,EUR_N,LBK,Bln-102a,6405,100,7319,90,wheat seeds,2322
+NF288,Pulkau,Austria,Europe,48.7,15.86,EUR_S,LBK,Bln-83,6215,100,7099,126,,2324
+NF289,Skoroszowice,Poland,Europe,51.7,19.18,EUR_N,LBK,Bln-1960,6125,50,7022,100,bone,2326
+NF290,Santa Anna III,Italy,Europe,37.97,12.27,EUR_S,Early Neolithic,R-322,6780,90,7631,72,charcoal,2327
+NF291,Grotta dell'Edera,Italy,Europe,45.65,13.78,EUR_S,Cardial,MC-2332,6510,110,7416,101,charcoal,2329
+NF292,Mold,Austria,Europe,48.63,15.68,EUR_S,LBK,Bln-58,5990,160,6853,205,cermaic tuff,2332
+NF293,Sammardenchia,Italy,Europe,45.72,13.76,EUR_S,Early Neolithic,R-2547,6570,74,7479,67,charcoal,2332
+NF294,Frauenhofen,Austria,Europe,48.67,15.63,EUR_S,Stichbandkeramik,KN-2566,6290,65,7181,96,charcoal,2338
+NF295,Wadi Shab 1,Oman,Arabia,22.93,57.53,,ABT?,GX-17881,5127,80,7077,98,,2338
+NF296,Grotta del Mitreo,Italy,Europe,45.75,13.68,EUR_S,Danilo,R-904,5770,60,6566,73,charcoal,2340
+NF297,Grotta del Pertusello,Italy,Europe,42.78,12.55,EUR_S,Early Neolithic,R-157,5400,90,6160,112,charcoal,2341
+NF298,Poigen,Austria,Europe,48.7,15.57,EUR_S,LBK,H-2121/1552,6017,90,6866,114,charcoal,2343
+NF299,Grotta del'Orso,Italy,Europe,43.98,12.86,EUR_S,Fiorano,R-676,6080,50,6924,77,charcoal,2345
+NF300,La Marmotta,Italy,Europe,42.12,12.23,EUR_S,Cardial,R-2360,6855,65,7692,61,.,2355
+NF301,Surdud-1 n,Yemen,Arabia,15.18,43.51,,Neolithic,GX-13782,6325,90,8275,123,,2356
+NF302,Pian di Cereto,Italy,Europe,43.87,12.63,EUR_S,Early Neolithic,R-548,6680,80,7547,67,.,2360
+NF303,Saruq,Oman,Arabia,23.61,58.46,,ABT,Hv-14211,6685,105,8635,85,,2360
+NF304,"San Marco, Gubbio",Italy,Europe,43.13,12.4,EUR_S,Cardial,OxA-1853,6430,80,7347,66,,2361
+NF305,Shuwayr 1,Oman,Arabia,23.24,58.12,,ABT?,Bln-3644/II,6220,60,8170,89,,2361
+NF306,Wadi Wutayya,Oman,Arabia,23.6,58.5,,ABT,Hv-12963,7250,85,9200,84,,2364
+NF307,Guttenbrunn,Austria,Europe,48.6,15.08,EUR_S,LBK,Bln-2227,5935,50,6759,64,bone,2369
+NF308,Qurum North 1,Oman,Arabia,23.61,58.59,,ABT?,Hv-14212,5580,160,7530,177,,2371
+NF309,Bandar Jissa 1,Oman,Arabia,23.55,58.64,,ABT?,Hv-12975,5730,105,7680,113,,2379
+NF310,Niedzwiedz,Poland,Europe,51.48,17.88,EUR_N,TRB_East,Bln-927,4715,100,5445,113,bone,2379
+NF311,Piancada,Italy,Europe,45.79,13.08,EUR_S,Early Neolithic,OZB-653,8115,92,9042,170,bone,2384
+NF312,Niemcza,Poland,Europe,50.72,16.85,EUR_N,LBK,Bln-1319,6210,80,7104,106,bone,2385
+NF313,"Bandar Khayran 1, 1",Oman,Arabia,23.5,58.73,,ABT?,Hv-10924,6610,105,8560,81,,2389
+NF314,Stary Zamek,Poland,Europe,50.92,16.8,EUR_N,Stichbandkeramik,Bln-1737,6030,50,6863,71,bone,2401
+NF315,Brzesc Kujawski,Poland,Europe,52.6,18.9,EUR_N,LBK,GrN-9255,6180,35,7087,65,bone,2408
+NF316,Grotta di Monte Venere,Italy,Europe,43.51,11.83,EUR_S,Neolithic,R-1167,6860,60,7695,58,charcoal,2415
+NF317,Valer,Italy,Europe,45.88,12.71,EUR_S,Early Neolithic,Bln-4436,6557,71,7466,71,.,2415
+NF318,Fagnigola,Italy,Europe,45.85,12.69,EUR_S,Early Neolithic,R-2550,6570,75,7478,67,charcoal,2416
+NF319,Fonte Chiarano,Italy,Europe,45.73,12.58,EUR_S,Early Neolithic,AECV-1996C,6380,180,7239,196,.,2419
+NF320,Bylany,Czech,Europe,49.92,15.33,EUR_N,LBK,BM-569,6754,96,7604,81,charcoal,2426
+NF321,Fornace Capuccini di F,Italy,Europe,44.29,11.88,EUR_S,Cardial,Bln-3372,6320,60,7244,69,charcoal,2430
+NF322,Lugo di Romagna,Italy,Europe,44.42,11.9,EUR_S,Early Neolithic,R-2747,6626,110,7510,84,.,2431
+NF323,Daghmar 1,Oman,Arabia,23.18,59,,ABT?,Hv-10922,6545,105,8495,99,,2433
+NF324,Bir Bira 1,Oman,Arabia,22.69,58.55,,ABT?,Hv-10921,5850,115,7800,136,,2434
+NF325,Nov? Bydzov,Czech,Europe,50.24,15.49,EUR_N,LBK,Bln-74,5225,100,6015,129,cermaic tuff,2435
+NF326,See am Mondsee,Austria,Europe,47.82,13.45,EUR_S,LBK,,4820,82,5531,100,,2440
+NF327,Dibab 1,Oman,Arabia,23.08,59.05,,ABT?,Bln-5270/II,5420,60,7370,80,,2445
+NF328,"Sedd Adh-Dhra?a II, 1",Yemen,Arabia,14.55,44.4,,Neolithic,Beta-90837,7080,140,9030,133,,2445
+NF329,Ash-Shumah,Yemen,Arabia,14.28,43.1,,Neolithic,GX-13781,7770,95,9720,127,,2446
+NF330,Sarnowo,Poland,Europe,54.13,20.65,EUR_N,TRB_East,GrN-5035,5570,60,6363,51,charcoal,2449
+NF331,Matwy,Poland,Europe,52.77,18.25,EUR_N,TRB_East,Bln-1314,4580,50,5258,149,bone,2452
+NF332,Steinfurth 2,Germany,Europe,48.7,13.72,EUR_S,LBK,UtC-1838,7260,70,8072,74,cermaic tuff,2463
+NF333,Khuzma as-Shumlya,Yemen,Arabia,16.08,49.67,,Early Neolithic,AA-38548,7723,87,9673,82,,2467
+NF334,Mileto,Italy,Europe,43.79,11.21,EUR_S,Cardial,Beta-44114,6180,80,7071,112,,2469
+NF335,Molino Casarotto,Italy,Europe,45.46,11.6,EUR_S,Early Neolithic,BIRM-175,6450,110,7361,95,wood,2484
+NF336,Wadi Shumlya,Yemen,Arabia,16,50,,Early Neolithic,OS-16933,5870,45,7820,49,,2491
+NF337,Savignano sul Panaro,Italy,Europe,44.48,11.03,EUR_S,Early Neolithic,Bln-2976,5930,130,6761,164,.,2500
+NF338,Strzelce,Poland,Europe,53.31,18.11,EUR_N,LBK,GrN-5087,6260,60,7150,91,charcoal,2500
+NF339,Wang,Germany,Europe,47.88,12.6,EUR_S,LBK,OxA-1538,6190,80,7082,110,grain,2501
+NF340,Grodek Nadbuzny,Poland,Europe,53.52,18.37,EUR_N,TRB_East,KN-I.243,4820,40,5548,55,charcoal,2503
+NF341,Fiorano Modenese,Italy,Europe,44.54,10.82,EUR_S,Early Neolithic,GrN-19839,6540,60,7447,67,.,2518
+NF342,Daktariske,Lithuania,Europe,55.77,22.42,EUR_N,Neolithic,Vs-808,5530,110,6317,115,wood,2522
+NF343,"MK, Sada",Yemen,Arabia,13.9,44.77,,Neolithic,AXX-xx53,6250,90,8200,113,,2524
+NF344,Chiozza di Scandiano,Italy,Europe,44.6,10.71,EUR_S,Early Neolithic,R-458,6000,200,6863,249,charcoal,2528
+NF345,Lugo di Grezzana,Italy,Europe,45.52,11.02,EUR_S,Early Neolithic,R-2745,6524,76,7426,81,.,2529
+NF346,Nida,Lithuania,Europe,55.3,21,EUR_N,Neolithic,Vs-321,4630,120,5300,193,wood/bone,2534
+NF347,Romagnano,Italy,Europe,46.07,11.13,EUR_S,Neolithic,,6060,,6908,100,,2538
+NF348,Muraccio,Italy,Europe,44.13,10.42,EUR_S,Early Neolithic,R-427,6210,80,7104,106,.,2539
+NF349,Riparo Gaban,Italy,Europe,46.07,11.1,EUR_S,Gaban group,Bln-1777,6030,45,6860,65,charcoal,2540
+NF350,Strachow 2,Poland,Europe,53.85,18.1,EUR_N,LBK,Bln-1790B,6205,102,7088,130,bone,2542
+NF351,Ghar-I-Mar,Turkmenistan,Asia,36.08,66.75,,Neolithic,,7125,,7942,133,,2542
+NF352,Zalany,Czech,Europe,50.58,13.9,EUR_N,Stichbandkeramik,Bln-240,5881,100,6691,126,charcoal,2551
+NF353,Chabarovice,Czech Republic,Europe,50.66,13.95,EUR_N,Early LBK,Bln-438,6400,120,7298,119,charcoal,2553
+NF354,Uhyst,Germany,Europe,51.37,14.52,EUR_N,Stichbandkeramik,Bln-3686,5670,60,6456,75,charcoal,2560
+NF355,Grotta Corbeddu,Italy,Europe,40.25,9.48,EUR_S,Early Neolithic,UtC-1251,6690,80,7555,69,,2566
+NF356,Vho-Campo Ceresole,Italy,Europe,45.13,10.37,EUR_S,Early Neolithic,I-11445,6170,110,7050,144,charcoal,2568
+NF357,Casabianca or Casterra,France,Europe,42.08,9.5,EUR_S,Cardial,MC-2243,6670,130,7544,102,charcoal,2578
+NF358,Dresden-Nickern,Germany,Europe,51.03,13.53,EUR_N,LBK,Bln-73,5945,100,6780,120,seeds,2599
+NF359,Araguina Sennola,France,Europe,41.38,9.16,EUR_S,Cardial,Gif-2325,6650,140,7527,111,charcoal,2600
+NF360,Monte Leone,France,Europe,41.4,9.16,EUR_S,Early Neolithic,Ly-6099,5855,95,6654,113,bone,2600
+NF361,Hienheim,Germany,Europe,48.88,11.75,EUR_S,LBK,GrN-7557,6235,45,7135,83,charcoal,2603
+NF362,Lupawa,Poland,Europe,54.42,17.4,EUR_N,TRB_East,Bln-1814,6060,80,6918,116,charcoal,2618
+NF363,Renaghju,France,Europe,41.51,8.91,EUR_S,Cardial,Ly-8327,6525,60,7425,69,charcoal,2621
+NF364,"Travo, Case Gazza",Italy,Europe,44.87,9.53,EUR_S,Early Neolithic,I-13798,6130,160,6999,195,charcoal,2625
+NF365,Irlbach,Germany,Europe,49.57,11.8,EUR_N,LBK,Bln-85,5345,100,6122,117,cermaic tuff,2631
+NF366,Grotta Filiestru,Italy,Europe,40.5,8.66,EUR_S,Cardial,Q-3020,6710,75,7571,68,,2637
+NF367,Revellata,France,Europe,42.56,8.73,EUR_S,Cardial,Ly-6085,6280,75,7168,105,charcoal,2647
+NF368,Hallertau,Germany,Europe,50.18,11.92,EUR_N,LBK,HAM-197,5990,90,6834,111,charcoal,2654
+NF369,Grotta Pollera,Italy,Europe,44.41,8.93,EUR_S,Cardial,MC-756,6950,100,7787,95,charcoal,2661
+NF370,Kleinsorheim,Germany,Europe,48.8,10.62,EUR_S,LBK,UtC-1840,7730,120,8566,143,cermaic tuff,2675
+NF371,Enkingen,Germany,Europe,48.83,10.57,EUR_S,LBK,UtC-2344,6460,80,7369,68,refuse,2680
+NF372,Rehmsdorf,Germany,Europe,51.07,12.22,EUR_N,LBK,Bln-176,5932,100,6762,122,charcoal,2681
+NF373,Wittislingen,Germany,Europe,48.62,10.42,EUR_S,LBK,Gro-265,6030,110,6896,147,charcoal,2681
+NF374,Zwenkau-Harth,Germany,Europe,51.22,12.32,EUR_N,LBK,GrN-1581,6160,70,7054,107,charcoal,2683
+NF375,Szczecin-Ustowo,Poland,Europe,53.42,14.58,EUR_N,TRB_East,Bln-1807,4510,80,5150,130,collagen,2688
+NF376,Kottichau,Germany,Europe,51.13,12.13,EUR_N,Salzmunde,Bln-250,6045,120,6921,165,other,2689
+NF377,Arma dello Stefanin,Italy,Europe,44.28,8.5,EUR_S,Cardial,Bln-3276,6610,60,7504,53,charcoal,2692
+NF378,Wahlitz,Germany,Europe,51.17,12.08,EUR_N,Stichbandkeramik,GrN-433,5300,200,6058,216,grain,2695
+NF379,Arene Candide,Italy,Europe,44.5,8.5,EUR_S,Cardial,UB-2423,6980,115,7809,105,,2697
+NF380,Pizzo di Bodio,Italy,Europe,45.8,8.83,EUR_S,Early Neolithic,B-5090,6320,80,7221,111,.,2701
+NF381,Ulm-Eggingen,Germany,Europe,48.4,10,EUR_S,LBK,Hv-14732,6500,100,7408,93,charcoal,2702
+NF382,Zilgendorf,Germany,Europe,50.16,10.96,EUR_N,LBK,GrN-7011,6250,65,7142,94,charcoal,2714
+NF383,Prenzlau,Germany,Europe,53.32,13.87,EUR_N,LBK,Bln-4221,5520,100,6307,103,collagen,2719
+NF384,Lautereck,Germany,Europe,48.25,9.58,EUR_S,LBK,GrN-4750,6140,45,7041,93,charcoal,2725
+NF385,Arma di Nasino,Italy,Europe,44.12,8.03,EUR_S,Cardial,R-313,6420,65,7344,58,charcoal,2726
+NF386,Grotta Arma dello Stef,Italy,Europe,44.1,8.01,EUR_S,Cardial,Bln-3276,6610,60,7504,53,,2728
+NF387,Felsdach Lauterach,Germany,Europe,48.33,9.56,EUR_S,Early LBK,GrN-4750,6140,45,7041,93,charcoal,2729
+NF388,Grotte Lombard,France,Europe,43.68,7.86,EUR_S,post Epicardial,Ly-3331,6190,120,7067,151,charcoal,2733
+NF389,Tutkaul,Turkmenistan,Asia,38.33,69.22,,Neolithic,,7100,,7908,43,,2734
+NF390,Alba,Italy,Europe,44.7,8.03,EUR_S,Cardial,GX-20845,6030,80,6877,105,charcoal,2737
+NF391,Eilsleben,Germany,Europe,51.48,11.51,EUR_N,Early LBK,OxA-1627,6190,90,7078,121,bone,2746
+NF392,Feldbach,Switzerland,Europe,47.23,8.78,EUR_S,Pfyn,UCLA-1809A,5170,70,5904,105,,2747
+NF393,Phyn,Switzerland,Europe,47.58,8.93,EUR_S,Pfyn,GrN-5957,5020,40,5780,81,cereal,2747
+NF394,Carpin,Germany,Europe,53.35,13.25,EUR_N,TRB_North,Bln-4667,5550,51,6350,46,charcoal,2755
+NF395,Greifensee-Storen/Wild,Switzerland,Europe,47.36,8.68,EUR_S,Pfyn,UCLA-1824,5180,70,5926,111,cereal,2758
+NF396,Feldmeilen-Vorderfeld,Switzerland,Europe,47.28,8.62,EUR_S,Pfyn,UCLA-1691F,5415,60,6189,83,charcoal,2760
+NF397,Zollchow,Germany,Europe,52.53,12.22,EUR_N,LBK,Bln-4199,6250,50,7145,86,collagen,2763
+NF398,Pendimoum,France,Europe,43.81,7.5,EUR_S,Cardial,Gif-6471,6390,100,7303,97,shell,2763
+NF399,Zurich,Switzerland,Europe,47.36,8.58,EUR_S,Cortaillod,UCLA-1772 B,5145,70,5875,97,wood,2765
+NF400,Viesenhauser Hof,Germany,Europe,48.5,9.13,EUR_S,LBK,Hd-7978,6220,45,7124,81,collagen,2766
+NF401,"Thayngen, Weier",Switzerland,Europe,47.73,8.7,EUR_S,Pfyn,H-61/149,5222,130,5990,169,wood,2769
+NF402,Hunenberg-Chamleten,Switzerland,Europe,47.17,8.42,EUR_S,Cortaillod,UZ-2915,5890,95,6702,122,wood,2771
+NF403,Caucade,France,Europe,43.7,7.35,EUR_S,Cardial,MC-2342,6800,130,7656,115,charcoal,2773
+NF404,Rottenburg a. N.,Germany,Europe,48.47,8.93,EUR_S,LBK,ETH-9548,6230,90,7119,113,collagen,2778
+NF405,Elbeu,Germany,Europe,52.23,11.62,EUR_N,Stichbandkeramic,Erl-4092,5969,59,6799,74,collagen,2781
+NF406,Gerlingen,Germany,Europe,48.8,9.07,EUR_S,LBK,KN-2295,6390,160,7256,177,charcoal,2781
+NF407,Abri de Pendimoun,France,Europe,44.88,7.48,EUR_S,Cardial,Ly-5692,6615,105,7502,81,glands,2784
+NF408,Schenkon,Switzerland,Europe,47.16,8.13,EUR_S,Cortaillod,B-881,4980,120,5743,123,,2792
+NF409,Egolzwil 4,Switzerland,Europe,47.18,8.01,EUR_S,Egolzwil,H-228/276,5150,100,5902,133,wood,2801
+NF410,Planta,Switzerland,Europe,46.23,7.36,EUR_S,Early Neolithic,CRG-280,6500,80,7405,79,charcoal,2823
+NF411,Duderstadt,Germany,Europe,51.52,10.27,EUR_N,LBK,H-919/889,6422,100,7336,85,charcoal,2824
+NF412,Eitzum 2,Germany,Europe,52.17,10.82,EUR_N,LBK,UtC-1833,6340,70,7273,84,cermaic tuff,2824
+NF413,Portalban 2,Switzerland,Europe,47.93,7.96,EUR_S,Early Neolithic,Lv-624,6850,110,7703,95,wood,2828
+NF414,Westeregeln,Germany,Europe,52.96,11.4,EUR_N,LBK,Bln-92,6140,100,7021,140,seeds,2835
+NF415,Klein Denkte,Germany,Europe,52.15,10.6,EUR_N,LBK,UtC-1834,7930,60,8803,131,cermaic tuff,2837
+NF416,"Arlesheim, Birseck-Erm",Switzerland,Europe,47.48,7.62,EUR_S,Neolithic,ETH-9650,6350,80,7278,93,collagen,2838
+NF417,Ferriters Cove,Ireland,Europe,52.16,10.5,EUR_N,Early Neolithic,BM-2227A,5190,110,5957,158,charcoal,2843
+NF418,Rosdorf,Germany,Europe,51.51,9.93,EUR_N,Early LBK,Hv-586,6350,70,7287,82,charcoal,2844
+NF419,Gottingen,Germany,Europe,51.53,9.93,EUR_N,LBK,H-1534/1027,6530,180,7409,159,charcoal,2845
+NF420,Northeim-Imbshausen,Germany,Europe,51.7,10,EUR_N,LBK,H-1573/1126,6192,140,7063,170,charcoal,2850
+NF421,Sierentz,France,Europe,47.56,7.45,EUR_S,Late LBK,Ly-4498,5570,100,6371,94,charcoal,2853
+NF422,Bruchenbrucken,Germany,Europe,50.3,8.8,EUR_N,LBK,OxA-1630,6390,100,7303,97,grain,2860
+NF423,Goddelau,Germany,Europe,49.84,8.5,EUR_N,LBK,KN-3429,6600,85,7496,67,charcoal,2861
+NF424,Baume de Fontbregoua,France,Europe,43.55,6.23,EUR_S,Cardial,Gif-2990,6700,100,7563,82,charcoal,2861
+NF425,Odagsen I,Germany,Europe,51.78,9.88,EUR_N,TRB_West,KiA-6987,4564,26,5211,102,charcoal,2861
+NF426,Twann,Switzerland,Europe,47.1,7.15,EUR_S,Cortaillod,B-2698,5200,90,5972,137,,2861
+NF427,"Gudensberg, Guntersber",Germany,Europe,51.18,9.37,EUR_N,Neolithic,Hd-17130,6352,29,7284,28,collagen,2863
+NF428,"Einbeck, Kuhner Hohe",Germany,Europe,51.82,9.87,EUR_N,TRB_West,Hv-19722,4900,185,5628,223,charcoal,2864
+NF429,Evendorf,Germany,Europe,45.42,6.57,EUR_S,LBK,,6050,,6902,110,,2865
+NF430,Friedberg,Germany,Europe,50.33,8.75,EUR_N,Early LBK,Bln-56,6120,100,6999,146,,2865
+NF431,Oberlag,France,Europe,47.45,7.23,EUR_S,LBK,Gif-2634,5140,140,5911,173,charcoal,2865
+NF432,Mannlefelsen,France,Europe,47.45,7.23,EUR_S,LBK,Gif-2634,5140,140,5911,173,charcoal,2866
+NF433,Reichstett,France,Europe,48.65,7.75,EUR_S,LBK,Ly-865,5940,140,6778,178,charcoal,2867
+NF434,Le Capitaine,France,Europe,43.75,6.17,EUR_S,Neolithic,,6050,,6911,126,,2868
+NF435,Delley-Portalban II,Switzerland,Europe,46.92,6.95,EUR_S,Neolithic,Lv-624,6850,110,7703,95,wood,2871
+NF436,Calden,Germany,Europe,51.42,9.4,EUR_N,Neolithic,Hd-16228,6835,43,7664,40,charcoal,2873
+NF437,Rufacher Huben,France,Europe,48.03,7.33,EUR_S,LBK,Ly-2733,5740,130,6541,136,bone,2876
+NF438,Skateholm,Sweden,Europe,55.38,13.48,EUR_N,Neolithic,LU-2349,5500,60,6297,71,peat bog,2878
+NF439,Route de Rouffach,France,Europe,48.08,7.33,EUR_S,Early LBK,Ly-3811,6100,120,6977,165,bone,2878
+NF440,Auvernier,Switzerland,Europe,46.97,6.87,EUR_S,Cortaillod,B-2559,5130,120,5888,146,wood,2879
+NF441,Ricoh,France,Europe,48.06,7.3,EUR_S,Early LBK,Ly-4582,6400,70,7333,64,bone,2879
+NF442,Usingen,Germany,Europe,50.33,8.53,EUR_N,LBK,UtC-10787,6142,40,7045,89,seed,2879
+NF443,Vallon-des-Vaux,Switzerland,Europe,46.78,6.78,EUR_S,Cortaillod,B-659,5180,120,5948,164,,2880
+NF444,Frigouras,France,Europe,44.13,5.95,EUR_S,Early Neolithic,Gif-8479,5450,100,6209,123,charcoal,2891
+NF445,Le Baratin,France,Europe,44.08,5.88,EUR_S,Cardial,Gif-1855,6600,140,7477,117,charcoal,2896
+NF446,Montbelliard,France,Europe,47.52,6.8,EUR_S,LBK,Gif-5165,5320,120,6100,133,bone,2899
+NF447,Abri des pres Mourey,France,Europe,47.05,6.58,EUR_S,Early Cortaillod,Gif-9096,5340,70,6121,99,charcoal,2902
+NF448,"Mont-La-Ville, Mollend",Italy,Europe,46.63,6.42,EUR_S,Early Neolithic,CRG-580,5980,175,6840,224,.,2903
+NF449,Bavans,France,Europe,47.46,6.7,EUR_S,Late LBK,Lv-1415,7130,70,7933,70,bone,2904
+NF450,Varby,Denmark,Europe,55.58,13.18,EUR_N,TRB_North,,4750,0,5465,99,,2906
+NF451,La Tuilerie,France,Europe,47.43,6.45,EUR_S,Neolithic,Gif-1561,5950,140,6792,178,charcoal,2922
+NF452,Saint Mitre,France,Europe,44.88,5.65,EUR_S,Cardial,MC-264,6700,130,7566,104,charcoal,2926
+NF453,le Moulin,France,Europe,44.18,5.5,EUR_S,Epicardial,Ly-3804,5840,130,6650,152,bone,2927
+NF454,Siggeneben-Sud,Germany,Europe,54.27,11.05,EUR_N,TRB_North,KN-2273,5690,60,6487,76,charcoal,2932
+NF455,La Grande Rivoire,France,Europe,45.2,5.63,EUR_S,Epicardial,Ly-176,6000,70,6837,87,bone,2933
+NF456,Borremose,Denmark,Europe,54.77,11.52,EUR_N,TRB_North,K-5537,4525,90,5164,139,collagen,2937
+NF457,Christiansholm Mose,Denmark,Europe,55.67,12.58,EUR_N,Neolithic,K-750,5370,100,6139,117,charcoal,2942
+NF458,Chateauneuf Les Martig,France,Europe,43.38,5.16,EUR_S,Early Cardial,MC-2515,6900,100,7743,92,charcoal,2945
+NF459,Salpetermosen,Denmark,Europe,55.68,12.53,EUR_N,TRB_North,K-4771,4960,90,5735,108,collagen,2945
+NF460,Unang,France,Europe,44.05,5.15,EUR_S,Middle Cardial,Gif-1796,5950,130,6791,164,charcoal,2953
+NF461,Snoldelev Mose,Denmark,Europe,55.57,12.13,EUR_N,TRB_North,K-2778,4600,90,5273,169,collagen,2958
+NF462,Cavaou,France,Europe,43.45,5,EUR_S,Neolithic,Ly-7021,6560,85,7460,83,organic silt,2959
+NF463,Les Planches,France,Europe,46.91,5.76,EUR_S,Early Neolithic,Gif-3826,5520,130,6296,147,charcoal,2959
+NF464,Ceron,France,Europe,44,5.05,EUR_S,Early Neolithic,Gif-9997,5990,75,6828,92,charcoal,2961
+NF465,Alfort,France,Europe,45.68,5.35,EUR_S,Early Neolithic,Ly-386,6000,60,6832,75,bone,2963
+NF466,Sigersdal Mose,Denmark,Europe,55.75,12.25,EUR_N,TRB_North,K-3745,4680,75,5435,101,collagen,2964
+NF467,GROTTE DU GARDON,France,Europe,45.95,5.33,EUR_S,Early Neolithic,Ly-8422,6325,40,7258,40,bone,2970
+NF468,Chemin de Naviot,France,Europe,48.4,6.16,EUR_S,Late LBK,Ly-4479,6330,140,7208,166,seeds,2971
+NF469,Baratin,France,Europe,44.25,4.88,EUR_S,Cardial,,6600,,7497,63,,2977
+NF470,Lindebjerg,Denmark,Europe,55.4,11.5,EUR_N,TRB_North,K-1659,5010,100,5765,107,charcoal,2979
+NF471,S?rbylille I,Denmark,Europe,55.35,11.42,EUR_N,TRB_North,Ka-6448,4940,80,5719,101,refuse,2980
+NF472,Grotte des Teppes,France,Europe,46.43,5.33,EUR_S,ProtoCortaillod,Gif-8999,5390,50,6171,89,charcoal,2980
+NF473,Ferle Enge,Denmark,Europe,56.08,12.37,EUR_N,TRB_North,K-6299,4940,95,5719,112,collagen,2981
+NF474,Maglelyng 3,Denmark,Europe,55.55,11.63,EUR_N,TRB_North,K-3779,4700,65,5448,97,refuse,2982
+NF475,Ulvemose,Denmark,Europe,55.43,11.48,EUR_N,TRB_North,K-6306,4580,90,5252,168,collagen,2982
+NF476,Kongemosen 3 (Kongemos,Denmark,Europe,55.55,11.63,EUR_N,TRB_North,K-4891,5240,65,6036,94,wood,2982
+NF477,Maglemose,Denmark,Europe,56.07,12.29,EUR_N,TRB_North,OxA-1326,4790,70,5489,100,fiber,2983
+NF478,Paarup,Denmark,Europe,56.07,12.28,EUR_N,TRB_North,K-6297,4920,95,5695,114,collagen,2984
+NF479,Flintbek,Germany,Europe,54.25,10.07,EUR_N,TRB_North,Ki-3072,5280,120,6066,133,bone,2985
+NF480,Prstelyngen,Denmark,Europe,55.6,11.58,EUR_N,TRB_North,K-1473,5010,100,5765,107,wood,2987
+NF481,Undl?se Mose,Denmark,Europe,55.6,11.58,EUR_N,TRB_North,K-6300,4760,95,5471,110,collagen,2988
+NF482,Bodal Mose,Denmark,Europe,55.71,11.72,EUR_N,TRB_North,K-6444,5110,75,5840,85,refuse,2988
+NF483,Verup Mose II,Denmark,Europe,55.57,11.52,EUR_N,TRB_North,Ka-6452,4570,150,5229,216,refuse,2989
+NF484,Ulkestrup Lyng,Denmark,Europe,55.62,11.53,EUR_N,TRB_North,K-3778,4860,135,5588,166,refuse,2991
+NF485,Lohals,Denmark,Europe,55.13,10.92,EUR_N,TRB_North,K-2277,4620,100,5293,176,collagen,2992
+NF486,Orelund Mose I,Denmark,Europe,55.62,11.5,EUR_N,TRB_North,Ka-6445,4870,70,5600,86,refuse,2993
+NF487,L?jesm?lle skov (Mosen,Denmark,Europe,55.55,11.4,EUR_N,TRB_North,AAR-1850,5030,90,5777,100,refuse,2994
+NF488,Grotte de l'Aigle,France,Europe,44.06,4.63,EUR_S,Cardial,MC-563,6200,100,7083,129,charcoal,2995
+NF489,S?lager,Denmark,Europe,55.95,11.9,EUR_N,TRB_North,K-1724,4650,100,5337,174,charcoal,2995
+NF490,Dragsholm,Denmark,Europe,55.48,11.24,EUR_N,TRB_North,K-2291,4840,100,5562,119,collagen,2997
+NF491,Saint Priest,France,Europe,45.7,4.91,EUR_S,Early Neolithic,Ly-8685,5445,60,6231,61,charcoal,2997
+NF492,La Vesignie,France,Europe,44.25,4.61,EUR_S,Cardial,Ly-4745,5815,75,6607,87,bone,2999
+NF493,Koln-Mengenich,Germany,Europe,50.91,7,EUR_N,LBK,KN-I.369,6320,70,7233,91,charcoal,3004
+NF494,Baume Bourbon,France,Europe,44.9,4.63,EUR_S,Neolithic,MC-794,6080,100,6958,150,charcoal,3006
+NF495,Baume d'Oullins,France,Europe,44.31,4.46,EUR_S,Cardial,MC-2034,6630,110,7513,84,charcoal,3011
+NF496,Saint Marcel d'Ardeche,France,Europe,44.35,4.46,EUR_S,Middle Cardial/Impres,MC-2376,6330,90,7231,122,bone,3012
+NF497,Gittrup,Germany,Europe,52.05,7.65,EUR_N,TRB_West,GrN-12262,4920,70,5676,68,charcoal,3012
+NF498,Baume de Montclus,France,Europe,44.26,4.43,EUR_S,Cardial,MC-695,6450,100,7362,85,charcoal,3013
+NF499,T?mmerup mose IV,Denmark,Europe,55.68,11.17,EUR_N,TRB_North,K-2775,4960,65,5731,94,refuse,3014
+NF500,Hude 1,Germany,Europe,53.16,8.43,EUR_N,Group Dummer,Hv-1220,6060,115,6938,162,wood,3019
+NF501,Chazelles,France,Europe,44.33,4.33,EUR_S,Cardial,Lv-365,5660,110,6467,121,charcoal,3022
+NF502,Flogeln,Germany,Europe,53.67,8.82,EUR_N,TRB_West,Hv-8450,4500,65,5148,117,charcoal,3023
+NF503,Muddersheim,Germany,Europe,50.7,6.55,EUR_N,LBK,H-924b/1121,6330,80,7243,106,charcoal,3025
+NF504,Lamersdorf,Germany,Europe,50.8,6.46,EUR_N,LBK,KN-I.367,6410,45,7343,52,wheat grains,3034
+NF505,Rodingen,Germany,Europe,50.96,6.55,EUR_N,LBK,H-2117/1536,6250,75,7140,100,charcoal,3035
+NF506,Jordl?se Mose,Denmark,Europe,55.2,10.17,EUR_N,TRB_North,K-3776,4980,65,5748,96,refuse,3036
+NF507,Frimmersdorf 122,Germany,Europe,51.05,6.58,EUR_N,LBK,UtC-7179,6230,70,7126,96,seed,3036
+NF508,Kaster,Germany,Europe,51,6.55,EUR_N,LBK,KN-2130,5840,55,6635,70,bone,3037
+NF509,Langweiler,Germany,Europe,50.81,6.43,EUR_N,LBK,KN-2695,7090,135,7903,130,charcoal,3037
+NF510,Combe Obscure,France,Europe,44.48,4.13,EUR_S,Neolithic,,6400,,7334,61,,3039
+NF511,Sarup I,Denmark,Europe,55.2,10.1,EUR_N,TRB_North,K-2632,4760,90,5471,108,wood,3039
+NF512,Bistoft,Germany,Europe,54.7,9.53,EUR_N,TRB_North,Ki-1285,5180,60,5921,87,wood,3040
+NF513,Sudensee-Damm,Netherlands,Europe,54.83,9.65,EUR_N,Neolithic,,4950,,5723,121,,3041
+NF514,Niedermerz,Germany,Europe,50.86,6.33,EUR_N,LBK,KN-2128,6250,70,7141,97,charcoal,3045
+NF515,Grotte de Camprafaud,France,Europe,43.43,3.9,EUR_S,LBK,Gif-3078,6480,130,7386,117,charcoal,3047
+NF516,Heek,Germany,Europe,52.12,7.1,EUR_N,TRB_West,GrN-11762,5030,70,5779,90,charcoal,3049
+NF517,Le Suc,France,Europe,44.85,3.92,EUR_S,Neolithic,,5980,,6838,204,,3061
+NF518,"Vitteaux, Oppidum Myar",France,Europe,47.4,4.53,EUR_S,Cortaillod,Gif-2342,5175,135,5946,175,charcoal,3062
+NF519,Etang David,France,Europe,47.38,4.51,EUR_S,Late LBK,Gif-3354,5600,120,6410,121,bone,3063
+NF520,Myard,France,Europe,47.38,4.51,EUR_S,Cortaillod,Gif-2342,5175,135,5946,175,charcoal,3063
+NF521,Coron Maton,Belgium,Europe,50.55,5.88,EUR_N,LBK,Gif-5257,6420,120,7322,112,charcoal,3063
+NF522,Mosegarden,Denmark,Europe,55.43,9.92,EUR_N,TRB_North,K-3463,5080,90,5814,96,charcoal,3063
+NF523,Grotte de l'Abbe Prial,France,Europe,43.88,3.73,EUR_S,Epicardial,MC-1290,6070,100,6947,149,charcoal,3064
+NF524,Les Rivaux,France,Europe,45.05,3.85,EUR_S,Early Neolithic,Ly-3710,6240,110,7122,134,charcoal,3069
+NF525,Larzicourt,France,Europe,48.63,4.71,EUR_S,Early Neolithic,Ly-3907,5800,100,6595,110,bone,3081
+NF526,Sittard,Netherlands,Europe,51,5.87,EUR_N,LBK,GrN-423,6200,150,7068,179,charcoal,3081
+NF527,Norsminde,Denmark,Europe,56.02,10.27,EUR_N,TRB_North,K-2192,4960,100,5733,113,shell,3081
+NF528,Rude,Denmark,Europe,56,10.23,EUR_N,TRB_North,K-3124,4910,90,5672,104,charcoal,3082
+NF529,Barkr,Denmark,Europe,56.4,10.7,EUR_N,TRB_North,K-2634,5270,75,6060,100,shell,3084
+NF530,Elsloo,Netherlands,Europe,50.93,5.77,EUR_N,LBK,GrN-2311,6510,100,7416,94,charcoal,3085
+NF531,Kanne,Belgium,Europe,50.8,5.66,EUR_N,LBK,Lv-1025,6260,75,7148,101,charcoal,3087
+NF532,Place Saint Lambert,Belgium,Europe,50.65,5.56,EUR_N,LBK,Lv-1340,6460,60,7366,53,,3088
+NF533,La Croix Maigret,France,Europe,49.4,4.88,EUR_N,LBK,Ly-2327,6030,130,6903,173,bone,3092
+NF534,Norrois,France,Europe,48.66,4.55,EUR_S,Early Neolithic,Ly-3891,6020,110,6880,142,bone,3093
+NF535,Vlijtingen,Belgium,Europe,50.83,5.58,EUR_N,Late LBK,Lv-1117,6160,95,7044,131,charcoal,3094
+NF536,Awans,Belgium,Europe,50.66,5.45,EUR_N,Late LBK,Lv-1160,6070,90,6943,138,charcoal,3096
+NF537,Bygholm N?rremark,Denmark,Europe,55.7,9.58,EUR_N,TRB_North,K-3473,4740,90,5461,106,bone,3097
+NF538,Source de Reselauze,France,Europe,43.51,3.28,EUR_S,Cardial,MC-1227,6450,100,7362,85,charcoal,3097
+NF539,Odoorn,Netherlands,Europe,52.85,6.85,EUR_N,TRB_West,GrN-13184,4630,60,5369,87,charcoal,3098
+NF540,Ringkloster,Denmark,Europe,56.03,9.93,EUR_N,TRB_North,K-4371,5080,70,5816,79,charcoal,3100
+NF541,Crisnee,Belgium,Europe,50.68,5.4,EUR_N,LBK,Lv-1580,6320,75,7226,103,,3100
+NF542,Trou al'Wesse,Belgium,Europe,50.46,5.25,EUR_N,Neolithic,Lv-1752,5950,70,6781,84,,3102
+NF543,Abri des Usclades,France,Europe,43.98,3.25,EUR_S,Roucadourian,Gif-9143,5550,70,6350,59,charcoal,3104
+NF544,Dorthealund N,Denmark,Europe,55.85,9.6,EUR_N,TRB_North,K-2432,4550,100,5213,169,charcoal,3105
+NF545,Roc Troue,France,Europe,43.95,3.18,EUR_S,Early Neolithic,Gif-7688,5850,80,6645,95,charcoal,3109
+NF546,Abri de la Poujade,France,Europe,44.11,3.16,EUR_S,Early Roucadourian,MC-1367,6990,120,7816,108,charcoal,3112
+NF547,Omal,Belgium,Europe,50.65,5.2,EUR_N,LBK,Hv-9285,6505,105,7412,97,bone,3112
+NF548,Waremme,Belgium,Europe,50.66,5.2,EUR_N,LBK,Lv-1693,6300,95,7189,127,,3113
+NF549,Oleye,Belgium,Europe,50.68,5.21,EUR_N,LBK,Lv-1685,6370,95,7286,101,,3113
+NF550,Darion,Belgium,Europe,50.65,5.18,EUR_N,LBK,Lv-1579,6240,100,7126,123,,3114
+NF551,Balloy les Reaudins,France,Europe,44.4,3.16,EUR_S,Late LBK,Ly-12,6180,90,7067,123,bone,3115
+NF552,Port Leucate,France,Europe,42.83,3,EUR_S,Cardial,Gif-2749,5900,140,6726,174,charcoal,3116
+NF553,Toftum,Denmark,Europe,55.17,8.55,EUR_N,TRB_North,K-2988,4730,90,5456,106,charcoal,3121
+NF554,Abri de la Coma,France,Europe,42.83,2.91,EUR_S,Cardial,Gif-9080,5180,60,5921,87,charcoal,3123
+NF555,Les Grands Traquiers,France,Europe,49.01,4.26,EUR_N,LBK,Ly-4453,6200,140,7071,169,bone,3123
+NF556,"Wychen, Het Vormer",Netherlands,Europe,51.45,5.47,EUR_N,Hazendonk,GrN-7201,6195,45,7101,75,charcoal,3125
+NF557,Rustrup I,Denmark,Europe,56.12,9.52,EUR_N,TRB_North,K-2254,4970,100,5740,112,charcoal,3126
+NF558,Geleen,Netherlands,Europe,51.96,5.75,EUR_N,LBK,GrN-995,6370,60,7317,65,charcoal,3127
+NF559,Wange,Belgium,Europe,50.8,5.05,EUR_N,Late LBK,Lv-1116,6310,75,7207,106,charcoal,3128
+NF560,Gazel,France,Europe,43.25,2.75,EUR_S,Neolithic,,6905,,7749,100,,3138
+NF561,Pontcharaud,France,Europe,45.78,3.08,EUR_S,Epicardial,Ly-7625,7095,50,7903,50,bone,3139
+NF562,Grotte de l'Abeurador,France,Europe,43.35,2.7,EUR_S,Epicardial,MC-2145,6260,90,7147,114,charcoal,3143
+NF563,Foulum,Denmark,Europe,56.5,9.58,EUR_N,TRB_North,K-1601,4540,110,5198,178,charcoal,3147
+NF564,Roquemissou,France,Europe,44.41,2.73,EUR_S,Early Roucadourian,Ly-4687,5785,105,6580,114,charcoal,3149
+NF565,Chichery,France,Europe,48.68,3.77,EUR_S,LBK,Gif-3354,5600,120,6410,121,collagen,3149
+NF566,"Harderwijk, Beekhuizer",Netherlands,Europe,52.35,5.63,EUR_N,TRB_West,GrN-7746,4520,70,5165,116,charcoal,3151
+NF567,Les Coudoumines,France,Europe,42.75,2.56,EUR_S,postCardial,Ly-225,5060,45,5813,66,charcoal,3152
+NF568,Derriere le Village,France,Europe,49.41,4.01,EUR_N,Late LBK,Ly-2324,6110,140,6983,179,bone,3153
+NF569,Barbuise-Courtavant,France,Europe,48.55,3.58,EUR_S,Neolithic,Ly-2455,5530,150,6306,172,bone,3159
+NF570,"Berry-au-Bac, Croix-Ma",France,Europe,49.4,3.9,EUR_N,LBK,Ly-2327,6030,130,6903,173,collagen,3160
+NF571,Jean cros,France,Europe,43.08,2.47,EUR_S,Neolithic,,6600,,7497,63,,3160
+NF572,Abri Jean Cros,France,Europe,43.08,2.46,EUR_S,PeriCardial,Gif-3575,6600,130,7479,109,charcoal,3161
+NF573,SWifterbant,Netherlands,Europe,52.57,5.58,EUR_N,Neolithic,,5300,,6080,79,,3164
+NF574,Armeau,France,Europe,48.13,3.36,EUR_S,LBK,GrN-6781,6260,65,7150,95,bone,3164
+NF575,Grotte de Gazel,France,Europe,43.31,2.41,EUR_S,Epicardial,GrN-6707,6350,55,7297,64,charcoal,3166
+NF576,Cuiry-les-Chaudardes,France,Europe,49.38,3.77,EUR_N,LBK,Ly-2335,5840,140,6656,165,collagen,3168
+NF577,Vroue Hede II,Denmark,Europe,56.43,9.05,EUR_N,TRB_North,K-1570,4980,100,5747,111,charcoal,3169
+NF578,Les Fontinettes,France,Europe,49.38,3.75,EUR_N,Late LBK,Ly-2331,6000,120,6856,151,bone,3170
+NF579,Passy,France,Europe,48.1,3.26,EUR_S,LBK,Ly-8823,6065,55,6905,83,bone,3171
+NF580,Font Juvenal,France,Europe,43.28,2.33,EUR_S,PeriCardial,Ly-4770,6235,85,7125,108,charcoal,3173
+NF581,Muldbjerg,Denmark,Europe,56.15,8.48,EUR_N,TRB_North,K-129,4940,160,5684,181,seed,3182
+NF582,Le Roc de Dourgne,France,Europe,42.61,2.15,EUR_S,Peri-Epicardial,MC-1102,6170,100,7053,134,shell,3185
+NF583,Les Reaudins,France,Europe,48.4,3.16,EUR_S,Villeneuve,Ly-5543,5800,50,6593,63,bone,3185
+NF584,La Draga,Spain,Iberia,41.87,2.12,EUR_S,Cardial,UBAR_314,6410,70,7338,62,wood,3186
+NF585,Terres de Prepoux,France,Europe,48.33,3.06,EUR_S,LBK,Ly-4503,6730,110,7586,90,bone,3191
+NF586,Le Culot,France,Europe,49.38,3.43,EUR_N,Neolithic,Ly-3750,5790,130,6592,141,wood,3192
+NF587,Frare Cave,Spain,Iberia,41.63,2.03,EUR_S,Cardial,I-13030,6410,70,7338,62,quercus wood,3193
+NF588,La Fosse Toumise,France,Europe,49.38,3.4,EUR_N,Late LBK,Ly-6478,5870,105,6678,129,bone,3194
+NF589,Saint Germain des Bois,France,Europe,46.91,2.48,EUR_S,Neolithic,Ly-4566,6360,80,7290,89,charcoal,3204
+NF590,piece de Pincevent,France,Europe,48.36,2.88,EUR_S,Villeneuve St Germ.,Gif-5005,5630,120,6442,124,bone,3205
+NF591,Irchonwelz,Belgium,Europe,50.61,3.75,EUR_N,Blicquy Group,Bln-2531,6030,60,6867,81,charcoal,3208
+NF592,"Blicquy, Couture de la",Belgium,Europe,50.58,3.68,EUR_N,LBK,Hv-9271,6705,165,7575,135,charcoal,3212
+NF593,Les Obaux,France,Europe,49.4,2.96,EUR_N,Villeneuve,Ly-3460,5890,120,6708,150,bone,3226
+NF594,Les longues Raies,France,Europe,48.91,2.76,EUR_S,Villeneuve St Germ.,Gif-5002,5510,140,6280,162,bone,3227
+NF595,Pente de Croupeton,France,Europe,48.88,2.71,EUR_S,Neolithic,Gif-8358,5910,80,6733,99,bone,3230
+NF596,Le Singlier,France,Europe,44.68,1.71,EUR_S,Roucadourian,Ly-33,6915,70,7749,66,bone,3232
+NF597,Les Dependances de Dig,France,Europe,48.16,2.41,EUR_S,Late Villeneuve St Ge,Ly-5668,5990,50,6818,64,charcoal,3234
+NF598,Le Coq Galleux,France,Europe,49.4,2.8,EUR_N,LBK,Ly-2716,6080,110,6959,159,bone,3237
+NF599,Margineda Cave,Andora,Iberia,42.47,1.5,EUR_S,Cardial,Ly-2839,6670,120,7543,94,wood charcoal,3238
+NF600,Roucadour,France,Europe,44.83,1.5,EUR_S,Neolithic,,5940,,6776,165,,3250
+NF601,Grand Louvre,France,Europe,48.86,2.33,EUR_S,Early Neolithic,Gif-7618,5620,70,6406,72,bone,3256
+NF602,Sente Saillancourt,France,Europe,49.08,2,EUR_N,LBK,Gif-5840,5220,110,5998,149,bone,3285
+NF603,"Menneville, Derriere l",France,Europe,50.68,1.87,EUR_N,LBK,Ly-1735,6200,190,7058,218,collagen,3338
+NF604,Cueva de Chaves,Spain,Iberia,42.36,0.21,EUR_S,Cardial,GrN-12685,6770,70,7624,51,wood charcoal,3343
+NF605,Cendres Cave,Spain,Iberia,38.73,0.1,EUR_S,Cardial,Beta-75220,6730,80,7585,71,quercus wood,3378
+NF606,Kirschnaumen-Evendorff,France,Europe,49.4,0.43,EUR_N,LBK,Ly-1181,6050,200,6915,239,charcoal,3404
+NF607,Devil's Kneading Troug,Great Britain,Europe,51.16,0.97,EUR_N,Neolithic,BM-254,4540,105,5196,170,charcoal,3412
+NF608,Les Gouillauds,France,Europe,45.5,-0.6,EUR_S,Early Neolithic,Gif-4878,5950,120,6790,149,charcoal,3420
+NF609,Broome Heath,Great Britain,Europe,52.46,1.45,EUR_N,Neolithic,BM-679,5424,117,6181,134,charcoal,3422
+NF610,Coveta de l'Or,Spain,Iberia,38.7,-0.47,EUR_S,Cardial,,6445,,7358,75,,3427
+NF611,Eaton Heath,Great Britain,Europe,52.6,1.26,EUR_N,Mildenhall,BM-770,5095,49,5830,66,,3439
+NF612,"Les Longrais, Soumont-",France,Europe,48.98,-0.23,EUR_S,LBK,Ly-150,5290,150,6067,161,charcoal,3442
+NF613,Stumble,Great Britain,Europe,51.73,0.73,EUR_N,Neolithic,OxA-2298,4780,70,5481,101,charred seeds,3445
+NF614,Orsett,Great Britain,Europe,50.85,0.34,EUR_N,Neolithic,BM-1213,4741,113,5457,121,,3446
+NF615,Combe Hill,Great Britain,Europe,50.79,0.21,EUR_N,Neolithic,I-11613,4590,110,5259,183,,3454
+NF616,La Hoguete,France,Europe,49.1,-0.37,EUR_N,Neolithic,,5560,,6354,127,,3455
+NF617,Mar Dyke,Great Britain,Europe,51.5,0.27,EUR_N,Neolithic,HAR-4522,5740,80,6538,92,wood,3469
+NF618,Offham Hill,Great Britain,Europe,50.89,-0.02,EUR_N,Neolithic,BM-1414,4925,80,5697,92,,3472
+NF619,"Shippea Hill, Peacocks",Great Britain,Europe,52.42,0.41,EUR_N,Neolithic,Q-527,4950,120,5719,131,charcoal,3488
+NF620,Church Hill,Great Britain,Europe,50.87,-0.42,EUR_N,Neolithic,,5340,,6119,114,,3499
+NF621,Blackpatch,Great Britain,Europe,50.86,-0.44,EUR_N,Neolithic,BM-290,5090,130,5842,143,antler,3500
+NF622,Bury Hill,Great Britain,Europe,50.92,-0.58,EUR_N,Neolithic,HAR-3596,4680,80,5432,104,animal bone,3511
+NF623,Long Down,Great Britain,Europe,50.88,-0.7,EUR_N,Neolithic,OxA-1152,5050,100,5790,104,bone,3518
+NF624,Wolla Bank,Great Britain,Europe,53.25,0.33,EUR_N,Neolithic,OxA-5965,4865,65,5592,79,wood,3520
+NF625,Rectory Farm,Great Britain,Europe,52.32,-0.16,EUR_N,Neolithic,OxA-3370,5050,80,5791,92,charcoal,3522
+NF626,Runnymede,Great Britain,Europe,51.43,-0.56,EUR_N,Early Neolithic,OxA-3582,5780,85,6573,94,charcoal,3523
+NF627,Misbourne Viaduct,Great Britain,Europe,51.58,-0.55,EUR_N,Early Neolithic,OxA-601,6190,90,7078,121,animal bone,3526
+NF628,North Marden,Great Britain,Europe,50.94,-0.87,EUR_N,Neolithic,HAR-5544,4710,110,5434,124,charcoal,3531
+NF629,Eton Wick,Great Britain,Europe,51.5,-0.66,EUR_N,Neolithic,BM-2533,4750,80,5466,103,collagen from,3531
+NF630,Giants' Hills,Great Britain,Europe,53.22,0.13,EUR_N,Neolithic,OxA-641,5450,80,6215,96,charcoal,3532
+NF631,Fengate,Great Britain,Europe,52.57,-0.2,EUR_N,Neolithic,GaK-4196,4960,64,5731,94,wood,3532
+NF632,Badshot,Great Britain,Europe,51.23,-0.79,EUR_N,Neolithic,BM-2273N1,4780,40,5521,52,collagen from,3533
+NF633,"Cannon Hill, Bray",Great Britain,Europe,51.5,-0.72,EUR_N,Neolithic,HAR-1198,5270,110,6059,125,charcoal,3535
+NF634,Saint just,France,Europe,47.76,-1.95,EUR_S,Early Neolithic,Gif-5763,5770,80,6564,89,charcoal,3547
+NF635,Aldwincle,Great Britain,Europe,52.41,-0.54,EUR_N,Neolithic,HAR-1411,4560,70,5215,132,charcoal,3549
+NF636,Stanwick South,Great Britain,Europe,52.32,-0.59,EUR_N,Neolithic,OxA-3001,4810,80,5512,104,seeds,3550
+NF637,Redlands Farm,Great Britain,Europe,52.33,-0.59,EUR_N,Early Neolithic,OxA-5632,4825,65,5548,73,human bone,3550
+NF638,"Corhampton House, Corh",Great Britain,Europe,50.98,-1.15,EUR_N,Neolithic,BM-1889,4790,70,5489,100,bone,3551
+NF639,Burntwood Farm (Site R,Great Britain,Europe,51.12,-1.29,EUR_N,Neolithic,OxA-1384,4750,140,5456,153,animal bone,3564
+NF640,Shurton Hill,Great Britain,Europe,50.92,-1.37,EUR_N,Neolithic,UB-2122,4750,50,5465,97,fossil soil,3565
+NF641,North Stoke,Great Britain,Europe,51.57,-1.13,EUR_N,Neolithic,BM-1405,4672,49,5422,76,collagen,3565
+NF642,Winnall Down,Great Britain,Europe,51.08,-1.32,EUR_N,Neolithic,HAR-2196,4800,80,5499,107,antler,3565
+NF643,Briar Hill,Great Britain,Europe,52.22,-0.92,EUR_N,Neolithic,HAR-2282,5440,110,6196,132,charcoal,3569
+NF644,Dorchester Site VIII,Great Britain,Europe,51.66,-1.17,EUR_N,Neolithic,BM-2443,4510,100,5147,150,collagen/antl,3570
+NF645,Abingdon,Great Britain,Europe,51.68,-1.26,EUR_N,Neolithic,BM-351,5060,130,5809,134,charcoal,3576
+NF646,Sidlings Copse,Great Britain,Europe,51.79,-1.22,EUR_N,Neolithic,OxA-3560,5250,75,6046,101,shell,3577
+NF647,Willerby Wold,Great Britain,Europe,54.15,-0.1,EUR_N,Neolithic,,4950,0,5711,143,,3578
+NF648,Drayton,Great Britain,Europe,51.66,-1.31,EUR_N,Neolithic,HAR-6477,4990,100,5752,109,animal bone,3579
+NF649,Scord of Brouster,Great Britain,Europe,50.93,-1.66,EUR_N,Neolithic,CAR-253,5050,90,5790,98,charcoal,3585
+NF650,"Boynton, High Easton",Great Britain,Europe,54.12,-0.23,EUR_N,Neolithic,HAR-268,4840,80,5564,90,charcoal,3585
+NF651,"Grindale, Barrow 1",Great Britain,Europe,54.12,-0.24,EUR_N,Neolithic,HAR-269,4910,120,5665,152,antler,3586
+NF652,Lambourn,Great Britain,Europe,51.5,-1.5,EUR_N,Neolithic,,5365,,6148,92,,3588
+NF653,Fussell's Lodge,Great Britain,Europe,51.08,-1.73,EUR_N,Neolithic,,5180,,5926,111,,3593
+NF654,Kilham,Great Britain,Europe,54.09,-0.38,EUR_N,Neolithic,BM-293,4830,125,5545,154,charcoal,3594
+NF655,Cueva del Nacimiento,Spain,Iberia,38.08,-2.3,EUR_S,Early Neolithic,Gif-2368,6780,130,7637,115,charcoal,3595
+NF656,"Wayland's Smithy, Ashb",Great Britain,Europe,51.56,-1.59,EUR_N,Neolithic,I-1468,4770,130,5481,141,wood,3596
+NF657,Windmill Hill,Great Britain,Europe,50.92,-1.88,EUR_N,Early Neolithic,OxA-2406,4870,70,5600,86,animal bone,3600
+NF658,Coneybury Henge,Great Britain,Europe,51.17,-1.81,EUR_N,Neolithic,OxA-1402,5050,100,5790,104,animal bone,3601
+NF659,Ascott-under-Wychwood,Great Britain,Europe,51.85,-1.56,EUR_N,Neolithic,BM-833,5020,92,5771,102,charcoal,3601
+NF660,King Barrow Ridge,Great Britain,Europe,51.18,-1.81,EUR_N,Neolithic,OxA-1397,4500,120,5140,170,animal bone,3601
+NF661,"Normanton Down, Amesbu",Great Britain,Europe,51.16,-1.83,EUR_N,Neolithic,BM-505,4510,103,5147,153,antler protei,3602
+NF662,Winterbourne stoke,Great Britain,Europe,51.2,-1.85,EUR_N,Neolithic,OxA-1405,4640,100,5322,176,animal bone,3604
+NF663,"Seamer Moor, East Ayto",Great Britain,Europe,54.26,-0.46,EUR_N,Neolithic,NPL-73,5030,90,5777,100,charcoal,3605
+NF664,Netheravon Bake,Great Britain,Europe,51.22,-1.85,EUR_N,Neolithic,OxA-1407,4760,90,5471,108,antler,3605
+NF665,Robin Hood's Ball,Great Britain,Europe,51.21,-1.86,EUR_N,Neolithic,OxA-1400,4740,100,5460,112,animal bone,3605
+NF666,Knap Hill,Great Britain,Europe,51.37,-1.82,EUR_N,Neolithic,BM-205,4710,115,5428,132,antler,3606
+NF667,East Heslerton Wold,Great Britain,Europe,54.16,-0.57,EUR_N,Neolithic,HAR-7030,5020,70,5773,92,charcoal,3608
+NF668,Dorset Cursus (Down Fa,Great Britain,Europe,50.93,-2,EUR_N,Neolithic,OxA-626,4770,120,5480,131,animal bone,3608
+NF669,West Kennet,Great Britain,Europe,51.41,-1.85,EUR_N,Neolithic,OxA-449,4825,90,5535,110,human bone,3609
+NF670,"Silbury Hill, Avebury",Great Britain,Europe,51.41,-1.85,EUR_N,Neolithic,SI-910A,4675,110,5367,170,sod,3609
+NF671,"South Street, Avebury",Great Britain,Europe,51.42,-1.87,EUR_N,Neolithic,BM-356,4760,130,5471,139,charcoal,3611
+NF672,Millbarrow,Great Britain,Europe,51.45,-1.87,EUR_N,Early Neolithic,OxA-3172,4900,110,5653,141,human bone,3612
+NF673,"Callis Wold, Barrow 27",Great Britain,Europe,53.99,-0.73,EUR_N,Neolithic,BM-1170,4933,64,5685,66,charcoal,3612
+NF674,Easton Down,Great Britain,Europe,51.39,-1.91,EUR_N,Early Neolithic,OxA-3760,4730,65,5458,99,antler,3613
+NF675,"Worgret, Wareham",Great Britain,Europe,50.7,-2.15,EUR_N,Neolithic,HAR-9595,5210,70,6005,96,wood,3613
+NF676,Petit Mont,France,Europe,47.53,-2.9,EUR_S,Early Neolithic,Gif-6844,5650,70,6436,83,charcoal,3615
+NF677,Hanging Grimstone,Great Britain,Europe,54.04,-0.77,EUR_N,Neolithic,HAR-2160,4710,90,5446,107,bone,3616
+NF678,Strawberry Hill,Great Britain,Europe,51.27,-2,EUR_N,Neolithic,OxA-3041,6820,120,7677,103,shell,3616
+NF679,Cherhill,Great Britain,Europe,51.42,-1.95,EUR_N,Neolithic,BM-493,4715,90,5449,107,charcoal,3616
+NF680,Stepleton,Great Britain,Europe,50.88,-2.17,EUR_N,Neolithic,OxA-932,4690,70,5443,99,charred seeds,3619
+NF681,Markland Grips,Great Britain,Europe,53.27,-1.24,EUR_N,Neolithic,OxA-4447,4760,90,5471,108,human bone,3621
+NF682,Hambledon Hill,Great Britain,Europe,50.9,-2.2,EUR_N,Neolithic,HAR-3062,4850,100,5579,117,charcoal,3621
+NF683,Hazleton North,Great Britain,Europe,51.87,-1.9,EUR_N,Neolithic,OxA-910,5000,70,5761,95,human bone,3624
+NF684,"Flagstones House, Dorc",Great Britain,Europe,50.71,-2.43,EUR_N,Early Neolithic,HAR-9161,4960,80,5735,103,charcoal,3633
+NF685,Maiden Castle,Great Britain,Europe,50.7,-2.48,EUR_N,Neolithic,OxA-1337,5030,80,5778,95,bone,3636
+NF686,"Street House Farm, Lof",Great Britain,Europe,54.56,-0.83,EUR_N,Neolithic,BM-2061N,5080,60,5819,72,charcoal,3638
+NF687,Languidic,France,Europe,47.83,-3.16,EUR_S,Neolithic,Gif-5765,5330,80,6112,104,charcoal,3638
+NF688,Peak Camp,Great Britain,Europe,51.83,-2.15,EUR_N,Neolithic,OxA-1622,4865,80,5596,96,animal bone,3640
+NF689,Bridgemere,Great Britain,Europe,51.21,-2.41,EUR_N,Neolithic,BM-2565,4630,50,5381,69,charcoal,3643
+NF690,Lismore Fields,Great Britain,Europe,53.26,-1.94,EUR_N,Neolithic,OxA-2433,5270,100,6060,116,charcoal,3665
+NF691,"Jones's Track, Ashcott",Great Britain,Europe,51.14,-2.78,EUR_N,Neolithic,HAR-3078,4590,70,5267,158,wood,3666
+NF692,Ashcott Heath,Great Britain,Europe,51.16,-2.78,EUR_N,Neolithic,Q-598,4625,120,5294,193,wood,3667
+NF693,Meare Lake Village Wes,Great Britain,Europe,51.17,-2.8,EUR_N,Neolithic,HAR-2616,5210,80,6002,109,peat,3668
+NF694,Shapwick Heath,Great Britain,Europe,51.16,-2.81,EUR_N,Neolithic,Q-430,4540,130,5201,200,wood,3669
+NF695,Baker Platform,Great Britain,Europe,51.18,-2.82,EUR_N,Neolithic,HAR-2845,4950,80,5727,102,wood,3670
+NF696,"Sweet Track, Shapwick",Great Britain,Europe,51.16,-2.83,EUR_N,Neolithic,Q-968,5224,75,6023,101,peat,3670
+NF697,Chilton 1-2,Great Britain,Europe,51.18,-2.88,EUR_N,Neolithic,HAR-649,4760,80,5470,104,wood,3674
+NF698,Spong Hill,Great Britain,Europe,52.7,-2.36,EUR_N,Neolithic,BM-1535,4990,80,5754,100,charcoal,3677
+NF699,Rocher Moss 2,Great Britain,Europe,53.61,-2.03,EUR_N,Neolithic,Q-1190,5830,100,6626,114,,3681
+NF700,Hembury,Great Britain,Europe,50.82,-3.27,EUR_N,Neolithic,,5235,,6023,81,,3693
+NF701,Le Guerzit,France,Europe,48.71,-3.83,EUR_S,Early Neolithic,Gif-7614,5950,110,6788,134,peat bog,3698
+NF702,Gwernvale,Great Britain,Europe,51.87,-3.15,EUR_N,Neolithic,CAR-113,5050,75,5792,89,charcoal,3708
+NF703,Beeston Castle,Great Britain,Europe,53.13,-2.7,EUR_N,Neolithic,HAR-6462,5140,90,5880,114,charcoal,3710
+NF704,Three holes Cave,Great Britain,Europe,50.49,-3.68,EUR_N,Neolithic,OxA-4495,5010,70,5767,94,tooth,3715
+NF705,Pen-y-Wyrlod,Great Britain,Europe,51.97,-3.23,EUR_N,Neolithic,HAR-674,4970,80,5741,102,bone,3716
+NF706,Broken Cave,Great Britain,Europe,50.53,-3.69,EUR_N,Neolithic,OxA-3207,5015,80,5769,97,tooth,3717
+NF707,Sarn-y-Bryn-Calod,Great Britain,Europe,52.64,-3.16,EUR_N,Neolithic,OxA-3997,4960,70,5733,97,charcoal,3727
+NF708,Chatton Sandyford,Great Britain,Europe,55.29,-1.98,EUR_N,Neolithic,GaK-1507,4840,90,5564,104,charcoal,3733
+NF709,Roc'h Avel,France,Europe,48.58,-4.58,EUR_S,Neolithic,Gif-5510,5800,100,6595,110,charcoal,3751
+NF710,Ile Carn 2,France,Europe,48.57,-4.68,EUR_S,Neolithic,,5390,,6152,117,,3759
+NF711,Midgeholme Moss,Great Britain,Europe,54.98,-2.61,EUR_N,Early Neolithic,OxA-2326,5270,90,6060,109,plant remains,3761
+NF712,Westward Ho!,Great Britain,Europe,51.03,-4.25,EUR_N,Neolithic,HAR-5631,6100,100,6978,150,wood,3765
+NF713,Langdale  Pike of Stic,Great Britain,Europe,54.45,-3.12,EUR_N,Neolithic,BM-281,4680,135,5348,199,charcoal,3775
+NF714,Great Langdale,Great Britain,Europe,54.47,-3.14,EUR_N,Neolithic,OxA-2181,4790,80,5489,106,charcoal,3777
+NF715,Coygan Camp,Great Britain,Europe,51.75,-4.48,EUR_N,Neolithic,NPL-132,5000,95,5759,105,nutshell,3795
+NF716,Capel Eithin,Great Britain,Europe,53.22,-4.29,EUR_N,Neolithic,CAR-480,5520,80,6312,83,,3816
+NF717,Carn Brea,Great Britain,Europe,50.22,-5.24,EUR_N,Neolithic,BM-825,4999,64,5761,94,charcoal,3820
+NF718,"Rotten Bottom, Games H",Great Britain,Europe,55.42,-3.36,EUR_N,Neolithic,OxA-3540,5040,100,5784,105,wood,3821
+NF719,"Meldon Bridge, near Pe",Great Britain,Europe,55.65,-3.26,EUR_N,Neolithic,SRR-644,4686,90,5430,112,nuts,3822
+NF720,Carreg Coetan,Great Britain,Europe,52.02,-4.82,EUR_N,Neolithic,CAR-392,4830,80,5551,91,charcoal,3823
+NF721,"Dalladies Farm, Fetter",Great Britain,Europe,56.79,-2.61,EUR_N,Neolithic,SRR-289,4660,50,5409,68,wood,3825
+NF722,Balbridie,Great Britain,Europe,57.05,-2.44,EUR_N,Neolithic,GU-1038,5150,60,5877,92,charcoal,3825
+NF723,"Kinloch Farm, Collessi",Great Britain,Europe,56.29,-3.16,EUR_N,Neolithic,GU-1375,4725,70,5456,99,charcoal,3838
+NF724,Linlithgow,Great Britain,Europe,55.97,-3.6,EUR_N,Neolithic,GU-1875,5265,55,6052,90,charcoal,3853
+NF725,Nether Kinneil,Great Britain,Europe,56,-3.67,EUR_N,Neolithic,SRR-1486.01,5060,50,5810,69,shell,3858
+NF726,Inchtuthil,Great Britain,Europe,56.54,-3.44,EUR_N,Neolithic,GU-2760,5160,70,5891,102,charcoal,3863
+NF727,La Falguera,Spain,Iberia,43.12,-6.22,EUR_S,Cardial,OxA-10191,6510,70,7412,74,triticum a.,3865
+NF728,Port St.Mary Rushen,Great Britain,Europe,54.08,-4.75,EUR_N,Early Neolithic,OxA-2481,4970,80,5741,102,shell,3867
+NF729,Fochabers  Boghead Mou,Great Britain,Europe,57.61,-3.07,EUR_N,Neolithic,SRR-685,5031,100,5778,105,charcoal,3882
+NF730,"Boghead Mound, Fochabe",Great Britain,Europe,57.62,-3.07,EUR_N,Neolithic,SRR-690,6006,60,6839,76,charcoal,3882
+NF731,Pitnacree,Great Britain,Europe,56.65,-3.74,EUR_N,Neolithic,GaK-601,4810,90,5511,115,charcoal,3885
+NF732,Camster Long Cairn,Great Britain,Europe,58.38,-3.27,EUR_N,Neolithic,GU-1707,4950,80,5727,102,charcoal,3923
+NF733,"Monamore, Arran",Great Britain,Europe,55.51,-5.14,EUR_N,Neolithic,Q-675,5110,110,5855,125,charcoal,3931
+NF734,Quanterness,Great Britain,Europe,58.99,-3.01,EUR_N,Neolithic,Q-1294,4590,75,5265,160,organic soil,3934
+NF735,Raigmore,Great Britain,Europe,57.48,-4.19,EUR_N,Neolithic,SRR-188,4983,130,5744,131,wood,3940
+NF736,Dundrum Nature Reserve,Ireland,Europe,54.25,-5.85,EUR_N,Neolithic,UB-412,4775,140,5487,154,charcoal,3941
+NF737,Machrie Moor Site,Great Britain,Europe,55.54,-5.32,EUR_N,Neolithic,GU-2320,5500,70,6295,78,charcoal,3943
+NF738,Maes Howe,Great Britain,Europe,58.99,-3.18,EUR_N,Neolithic,SRR-791,5094,60,5827,71,,3943
+NF739,Knap of Howar,Great Britain,Europe,59.35,-2.92,EUR_N,Neolithic,SRR-347,5706,85,6507,100,animal bone,3945
+NF740,Barnhouse,Great Britain,Europe,59,-3.22,EUR_N,Neolithic,OxA-3499,4590,75,5265,160,seeds,3946
+NF741,Loch Calder  Tulloch o,Great Britain,Europe,58.53,-3.6,EUR_N,Neolithic,GU-1332,4965,60,5734,92,animal bone,3947
+NF742,"Mad Man's Window, Glen",Ireland,Europe,54.98,-5.93,EUR_N,Neolithic,UB-205,5095,120,5843,133,charcoal,3965
+NF743,Ballintruer More,Ireland,Europe,52.99,-6.68,EUR_N,Drimnagh,GrN-10469,4800,70,5502,97,human bone,3967
+NF744,Newgrange,Ireland,Europe,53.71,-6.49,EUR_N,Neolithic,UB-361,4535,105,5185,165,humic acid,3970
+NF745,"The Ord North, Lairg",Great Britain,Europe,58.01,-4.43,EUR_N,Neolithic,GU-1169,4665,70,5424,97,charcoal,3973
+NF746,Ballymacdermot,Ireland,Europe,54.17,-6.38,EUR_N,Neolithic,UB-702,6925,95,7764,88,charcoal,3973
+NF747,Cueva Chica de Santiag,Spain,Iberia,38.95,-6.91,EUR_S,Early Neolithic,UGRA-254,6160,100,7042,136,,3975
+NF748,Chaves Cave,Portugal,Iberia,41.73,-7.47,EUR_S,Cardial,N-12685,6770,70,7624,51,wood charcoal,3980
+NF749,NeWferry,Ireland,Europe,54.81,-6.45,EUR_N,Neolithic,,5290,,6074,98,,3993
+NF750,"Dooey's Cairn, Ballyma",Ireland,Europe,55.01,-6.41,EUR_N,Neolithic,UB-2030,5150,90,5892,118,charcoal,3996
+NF751,Newton,Great Britain,Europe,55.79,-6.26,EUR_N,Neolithic,GU-1952,4965,60,5734,92,,4007
+NF752,Port Charlotte,Great Britain,Europe,55.73,-6.39,EUR_N,Neolithic,HAR-3487,5020,90,5771,101,charcoal,4013
+NF753,Carnanbane,Ireland,Europe,54.75,-6.82,EUR_N,Western Neolithic,UB-535,5045,95,5787,102,charcoal,4015
+NF754,Ballynagilly,Ireland,Europe,54.71,-6.85,EUR_N,Neolithic,UB-305,5745,90,6541,99,charcoal,4016
+NF755,Rhum (Kinloch),Great Britain,Europe,57.04,-6.27,EUR_N,Neolithic,GU-2043,4725,140,5409,175,charcoal,4044
+NF756,Ardcrony,Ireland,Europe,52.88,-8.15,EUR_N,Ballyalton,GrN-9708,4675,35,5408,61,bone,4062
+NF757,Shanballyedmond,Ireland,Europe,52.69,-8.25,EUR_N,Neolithic,GrN-11431,4930,60,5677,59,charcoal,4066
+NF758,"Tully, Aldergrove Airp",Ireland,Europe,54.46,-7.82,EUR_N,Neolithic,UB-2115,4960,85,5735,105,charcoal,4071
+NF759,Tankardstown,Ireland,Europe,52.42,-8.62,EUR_N,Western Neolithic,GrN-14713,5105,45,5835,66,charcoal,4086
+NF760,Caldeirao,Portugal,Iberia,39.65,-8.42,EUR_S,Cardial,OxA-1035,6330,80,7243,106,wood charcoal,4090
+NF761,Pena d'Agua,Portugal,Iberia,39.48,-8.53,EUR_S,Cardial,Wk-9214,6775,60,7629,42,olea sp. charred,4103
+NF762,Almonda Cave,Portugal,Iberia,39.5,-8.62,EUR_S,Cardial,OxA-9287,6445,45,7360,46,pierced cervu,4110
+NF763,Carrowmore,Ireland,Europe,54.27,-8.53,EUR_N,Neolithic,LU-1441,5240,80,6038,105,charcoal,4112
+NF764,Cashelkeelty I,Ireland,Europe,51.72,-9.82,EUR_N,Neolithic,UB-2413,5845,100,6644,117,peat,4158
+NF765,Ballyglass (Ma.13),Ireland,Europe,54.3,-9.4,EUR_N,Neolithic,SI-1450,4680,95,5417,121,charcoal,4169

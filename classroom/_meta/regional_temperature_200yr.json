@@ -1,0 +1,47 @@
+{
+ "file": "places/regional_temperature_200yr.csv",
+ "title": "Regional temperature through time",
+ "description": "A temperature history for every region from one consistent source, so regions can be compared. From a reconstruction that blends a climate model with ocean proxy data.",
+ "rows": 520,
+ "sources": [
+  "CL18"
+ ],
+ "notes": "200-year steps blur a change that took decades. Built mostly from ocean records, so inland regions lean heavily on the model. Small regions cover only a few grid cells.",
+ "columns": [
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "age_calBP",
+   "description": "Midpoint of a 200-year step",
+   "unit": "cal BP"
+  },
+  {
+   "name": "period",
+   "description": "Named period",
+   "unit": ""
+  },
+  {
+   "name": "temp_C",
+   "description": "Mean annual air temperature averaged over the region's box",
+   "unit": "deg C"
+  },
+  {
+   "name": "temp_uncertainty_C",
+   "description": "Spread (one standard deviation) across the 500 versions of the reconstruction",
+   "unit": "deg C"
+  },
+  {
+   "name": "temp_vs_bolling_allerod_C",
+   "description": "temp_C minus the region's own Bolling-Allerod average: negative means colder than the warm interval before the Younger Dryas",
+   "unit": "deg C"
+  },
+  {
+   "name": "n_grid_cells",
+   "description": "Grid cells averaged (each about 2.5 by 1.9 degrees)",
+   "unit": "count"
+  }
+ ]
+}

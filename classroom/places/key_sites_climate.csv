@@ -1,0 +1,346 @@
+site_id,site_name,region_id,lat,lon,yd_relation,map_period,map_years,temp_annual_C,temp_warmest_quarter_C,temp_coldest_quarter_C,precip_annual_mm,precip_driest_quarter_mm
+L01,Ohalo II,LEV_S,32.72,35.57,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",16.9,24.2,8.8,482,0
+L01,Ohalo II,LEV_S,32.72,35.57,before,bolling_allerod,"14,700-12,900 cal BP",19.5,27.8,11.3,460,0
+L01,Ohalo II,LEV_S,32.72,35.57,before,younger_dryas,"12,900-11,700 cal BP",19,28,10.2,455,0
+L01,Ohalo II,LEV_S,32.72,35.57,before,early_holocene,"11,700-8,300 cal BP",19.9,29.2,11.1,445,0
+L01,Ohalo II,LEV_S,32.72,35.57,before,present,AD 1979-2013,21.2,28.2,13.4,426,0
+L02,Wadi Hammeh 27,LEV_S,32.45,35.6,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",16.9,24.4,8.5,418,0
+L02,Wadi Hammeh 27,LEV_S,32.45,35.6,before,bolling_allerod,"14,700-12,900 cal BP",19.4,28,10.9,396,0
+L02,Wadi Hammeh 27,LEV_S,32.45,35.6,before,younger_dryas,"12,900-11,700 cal BP",18.9,28.2,9.8,393,0
+L02,Wadi Hammeh 27,LEV_S,32.45,35.6,before,early_holocene,"11,700-8,300 cal BP",19.8,29.3,10.7,384,0
+L02,Wadi Hammeh 27,LEV_S,32.45,35.6,before,present,AD 1979-2013,21.1,28.3,12.9,366,0
+L03,Shubayqa 1,,32.4,37.23,spans_all,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",14,24.5,2.7,128,0
+L03,Shubayqa 1,,32.4,37.23,spans_all,bolling_allerod,"14,700-12,900 cal BP",17,28.8,5.9,105,0
+L03,Shubayqa 1,,32.4,37.23,spans_all,younger_dryas,"12,900-11,700 cal BP",16.4,29,4.6,102,0
+L03,Shubayqa 1,,32.4,37.23,spans_all,early_holocene,"11,700-8,300 cal BP",17.5,30.2,5.5,94,0
+L03,Shubayqa 1,,32.4,37.23,spans_all,present,AD 1979-2013,18.7,28.5,8,78,0
+L04,Ain Mallaha (Eynan),LEV_S,33.09,35.58,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",14.5,21.8,6.7,556,0
+L04,Ain Mallaha (Eynan),LEV_S,33.09,35.58,spans_onset,bolling_allerod,"14,700-12,900 cal BP",17.2,25.5,9.3,534,0
+L04,Ain Mallaha (Eynan),LEV_S,33.09,35.58,spans_onset,younger_dryas,"12,900-11,700 cal BP",16.7,25.6,8.3,528,0
+L04,Ain Mallaha (Eynan),LEV_S,33.09,35.58,spans_onset,early_holocene,"11,700-8,300 cal BP",17.6,26.9,9.2,517,0
+L04,Ain Mallaha (Eynan),LEV_S,33.09,35.58,spans_onset,present,AD 1979-2013,18.9,26,11.4,497,0
+L05,el-Wad Terrace,LEV_S,32.67,34.97,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",16.1,22.6,9.4,688,0
+L05,el-Wad Terrace,LEV_S,32.67,34.97,spans_onset,bolling_allerod,"14,700-12,900 cal BP",18.5,25.8,11.6,668,0
+L05,el-Wad Terrace,LEV_S,32.67,34.97,spans_onset,younger_dryas,"12,900-11,700 cal BP",18.1,26,10.6,662,0
+L05,el-Wad Terrace,LEV_S,32.67,34.97,spans_onset,early_holocene,"11,700-8,300 cal BP",19,27.4,11.5,651,0
+L05,el-Wad Terrace,LEV_S,32.67,34.97,spans_onset,present,AD 1979-2013,20.2,26.7,13.4,656,0
+L06,Hayonim Cave and Terrace,LEV_S,32.92,35.22,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",14.5,21.3,7.3,740,0
+L06,Hayonim Cave and Terrace,LEV_S,32.92,35.22,spans_onset,bolling_allerod,"14,700-12,900 cal BP",16.9,24.8,9.6,720,0
+L06,Hayonim Cave and Terrace,LEV_S,32.92,35.22,spans_onset,younger_dryas,"12,900-11,700 cal BP",16.5,24.9,8.7,713,0
+L06,Hayonim Cave and Terrace,LEV_S,32.92,35.22,spans_onset,early_holocene,"11,700-8,300 cal BP",17.4,26.2,9.5,702,0
+L06,Hayonim Cave and Terrace,LEV_S,32.92,35.22,spans_onset,present,AD 1979-2013,18.7,25.5,11.6,682,0
+L07,Raqefet Cave,LEV_S,32.65,35.07,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",15.3,22.1,8.2,665,0
+L07,Raqefet Cave,LEV_S,32.65,35.07,spans_onset,bolling_allerod,"14,700-12,900 cal BP",17.7,25.4,10.4,644,0
+L07,Raqefet Cave,LEV_S,32.65,35.07,spans_onset,younger_dryas,"12,900-11,700 cal BP",17.3,25.6,9.4,639,0
+L07,Raqefet Cave,LEV_S,32.65,35.07,spans_onset,early_holocene,"11,700-8,300 cal BP",18.2,26.9,10.3,628,0
+L07,Raqefet Cave,LEV_S,32.65,35.07,spans_onset,present,AD 1979-2013,19.5,26.2,12.4,610,0
+L08,Hilazon Tachtit,LEV_S,32.93,35.22,during,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",14.5,21.3,7.3,740,0
+L08,Hilazon Tachtit,LEV_S,32.93,35.22,during,bolling_allerod,"14,700-12,900 cal BP",16.9,24.8,9.6,720,0
+L08,Hilazon Tachtit,LEV_S,32.93,35.22,during,younger_dryas,"12,900-11,700 cal BP",16.5,24.9,8.7,713,0
+L08,Hilazon Tachtit,LEV_S,32.93,35.22,during,early_holocene,"11,700-8,300 cal BP",17.4,26.2,9.5,702,0
+L08,Hilazon Tachtit,LEV_S,32.93,35.22,during,present,AD 1979-2013,18.7,25.5,11.6,682,0
+L09,Nahal Ein Gev II,LEV_S,32.78,35.66,during,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",16.9,24.2,8.8,482,0
+L09,Nahal Ein Gev II,LEV_S,32.78,35.66,during,bolling_allerod,"14,700-12,900 cal BP",19.5,27.8,11.3,460,0
+L09,Nahal Ein Gev II,LEV_S,32.78,35.66,during,younger_dryas,"12,900-11,700 cal BP",19,28,10.2,455,0
+L09,Nahal Ein Gev II,LEV_S,32.78,35.66,during,early_holocene,"11,700-8,300 cal BP",19.9,29.2,11.1,445,0
+L09,Nahal Ein Gev II,LEV_S,32.78,35.66,during,present,AD 1979-2013,21.2,28.2,13.4,426,0
+L10,Abu Salem (Harifian),LEV_S,30.55,34.6,during,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",14.1,22.7,5.1,136,0
+L10,Abu Salem (Harifian),LEV_S,30.55,34.6,during,bolling_allerod,"14,700-12,900 cal BP",16.2,25.9,6.8,120,0
+L10,Abu Salem (Harifian),LEV_S,30.55,34.6,during,younger_dryas,"12,900-11,700 cal BP",15.1,24.5,6.2,127,0
+L10,Abu Salem (Harifian),LEV_S,30.55,34.6,during,early_holocene,"11,700-8,300 cal BP",16,25.4,7,121,0
+L10,Abu Salem (Harifian),LEV_S,30.55,34.6,during,present,AD 1979-2013,17.3,24.7,9.2,109,0
+L11,Abu Hureyra 1,LEV_N,35.87,38.4,spans_all,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",14,28,-1.5,279,0
+L11,Abu Hureyra 1,LEV_N,35.87,38.4,spans_all,bolling_allerod,"14,700-12,900 cal BP",17.7,32.1,4.3,260,0
+L11,Abu Hureyra 1,LEV_N,35.87,38.4,spans_all,younger_dryas,"12,900-11,700 cal BP",17.3,32.8,2.7,246,1
+L11,Abu Hureyra 1,LEV_N,35.87,38.4,spans_all,early_holocene,"11,700-8,300 cal BP",18.4,33.8,4.3,237,1
+L11,Abu Hureyra 1,LEV_N,35.87,38.4,spans_all,present,AD 1979-2013,19.8,31.4,7.8,201,0
+L12,Mureybet,LEV_N,36.04,38.13,spans_end,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",13.8,27.6,-1.3,309,0
+L12,Mureybet,LEV_N,36.04,38.13,spans_end,bolling_allerod,"14,700-12,900 cal BP",17.3,31.7,4.2,291,0
+L12,Mureybet,LEV_N,36.04,38.13,spans_end,younger_dryas,"12,900-11,700 cal BP",17,32.4,2.7,279,1
+L12,Mureybet,LEV_N,36.04,38.13,spans_end,early_holocene,"11,700-8,300 cal BP",18.1,33.3,4.2,268,1
+L12,Mureybet,LEV_N,36.04,38.13,spans_end,present,AD 1979-2013,19.4,30.9,7.7,232,0
+L13,Tell Qaramel,LEV_N,36.38,37.27,spans_end,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",12.3,25.3,-1.6,471,5
+L13,Tell Qaramel,LEV_N,36.38,37.27,spans_end,bolling_allerod,"14,700-12,900 cal BP",15.4,29.1,3.2,457,4
+L13,Tell Qaramel,LEV_N,36.38,37.27,spans_end,younger_dryas,"12,900-11,700 cal BP",15.2,29.8,1.7,442,5
+L13,Tell Qaramel,LEV_N,36.38,37.27,spans_end,early_holocene,"11,700-8,300 cal BP",16.2,30.7,3.2,433,5
+L13,Tell Qaramel,LEV_N,36.38,37.27,spans_end,present,AD 1979-2013,17.4,28.5,6.4,399,4
+L14,Jerf el Ahmar,LEV_N,36.38,38.18,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",13.1,27.8,-2.7,357,1
+L14,Jerf el Ahmar,LEV_N,36.38,38.18,after,bolling_allerod,"14,700-12,900 cal BP",16.8,31.9,3.2,342,0
+L14,Jerf el Ahmar,LEV_N,36.38,38.18,after,younger_dryas,"12,900-11,700 cal BP",16.5,32.6,1.5,328,2
+L14,Jerf el Ahmar,LEV_N,36.38,38.18,after,early_holocene,"11,700-8,300 cal BP",17.6,33.5,3.2,319,1
+L14,Jerf el Ahmar,LEV_N,36.38,38.18,after,present,AD 1979-2013,18.9,31,6.9,281,0
+L15,Kortik Tepe,LEV_N,37.81,40.98,spans_end,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",9.3,27.5,-9.2,612,6
+L15,Kortik Tepe,LEV_N,37.81,40.98,spans_end,bolling_allerod,"14,700-12,900 cal BP",14.1,31.5,-1.6,608,4
+L15,Kortik Tepe,LEV_N,37.81,40.98,spans_end,younger_dryas,"12,900-11,700 cal BP",13.4,32,-3.5,592,5
+L15,Kortik Tepe,LEV_N,37.81,40.98,spans_end,early_holocene,"11,700-8,300 cal BP",14.7,32.7,-1.4,595,8
+L15,Kortik Tepe,LEV_N,37.81,40.98,spans_end,present,AD 1979-2013,16.8,31,3.8,539,3
+L16,Hallan Cemi,LEV_N,38.22,41.24,spans_end,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",7.7,26,-10.5,680,13
+L16,Hallan Cemi,LEV_N,38.22,41.24,spans_end,bolling_allerod,"14,700-12,900 cal BP",12.4,29.9,-3.4,682,10
+L16,Hallan Cemi,LEV_N,38.22,41.24,spans_end,younger_dryas,"12,900-11,700 cal BP",11.7,30.3,-5.1,666,12
+L16,Hallan Cemi,LEV_N,38.22,41.24,spans_end,early_holocene,"11,700-8,300 cal BP",13,30.9,-3.1,670,13
+L16,Hallan Cemi,LEV_N,38.22,41.24,spans_end,present,AD 1979-2013,15.3,29.6,2.1,615,6
+L17,Gobekli Tepe,LEV_N,37.22,38.92,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",10.5,27.4,-7,569,3
+L17,Gobekli Tepe,LEV_N,37.22,38.92,after,bolling_allerod,"14,700-12,900 cal BP",14.7,31.3,-0.1,562,2
+L17,Gobekli Tepe,LEV_N,37.22,38.92,after,younger_dryas,"12,900-11,700 cal BP",14.3,32,-1.9,545,3
+L17,Gobekli Tepe,LEV_N,37.22,38.92,after,early_holocene,"11,700-8,300 cal BP",15.4,32.7,0,539,2
+L17,Gobekli Tepe,LEV_N,37.22,38.92,after,present,AD 1979-2013,16.8,30.2,4.3,495,1
+L18,Karahan Tepe,LEV_N,37.09,39.3,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",10.9,27.8,-6.8,508,2
+L18,Karahan Tepe,LEV_N,37.09,39.3,after,bolling_allerod,"14,700-12,900 cal BP",15.2,31.8,0.2,499,1
+L18,Karahan Tepe,LEV_N,37.09,39.3,after,younger_dryas,"12,900-11,700 cal BP",14.7,32.5,-1.5,484,3
+L18,Karahan Tepe,LEV_N,37.09,39.3,after,early_holocene,"11,700-8,300 cal BP",15.9,33.3,0.4,478,2
+L18,Karahan Tepe,LEV_N,37.09,39.3,after,present,AD 1979-2013,17.4,30.9,4.8,433,0
+L19,Jericho (Tell es-Sultan),LEV_S,31.87,35.44,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",16.9,24.6,8.4,412,0
+L19,Jericho (Tell es-Sultan),LEV_S,31.87,35.44,after,bolling_allerod,"14,700-12,900 cal BP",19.3,28.1,10.5,392,0
+L19,Jericho (Tell es-Sultan),LEV_S,31.87,35.44,after,younger_dryas,"12,900-11,700 cal BP",18.8,28.3,9.5,391,0
+L19,Jericho (Tell es-Sultan),LEV_S,31.87,35.44,after,early_holocene,"11,700-8,300 cal BP",19.7,29.3,10.3,381,0
+L19,Jericho (Tell es-Sultan),LEV_S,31.87,35.44,after,present,AD 1979-2013,21,28.3,12.6,366,0
+L20,Netiv Hagdud,LEV_S,31.99,35.44,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",16.9,24.6,8.4,412,0
+L20,Netiv Hagdud,LEV_S,31.99,35.44,after,bolling_allerod,"14,700-12,900 cal BP",19.3,28.1,10.5,392,0
+L20,Netiv Hagdud,LEV_S,31.99,35.44,after,younger_dryas,"12,900-11,700 cal BP",18.8,28.3,9.5,391,0
+L20,Netiv Hagdud,LEV_S,31.99,35.44,after,early_holocene,"11,700-8,300 cal BP",19.7,29.3,10.3,381,0
+L20,Netiv Hagdud,LEV_S,31.99,35.44,after,present,AD 1979-2013,21,28.3,12.6,366,0
+L21,Dhra',LEV_S,31.27,35.52,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",17.4,25.9,7.9,318,0
+L21,Dhra',LEV_S,31.27,35.52,after,bolling_allerod,"14,700-12,900 cal BP",19.7,29.5,10,299,0
+L21,Dhra',LEV_S,31.27,35.52,after,younger_dryas,"12,900-11,700 cal BP",19.1,29.2,9,300,0
+L21,Dhra',LEV_S,31.27,35.52,after,early_holocene,"11,700-8,300 cal BP",20,30.2,9.8,293,0
+L21,Dhra',LEV_S,31.27,35.52,after,present,AD 1979-2013,21.3,29,12.1,280,0
+L22,Wadi Faynan 16 (WF16),LEV_S,30.63,35.5,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",17.7,26.8,7.8,194,0
+L22,Wadi Faynan 16 (WF16),LEV_S,30.63,35.5,after,bolling_allerod,"14,700-12,900 cal BP",20,30.4,9.7,178,0
+L22,Wadi Faynan 16 (WF16),LEV_S,30.63,35.5,after,younger_dryas,"12,900-11,700 cal BP",19.1,29.3,8.9,184,0
+L22,Wadi Faynan 16 (WF16),LEV_S,30.63,35.5,after,early_holocene,"11,700-8,300 cal BP",20,30.2,9.8,178,0
+L22,Wadi Faynan 16 (WF16),LEV_S,30.63,35.5,after,present,AD 1979-2013,16.2,24.4,7,187,0
+L23,Shanidar Cave B1 and Zawi Chemi Shanidar,LEV_N,36.83,44.22,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",8.5,26.5,-10.8,640,4
+L23,Shanidar Cave B1 and Zawi Chemi Shanidar,LEV_N,36.83,44.22,spans_onset,bolling_allerod,"14,700-12,900 cal BP",13.8,30.8,-2.3,626,2
+L23,Shanidar Cave B1 and Zawi Chemi Shanidar,LEV_N,36.83,44.22,spans_onset,younger_dryas,"12,900-11,700 cal BP",13,31.1,-4.2,613,4
+L23,Shanidar Cave B1 and Zawi Chemi Shanidar,LEV_N,36.83,44.22,spans_onset,early_holocene,"11,700-8,300 cal BP",14.4,31.9,-2,617,6
+L23,Shanidar Cave B1 and Zawi Chemi Shanidar,LEV_N,36.83,44.22,spans_onset,present,AD 1979-2013,16.8,30.1,3.9,562,4
+L24,Chogha Golan,ZAGROS,33.38,46.27,spans_end,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",13.5,30,-5.5,497,0
+L24,Chogha Golan,ZAGROS,33.38,46.27,spans_end,bolling_allerod,"14,700-12,900 cal BP",18.3,34.5,2.4,474,0
+L24,Chogha Golan,ZAGROS,33.38,46.27,spans_end,younger_dryas,"12,900-11,700 cal BP",17.6,34.9,0.4,462,0
+L24,Chogha Golan,ZAGROS,33.38,46.27,spans_end,early_holocene,"11,700-8,300 cal BP",19,36,2.4,463,2
+L24,Chogha Golan,ZAGROS,33.38,46.27,spans_end,present,AD 1979-2013,21,34,7.7,423,0
+L25,Akrotiri Aetokremnos,AFR_N,34.57,32.98,spans_end,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",16.6,23.8,9.9,577,8
+L25,Akrotiri Aetokremnos,AFR_N,34.57,32.98,spans_end,bolling_allerod,"14,700-12,900 cal BP",18.5,26.1,11.6,571,8
+L25,Akrotiri Aetokremnos,AFR_N,34.57,32.98,spans_end,younger_dryas,"12,900-11,700 cal BP",18.2,26.2,11,555,8
+L25,Akrotiri Aetokremnos,AFR_N,34.57,32.98,spans_end,early_holocene,"11,700-8,300 cal BP",19,27.3,11.9,541,6
+L25,Akrotiri Aetokremnos,AFR_N,34.57,32.98,spans_end,present,AD 1979-2013,20.7,28.2,13.7,514,7
+A01,Jebel Sahaba,AFR_N,21.98,31.33,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",22,30.8,12,3,0
+A01,Jebel Sahaba,AFR_N,21.98,31.33,before,bolling_allerod,"14,700-12,900 cal BP",24.3,33.7,14,67,0
+A01,Jebel Sahaba,AFR_N,21.98,31.33,before,younger_dryas,"12,900-11,700 cal BP",24,34,13,79,0
+A01,Jebel Sahaba,AFR_N,21.98,31.33,before,early_holocene,"11,700-8,300 cal BP",24.7,34.6,13.9,124,0
+A01,Jebel Sahaba,AFR_N,21.98,31.33,before,present,AD 1979-2013,27.1,34.4,16.9,0,0
+A02,Taforalt (Grotte des Pigeons),AFR_N,34.81,-2.41,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",11.6,19.1,5.7,375,0
+A02,Taforalt (Grotte des Pigeons),AFR_N,34.81,-2.41,spans_onset,bolling_allerod,"14,700-12,900 cal BP",12.8,21.4,6.1,405,0
+A02,Taforalt (Grotte des Pigeons),AFR_N,34.81,-2.41,spans_onset,younger_dryas,"12,900-11,700 cal BP",13.2,22.2,5.7,361,0
+A02,Taforalt (Grotte des Pigeons),AFR_N,34.81,-2.41,spans_onset,early_holocene,"11,700-8,300 cal BP",14.2,23.4,6.5,361,2
+A02,Taforalt (Grotte des Pigeons),AFR_N,34.81,-2.41,spans_onset,present,AD 1979-2013,15.9,24.2,9.3,361,8
+A03,Ounjougou,AFR_N,14.63,-3.23,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",24,30.2,16.8,345,0
+A03,Ounjougou,AFR_N,14.63,-3.23,after,bolling_allerod,"14,700-12,900 cal BP",24.2,29.7,17.6,585,0
+A03,Ounjougou,AFR_N,14.63,-3.23,after,younger_dryas,"12,900-11,700 cal BP",23.5,29.4,16.2,628,0
+A03,Ounjougou,AFR_N,14.63,-3.23,after,early_holocene,"11,700-8,300 cal BP",23.4,28.9,16.8,758,0
+A03,Ounjougou,AFR_N,14.63,-3.23,after,present,AD 1979-2013,27.3,32.1,21.4,526,0
+A04,Elands Bay Cave,,-32.32,18.32,spans_all,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",16.5,20.1,12.6,245,15
+A04,Elands Bay Cave,,-32.32,18.32,spans_all,bolling_allerod,"14,700-12,900 cal BP",16.4,20,12.5,206,10
+A04,Elands Bay Cave,,-32.32,18.32,spans_all,younger_dryas,"12,900-11,700 cal BP",16.9,20.3,13,208,10
+A04,Elands Bay Cave,,-32.32,18.32,spans_all,early_holocene,"11,700-8,300 cal BP",17.1,20.7,13.1,200,11
+A04,Elands Bay Cave,,-32.32,18.32,spans_all,present,AD 1979-2013,18.1,22.8,13.5,233,14
+E01,Gough's Cave,EUR_N,51.28,-2.77,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-1.1,12.6,-13.5,759,136
+E01,Gough's Cave,EUR_N,51.28,-2.77,before,bolling_allerod,"14,700-12,900 cal BP",4.6,15.5,-6.2,845,158
+E01,Gough's Cave,EUR_N,51.28,-2.77,before,younger_dryas,"12,900-11,700 cal BP",2.9,14.2,-8.4,827,154
+E01,Gough's Cave,EUR_N,51.28,-2.77,before,early_holocene,"11,700-8,300 cal BP",6.5,15.9,-2.9,869,172
+E01,Gough's Cave,EUR_N,51.28,-2.77,before,present,AD 1979-2013,10.1,16.3,4.9,955,194
+E02,Bonn-Oberkassel,EUR_N,50.71,7.17,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-1.5,16.1,-16.5,771,152
+E02,Bonn-Oberkassel,EUR_N,50.71,7.17,before,bolling_allerod,"14,700-12,900 cal BP",2.6,17.6,-12.6,792,149
+E02,Bonn-Oberkassel,EUR_N,50.71,7.17,before,younger_dryas,"12,900-11,700 cal BP",2.8,16.6,-11.1,758,139
+E02,Bonn-Oberkassel,EUR_N,50.71,7.17,before,early_holocene,"11,700-8,300 cal BP",6.1,17.8,-5.7,772,147
+E02,Bonn-Oberkassel,EUR_N,50.71,7.17,before,present,AD 1979-2013,9.9,18.1,2,858,176
+E03,Niederbieber,EUR_N,50.47,7.47,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-1.3,16.3,-16.2,598,115
+E03,Niederbieber,EUR_N,50.47,7.47,before,bolling_allerod,"14,700-12,900 cal BP",2.9,17.6,-12.2,622,114
+E03,Niederbieber,EUR_N,50.47,7.47,before,younger_dryas,"12,900-11,700 cal BP",2.9,17,-11.1,582,101
+E03,Niederbieber,EUR_N,50.47,7.47,before,early_holocene,"11,700-8,300 cal BP",6.2,18.1,-5.7,597,111
+E03,Niederbieber,EUR_N,50.47,7.47,before,present,AD 1979-2013,9.8,18.3,1.9,684,139
+E04,Riparo Villabruna,EUR_S,46.1,11.8,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-1.5,14.3,-15.6,1130,172
+E04,Riparo Villabruna,EUR_S,46.1,11.8,before,bolling_allerod,"14,700-12,900 cal BP",2.6,15.9,-10.7,1153,170
+E04,Riparo Villabruna,EUR_S,46.1,11.8,before,younger_dryas,"12,900-11,700 cal BP",1.9,16.2,-12.1,1078,143
+E04,Riparo Villabruna,EUR_S,46.1,11.8,before,early_holocene,"11,700-8,300 cal BP",4.2,17.3,-8.4,1110,148
+E04,Riparo Villabruna,EUR_S,46.1,11.8,before,present,AD 1979-2013,7.3,16.9,-2,1157,148
+E05,Arene Candide,EUR_S,44.16,8.33,spans_all,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",8.3,19.5,-1.3,738,48
+E05,Arene Candide,EUR_S,44.16,8.33,spans_all,bolling_allerod,"14,700-12,900 cal BP",11.4,21.8,1.9,768,64
+E05,Arene Candide,EUR_S,44.16,8.33,spans_all,younger_dryas,"12,900-11,700 cal BP",10.9,21.7,1.1,684,62
+E05,Arene Candide,EUR_S,44.16,8.33,spans_all,early_holocene,"11,700-8,300 cal BP",12.6,22.9,3.3,715,78
+E05,Arene Candide,EUR_S,44.16,8.33,spans_all,present,AD 1979-2013,15,23.8,7.2,742,78
+E06,Stellmoor,EUR_N,53.63,10.18,spans_end,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-4.9,13,-20.5,737,143
+E06,Stellmoor,EUR_N,53.63,10.18,spans_end,bolling_allerod,"14,700-12,900 cal BP",-0.2,16.4,-17.1,684,113
+E06,Stellmoor,EUR_N,53.63,10.18,spans_end,younger_dryas,"12,900-11,700 cal BP",0.5,13.6,-13.4,670,107
+E06,Stellmoor,EUR_N,53.63,10.18,spans_end,early_holocene,"11,700-8,300 cal BP",4.4,15.8,-8.1,690,114
+E06,Stellmoor,EUR_N,53.63,10.18,spans_end,present,AD 1979-2013,9,17.4,1.1,773,150
+E07,Bromme,EUR_N,55.48,11.55,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-5.7,6.2,-16.5,613,110
+E07,Bromme,EUR_N,55.48,11.55,spans_onset,bolling_allerod,"14,700-12,900 cal BP",-0.3,14.8,-14,557,82
+E07,Bromme,EUR_N,55.48,11.55,spans_onset,younger_dryas,"12,900-11,700 cal BP",0.1,12.9,-11.6,531,74
+E07,Bromme,EUR_N,55.48,11.55,spans_onset,early_holocene,"11,700-8,300 cal BP",4,15,-7.1,521,75
+E07,Bromme,EUR_N,55.48,11.55,spans_onset,present,AD 1979-2013,8.4,16.9,0.7,595,109
+E08,Franchthi Cave,EUR_S,37.42,23.13,spans_all,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",13.3,22.4,5.6,500,20
+E08,Franchthi Cave,EUR_S,37.42,23.13,spans_all,bolling_allerod,"14,700-12,900 cal BP",14.9,24.5,7,553,18
+E08,Franchthi Cave,EUR_S,37.42,23.13,spans_all,younger_dryas,"12,900-11,700 cal BP",14.6,24.4,6.4,514,15
+E08,Franchthi Cave,EUR_S,37.42,23.13,spans_all,early_holocene,"11,700-8,300 cal BP",15.6,25.4,7.4,508,16
+E08,Franchthi Cave,EUR_S,37.42,23.13,spans_all,present,AD 1979-2013,17.2,26.3,9.1,497,22
+E09,Star Carr,EUR_N,54.21,-0.42,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-3.9,12.2,-18.5,535,85
+E09,Star Carr,EUR_N,54.21,-0.42,after,bolling_allerod,"14,700-12,900 cal BP",0.4,14.9,-14.2,549,82
+E09,Star Carr,EUR_N,54.21,-0.42,after,younger_dryas,"12,900-11,700 cal BP",1.1,11.4,-10.7,588,99
+E09,Star Carr,EUR_N,54.21,-0.42,after,early_holocene,"11,700-8,300 cal BP",4.5,13.4,-5.8,625,118
+E09,Star Carr,EUR_N,54.21,-0.42,after,present,AD 1979-2013,9.4,15.4,4.5,692,148
+E10,Leman and Ower Banks (Colinda point),EUR_N,53.1,1.95,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-3,13.8,-17.8,533,87
+E10,Leman and Ower Banks (Colinda point),EUR_N,53.1,1.95,before,bolling_allerod,"14,700-12,900 cal BP",1.1,16.1,-14.1,547,80
+E10,Leman and Ower Banks (Colinda point),EUR_N,53.1,1.95,before,younger_dryas,"12,900-11,700 cal BP",2.2,12.7,-10.1,564,87
+E10,Leman and Ower Banks (Colinda point),EUR_N,53.1,1.95,before,early_holocene,"11,700-8,300 cal BP",5.5,14.8,-5.1,593,102
+E10,Leman and Ower Banks (Colinda point),EUR_N,53.1,1.95,before,present,AD 1979-2013,,,,,
+E11,Blinkerwall,EUR_N,54.16,11.51,spans_end,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-5.1,11.1,-19.1,595,109
+E11,Blinkerwall,EUR_N,54.16,11.51,spans_end,bolling_allerod,"14,700-12,900 cal BP",-0.1,15.9,-15.8,533,77
+E11,Blinkerwall,EUR_N,54.16,11.51,spans_end,younger_dryas,"12,900-11,700 cal BP",0.4,13.7,-12.9,509,69
+E11,Blinkerwall,EUR_N,54.16,11.51,spans_end,early_holocene,"11,700-8,300 cal BP",4.4,16.1,-7.9,525,76
+E11,Blinkerwall,EUR_N,54.16,11.51,spans_end,present,AD 1979-2013,8.9,17.5,1,610,111
+S01,Xianrendong,,28.74,117.17,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",13.5,26.9,-1.5,2143,296
+S01,Xianrendong,,28.74,117.17,before,bolling_allerod,"14,700-12,900 cal BP",15.1,28.9,0,2001,266
+S01,Xianrendong,,28.74,117.17,before,younger_dryas,"12,900-11,700 cal BP",15.2,28.8,0.6,2046,296
+S01,Xianrendong,,28.74,117.17,before,early_holocene,"11,700-8,300 cal BP",16.1,29.1,2,2029,286
+S01,Xianrendong,,28.74,117.17,before,present,AD 1979-2013,18.1,28.8,6.6,1964,195
+S02,Yuchanyan,,25.5,111.5,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",14.8,26.9,1.5,1716,240
+S02,Yuchanyan,,25.5,111.5,before,bolling_allerod,"14,700-12,900 cal BP",16.1,28.8,2.5,1719,240
+S02,Yuchanyan,,25.5,111.5,before,younger_dryas,"12,900-11,700 cal BP",15.6,28.5,1.7,1669,235
+S02,Yuchanyan,,25.5,111.5,before,early_holocene,"11,700-8,300 cal BP",16.4,28.9,2.9,1682,237
+S02,Yuchanyan,,25.5,111.5,before,present,AD 1979-2013,19.2,29,8.1,1483,166
+S03,Odai Yamamoto I,JAPAN,41.06,140.55,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",5.4,16,-4.6,1220,175
+S03,Odai Yamamoto I,JAPAN,41.06,140.55,before,bolling_allerod,"14,700-12,900 cal BP",7.9,19.8,-2.6,1229,193
+S03,Odai Yamamoto I,JAPAN,41.06,140.55,before,younger_dryas,"12,900-11,700 cal BP",8.5,20.3,-2,1254,211
+S03,Odai Yamamoto I,JAPAN,41.06,140.55,before,early_holocene,"11,700-8,300 cal BP",9.1,21,-1.4,1246,215
+S03,Odai Yamamoto I,JAPAN,41.06,140.55,before,present,AD 1979-2013,10,21.7,-0.8,1301,213
+S04,Torihama Shell Midden,JAPAN,35.55,135.9,spans_all,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",11.5,22.9,0.8,2057,376
+S04,Torihama Shell Midden,JAPAN,35.55,135.9,spans_all,bolling_allerod,"14,700-12,900 cal BP",13.2,25.3,2,2077,401
+S04,Torihama Shell Midden,JAPAN,35.55,135.9,spans_all,younger_dryas,"12,900-11,700 cal BP",13.1,25,2.3,2026,393
+S04,Torihama Shell Midden,JAPAN,35.55,135.9,spans_all,early_holocene,"11,700-8,300 cal BP",13.8,25.6,3.1,2037,399
+S04,Torihama Shell Midden,JAPAN,35.55,135.9,spans_all,present,AD 1979-2013,14.9,26.5,4.2,2205,424
+S05,Nanzhuangtou,CHINA_N,39.11,115.65,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",8,24.6,-8.8,464,0
+S05,Nanzhuangtou,CHINA_N,39.11,115.65,after,bolling_allerod,"14,700-12,900 cal BP",10,27.8,-7.7,554,0
+S05,Nanzhuangtou,CHINA_N,39.11,115.65,after,younger_dryas,"12,900-11,700 cal BP",10,28.1,-8,592,0
+S05,Nanzhuangtou,CHINA_N,39.11,115.65,after,early_holocene,"11,700-8,300 cal BP",11,28.7,-6.7,675,0
+S05,Nanzhuangtou,CHINA_N,39.11,115.65,after,present,AD 1979-2013,13.5,27.2,-2.4,530,6
+S06,Donghulin,CHINA_N,39.98,115.73,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",2.8,19.8,-13.9,446,0
+S06,Donghulin,CHINA_N,39.98,115.73,after,bolling_allerod,"14,700-12,900 cal BP",4.9,22.9,-12.5,539,0
+S06,Donghulin,CHINA_N,39.98,115.73,after,younger_dryas,"12,900-11,700 cal BP",5,23.1,-12.8,575,0
+S06,Donghulin,CHINA_N,39.98,115.73,after,early_holocene,"11,700-8,300 cal BP",6,23.7,-11.5,656,0
+S06,Donghulin,CHINA_N,39.98,115.73,after,present,AD 1979-2013,8.4,22.3,-7.5,522,7
+S07,Shangshan,,29.45,119.97,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",13.3,26.4,-0.8,1790,251
+S07,Shangshan,,29.45,119.97,after,bolling_allerod,"14,700-12,900 cal BP",14.4,27.9,0,1601,195
+S07,Shangshan,,29.45,119.97,after,younger_dryas,"12,900-11,700 cal BP",14.7,27.1,1.9,1636,245
+S07,Shangshan,,29.45,119.97,after,early_holocene,"11,700-8,300 cal BP",15.3,27.2,2.9,1600,234
+S07,Shangshan,,29.45,119.97,after,present,AD 1979-2013,17.2,28.2,5.8,1532,157
+N01,White Sands (Lake Otero footprints),NAM_W,32.8,-106.3,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",12.5,27.2,-3.9,232,4
+N01,White Sands (Lake Otero footprints),NAM_W,32.8,-106.3,before,bolling_allerod,"14,700-12,900 cal BP",15,29.2,0.5,255,9
+N01,White Sands (Lake Otero footprints),NAM_W,32.8,-106.3,before,younger_dryas,"12,900-11,700 cal BP",15.4,29.4,1.5,301,35
+N01,White Sands (Lake Otero footprints),NAM_W,32.8,-106.3,before,early_holocene,"11,700-8,300 cal BP",17.2,31,3.8,272,36
+N01,White Sands (Lake Otero footprints),NAM_W,32.8,-106.3,before,present,AD 1979-2013,18,28,7,248,20
+N02,Swan Point,BERINGIA,64.3,-146,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",2.3,19.6,-14.7,273,18
+N02,Swan Point,BERINGIA,64.3,-146,before,bolling_allerod,"14,700-12,900 cal BP",0.7,19.1,-17.6,308,16
+N02,Swan Point,BERINGIA,64.3,-146,before,younger_dryas,"12,900-11,700 cal BP",-1.9,15.1,-18.9,290,4
+N02,Swan Point,BERINGIA,64.3,-146,before,early_holocene,"11,700-8,300 cal BP",-1.8,15.4,-18.5,308,7
+N02,Swan Point,BERINGIA,64.3,-146,before,present,AD 1979-2013,-0.8,16.3,-17.7,335,23
+N03,Upward Sun River,BERINGIA,64.4,-147,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",2.6,20.9,-15.2,267,15
+N03,Upward Sun River,BERINGIA,64.4,-147,after,bolling_allerod,"14,700-12,900 cal BP",0.9,20.1,-17.9,301,14
+N03,Upward Sun River,BERINGIA,64.4,-147,after,younger_dryas,"12,900-11,700 cal BP",-1.7,15.8,-19,280,3
+N03,Upward Sun River,BERINGIA,64.4,-147,after,early_holocene,"11,700-8,300 cal BP",-1.6,16,-18.6,299,6
+N03,Upward Sun River,BERINGIA,64.4,-147,after,present,AD 1979-2013,-0.6,16.8,-17.7,340,22
+N04,Paisley Caves,NAM_W,42.76,-120.55,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",4.3,15.2,-3.4,511,62
+N04,Paisley Caves,NAM_W,42.76,-120.55,spans_onset,bolling_allerod,"14,700-12,900 cal BP",6.1,17.6,-2.5,422,52
+N04,Paisley Caves,NAM_W,42.76,-120.55,spans_onset,younger_dryas,"12,900-11,700 cal BP",6.4,18.3,-2.4,424,55
+N04,Paisley Caves,NAM_W,42.76,-120.55,spans_onset,early_holocene,"11,700-8,300 cal BP",7.4,19.2,-1.4,434,51
+N04,Paisley Caves,NAM_W,42.76,-120.55,spans_onset,present,AD 1979-2013,8.9,20.6,-0.4,310,44
+N05,Page-Ladson,NAM_E,30.17,-83.96,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",15.7,26.1,4.8,1427,305
+N05,Page-Ladson,NAM_E,30.17,-83.96,before,bolling_allerod,"14,700-12,900 cal BP",17.1,27.3,7.5,1355,244
+N05,Page-Ladson,NAM_E,30.17,-83.96,before,younger_dryas,"12,900-11,700 cal BP",18.1,27.9,9,1295,235
+N05,Page-Ladson,NAM_E,30.17,-83.96,before,early_holocene,"11,700-8,300 cal BP",18.7,27.5,10,1400,240
+N05,Page-Ladson,NAM_E,30.17,-83.96,before,present,AD 1979-2013,19.9,27,11.9,1430,217
+N06,Blackwater Draw Locality 1,NAM_W,34.28,-103.33,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",7.7,24.2,-9.4,470,48
+N06,Blackwater Draw Locality 1,NAM_W,34.28,-103.33,spans_onset,bolling_allerod,"14,700-12,900 cal BP",11.1,26.6,-4.5,488,43
+N06,Blackwater Draw Locality 1,NAM_W,34.28,-103.33,spans_onset,younger_dryas,"12,900-11,700 cal BP",12.6,27.2,-1.9,500,33
+N06,Blackwater Draw Locality 1,NAM_W,34.28,-103.33,spans_onset,early_holocene,"11,700-8,300 cal BP",14.3,28.4,0.3,470,28
+N06,Blackwater Draw Locality 1,NAM_W,34.28,-103.33,spans_onset,present,AD 1979-2013,15.2,25.6,4,442,30
+N07,Murray Springs,NAM_W,31.57,-110.18,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",13,23.6,0.7,338,15
+N07,Murray Springs,NAM_W,31.57,-110.18,spans_onset,bolling_allerod,"14,700-12,900 cal BP",15,25.9,3.8,351,15
+N07,Murray Springs,NAM_W,31.57,-110.18,spans_onset,younger_dryas,"12,900-11,700 cal BP",15.4,26.6,4.5,376,26
+N07,Murray Springs,NAM_W,31.57,-110.18,spans_onset,early_holocene,"11,700-8,300 cal BP",16.5,27.7,5.8,364,28
+N07,Murray Springs,NAM_W,31.57,-110.18,spans_onset,present,AD 1979-2013,17.6,26.6,8.2,365,15
+N08,Anzick,NAM_W,46,-110.7,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-2.5,19,-16.7,221,0
+N08,Anzick,NAM_W,46,-110.7,spans_onset,bolling_allerod,"14,700-12,900 cal BP",1,19.9,-12.5,323,14
+N08,Anzick,NAM_W,46,-110.7,spans_onset,younger_dryas,"12,900-11,700 cal BP",1.9,16.3,-9.4,433,36
+N08,Anzick,NAM_W,46,-110.7,spans_onset,early_holocene,"11,700-8,300 cal BP",3.9,16.9,-6.5,453,49
+N08,Anzick,NAM_W,46,-110.7,spans_onset,present,AD 1979-2013,5.1,17.5,-5.8,384,53
+N09,Arlington Springs,NAM_W,33.99,-120.14,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",11.5,14.5,9.4,755,0
+N09,Arlington Springs,NAM_W,33.99,-120.14,before,bolling_allerod,"14,700-12,900 cal BP",12.9,16.1,10.7,591,1
+N09,Arlington Springs,NAM_W,33.99,-120.14,before,younger_dryas,"12,900-11,700 cal BP",13.2,16.5,10.8,523,1
+N09,Arlington Springs,NAM_W,33.99,-120.14,before,early_holocene,"11,700-8,300 cal BP",13.9,17.4,11.4,502,1
+N09,Arlington Springs,NAM_W,33.99,-120.14,before,present,AD 1979-2013,15.1,17.9,12.8,487,1
+N10,Folsom,NAM_W,36.9,-104,during,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",0,17.2,-13.9,466,58
+N10,Folsom,NAM_W,36.9,-104,during,bolling_allerod,"14,700-12,900 cal BP",3.7,19.8,-9.8,462,38
+N10,Folsom,NAM_W,36.9,-104,during,younger_dryas,"12,900-11,700 cal BP",5.2,20,-7.6,462,26
+N10,Folsom,NAM_W,36.9,-104,during,early_holocene,"11,700-8,300 cal BP",7.4,22.1,-5.4,434,25
+N10,Folsom,NAM_W,36.9,-104,during,present,AD 1979-2013,9.1,20.3,-1.8,427,33
+N11,Lindenmeier,NAM_W,40.98,-105.1,during,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-1.1,18.3,-14.2,437,35
+N11,Lindenmeier,NAM_W,40.98,-105.1,during,bolling_allerod,"14,700-12,900 cal BP",3,19.4,-8.5,459,34
+N11,Lindenmeier,NAM_W,40.98,-105.1,during,younger_dryas,"12,900-11,700 cal BP",4.8,19.3,-5.9,467,27
+N11,Lindenmeier,NAM_W,40.98,-105.1,during,early_holocene,"11,700-8,300 cal BP",6.7,21.2,-4.3,453,26
+N11,Lindenmeier,NAM_W,40.98,-105.1,during,present,AD 1979-2013,7.8,20,-2.7,416,31
+N12,Bull Brook,NAM_E,42.69,-70.87,during,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-13.1,5,-30,1133,185
+N12,Bull Brook,NAM_E,42.69,-70.87,during,bolling_allerod,"14,700-12,900 cal BP",-2.6,13.1,-16.4,1118,218
+N12,Bull Brook,NAM_E,42.69,-70.87,during,younger_dryas,"12,900-11,700 cal BP",2.6,17,-9.9,1057,233
+N12,Bull Brook,NAM_E,42.69,-70.87,during,early_holocene,"11,700-8,300 cal BP",5.9,19,-6.1,1144,259
+N12,Bull Brook,NAM_E,42.69,-70.87,during,present,AD 1979-2013,9.6,21,-1.6,1145,245
+N13,Debert,NAM_E,45.42,-63.42,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-12,6,-31.5,920,114
+N13,Debert,NAM_E,45.42,-63.42,spans_onset,bolling_allerod,"14,700-12,900 cal BP",-3.6,11.2,-18.9,1111,190
+N13,Debert,NAM_E,45.42,-63.42,spans_onset,younger_dryas,"12,900-11,700 cal BP",-0.7,14.1,-15.9,1082,221
+N13,Debert,NAM_E,45.42,-63.42,spans_onset,early_holocene,"11,700-8,300 cal BP",2.4,15.7,-11.9,1138,242
+N13,Debert,NAM_E,45.42,-63.42,spans_onset,present,AD 1979-2013,6.5,18.5,-5.6,1191,248
+N14,Topper,NAM_E,33,-81.5,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",10.2,24.1,-4.6,1388,288
+N14,Topper,NAM_E,33,-81.5,spans_onset,bolling_allerod,"14,700-12,900 cal BP",13.4,26,0.4,1222,226
+N14,Topper,NAM_E,33,-81.5,spans_onset,younger_dryas,"12,900-11,700 cal BP",15,26.8,3.5,1151,218
+N14,Topper,NAM_E,33,-81.5,spans_onset,early_holocene,"11,700-8,300 cal BP",16.3,27.4,5.4,1214,227
+N14,Topper,NAM_E,33,-81.5,spans_onset,present,AD 1979-2013,17.6,26.4,8,1201,198
+N15,Alpena-Amberley Ridge (Drop 45),NAM_E,44.8,-83,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",-19.1,-3.2,-29.8,569,26
+N15,Alpena-Amberley Ridge (Drop 45),NAM_E,44.8,-83,after,bolling_allerod,"14,700-12,900 cal BP",-10.3,5.9,-21.3,654,66
+N15,Alpena-Amberley Ridge (Drop 45),NAM_E,44.8,-83,after,younger_dryas,"12,900-11,700 cal BP",-3.3,13,-15.2,618,101
+N15,Alpena-Amberley Ridge (Drop 45),NAM_E,44.8,-83,after,early_holocene,"11,700-8,300 cal BP",2,16.9,-10.8,676,111
+N15,Alpena-Amberley Ridge (Drop 45),NAM_E,44.8,-83,after,present,AD 1979-2013,6.9,19.3,-4.3,760,136
+N16,Hoyo Negro,,20.2,-87.5,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",23.1,25.3,20.5,1026,105
+N16,Hoyo Negro,,20.2,-87.5,spans_onset,bolling_allerod,"14,700-12,900 cal BP",24.3,26.6,21.6,1274,152
+N16,Hoyo Negro,,20.2,-87.5,spans_onset,younger_dryas,"12,900-11,700 cal BP",23.9,26.3,21.3,1046,126
+N16,Hoyo Negro,,20.2,-87.5,spans_onset,early_holocene,"11,700-8,300 cal BP",24.6,26.9,22,1095,136
+N16,Hoyo Negro,,20.2,-87.5,spans_onset,present,AD 1979-2013,25.8,27.4,23.5,1213,107
+M01,Monte Verde II,SAM,-41.5,-73.2,before,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",9.4,12.7,6.1,1960,313
+M01,Monte Verde II,SAM,-41.5,-73.2,before,bolling_allerod,"14,700-12,900 cal BP",9.6,12.8,6.3,1932,311
+M01,Monte Verde II,SAM,-41.5,-73.2,before,younger_dryas,"12,900-11,700 cal BP",10.2,13.2,7,1900,312
+M01,Monte Verde II,SAM,-41.5,-73.2,before,early_holocene,"11,700-8,300 cal BP",10.5,13.5,7.2,1913,316
+M01,Monte Verde II,SAM,-41.5,-73.2,before,present,AD 1979-2013,11.5,15.8,7.7,1904,264
+M02,Quebrada Jaguay,SAM,-16.5,-72.9,spans_all,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",15.9,17.7,14.3,155,0
+M02,Quebrada Jaguay,SAM,-16.5,-72.9,spans_all,bolling_allerod,"14,700-12,900 cal BP",16.7,18.1,15.6,20,0
+M02,Quebrada Jaguay,SAM,-16.5,-72.9,spans_all,younger_dryas,"12,900-11,700 cal BP",16.7,18,15.5,137,2
+M02,Quebrada Jaguay,SAM,-16.5,-72.9,spans_all,early_holocene,"11,700-8,300 cal BP",17.1,18.3,15.9,113,2
+M02,Quebrada Jaguay,SAM,-16.5,-72.9,spans_all,present,AD 1979-2013,18.2,20.3,16.2,25,0
+M03,Fell's Cave,SAM,-52.03,-70.05,spans_onset,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",4.2,8.8,-1,126,12
+M03,Fell's Cave,SAM,-52.03,-70.05,spans_onset,bolling_allerod,"14,700-12,900 cal BP",4.6,9.2,-0.6,168,19
+M03,Fell's Cave,SAM,-52.03,-70.05,spans_onset,younger_dryas,"12,900-11,700 cal BP",5.3,9.6,0.4,191,28
+M03,Fell's Cave,SAM,-52.03,-70.05,spans_onset,early_holocene,"11,700-8,300 cal BP",5.6,9.9,0.7,200,33
+M03,Fell's Cave,SAM,-52.03,-70.05,spans_onset,present,AD 1979-2013,6.8,11.5,1.5,238,42
+M04,Caverna da Pedra Pintada,SAM,-2,-54.07,spans_all,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",22.2,23.1,21.2,1732,200
+M04,Caverna da Pedra Pintada,SAM,-2,-54.07,spans_all,bolling_allerod,"14,700-12,900 cal BP",24.8,27,22.5,1622,52
+M04,Caverna da Pedra Pintada,SAM,-2,-54.07,spans_all,younger_dryas,"12,900-11,700 cal BP",23.1,24.3,20.8,1943,249
+M04,Caverna da Pedra Pintada,SAM,-2,-54.07,spans_all,early_holocene,"11,700-8,300 cal BP",23.8,25.5,21.2,2067,233
+M04,Caverna da Pedra Pintada,SAM,-2,-54.07,spans_all,present,AD 1979-2013,26.5,28,25.6,1782,111
+O01,Kuk Swamp,,-5.78,144.33,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",14.8,15.1,14.5,2293,376
+O01,Kuk Swamp,,-5.78,144.33,after,bolling_allerod,"14,700-12,900 cal BP",15.5,15.8,15.1,2483,400
+O01,Kuk Swamp,,-5.78,144.33,after,younger_dryas,"12,900-11,700 cal BP",15.8,16.2,15.4,2465,399
+O01,Kuk Swamp,,-5.78,144.33,after,early_holocene,"11,700-8,300 cal BP",16.2,16.8,15.7,2458,397
+O01,Kuk Swamp,,-5.78,144.33,after,present,AD 1979-2013,17,17.3,16.6,2654,408
+O02,Cape Bruguieres,,-20.5,116.8,after,late_glacial,"17,000-14,700 cal BP (Heinrich Stadial 1)",24.2,27,21.1,331,11
+O02,Cape Bruguieres,,-20.5,116.8,after,bolling_allerod,"14,700-12,900 cal BP",25.1,27.6,21.8,87,2
+O02,Cape Bruguieres,,-20.5,116.8,after,younger_dryas,"12,900-11,700 cal BP",25.4,27.9,21.9,82,0
+O02,Cape Bruguieres,,-20.5,116.8,after,early_holocene,"11,700-8,300 cal BP",25.8,28.4,22.2,88,0
+O02,Cape Bruguieres,,-20.5,116.8,after,present,AD 1979-2013,26.6,30.1,22,262,1

@@ -1,0 +1,522 @@
+continent,genus,common_name,bin500_calBP,period,n_dates
+Asia,Alces,moose / European elk,13750,bolling_allerod,1
+Asia,Alces,moose / European elk,8250,early_holocene,4
+Asia,Bison,bison,14750,late_glacial,1
+Asia,Bison,bison,13250,bolling_allerod,1
+Asia,Bison,bison,12250,younger_dryas,1
+Asia,Bison,bison,11250,early_holocene,1
+Asia,Bison,bison,10750,early_holocene,1
+Asia,Bos,aurochs / cattle,10750,early_holocene,1
+Asia,Canis,wolf / dog,19750,late_glacial,1
+Asia,Canis,wolf / dog,16750,late_glacial,1
+Asia,Capreolus,roe deer,12250,younger_dryas,1
+Asia,Capreolus,roe deer,11750,younger_dryas,4
+Asia,Capreolus,roe deer,9250,early_holocene,3
+Asia,Capreolus,roe deer,8750,early_holocene,6
+Asia,Capreolus,roe deer,8250,early_holocene,3
+Asia,Cervus,red deer / elk (wapiti),14250,bolling_allerod,1
+Asia,Cervus,red deer / elk (wapiti),12750,younger_dryas,2
+Asia,Cervus,red deer / elk (wapiti),12250,younger_dryas,1
+Asia,Cervus,red deer / elk (wapiti),11250,early_holocene,2
+Asia,Cervus,red deer / elk (wapiti),10750,early_holocene,3
+Asia,Cervus,red deer / elk (wapiti),10250,early_holocene,1
+Asia,Cervus,red deer / elk (wapiti),9750,early_holocene,2
+Asia,Cervus,red deer / elk (wapiti),9250,early_holocene,6
+Asia,Cervus,red deer / elk (wapiti),8750,early_holocene,2
+Asia,Cervus,red deer / elk (wapiti),8250,early_holocene,2
+Asia,Coelodonta,woolly rhinoceros,19750,late_glacial,1
+Asia,Coelodonta,woolly rhinoceros,18750,late_glacial,1
+Asia,Coelodonta,woolly rhinoceros,18250,late_glacial,1
+Asia,Coelodonta,woolly rhinoceros,17750,late_glacial,2
+Asia,Coelodonta,woolly rhinoceros,17250,late_glacial,2
+Asia,Coelodonta,woolly rhinoceros,16250,late_glacial,3
+Asia,Coelodonta,woolly rhinoceros,15750,late_glacial,3
+Asia,Coelodonta,woolly rhinoceros,15250,late_glacial,2
+Asia,Coelodonta,woolly rhinoceros,14750,late_glacial,2
+Asia,Coelodonta,woolly rhinoceros,14250,bolling_allerod,6
+Asia,Equus,horse,17250,late_glacial,1
+Asia,Equus,horse,16750,late_glacial,3
+Asia,Equus,horse,16250,late_glacial,1
+Asia,Equus,horse,15750,late_glacial,2
+Asia,Equus,horse,15250,late_glacial,1
+Asia,Equus,horse,12750,younger_dryas,1
+Asia,Equus,horse,11750,younger_dryas,1
+Asia,Equus,horse,8250,early_holocene,1
+Asia,Gulo,wolverine,8750,early_holocene,1
+Asia,Mammuthus,mammoth,18250,late_glacial,2
+Asia,Mammuthus,mammoth,17750,late_glacial,1
+Asia,Mammuthus,mammoth,16750,late_glacial,1
+Asia,Mammuthus,mammoth,16250,late_glacial,2
+Asia,Mammuthus,mammoth,15750,late_glacial,1
+Asia,Mammuthus,mammoth,15250,late_glacial,1
+Asia,Mammuthus,mammoth,14250,bolling_allerod,4
+Asia,Mammuthus,mammoth,11750,younger_dryas,3
+Asia,Mammuthus,mammoth,8750,early_holocene,1
+Asia,Megaloceros,giant deer,16250,late_glacial,1
+Asia,Megaloceros,giant deer,13750,bolling_allerod,1
+Asia,Megaloceros,giant deer,11750,younger_dryas,1
+Asia,Megaloceros,giant deer,9250,early_holocene,2
+Asia,Megaloceros,giant deer,8750,early_holocene,1
+Asia,Megaloceros,giant deer,8250,early_holocene,1
+Asia,Ovibos,muskox,19750,late_glacial,1
+Asia,Ovibos,muskox,19250,late_glacial,3
+Asia,Ovibos,muskox,18750,late_glacial,2
+Asia,Ovibos,muskox,18250,late_glacial,2
+Asia,Ovibos,muskox,17250,late_glacial,1
+Asia,Ovibos,muskox,15750,late_glacial,3
+Asia,Ovibos,muskox,15250,late_glacial,1
+Asia,Ovis,sheep,19250,late_glacial,1
+Asia,Ovis,sheep,13750,bolling_allerod,1
+Asia,Panthera,lion,16750,late_glacial,1
+Asia,Panthera,lion,14750,late_glacial,2
+Asia,Procapra,gazelle (Asian),8750,early_holocene,5
+Asia,Procapra,gazelle (Asian),8250,early_holocene,2
+Asia,Rangifer,reindeer / caribou,19250,late_glacial,1
+Asia,Rangifer,reindeer / caribou,17250,late_glacial,1
+Asia,Rangifer,reindeer / caribou,15750,late_glacial,1
+Asia,Rangifer,reindeer / caribou,8250,early_holocene,1
+Asia,Saiga,saiga antelope,19750,late_glacial,1
+Asia,Saiga,saiga antelope,17750,late_glacial,1
+Asia,Ursus,bear,19750,late_glacial,6
+Asia,Ursus,bear,18750,late_glacial,2
+Asia,Ursus,bear,17250,late_glacial,1
+Asia,Ursus,bear,16750,late_glacial,3
+Asia,Ursus,bear,10750,early_holocene,1
+Asia,Ursus,bear,9750,early_holocene,1
+Asia,Ursus,bear,9250,early_holocene,1
+Asia,Vulpes,fox,8250,early_holocene,1
+Europe,Alces,moose / European elk,14250,bolling_allerod,4
+Europe,Alces,moose / European elk,13750,bolling_allerod,9
+Europe,Alces,moose / European elk,13250,bolling_allerod,5
+Europe,Alces,moose / European elk,12750,younger_dryas,6
+Europe,Alces,moose / European elk,12250,younger_dryas,1
+Europe,Alces,moose / European elk,11750,younger_dryas,3
+Europe,Alces,moose / European elk,11250,early_holocene,2
+Europe,Alces,moose / European elk,10750,early_holocene,3
+Europe,Alces,moose / European elk,10250,early_holocene,6
+Europe,Alces,moose / European elk,8750,early_holocene,1
+Europe,Alces,moose / European elk,8250,early_holocene,19
+Europe,Bison,bison,19250,late_glacial,1
+Europe,Bison,bison,18750,late_glacial,1
+Europe,Bison,bison,16750,late_glacial,1
+Europe,Bison,bison,16250,late_glacial,2
+Europe,Bison,bison,15750,late_glacial,2
+Europe,Bison,bison,14750,late_glacial,1
+Europe,Bison,bison,14250,bolling_allerod,1
+Europe,Bison,bison,11750,younger_dryas,1
+Europe,Bison,bison,10250,early_holocene,1
+Europe,Bos,aurochs / cattle,14750,late_glacial,1
+Europe,Bos,aurochs / cattle,14250,bolling_allerod,2
+Europe,Bos,aurochs / cattle,13250,bolling_allerod,6
+Europe,Bos,aurochs / cattle,12750,younger_dryas,2
+Europe,Bos,aurochs / cattle,12250,younger_dryas,1
+Europe,Bos,aurochs / cattle,11250,early_holocene,4
+Europe,Bos,aurochs / cattle,10750,early_holocene,3
+Europe,Bos,aurochs / cattle,10250,early_holocene,1
+Europe,Bos,aurochs / cattle,9750,early_holocene,2
+Europe,Bos,aurochs / cattle,9250,early_holocene,6
+Europe,Bos,aurochs / cattle,8750,early_holocene,4
+Europe,Bos,aurochs / cattle,8250,early_holocene,4
+Europe,Canis,wolf / dog,17750,late_glacial,3
+Europe,Canis,wolf / dog,16250,late_glacial,1
+Europe,Canis,wolf / dog,15250,late_glacial,1
+Europe,Canis,wolf / dog,14750,late_glacial,3
+Europe,Canis,wolf / dog,14250,bolling_allerod,3
+Europe,Canis,wolf / dog,13250,bolling_allerod,1
+Europe,Capra,goat / ibex,19750,late_glacial,1
+Europe,Capra,goat / ibex,19250,late_glacial,1
+Europe,Capra,goat / ibex,17250,late_glacial,1
+Europe,Capra,goat / ibex,16750,late_glacial,2
+Europe,Capra,goat / ibex,16250,late_glacial,2
+Europe,Capra,goat / ibex,15250,late_glacial,1
+Europe,Capra,goat / ibex,13250,bolling_allerod,1
+Europe,Capra,goat / ibex,12750,younger_dryas,1
+Europe,Capra,goat / ibex,11750,younger_dryas,1
+Europe,Capra,goat / ibex,11250,early_holocene,1
+Europe,Capra,goat / ibex,10750,early_holocene,3
+Europe,Capra,goat / ibex,9750,early_holocene,3
+Europe,Capra,goat / ibex,9250,early_holocene,1
+Europe,Capra,goat / ibex,8750,early_holocene,1
+Europe,Capra,goat / ibex,8250,early_holocene,4
+Europe,Capreolus,roe deer,16250,late_glacial,1
+Europe,Capreolus,roe deer,15750,late_glacial,1
+Europe,Capreolus,roe deer,13750,bolling_allerod,1
+Europe,Capreolus,roe deer,13250,bolling_allerod,4
+Europe,Capreolus,roe deer,12750,younger_dryas,1
+Europe,Capreolus,roe deer,11250,early_holocene,1
+Europe,Capreolus,roe deer,9250,early_holocene,1
+Europe,Capreolus,roe deer,8750,early_holocene,4
+Europe,Capreolus,roe deer,8250,early_holocene,4
+Europe,Castor,beaver,12250,younger_dryas,1
+Europe,Castor,beaver,11750,younger_dryas,1
+Europe,Castor,beaver,8250,early_holocene,1
+Europe,Cervus,red deer / elk (wapiti),19750,late_glacial,2
+Europe,Cervus,red deer / elk (wapiti),19250,late_glacial,2
+Europe,Cervus,red deer / elk (wapiti),18750,late_glacial,9
+Europe,Cervus,red deer / elk (wapiti),18250,late_glacial,9
+Europe,Cervus,red deer / elk (wapiti),17750,late_glacial,1
+Europe,Cervus,red deer / elk (wapiti),17250,late_glacial,1
+Europe,Cervus,red deer / elk (wapiti),16250,late_glacial,1
+Europe,Cervus,red deer / elk (wapiti),15750,late_glacial,6
+Europe,Cervus,red deer / elk (wapiti),15250,late_glacial,6
+Europe,Cervus,red deer / elk (wapiti),14750,late_glacial,9
+Europe,Cervus,red deer / elk (wapiti),14250,bolling_allerod,10
+Europe,Cervus,red deer / elk (wapiti),13750,bolling_allerod,18
+Europe,Cervus,red deer / elk (wapiti),13250,bolling_allerod,7
+Europe,Cervus,red deer / elk (wapiti),12750,younger_dryas,9
+Europe,Cervus,red deer / elk (wapiti),12250,younger_dryas,3
+Europe,Cervus,red deer / elk (wapiti),11750,younger_dryas,3
+Europe,Cervus,red deer / elk (wapiti),11250,early_holocene,10
+Europe,Cervus,red deer / elk (wapiti),10750,early_holocene,5
+Europe,Cervus,red deer / elk (wapiti),10250,early_holocene,5
+Europe,Cervus,red deer / elk (wapiti),9750,early_holocene,14
+Europe,Cervus,red deer / elk (wapiti),9250,early_holocene,5
+Europe,Cervus,red deer / elk (wapiti),8750,early_holocene,11
+Europe,Cervus,red deer / elk (wapiti),8250,early_holocene,14
+Europe,Coelodonta,woolly rhinoceros,19750,late_glacial,2
+Europe,Coelodonta,woolly rhinoceros,16750,late_glacial,1
+Europe,Coelodonta,woolly rhinoceros,15750,late_glacial,1
+Europe,Coelodonta,woolly rhinoceros,15250,late_glacial,2
+Europe,Equus,horse,19750,late_glacial,5
+Europe,Equus,horse,19250,late_glacial,2
+Europe,Equus,horse,18750,late_glacial,2
+Europe,Equus,horse,18250,late_glacial,3
+Europe,Equus,horse,17750,late_glacial,5
+Europe,Equus,horse,17250,late_glacial,5
+Europe,Equus,horse,16750,late_glacial,6
+Europe,Equus,horse,16250,late_glacial,6
+Europe,Equus,horse,15750,late_glacial,13
+Europe,Equus,horse,15250,late_glacial,24
+Europe,Equus,horse,14750,late_glacial,29
+Europe,Equus,horse,14250,bolling_allerod,12
+Europe,Equus,horse,13750,bolling_allerod,1
+Europe,Equus,horse,13250,bolling_allerod,2
+Europe,Equus,horse,12750,younger_dryas,5
+Europe,Equus,horse,11750,younger_dryas,3
+Europe,Equus,horse,8250,early_holocene,1
+Europe,Felis,wildcat,8750,early_holocene,1
+Europe,Felis,wildcat,8250,early_holocene,2
+Europe,Gulo,wolverine,15250,late_glacial,1
+Europe,Gulo,wolverine,14750,late_glacial,1
+Europe,Lynx,,14750,late_glacial,1
+Europe,Lynx,,10250,early_holocene,1
+Europe,Mammuthus,mammoth,19250,late_glacial,1
+Europe,Mammuthus,mammoth,18750,late_glacial,4
+Europe,Mammuthus,mammoth,18250,late_glacial,10
+Europe,Mammuthus,mammoth,17750,late_glacial,2
+Europe,Mammuthus,mammoth,17250,late_glacial,6
+Europe,Mammuthus,mammoth,16750,late_glacial,3
+Europe,Mammuthus,mammoth,16250,late_glacial,1
+Europe,Mammuthus,mammoth,15750,late_glacial,3
+Europe,Mammuthus,mammoth,15250,late_glacial,1
+Europe,Mammuthus,mammoth,14750,late_glacial,1
+Europe,Mammuthus,mammoth,14250,bolling_allerod,4
+Europe,Mammuthus,mammoth,13250,bolling_allerod,3
+Europe,Mammuthus,mammoth,11750,younger_dryas,1
+Europe,Marmota,,19750,late_glacial,1
+Europe,Martes,,8250,early_holocene,2
+Europe,Megaloceros,giant deer,17250,late_glacial,1
+Europe,Megaloceros,giant deer,16750,late_glacial,1
+Europe,Megaloceros,giant deer,14750,late_glacial,1
+Europe,Megaloceros,giant deer,14250,bolling_allerod,4
+Europe,Megaloceros,giant deer,13750,bolling_allerod,1
+Europe,Megaloceros,giant deer,13250,bolling_allerod,2
+Europe,Megaloceros,giant deer,12750,younger_dryas,3
+Europe,Megaloceros,giant deer,11750,younger_dryas,4
+Europe,Meles,,14750,late_glacial,1
+Europe,Oreamnos,,19750,late_glacial,1
+Europe,Oreamnos,,14250,bolling_allerod,1
+Europe,Ovibos,muskox,19750,late_glacial,1
+Europe,Ovibos,muskox,19250,late_glacial,1
+Europe,Ovibos,muskox,18750,late_glacial,2
+Europe,Ovibos,muskox,18250,late_glacial,1
+Europe,Ovibos,muskox,17750,late_glacial,1
+Europe,Ovibos,muskox,17250,late_glacial,2
+Europe,Ovibos,muskox,16750,late_glacial,1
+Europe,Ovibos,muskox,15250,late_glacial,2
+Europe,Ovibos,muskox,12750,younger_dryas,1
+Europe,Ovis,sheep,11250,early_holocene,1
+Europe,Ovis,sheep,10250,early_holocene,1
+Europe,Panthera,lion,19750,late_glacial,1
+Europe,Panthera,lion,17250,late_glacial,2
+Europe,Panthera,lion,16750,late_glacial,1
+Europe,Panthera,lion,14750,late_glacial,1
+Europe,Panthera,lion,14250,bolling_allerod,1
+Europe,Praemegaceros,,15250,late_glacial,1
+Europe,Praemegaceros,,11750,younger_dryas,1
+Europe,Rangifer,reindeer / caribou,19750,late_glacial,2
+Europe,Rangifer,reindeer / caribou,19250,late_glacial,2
+Europe,Rangifer,reindeer / caribou,18750,late_glacial,6
+Europe,Rangifer,reindeer / caribou,18250,late_glacial,6
+Europe,Rangifer,reindeer / caribou,17750,late_glacial,3
+Europe,Rangifer,reindeer / caribou,17250,late_glacial,7
+Europe,Rangifer,reindeer / caribou,16750,late_glacial,2
+Europe,Rangifer,reindeer / caribou,16250,late_glacial,10
+Europe,Rangifer,reindeer / caribou,15750,late_glacial,16
+Europe,Rangifer,reindeer / caribou,15250,late_glacial,16
+Europe,Rangifer,reindeer / caribou,14750,late_glacial,14
+Europe,Rangifer,reindeer / caribou,14250,bolling_allerod,14
+Europe,Rangifer,reindeer / caribou,13750,bolling_allerod,1
+Europe,Rangifer,reindeer / caribou,13250,bolling_allerod,3
+Europe,Rangifer,reindeer / caribou,12750,younger_dryas,4
+Europe,Rangifer,reindeer / caribou,12250,younger_dryas,2
+Europe,Rangifer,reindeer / caribou,11750,younger_dryas,14
+Europe,Rangifer,reindeer / caribou,11250,early_holocene,2
+Europe,Rangifer,reindeer / caribou,9750,early_holocene,1
+Europe,Rupicapra,,8750,early_holocene,2
+Europe,Rupicapra,,8250,early_holocene,1
+Europe,Saiga,saiga antelope,19750,late_glacial,1
+Europe,Saiga,saiga antelope,19250,late_glacial,1
+Europe,Saiga,saiga antelope,18750,late_glacial,7
+Europe,Saiga,saiga antelope,18250,late_glacial,2
+Europe,Saiga,saiga antelope,17750,late_glacial,1
+Europe,Saiga,saiga antelope,17250,late_glacial,2
+Europe,Saiga,saiga antelope,16750,late_glacial,4
+Europe,Saiga,saiga antelope,16250,late_glacial,4
+Europe,Saiga,saiga antelope,15750,late_glacial,2
+Europe,Saiga,saiga antelope,15250,late_glacial,1
+Europe,Saiga,saiga antelope,14750,late_glacial,1
+Europe,Saiga,saiga antelope,13750,bolling_allerod,1
+Europe,Saiga,saiga antelope,13250,bolling_allerod,1
+Europe,Saiga,saiga antelope,12750,younger_dryas,1
+Europe,Saiga,saiga antelope,11750,younger_dryas,1
+Europe,Saiga,saiga antelope,11250,early_holocene,1
+Europe,Sus,wild boar / pig,14250,bolling_allerod,1
+Europe,Sus,wild boar / pig,13750,bolling_allerod,1
+Europe,Sus,wild boar / pig,10750,early_holocene,1
+Europe,Sus,wild boar / pig,10250,early_holocene,4
+Europe,Sus,wild boar / pig,9750,early_holocene,3
+Europe,Sus,wild boar / pig,9250,early_holocene,4
+Europe,Sus,wild boar / pig,8750,early_holocene,6
+Europe,Sus,wild boar / pig,8250,early_holocene,6
+Europe,Ursus,bear,18250,late_glacial,1
+Europe,Ursus,bear,17750,late_glacial,1
+Europe,Ursus,bear,17250,late_glacial,3
+Europe,Ursus,bear,15750,late_glacial,3
+Europe,Ursus,bear,15250,late_glacial,6
+Europe,Ursus,bear,14750,late_glacial,5
+Europe,Ursus,bear,14250,bolling_allerod,9
+Europe,Ursus,bear,13750,bolling_allerod,5
+Europe,Ursus,bear,13250,bolling_allerod,1
+Europe,Ursus,bear,12750,younger_dryas,4
+Europe,Ursus,bear,12250,younger_dryas,1
+Europe,Ursus,bear,11750,younger_dryas,2
+Europe,Ursus,bear,11250,early_holocene,3
+Europe,Ursus,bear,10750,early_holocene,3
+Europe,Ursus,bear,10250,early_holocene,5
+Europe,Ursus,bear,9750,early_holocene,1
+Europe,Ursus,bear,9250,early_holocene,2
+Europe,Ursus,bear,8750,early_holocene,3
+Europe,Vulpes,fox,18750,late_glacial,1
+Europe,Vulpes,fox,17750,late_glacial,1
+Europe,Vulpes,fox,16250,late_glacial,1
+Europe,Vulpes,fox,15750,late_glacial,3
+Europe,Vulpes,fox,15250,late_glacial,1
+Europe,Vulpes,fox,14750,late_glacial,1
+Europe,Vulpes,fox,14250,bolling_allerod,1
+Europe,Vulpes,fox,9250,early_holocene,1
+Europe,Vulpes,fox,8250,early_holocene,1
+North America,Aenocyon,dire wolf,17250,late_glacial,2
+North America,Aenocyon,dire wolf,16750,late_glacial,1
+North America,Aenocyon,dire wolf,15750,late_glacial,1
+North America,Aenocyon,dire wolf,15250,late_glacial,3
+North America,Aenocyon,dire wolf,14750,late_glacial,6
+North America,Aenocyon,dire wolf,14250,bolling_allerod,6
+North America,Aenocyon,dire wolf,13750,bolling_allerod,8
+North America,Aenocyon,dire wolf,13250,bolling_allerod,7
+North America,Alces,moose / European elk,14250,bolling_allerod,1
+North America,Alces,moose / European elk,13250,bolling_allerod,1
+North America,Alces,moose / European elk,11750,younger_dryas,1
+North America,Alces,moose / European elk,11250,early_holocene,2
+North America,Alces,moose / European elk,10750,early_holocene,1
+North America,Alces,moose / European elk,9750,early_holocene,1
+North America,Arctodus,short-faced bear,17250,late_glacial,1
+North America,Arctodus,short-faced bear,15750,late_glacial,1
+North America,Arctodus,short-faced bear,13750,bolling_allerod,2
+North America,Arctodus,short-faced bear,13250,bolling_allerod,5
+North America,Arctodus,short-faced bear,12750,younger_dryas,2
+North America,Bison,bison,19750,late_glacial,1
+North America,Bison,bison,17250,late_glacial,2
+North America,Bison,bison,16750,late_glacial,1
+North America,Bison,bison,15250,late_glacial,7
+North America,Bison,bison,14750,late_glacial,8
+North America,Bison,bison,14250,bolling_allerod,20
+North America,Bison,bison,13750,bolling_allerod,12
+North America,Bison,bison,13250,bolling_allerod,28
+North America,Bison,bison,12750,younger_dryas,44
+North America,Bison,bison,12250,younger_dryas,36
+North America,Bison,bison,11750,younger_dryas,12
+North America,Bison,bison,11250,early_holocene,5
+North America,Bison,bison,10750,early_holocene,10
+North America,Bison,bison,10250,early_holocene,7
+North America,Bison,bison,9750,early_holocene,1
+North America,Bison,bison,9250,early_holocene,1
+North America,Bison,bison,8750,early_holocene,3
+North America,Bison,bison,8250,early_holocene,4
+North America,Bootherium,helmeted muskox,18750,late_glacial,1
+North America,Bootherium,helmeted muskox,16750,late_glacial,2
+North America,Bootherium,helmeted muskox,13250,bolling_allerod,4
+North America,Bootherium,helmeted muskox,12750,younger_dryas,1
+North America,Camelops,western camel,19250,late_glacial,1
+North America,Camelops,western camel,18250,late_glacial,1
+North America,Camelops,western camel,15750,late_glacial,1
+North America,Camelops,western camel,15250,late_glacial,1
+North America,Camelops,western camel,14750,late_glacial,9
+North America,Camelops,western camel,14250,bolling_allerod,7
+North America,Camelops,western camel,13750,bolling_allerod,5
+North America,Camelops,western camel,13250,bolling_allerod,6
+North America,Camelops,western camel,12750,younger_dryas,1
+North America,Canis,wolf / dog,17750,late_glacial,1
+North America,Canis,wolf / dog,17250,late_glacial,1
+North America,Canis,wolf / dog,15250,late_glacial,1
+North America,Canis,wolf / dog,14750,late_glacial,6
+North America,Canis,wolf / dog,14250,bolling_allerod,5
+North America,Canis,wolf / dog,13750,bolling_allerod,7
+North America,Canis,wolf / dog,13250,bolling_allerod,5
+North America,Canis,wolf / dog,12750,younger_dryas,1
+North America,Canis,wolf / dog,11750,younger_dryas,1
+North America,Canis,wolf / dog,11250,early_holocene,3
+North America,Canis,wolf / dog,10750,early_holocene,1
+North America,Canis,wolf / dog,10250,early_holocene,1
+North America,Castoroides,giant beaver,14250,bolling_allerod,1
+North America,Castoroides,giant beaver,13750,bolling_allerod,2
+North America,Castoroides,giant beaver,13250,bolling_allerod,2
+North America,Castoroides,giant beaver,12750,younger_dryas,2
+North America,Cervalces,stag-moose,16250,late_glacial,1
+North America,Cervalces,stag-moose,13750,bolling_allerod,3
+North America,Cervalces,stag-moose,13250,bolling_allerod,2
+North America,Cervalces,stag-moose,12750,younger_dryas,1
+North America,Cervus,red deer / elk (wapiti),13750,bolling_allerod,2
+North America,Cervus,red deer / elk (wapiti),13250,bolling_allerod,1
+North America,Cervus,red deer / elk (wapiti),12750,younger_dryas,7
+North America,Cervus,red deer / elk (wapiti),9750,early_holocene,1
+North America,Dasypus,armadillo,19750,late_glacial,1
+North America,Dasypus,armadillo,17750,late_glacial,2
+North America,Dasypus,armadillo,17250,late_glacial,3
+North America,Dasypus,armadillo,13750,bolling_allerod,1
+North America,Dasypus,armadillo,12750,younger_dryas,1
+North America,Equus,horse,19750,late_glacial,2
+North America,Equus,horse,19250,late_glacial,4
+North America,Equus,horse,18750,late_glacial,2
+North America,Equus,horse,18250,late_glacial,2
+North America,Equus,horse,17750,late_glacial,2
+North America,Equus,horse,17250,late_glacial,6
+North America,Equus,horse,16750,late_glacial,2
+North America,Equus,horse,16250,late_glacial,1
+North America,Equus,horse,15750,late_glacial,2
+North America,Equus,horse,15250,late_glacial,3
+North America,Equus,horse,14750,late_glacial,7
+North America,Equus,horse,14250,bolling_allerod,12
+North America,Equus,horse,13750,bolling_allerod,13
+North America,Equus,horse,13250,bolling_allerod,49
+North America,Equus,horse,12750,younger_dryas,4
+North America,Euceratherium,,19750,late_glacial,1
+North America,Haringtonhippus,stilt-legged horse,17750,late_glacial,3
+North America,Haringtonhippus,stilt-legged horse,15750,late_glacial,2
+North America,Mammut,mastodon,16250,late_glacial,4
+North America,Mammut,mastodon,14250,bolling_allerod,5
+North America,Mammut,mastodon,13750,bolling_allerod,11
+North America,Mammut,mastodon,13250,bolling_allerod,16
+North America,Mammut,mastodon,12750,younger_dryas,11
+North America,Mammut,mastodon,12250,younger_dryas,1
+North America,Mammut,mastodon,11750,younger_dryas,1
+North America,Mammuthus,mammoth,19750,late_glacial,2
+North America,Mammuthus,mammoth,18250,late_glacial,1
+North America,Mammuthus,mammoth,17750,late_glacial,1
+North America,Mammuthus,mammoth,17250,late_glacial,7
+North America,Mammuthus,mammoth,16750,late_glacial,5
+North America,Mammuthus,mammoth,16250,late_glacial,3
+North America,Mammuthus,mammoth,15750,late_glacial,1
+North America,Mammuthus,mammoth,15250,late_glacial,5
+North America,Mammuthus,mammoth,14750,late_glacial,18
+North America,Mammuthus,mammoth,14250,bolling_allerod,16
+North America,Mammuthus,mammoth,13750,bolling_allerod,5
+North America,Mammuthus,mammoth,13250,bolling_allerod,18
+North America,Mammuthus,mammoth,12750,younger_dryas,19
+North America,Mammuthus,mammoth,12250,younger_dryas,3
+North America,Mammuthus,mammoth,11250,early_holocene,1
+North America,Mammuthus,mammoth,10750,early_holocene,1
+North America,Mammuthus,mammoth,10250,early_holocene,2
+North America,Mammuthus,mammoth,9750,early_holocene,1
+North America,Mammuthus,mammoth,9250,early_holocene,7
+North America,Mammuthus,mammoth,8750,early_holocene,7
+North America,Mammuthus,mammoth,8250,early_holocene,11
+North America,Marmota,,12750,younger_dryas,1
+North America,Marmota,,12250,younger_dryas,3
+North America,Marmota,,11750,younger_dryas,1
+North America,Megalonyx,Jefferson's ground sloth,18750,late_glacial,1
+North America,Megalonyx,Jefferson's ground sloth,14250,bolling_allerod,2
+North America,Megalonyx,Jefferson's ground sloth,13750,bolling_allerod,2
+North America,Megalonyx,Jefferson's ground sloth,13250,bolling_allerod,7
+North America,Megalonyx,Jefferson's ground sloth,12750,younger_dryas,1
+North America,Odocoileus,white-tailed / mule deer,17250,late_glacial,1
+North America,Odocoileus,white-tailed / mule deer,13750,bolling_allerod,1
+North America,Odocoileus,white-tailed / mule deer,12750,younger_dryas,8
+North America,Odocoileus,white-tailed / mule deer,12250,younger_dryas,1
+North America,Odocoileus,white-tailed / mule deer,10250,early_holocene,1
+North America,Odocoileus,white-tailed / mule deer,9750,early_holocene,3
+North America,Odocoileus,white-tailed / mule deer,9250,early_holocene,1
+North America,Odocoileus,white-tailed / mule deer,8750,early_holocene,1
+North America,Odocoileus,white-tailed / mule deer,8250,early_holocene,1
+North America,Oreamnos,,14250,bolling_allerod,1
+North America,Ovibos,muskox,18250,late_glacial,1
+North America,Ovibos,muskox,14750,late_glacial,2
+North America,Ovibos,muskox,13250,bolling_allerod,1
+North America,Ovibos,muskox,10250,early_holocene,1
+North America,Ovis,sheep,16250,late_glacial,1
+North America,Panthera,lion,19250,late_glacial,2
+North America,Panthera,lion,18750,late_glacial,1
+North America,Panthera,lion,17250,late_glacial,1
+North America,Panthera,lion,15750,late_glacial,2
+North America,Panthera,lion,15250,late_glacial,2
+North America,Panthera,lion,14750,late_glacial,1
+North America,Panthera,lion,14250,bolling_allerod,2
+North America,Panthera,lion,13750,bolling_allerod,4
+North America,Panthera,lion,13250,bolling_allerod,6
+North America,Paramylodon,Harlan's ground sloth,14750,late_glacial,3
+North America,Paramylodon,Harlan's ground sloth,14250,bolling_allerod,6
+North America,Paramylodon,Harlan's ground sloth,13750,bolling_allerod,3
+North America,Platygonus,flat-headed peccary,17750,late_glacial,1
+North America,Platygonus,flat-headed peccary,14750,late_glacial,1
+North America,Platygonus,flat-headed peccary,14250,bolling_allerod,2
+North America,Platygonus,flat-headed peccary,13250,bolling_allerod,2
+North America,Platygonus,flat-headed peccary,12750,younger_dryas,2
+North America,Rangifer,reindeer / caribou,17750,late_glacial,1
+North America,Rangifer,reindeer / caribou,17250,late_glacial,1
+North America,Rangifer,reindeer / caribou,16750,late_glacial,3
+North America,Rangifer,reindeer / caribou,16250,late_glacial,1
+North America,Rangifer,reindeer / caribou,15750,late_glacial,2
+North America,Rangifer,reindeer / caribou,15250,late_glacial,8
+North America,Rangifer,reindeer / caribou,13250,bolling_allerod,4
+North America,Rangifer,reindeer / caribou,12750,younger_dryas,2
+North America,Rangifer,reindeer / caribou,12250,younger_dryas,1
+North America,Rangifer,reindeer / caribou,11250,early_holocene,1
+North America,Rangifer,reindeer / caribou,10250,early_holocene,1
+North America,Rangifer,reindeer / caribou,9750,early_holocene,1
+North America,Saiga,saiga antelope,15250,late_glacial,2
+North America,Saiga,saiga antelope,14750,late_glacial,3
+North America,Smilodon,sabre-toothed cat,19250,late_glacial,1
+North America,Smilodon,sabre-toothed cat,15750,late_glacial,1
+North America,Smilodon,sabre-toothed cat,15250,late_glacial,1
+North America,Smilodon,sabre-toothed cat,14750,late_glacial,8
+North America,Smilodon,sabre-toothed cat,14250,bolling_allerod,3
+North America,Smilodon,sabre-toothed cat,13750,bolling_allerod,10
+North America,Smilodon,sabre-toothed cat,13250,bolling_allerod,12
+North America,Taxidea,,13250,bolling_allerod,1
+North America,Ursus,bear,18750,late_glacial,2
+North America,Ursus,bear,18250,late_glacial,1
+North America,Ursus,bear,17750,late_glacial,1
+North America,Ursus,bear,16750,late_glacial,1
+North America,Ursus,bear,14750,late_glacial,3
+North America,Ursus,bear,14250,bolling_allerod,8
+North America,Ursus,bear,13750,bolling_allerod,11
+North America,Ursus,bear,13250,bolling_allerod,8
+North America,Ursus,bear,12750,younger_dryas,14
+North America,Ursus,bear,12250,younger_dryas,3
+North America,Ursus,bear,11750,younger_dryas,5
+North America,Ursus,bear,11250,early_holocene,3
+North America,Ursus,bear,10750,early_holocene,3
+North America,Ursus,bear,9750,early_holocene,1
+North America,Vulpes,fox,14250,bolling_allerod,2
+North America,Vulpes,fox,13750,bolling_allerod,1
+North America,Vulpes,fox,13250,bolling_allerod,1

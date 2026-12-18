@@ -1,0 +1,80 @@
+continent,genus,common_name,species_status,n_dates,youngest_median_BP,youngest_older_BP,youngest_younger_BP,youngest_period,youngest_fauna_id,dates_before_younger_dryas,dates_during_younger_dryas,dates_after_younger_dryas
+Asia,Alces,moose / European elk,extant,5,8100,8205,8040,early_holocene,F0011,1,0,4
+Asia,Bison,bison,extinct,5,10945,11165,10750,early_holocene,F0017,2,1,2
+Asia,Bos,aurochs / cattle,unknown,1,10950,11165,10800,early_holocene,F0019,0,0,1
+Asia,Canis,wolf / dog,extant,2,16925,17095,16655,late_glacial,F0021,2,0,0
+Asia,Capreolus,roe deer,extant,17,8105,8175,8020,early_holocene,F0038,0,3,14
+Asia,Cervus,red deer / elk (wapiti),extant,22,8010,8160,7955,early_holocene,F0060,2,2,18
+Asia,Coelodonta,woolly rhinoceros,extinct,23,14040,14130,13835,bolling_allerod,F0086,23,0,0
+Asia,Equus,horse,extant,11,8025,8165,7895,early_holocene,F0097,8,2,1
+Asia,Gulo,wolverine,extant,1,8805,8980,8640,early_holocene,F0098,0,0,1
+Asia,Mammuthus,mammoth,extinct,16,8510,8585,8430,early_holocene,F0115,12,1,3
+Asia,Megaloceros,giant deer,extinct,7,8105,8185,8030,early_holocene,F0124,2,0,5
+Asia,Ovibos,muskox,extant,13,15325,15580,15095,late_glacial,F0137,13,0,0
+Asia,Ovis,sheep,extant,2,13715,13980,13595,bolling_allerod,F0139,2,0,0
+Asia,Panthera,lion,extinct,3,14610,14960,14280,bolling_allerod,F0142,3,0,0
+Asia,Procapra,gazelle (Asian),extant,7,8480,8560,8415,early_holocene,F0149,0,0,7
+Asia,Rangifer,reindeer / caribou,extant,4,8250,8375,8045,early_holocene,F0153,3,0,1
+Asia,Saiga,saiga antelope,extant,2,17670,17985,17410,late_glacial,F0155,2,0,0
+Asia,Ursus,bear,extant,15,9385,11390,7805,early_holocene,F0170,12,0,3
+Asia,Vulpes,fox,extant,1,8110,8280,8035,early_holocene,F0171,0,0,1
+Europe,Alces,moose / European elk,extant,59,8005,8165,7875,early_holocene,F0274,21,7,31
+Europe,Bison,bison,extant,11,10430,10550,10295,early_holocene,F0285,9,1,1
+Europe,Bos,aurochs / cattle,extinct,36,8085,8165,7980,early_holocene,F0322,10,2,24
+Europe,Canis,wolf / dog,extant,12,13375,13730,13105,bolling_allerod,F0334,12,0,0
+Europe,Capra,goat / ibex,extant,24,8105,8175,8030,early_holocene,F0360,9,1,14
+Europe,Capreolus,roe deer,extant,18,8000,8155,7945,early_holocene,F0378,7,1,10
+Europe,Castor,beaver,extant,3,8275,8360,8200,early_holocene,F0381,0,2,1
+Europe,Cervus,red deer / elk (wapiti),extant,160,8000,8150,7950,early_holocene,F0551,83,11,66
+Europe,Coelodonta,woolly rhinoceros,extinct,6,15005,15150,14630,late_glacial,F0568,6,0,0
+Europe,Equus,horse,extant,124,8265,8345,8195,early_holocene,F0705,117,4,3
+Europe,Felis,wildcat,extant,3,8180,8315,8040,early_holocene,F0708,0,0,3
+Europe,Gulo,wolverine,extant,2,14575,14935,14245,bolling_allerod,F0710,2,0,0
+Europe,Lynx,,extant,2,10470,10635,10295,early_holocene,F0713,1,0,1
+Europe,Mammuthus,mammoth,extinct,40,11650,11850,11395,early_holocene,F0760,39,0,1
+Europe,Marmota,,unknown,1,19870,20315,19495,late_glacial,F0762,1,0,0
+Europe,Martes,,extant,2,8115,8285,8035,early_holocene,F0764,0,0,2
+Europe,Megaloceros,giant deer,extinct,17,11515,11730,11315,early_holocene,F0800,11,5,1
+Europe,Meles,,extant,1,14615,14940,14320,bolling_allerod,F0802,1,0,0
+Europe,Oreamnos,,extant,2,14360,14805,14130,bolling_allerod,F0804,2,0,0
+Europe,Ovibos,muskox,extant,12,12730,12815,12630,younger_dryas,F0816,11,1,0
+Europe,Ovis,sheep,extant,2,10085,10215,9915,early_holocene,F0818,0,0,2
+Europe,Panthera,lion,extinct,6,14455,14835,14185,bolling_allerod,F0830,6,0,0
+Europe,Praemegaceros,,extinct,2,11815,11955,11515,younger_dryas,F0832,1,1,0
+Europe,Rangifer,reindeer / caribou,extant,125,9810,10110,9595,early_holocene,F0968,103,15,7
+Europe,Rupicapra,,extant,3,8010,8155,7955,early_holocene,F0971,0,0,3
+Europe,Saiga,saiga antelope,extant,31,11270,11390,11215,early_holocene,F1003,28,1,2
+Europe,Sus,wild boar / pig,extant,26,8105,8175,8020,early_holocene,F1030,2,0,24
+Europe,Ursus,bear,extant,58,8870,9005,8665,early_holocene,F1090,34,6,18
+Europe,Vulpes,fox,extant,11,8255,8340,8070,early_holocene,F1101,9,0,2
+North America,Aenocyon,dire wolf,extinct,34,13080,13120,12940,bolling_allerod,F1323,34,0,0
+North America,Alces,moose / European elk,extant,7,9985,10160,9735,early_holocene,F1330,2,1,4
+North America,Arctodus,short-faced bear,extinct,11,12805,13015,12730,younger_dryas,F1341,10,1,0
+North America,Bison,bison,extinct,202,8100,8185,8035,early_holocene,F1576,85,83,34
+North America,Bootherium,helmeted muskox,extinct,8,12950,13065,12845,bolling_allerod,F1585,8,0,0
+North America,Camelops,western camel,extinct,32,12645,12700,12500,younger_dryas,F1617,31,1,0
+North America,Canis,wolf / dog,extant,33,10370,10490,10260,early_holocene,F1650,26,2,5
+North America,Castoroides,giant beaver,extinct,7,12640,12710,12500,younger_dryas,F1657,5,2,0
+North America,Cervalces,stag-moose,extinct,7,12745,12820,12720,younger_dryas,F1665,6,1,0
+North America,Cervus,red deer / elk (wapiti),extant,11,9590,9710,9510,early_holocene,F1676,6,4,1
+North America,Dasypus,armadillo,extinct,8,12925,13075,12775,bolling_allerod,F1684,8,0,0
+North America,Equus,horse,extinct,111,12615,12685,12495,younger_dryas,F1797,108,3,0
+North America,Euceratherium,,extinct,1,19705,19955,19475,late_glacial,F1798,1,0,0
+North America,Haringtonhippus,stilt-legged horse,extinct,5,15660,15790,15515,late_glacial,F1803,5,0,0
+North America,Mammut,mastodon,extinct,49,11575,11790,11360,early_holocene,F1853,38,10,1
+North America,Mammuthus,mammoth,extinct,134,8105,8170,8020,early_holocene,F1993,92,12,30
+North America,Marmota,,extant,5,11660,11805,11415,younger_dryas,F2001,0,5,0
+North America,Megalonyx,Jefferson's ground sloth,extinct,13,12805,12890,12760,younger_dryas,F2014,12,1,0
+North America,Odocoileus,white-tailed / mule deer,extant,18,8285,8360,8200,early_holocene,F2032,6,5,7
+North America,Oreamnos,,extant,1,14110,14290,14050,bolling_allerod,F2033,1,0,0
+North America,Ovibos,muskox,unknown,5,10455,10640,10275,early_holocene,F2038,4,0,1
+North America,Ovis,sheep,extant,1,16395,16660,16145,late_glacial,F2039,1,0,0
+North America,Panthera,lion,extinct,21,13095,13155,13005,bolling_allerod,F2064,21,0,0
+North America,Paramylodon,Harlan's ground sloth,extinct,12,13805,14000,13655,bolling_allerod,F2076,12,0,0
+North America,Platygonus,flat-headed peccary,extinct,8,12730,12760,12675,younger_dryas,F2084,7,1,0
+North America,Rangifer,reindeer / caribou,extant,26,9705,9890,9560,early_holocene,F2110,22,1,3
+North America,Saiga,saiga antelope,extant,5,14525,15015,14105,bolling_allerod,F2115,5,0,0
+North America,Smilodon,sabre-toothed cat,extinct,36,13020,13090,12915,bolling_allerod,F2152,36,0,0
+North America,Taxidea,,extant,1,13180,13295,13105,bolling_allerod,F2153,1,0,0
+North America,Ursus,bear,extant,64,9605,9815,9510,early_holocene,F2224,37,18,9
+North America,Vulpes,fox,extant,4,13475,13575,13360,bolling_allerod,F2228,4,0,0

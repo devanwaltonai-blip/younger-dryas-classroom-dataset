@@ -1,0 +1,42 @@
+{
+ "file": "people/paleoindian_point_groups.csv",
+ "title": "Point style groups and their approximate ages",
+ "description": "A lookup for paleoindian_points.csv. Read the ages as a teaching approximation.",
+ "rows": 7,
+ "sources": [
+  "HU38"
+ ],
+ "notes": "The age ranges are rounded from the general archaeological literature, not taken from the point database, and specialists disagree by centuries. Very few of these styles have been found with datable material in the Southeast. The middle groups overlap in time.",
+ "columns": [
+  {
+   "name": "point_group",
+   "description": "Group used in paleoindian_points.csv",
+   "unit": ""
+  },
+  {
+   "name": "label",
+   "description": "Plain name",
+   "unit": ""
+  },
+  {
+   "name": "sequence_order",
+   "description": "Rough order in time: 1 oldest",
+   "unit": ""
+  },
+  {
+   "name": "usual_age_calBP",
+   "description": "Approximate age range usually given for the style in the Southeast",
+   "unit": "cal BP"
+  },
+  {
+   "name": "relation_to_younger_dryas",
+   "description": "Where that falls relative to the Younger Dryas (12,850-11,650)",
+   "unit": ""
+  },
+  {
+   "name": "n_points",
+   "description": "Points in this group",
+   "unit": "count"
+  }
+ ]
+}

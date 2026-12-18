@@ -1,0 +1,132 @@
+{
+ "file": "dossiers/shubayqa_by_phase.csv",
+ "title": "Shubayqa: tool use summarised per period",
+ "description": "One row per site and cultural period: how the studied tools were used and how hard the worked materials were.",
+ "rows": 8,
+ "sources": [
+  "HU29"
+ ],
+ "notes": "Percentages leave out tools whose use could not be worked out. Periods with few tools (Final Natufian, MPPNA) give shaky percentages. The tools were chosen by the analyst, so differences between periods can reflect what was picked for study as well as what people did.",
+ "columns": [
+  {
+   "name": "site",
+   "description": "Shubayqa 1 or Shubayqa 6",
+   "unit": ""
+  },
+  {
+   "name": "culture",
+   "description": "Cultural period as written (see shubayqa_tool_use.csv)",
+   "unit": ""
+  },
+  {
+   "name": "culture_order",
+   "description": "1 (oldest) to 7 (youngest), from the period names; blank for Mixed. The files give no dates",
+   "unit": ""
+  },
+  {
+   "name": "n_tools",
+   "description": "Tools studied from this period",
+   "unit": "count"
+  },
+  {
+   "name": "n_use_worked_out",
+   "description": "Tools whose motion of use could be worked out (leaves out 'undetermined' and 'unused'). The five percentages that follow are shares of this number",
+   "unit": "count"
+  },
+  {
+   "name": "cutting_pct",
+   "description": "Used with a cutting or sawing motion (longitudinal)",
+   "unit": "percent"
+  },
+  {
+   "name": "scraping_pct",
+   "description": "Used with a scraping motion (transversal)",
+   "unit": "percent"
+  },
+  {
+   "name": "drilling_pct",
+   "description": "Used for drilling or boring (rotational)",
+   "unit": "percent"
+  },
+  {
+   "name": "projectile_pct",
+   "description": "Used as weapon tips (projectile)",
+   "unit": "percent"
+  },
+  {
+   "name": "other_motion_pct",
+   "description": "Piercing, whittling or several motions",
+   "unit": "percent"
+  },
+  {
+   "name": "n_undetermined",
+   "description": "Tools whose use could not be worked out",
+   "unit": "count"
+  },
+  {
+   "name": "n_unused",
+   "description": "Tools with no traces of use",
+   "unit": "count"
+  },
+  {
+   "name": "n_hardness_worked_out",
+   "description": "Tools where the hardness of the worked material could be judged. The four percentages that follow are shares of this number",
+   "unit": "count"
+  },
+  {
+   "name": "soft_pct",
+   "description": "Worked a soft material",
+   "unit": "percent"
+  },
+  {
+   "name": "soft_medium_pct",
+   "description": "Worked a soft-to-medium material",
+   "unit": "percent"
+  },
+  {
+   "name": "medium_pct",
+   "description": "Worked a medium-hard material",
+   "unit": "percent"
+  },
+  {
+   "name": "hard_pct",
+   "description": "Worked a hard material",
+   "unit": "percent"
+  },
+  {
+   "name": "n_plant_gloss",
+   "description": "Tools with plant-cutting gloss",
+   "unit": "count"
+  },
+  {
+   "name": "n_checked_for_gloss",
+   "description": "Tools for which gloss was recorded yes or no",
+   "unit": "count"
+  },
+  {
+   "name": "n_sickles",
+   "description": "Tools the archaeologists classed as sickle pieces",
+   "unit": "count"
+  },
+  {
+   "name": "n_borers",
+   "description": "Tools classed as borers",
+   "unit": "count"
+  },
+  {
+   "name": "n_lunates",
+   "description": "Crescent-shaped microliths (lunates, including Helwan lunates)",
+   "unit": "count"
+  },
+  {
+   "name": "n_el_khiam_points",
+   "description": "El-Khiam points (small notched arrowheads)",
+   "unit": "count"
+  },
+  {
+   "name": "most_common_tool_type",
+   "description": "The most frequent tool type in the sample",
+   "unit": ""
+  }
+ ]
+}

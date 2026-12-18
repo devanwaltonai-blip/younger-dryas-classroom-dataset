@@ -1,0 +1,170 @@
+sample_id,site_code,site_name,arctic_area,lat,lon,region_id,sediment,age_calBP,age_basis,period,mammoth,horse,woolly_rhinoceros,bison,reindeer,hare,wolf,vole,n_animals_detected
+tm6_17,ZL,"Zagoskin Lake, Alaska, USA",North America,63.471,-162.053,BERINGIA,lake sediment,18181,worked out from dated levels above and below,late_glacial,0,0,0,0,0,0,0,0,0
+ar3_23,RS,"Ross Mine, Yukon, Canada",North America,63.69,-138.58,BERINGIA,permafrost,15343,"radiocarbon date on this sample, calibrated",late_glacial,0,1,0,0,0,1,0,0,2
+ar3_28,RS,"Ross Mine, Yukon, Canada",North America,63.69,-138.58,BERINGIA,permafrost,15343,"radiocarbon date on this sample, calibrated",late_glacial,0,1,0,0,0,0,0,0,1
+tm6_16,ZL,"Zagoskin Lake, Alaska, USA",North America,63.471,-162.053,BERINGIA,lake sediment,14071,worked out from dated levels above and below,bolling_allerod,0,0,0,0,0,0,0,0,0
+ar6_15,TH,"Tuluaq Hill, Alaska, USA",North America,68.193,-162.58,BERINGIA,permafrost,13094,"radiocarbon date on this sample, calibrated",bolling_allerod,0,0,0,0,0,0,0,0,0
+ar6_17,TH,"Tuluaq Hill, Alaska, USA",North America,68.193,-162.58,BERINGIA,permafrost,13083,"radiocarbon date on this sample, calibrated",bolling_allerod,0,0,0,0,0,0,0,0,0
+ar6_14,TH,"Tuluaq Hill, Alaska, USA",North America,68.193,-162.58,BERINGIA,permafrost,13034,"radiocarbon date on this sample, calibrated",bolling_allerod,0,0,0,0,0,0,0,0,0
+ar6_13,TH,"Tuluaq Hill, Alaska, USA",North America,68.193,-162.58,BERINGIA,permafrost,13010,"radiocarbon date on this sample, calibrated",bolling_allerod,0,0,0,0,0,0,0,0,0
+ar3_14,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,12776,"radiocarbon date on this sample, calibrated",younger_dryas,0,1,0,0,0,0,0,0,1
+ar3_6,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,12703,"radiocarbon date on this sample, calibrated",younger_dryas,0,0,0,1,0,1,1,1,4
+ar3_18,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,12634,"radiocarbon date on this sample, calibrated",younger_dryas,1,0,0,0,0,0,0,1,2
+ar3_10,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,12529,other,younger_dryas,1,1,0,0,0,0,0,0,2
+ar3_13,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,12529,other,younger_dryas,1,1,0,0,1,1,0,1,5
+ar3_15,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,12529,other,younger_dryas,0,0,0,0,0,0,0,0,0
+ar3_17,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,12529,other,younger_dryas,1,1,0,0,0,1,1,0,4
+ar3_7,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,12529,other,younger_dryas,1,1,0,0,0,1,0,1,4
+ar3_9,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,12529,other,younger_dryas,1,1,0,0,0,1,0,1,4
+ar3_5,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,12355,"radiocarbon date on this sample, calibrated",younger_dryas,0,0,0,0,0,1,0,1,2
+ar3_11,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,12334,"radiocarbon date on this sample, calibrated",younger_dryas,1,0,0,0,0,0,0,0,1
+ar2_18,SV2,"Stevens Village 2, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,11712,"radiocarbon date on this sample, calibrated",younger_dryas,1,1,0,0,0,0,0,0,2
+ar3_25,SV1,"Stevens Village 1, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,11598,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,1,0,1
+tm9_13,SV2,"Stevens Village 2, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,11383,"radiocarbon date on this sample, calibrated",early_holocene,0,1,0,0,0,0,0,1,2
+cr9_11,SV1,"Stevens Village 1, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,11344,worked out from dated levels above and below,early_holocene,0,0,0,0,1,0,1,0,2
+ar5_21,SV1,"Stevens Village 1, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,11162,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+ar5_22,SV1,"Stevens Village 1, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,11095,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+ar5_29,SV1,"Stevens Village 1, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,11095,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,1,1
+ar2_17,SV2,"Stevens Village 2, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,11031,"radiocarbon date on this sample, calibrated",early_holocene,1,1,0,0,0,1,0,1,4
+ar2_14,SV2,"Stevens Village 2, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,10987,"radiocarbon date on this sample, calibrated",early_holocene,1,1,0,0,0,1,0,1,4
+ar2_15,SV2,"Stevens Village 2, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,10981,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+tm9_15,SV2,"Stevens Village 2, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,10864,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+ar3_4,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,10600,luminescence date (time since the sand last saw light),early_holocene,0,0,0,0,1,0,0,1,2
+cr9_24,RS,"Ross Mine, Yukon, Canada",North America,63.69,-138.58,BERINGIA,permafrost,9505,worked out from dated levels above and below,early_holocene,0,0,0,0,0,1,1,1,3
+ar3_29,RS,"Ross Mine, Yukon, Canada",North America,63.69,-138.58,BERINGIA,permafrost,9462,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,1,1
+ar3_30,RS,"Ross Mine, Yukon, Canada",North America,63.69,-138.58,BERINGIA,permafrost,9365,worked out from dated levels above and below,early_holocene,1,0,0,0,0,1,0,1,3
+cr9_25,RS,"Ross Mine, Yukon, Canada",North America,63.69,-138.58,BERINGIA,permafrost,9310,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,1,1
+ar6_21,RBS,"Richard's Blade Site, Alaska, USA",North America,68.353,-158.887,BERINGIA,permafrost,9080,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+ar6_20,RBS,"Richard's Blade Site, Alaska, USA",North America,68.353,-158.887,BERINGIA,permafrost,9071,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+ar3_31,RS,"Ross Mine, Yukon, Canada",North America,63.69,-138.58,BERINGIA,permafrost,8889,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,1,1
+ar5_23,SV1,"Stevens Village 1, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,8607,worked out from dated levels above and below,early_holocene,1,1,0,1,1,1,0,1,6
+ar4_6,RS,"Ross Mine, Yukon, Canada",North America,63.69,-138.58,BERINGIA,permafrost,8392,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,1,1
+ar3_12,PS,"Purgatory Site, Alaska, USA",North America,66.233,-148.267,BERINGIA,permafrost,8373,luminescence date (time since the sand last saw light),early_holocene,0,1,0,0,0,0,0,1,2
+tm6_15,ZL,"Zagoskin Lake, Alaska, USA",North America,63.471,-162.053,BERINGIA,lake sediment,8174,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+ar3_26,SV1,"Stevens Village 1, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,8166,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+ar4_7,RS,"Ross Mine, Yukon, Canada",North America,63.69,-138.58,BERINGIA,permafrost,7995,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr4_10,SV1,"Stevens Village 1, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,7947,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+tm9_14,SV2,"Stevens Village 2, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,7922,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+cr4_1,SV2,"Stevens Village 2, Alaska, USA",North America,65.983,-148.95,BERINGIA,permafrost,7903,"radiocarbon date on this sample, calibrated",early_holocene,0,1,0,0,0,1,0,1,3
+cr9_63,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,19465,worked out from dated levels above and below,late_glacial,0,0,0,0,0,0,0,0,0
+cr9_62,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,18767,worked out from dated levels above and below,late_glacial,0,0,0,0,0,0,0,0,0
+cr9_61,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,17841,worked out from dated levels above and below,late_glacial,0,0,0,0,0,0,0,0,0
+cr9_60,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,17281,worked out from dated levels above and below,late_glacial,0,0,0,0,0,0,1,0,1
+cr9_59,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,16761,worked out from dated levels above and below,late_glacial,0,0,0,0,0,0,1,0,1
+cr9_58,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,15394,worked out from dated levels above and below,late_glacial,0,0,0,0,0,0,0,0,0
+cr9_57,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,14754,worked out from dated levels above and below,late_glacial,0,0,0,0,0,0,0,0,0
+cr9_56,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,13699,worked out from dated levels above and below,bolling_allerod,0,0,0,0,0,0,0,0,0
+cr8_12,06D1,"Dovre 2006, Norway",North Atlantic,62.383,9.674,,lake sediment,12471,worked out from dated levels above and below,younger_dryas,0,0,0,0,1,0,1,0,2
+cr9_55,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,11459,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+ar6_31,LI,"Lake Iversen, Greenland",North Atlantic,64.398,-50.201,,lake sediment,10425,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+ar6_30,LI,"Lake Iversen, Greenland",North Atlantic,64.398,-50.201,,lake sediment,10190,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr7_20,K608,"Kan608m, Greenland",North Atlantic,64.602,-50.501,,lake sediment,9940,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr9_54,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,9504,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr1_12,K608,"Kan608m, Greenland",North Atlantic,64.602,-50.501,,lake sediment,9361,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+ar6_29,LI,"Lake Iversen, Greenland",North Atlantic,64.398,-50.201,,lake sediment,9225,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr8_11,06D1,"Dovre 2006, Norway",North Atlantic,62.383,9.674,,lake sediment,8942,worked out from dated levels above and below,early_holocene,1,1,0,0,0,0,1,0,3
+cr7_19,K608,"Kan608m, Greenland",North Atlantic,64.602,-50.501,,lake sediment,8912,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr9_53,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,8874,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr1_11,K608,"Kan608m, Greenland",North Atlantic,64.602,-50.501,,lake sediment,8611,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr1_14,LC,"Lake Comarum, Greenland",North Atlantic,61.14,-45.535,,lake sediment,8466,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr9_52,ANL,"Endlettvatnet, Andya, Norway",North Atlantic,69.254,16.06,,lake sediment,8387,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr7_31,LS,"Lake Smaragd, Greenland",North Atlantic,65.683,-37.917,,lake sediment,8004,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr7_30,LS,"Lake Smaragd, Greenland",North Atlantic,65.683,-37.917,,lake sediment,7877,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr7_18,K608,"Kan608m, Greenland",North Atlantic,64.602,-50.501,,lake sediment,7848,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr1_17,LC,"Lake Comarum, Greenland",North Atlantic,61.14,-45.535,,lake sediment,7649,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr7_29,LS,"Lake Smaragd, Greenland",North Atlantic,65.683,-37.917,,lake sediment,7463,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+ar6_28,LI,"Lake Iversen, Greenland",North Atlantic,64.398,-50.201,,lake sediment,7311,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr8_10,06D1,"Dovre 2006, Norway",North Atlantic,62.383,9.674,,lake sediment,7056,worked out from dated levels above and below,early_holocene,0,0,0,0,0,1,1,1,3
+cr1_13,LC,"Lake Comarum, Greenland",North Atlantic,61.14,-45.535,,lake sediment,6982,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr7_17,K608,"Kan608m, Greenland",North Atlantic,64.602,-50.501,,lake sediment,6936,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr1_25,LS,"Lake Smaragd, Greenland",North Atlantic,65.683,-37.917,,lake sediment,6876,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr1_10,K608,"Kan608m, Greenland",North Atlantic,64.602,-50.501,,lake sediment,6579,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+ar5_20,MR6,"Maine River P6, Chukotka, Russia",Northeast Siberia,64.283,171.25,,permafrost,19067,"radiocarbon date on this sample, calibrated",late_glacial,1,1,1,0,0,1,0,1,5
+ar2_13,AC,"Anadyr Coast, Chukotka, Russia",Northeast Siberia,64.735,177.307,,permafrost,16910,"radiocarbon date on this sample, calibrated",late_glacial,0,0,0,0,0,0,0,0,0
+cr2_17,BK1,"Buor Kaya 1, Yana Bay, Russia",Northeast Siberia,71.906,132.786,,lake sediment,15332,"radiocarbon date on this sample, calibrated",late_glacial,1,0,0,0,0,0,0,0,1
+tm9_2,BK1,"Buor Kaya 1, Yana Bay, Russia",Northeast Siberia,71.906,132.786,,lake sediment,15332,"radiocarbon date on this sample, calibrated",late_glacial,1,0,0,0,1,1,0,1,4
+cr5_10,KK,"Konkovaya, Kolyma, Russia",Northeast Siberia,69.383,158.467,,permafrost,12326,"radiocarbon date on this sample, calibrated",younger_dryas,1,0,0,0,1,0,1,0,3
+cr5_13,KK,"Konkovaya, Kolyma, Russia",Northeast Siberia,69.383,158.467,,permafrost,12326,"radiocarbon date on this sample, calibrated",younger_dryas,1,1,0,1,1,1,1,1,7
+cr5_17,KK,"Konkovaya, Kolyma, Russia",Northeast Siberia,69.383,158.467,,permafrost,12326,"radiocarbon date on this sample, calibrated",younger_dryas,1,1,0,0,0,1,0,1,4
+cr5_3,KK,"Konkovaya, Kolyma, Russia",Northeast Siberia,69.383,158.467,,permafrost,12326,"radiocarbon date on this sample, calibrated",younger_dryas,0,1,0,0,0,0,0,0,1
+cr5_6,KK,"Konkovaya, Kolyma, Russia",Northeast Siberia,69.383,158.467,,permafrost,12326,"radiocarbon date on this sample, calibrated",younger_dryas,0,1,0,0,1,0,1,0,3
+cr5_9,KK,"Konkovaya, Kolyma, Russia",Northeast Siberia,69.383,158.467,,permafrost,12326,"radiocarbon date on this sample, calibrated",younger_dryas,1,1,0,0,1,1,0,1,5
+cr2_22,BK2,"Buor Kaya 2, Yana Bay, Russia",Northeast Siberia,72.003,132.834,,lake sediment,11157,"radiocarbon date on this sample, calibrated",early_holocene,1,1,0,0,1,1,0,1,5
+tm9_5,BK2,"Buor Kaya 2, Yana Bay, Russia",Northeast Siberia,72.003,132.834,,lake sediment,11157,"radiocarbon date on this sample, calibrated",early_holocene,1,1,0,0,0,1,0,1,4
+cr2_14,BK1,"Buor Kaya 1, Yana Bay, Russia",Northeast Siberia,71.906,132.786,,lake sediment,11012,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,1,0,1,2
+cr2_23,BK2,"Buor Kaya 2, Yana Bay, Russia",Northeast Siberia,72.003,132.834,,lake sediment,10550,"radiocarbon date on this sample, calibrated",early_holocene,1,1,0,0,0,1,0,1,4
+tm9_6,BK2,"Buor Kaya 2, Yana Bay, Russia",Northeast Siberia,72.003,132.834,,lake sediment,10550,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,1,0,1,2
+ar4_2,BK1,"Buor Kaya 1, Yana Bay, Russia",Northeast Siberia,71.906,132.786,,lake sediment,10518,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+tm9_1,BK1,"Buor Kaya 1, Yana Bay, Russia",Northeast Siberia,71.906,132.786,,lake sediment,10518,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+cr9_10,DO,"Dolgoe Ozero, Lena River, Russia",Northeast Siberia,71.867,127.067,,lake sediment,10384,worked out from dated levels above and below,early_holocene,1,0,0,1,0,1,1,1,5
+tm9_12,AC,"Anadyr Coast, Chukotka, Russia",Northeast Siberia,64.735,177.307,,permafrost,10354,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+ar2_12,AC,"Anadyr Coast, Chukotka, Russia",Northeast Siberia,64.735,177.307,,permafrost,10269,"radiocarbon date on this sample, calibrated",early_holocene,1,0,0,0,0,0,0,0,1
+cr8_34,PP,"Pleistocene Park, Kolyma, Russia",Northeast Siberia,68.499,162.407,,permafrost,9914,worked out from dated levels above and below,early_holocene,1,1,0,0,1,1,1,1,6
+cr8_33,PP,"Pleistocene Park, Kolyma, Russia",Northeast Siberia,68.499,162.407,,permafrost,9821,worked out from dated levels above and below,early_holocene,1,1,1,0,1,1,1,1,7
+cr8_31,PP,"Pleistocene Park, Kolyma, Russia",Northeast Siberia,68.499,162.407,,permafrost,9720,worked out from dated levels above and below,early_holocene,1,1,0,0,1,1,0,1,5
+cr8_30,PP,"Pleistocene Park, Kolyma, Russia",Northeast Siberia,68.499,162.407,,permafrost,9626,worked out from dated levels above and below,early_holocene,1,1,0,0,1,1,0,1,5
+cr8_29,PP,"Pleistocene Park, Kolyma, Russia",Northeast Siberia,68.499,162.407,,permafrost,9510,worked out from dated levels above and below,early_holocene,0,1,0,0,1,1,0,1,4
+cr9_9,DO,"Dolgoe Ozero, Lena River, Russia",Northeast Siberia,71.867,127.067,,lake sediment,9422,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,1,0,1
+cr2_15,BK1,"Buor Kaya 1, Yana Bay, Russia",Northeast Siberia,71.906,132.786,,lake sediment,8812,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,1,0,0,1
+cr9_3,DO,"Dolgoe Ozero, Lena River, Russia",Northeast Siberia,71.867,127.067,,lake sediment,8474,worked out from dated levels above and below,early_holocene,0,0,0,0,1,0,0,0,1
+cr2_20,BK2,"Buor Kaya 2, Yana Bay, Russia",Northeast Siberia,72.003,132.834,,lake sediment,8146,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,1,0,0,1
+tm9_4,BK2,"Buor Kaya 2, Yana Bay, Russia",Northeast Siberia,72.003,132.834,,lake sediment,8146,"radiocarbon date on this sample, calibrated",early_holocene,1,1,0,0,0,1,0,1,4
+tm7_6,AC,"Anadyr Coast, Chukotka, Russia",Northeast Siberia,64.735,177.307,,permafrost,8055,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+cr2_13,BK1,"Buor Kaya 1, Yana Bay, Russia",Northeast Siberia,71.906,132.786,,lake sediment,7882,"radiocarbon date on this sample, calibrated",early_holocene,0,1,0,0,0,0,0,0,1
+cr9_2,DO,"Dolgoe Ozero, Lena River, Russia",Northeast Siberia,71.867,127.067,,lake sediment,7812,worked out from dated levels above and below,early_holocene,1,0,0,1,0,0,1,0,3
+tm9_9,BK3,"Buor Kaya 3, Yana Bay, Rusia",Northeast Siberia,71.906,132.785,,lake sediment,7665,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,1,1
+cr2_27,BK3,"Buor Kaya 3, Yana Bay, Rusia",Northeast Siberia,71.906,132.785,,lake sediment,7564,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+tm9_7,BK3,"Buor Kaya 3, Yana Bay, Rusia",Northeast Siberia,71.906,132.785,,lake sediment,7564,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+cr8_28,PP,"Pleistocene Park, Kolyma, Russia",Northeast Siberia,68.499,162.407,,permafrost,7527,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+cr9_8,DO,"Dolgoe Ozero, Lena River, Russia",Northeast Siberia,71.867,127.067,,lake sediment,7343,worked out from dated levels above and below,early_holocene,0,0,0,1,0,0,1,0,2
+cr2_26,BK3,"Buor Kaya 3, Yana Bay, Rusia",Northeast Siberia,71.906,132.785,,lake sediment,7323,"radiocarbon date on this sample, calibrated",early_holocene,1,0,0,0,0,0,0,0,1
+cr9_7,DO,"Dolgoe Ozero, Lena River, Russia",Northeast Siberia,71.867,127.067,,lake sediment,6872,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,1,0,1
+ar2_11,BK3,"Buor Kaya 3, Yana Bay, Rusia",Northeast Siberia,71.906,132.785,,lake sediment,6740,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+cr2_25,BK3,"Buor Kaya 3, Yana Bay, Rusia",Northeast Siberia,71.906,132.785,,lake sediment,6740,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+cr3_1,YUB,"Yuribei River, Yugra, NW Russia",Northwest and central Siberia,60.601,71.926,,permafrost,19579,worked out from dated levels above and below,late_glacial,1,1,0,0,0,1,0,1,4
+tm1_1,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,18731,worked out from dated levels above and below,late_glacial,1,1,0,0,0,0,0,0,2
+tm4_11,BBS5,"Bol'shaya Balaknya, site 5, Taimyr Peninsula, Russia",Northwest and central Siberia,73.653,102.121,,permafrost,18447,"radiocarbon date on this sample, calibrated",late_glacial,1,0,0,0,0,0,0,0,1
+cr3_2,YUB,"Yuribei River, Yugra, NW Russia",Northwest and central Siberia,60.601,71.926,,permafrost,18402,worked out from dated levels above and below,late_glacial,0,0,0,0,0,0,0,0,0
+tm1_2,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,17805,worked out from dated levels above and below,late_glacial,0,1,0,0,1,1,0,0,3
+tm4_14,BBR10,"Bol'shaya Balaknya River, site 10, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.108,,permafrost,17543,"radiocarbon date on this sample, calibrated",late_glacial,0,0,0,0,0,1,0,0,1
+tm1_3,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,17280,worked out from dated levels above and below,late_glacial,0,1,0,0,0,1,0,0,2
+tm1_4,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,16869,worked out from dated levels above and below,late_glacial,0,1,0,0,0,0,0,0,1
+tm1_5,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,16610,worked out from dated levels above and below,late_glacial,0,0,0,0,0,1,0,0,1
+tm2_1,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,16610,worked out from dated levels above and below,late_glacial,0,1,0,0,1,1,0,1,4
+tm2_2,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,16532,worked out from dated levels above and below,late_glacial,1,1,0,0,1,1,0,1,5
+tm2_3,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,16532,worked out from dated levels above and below,late_glacial,0,1,0,0,1,1,0,1,4
+tm1_6,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,16279,worked out from dated levels above and below,late_glacial,0,0,0,0,0,0,0,0,0
+tm3_1,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,15771,worked out from dated levels above and below,late_glacial,1,1,0,0,0,1,0,1,4
+cr1_4,LT,"Lake Tvyordoe, Bolshevik Island, Kara Sea, Russia",Northwest and central Siberia,79.245,101.815,,lake sediment,15649,worked out from dated levels above and below,late_glacial,0,0,0,0,0,0,0,0,0
+cr3_3,YUB,"Yuribei River, Yugra, NW Russia",Northwest and central Siberia,60.601,71.926,,permafrost,15562,worked out from dated levels above and below,late_glacial,1,0,1,0,0,1,0,1,4
+tm3_2,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,14831,worked out from dated levels above and below,late_glacial,1,0,0,0,0,1,0,1,3
+cr3_4,YUB,"Yuribei River, Yugra, NW Russia",Northwest and central Siberia,60.601,71.926,,permafrost,14168,worked out from dated levels above and below,bolling_allerod,1,0,0,0,1,1,0,1,4
+tm1_7,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,14167,worked out from dated levels above and below,bolling_allerod,0,0,0,0,1,0,0,0,1
+tm3_3,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,14167,worked out from dated levels above and below,bolling_allerod,0,0,0,0,1,1,0,0,2
+ar1_10,FI,"Lake Taimyr, Federov Island, Taimyr Peninsula, Russia",Northwest and central Siberia,74.623,100.828,,permafrost,13350,"radiocarbon date on this sample, calibrated",bolling_allerod,0,1,0,0,0,1,0,0,2
+tm6_6,FI,"Lake Taimyr, Federov Island, Taimyr Peninsula, Russia",Northwest and central Siberia,74.623,100.828,,permafrost,12800,"radiocarbon date on this sample, calibrated",younger_dryas,0,1,0,0,0,1,0,0,2
+ar1_7,FI,"Lake Taimyr, Federov Island, Taimyr Peninsula, Russia",Northwest and central Siberia,74.623,100.828,,permafrost,12798,"radiocarbon date on this sample, calibrated",younger_dryas,0,0,0,0,0,0,0,0,0
+ar1_6,FI,"Lake Taimyr, Federov Island, Taimyr Peninsula, Russia",Northwest and central Siberia,74.623,100.828,,permafrost,12604,"radiocarbon date on this sample, calibrated",younger_dryas,1,1,0,0,0,1,0,1,4
+ar1_9,FI,"Lake Taimyr, Federov Island, Taimyr Peninsula, Russia",Northwest and central Siberia,74.623,100.828,,permafrost,12560,"radiocarbon date on this sample, calibrated",younger_dryas,0,0,0,0,0,0,0,0,0
+tm6_7,FI,"Lake Taimyr, Federov Island, Taimyr Peninsula, Russia",Northwest and central Siberia,74.623,100.828,,permafrost,12341,"radiocarbon date on this sample, calibrated",younger_dryas,0,1,0,0,0,1,0,0,2
+cr3_5,YUB,"Yuribei River, Yugra, NW Russia",Northwest and central Siberia,60.601,71.926,,permafrost,12175,worked out from dated levels above and below,younger_dryas,1,1,1,0,0,1,0,0,4
+cr1_3,LT,"Lake Tvyordoe, Bolshevik Island, Kara Sea, Russia",Northwest and central Siberia,79.245,101.815,,lake sediment,11846,worked out from dated levels above and below,younger_dryas,0,0,0,0,0,0,0,0,0
+cr1_2,LT,"Lake Tvyordoe, Bolshevik Island, Kara Sea, Russia",Northwest and central Siberia,79.245,101.815,,lake sediment,10934,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+tm3_4,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,10545,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+tm3_5,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,10545,worked out from dated levels above and below,early_holocene,1,0,0,0,0,1,0,1,3
+cr1_1,LT,"Lake Tvyordoe, Bolshevik Island, Kara Sea, Russia",Northwest and central Siberia,79.245,101.815,,lake sediment,9953,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+ar1_5,BBR1,"Bol'shaya Balaknya River, site 1, Taimyr Peninsula, Russia",Northwest and central Siberia,72.54,100.431,,permafrost,9648,"radiocarbon date on this sample, calibrated",early_holocene,1,0,0,0,1,1,1,0,4
+tm8_2,BBR1,"Bol'shaya Balaknya River, site 1, Taimyr Peninsula, Russia",Northwest and central Siberia,72.54,100.431,,permafrost,9138,"radiocarbon date on this sample, calibrated",early_holocene,0,1,0,0,0,1,0,1,3
+cr1_31,LT,"Lake Tvyordoe, Bolshevik Island, Kara Sea, Russia",Northwest and central Siberia,79.245,101.815,,lake sediment,8630,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+tm2_4,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,8553,worked out from dated levels above and below,early_holocene,0,0,0,0,0,1,0,0,1
+tm2_5,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,8553,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+tm4_1,BBR7,"Bol'shaya Balaknya River, site 7, Taimyr Peninsula, Russia",Northwest and central Siberia,73.517,101.009,,permafrost,7920,worked out from dated levels above and below,early_holocene,0,1,0,0,1,1,0,1,4
+tm4_3,BBR7,"Bol'shaya Balaknya River, site 7, Taimyr Peninsula, Russia",Northwest and central Siberia,73.517,101.009,,permafrost,7812,worked out from dated levels above and below,early_holocene,1,1,0,0,1,1,0,1,5
+tm4_4,BBR7,"Bol'shaya Balaknya River, site 7, Taimyr Peninsula, Russia",Northwest and central Siberia,73.517,101.009,,permafrost,7779,worked out from dated levels above and below,early_holocene,1,1,0,0,1,1,0,1,5
+tm4_5,BBR7,"Bol'shaya Balaknya River, site 7, Taimyr Peninsula, Russia",Northwest and central Siberia,73.517,101.009,,permafrost,7658,worked out from dated levels above and below,early_holocene,0,1,0,0,1,1,0,1,4
+tm4_6,BBR7,"Bol'shaya Balaknya River, site 7, Taimyr Peninsula, Russia",Northwest and central Siberia,73.517,101.009,,permafrost,7511,worked out from dated levels above and below,early_holocene,0,1,0,0,1,1,0,1,4
+tm4_7,BBR7,"Bol'shaya Balaknya River, site 7, Taimyr Peninsula, Russia",Northwest and central Siberia,73.517,101.009,,permafrost,7390,worked out from dated levels above and below,early_holocene,0,1,0,0,1,1,0,1,4
+tm2_6,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,7210,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+tm2_7,BBR9,"Bol'shaya Balaknya River, site 9, Taimyr Peninsula, Russia",Northwest and central Siberia,73.648,102.018,,permafrost,7210,worked out from dated levels above and below,early_holocene,0,0,0,0,0,0,0,0,0
+tm6_9,TLH1,"Lake Taimyr, Taimyr Peninsula, Russia",Northwest and central Siberia,74.641,100.731,,permafrost,7072,"radiocarbon date on this sample, calibrated",early_holocene,0,0,0,0,0,0,0,0,0
+tm6_8,KS1,"Khatanga site 1, Taimyr Peninsula, Russia",Northwest and central Siberia,72.097,102.328,,permafrost,6580,worked out from dated levels above and below,early_holocene,1,1,0,0,1,1,0,1,5

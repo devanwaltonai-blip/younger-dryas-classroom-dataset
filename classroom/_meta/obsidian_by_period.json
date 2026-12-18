@@ -1,0 +1,92 @@
+{
+ "file": "dossiers/obsidian_by_period.csv",
+ "title": "Obsidian exchange summarised by period",
+ "description": "How many sites received obsidian in each period, and how far it travelled. Shows the exchange network growing from a handful of sites before farming to dozens after.",
+ "rows": 11,
+ "sources": [
+  "HU35"
+ ],
+ "notes": "Built from obsidian_links.csv; distances use the nearer volcano where two cannot be told apart. More sites in later periods partly reflects more digging of later sites. The earliest periods rest on very few sites: read n_sites before trusting a median.",
+ "columns": [
+  {
+   "name": "aspro_period",
+   "description": "ASPRO period number as written in the database",
+   "unit": ""
+  },
+  {
+   "name": "aspro_label_levant",
+   "description": "Name of the period in the Levant",
+   "unit": ""
+  },
+  {
+   "name": "older_calBP",
+   "description": "Start of the period; blank for period 0",
+   "unit": "cal BP"
+  },
+  {
+   "name": "younger_calBP",
+   "description": "End of the period",
+   "unit": "cal BP"
+  },
+  {
+   "name": "vs_younger_dryas",
+   "description": "Whole period before, after, or overlapping the Younger Dryas",
+   "unit": ""
+  },
+  {
+   "name": "n_sites",
+   "description": "Sites with sourced obsidian",
+   "unit": "count"
+  },
+  {
+   "name": "n_links",
+   "description": "Site-to-source links",
+   "unit": "count"
+  },
+  {
+   "name": "n_artefacts",
+   "description": "Artefacts behind those links",
+   "unit": "count"
+  },
+  {
+   "name": "n_links_with_distance",
+   "description": "Links where the source has coordinates, so a distance could be calculated",
+   "unit": "count"
+  },
+  {
+   "name": "median_distance_km",
+   "description": "Middle value of the link distances (each link counts once)",
+   "unit": "km"
+  },
+  {
+   "name": "artefact_weighted_mean_km",
+   "description": "Average distance per artefact. A single site with hundreds of analysed pieces can dominate this number",
+   "unit": "km"
+  },
+  {
+   "name": "max_distance_km",
+   "description": "Longest link",
+   "unit": "km"
+  },
+  {
+   "name": "farthest_link",
+   "description": "Source and site of the longest link",
+   "unit": ""
+  },
+  {
+   "name": "cappadocia_pct",
+   "description": "Share of artefacts (with a located source) from the Cappadocian volcanoes of central Turkey",
+   "unit": "percent"
+  },
+  {
+   "name": "van_pct",
+   "description": "Share from the volcanoes of the Lake Van area, eastern Turkey",
+   "unit": "percent"
+  },
+  {
+   "name": "other_areas_pct",
+   "description": "Share from the Northwest and Transcaucasian sources",
+   "unit": "percent"
+  }
+ ]
+}

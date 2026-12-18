@@ -1,0 +1,19 @@
+species,common_name,role,n_cells,n_home_cells,envelope_usable,temp_low,temp_middle,temp_high,wintertemp_low,wintertemp_middle,wintertemp_high,precip_low,precip_middle,precip_high
+Hordeum spontaneum,wild barley,cereal: ancestor of barley,677,576,yes,11.2,17.3,21.4,-0.3,7,13.3,121,417,752
+Triticum dicoccoides,wild emmer wheat,cereal: ancestor of emmer and of today's wheats,64,64,yes,12.5,18.4,21.2,3.7,10.8,13.5,249,531,674
+Triticum boeoticum,wild einkorn wheat,cereal: ancestor of einkorn,89,79,yes,8.3,13.7,17.6,-3,2,6.8,366,544,725
+Triticum urartu,red wild einkorn,cereal: a parent of emmer and bread wheat,100,99,yes,8.5,16.1,18.8,-2.7,4.6,8.1,122,493,697
+Secale strictum,wild mountain rye,"cereal: wild rye, the grain found at Abu Hureyra",163,98,yes,2.7,10.1,18.1,-7.2,-0.6,8.1,325,621,1080
+Secale vavilovii,wild annual rye,cereal: closest wild relative of cultivated rye,34,29,yes,2.8,7.9,12.2,-8.5,-2.7,1.8,360,487,802
+Lens culinaris subsp. orientalis,wild lentil,pulse: ancestor of lentil,260,199,yes,7.3,14.6,19,-4.7,3.5,9.4,234,534,818
+Pisum elatius,wild pea,pulse: ancestor of pea,126,33,yes,5.9,12,18.9,-5.3,2.9,12,395,538,924
+Pisum fulvum,tawny pea,pulse: wild pea of the Levant,125,124,yes,13.1,18.3,21.1,3.8,10.4,13.5,181,536,827
+Cicer reticulatum,wild chickpea,pulse: ancestor of chickpea,19,18,no: fewer than 20 home-region cells,,,,,,,,,
+Vicia ervilia,bitter vetch,"pulse: early crop, grows both wild and cultivated",1132,390,yes,7.5,14.6,19,-3.7,3.9,11.1,288,572,999
+Linum bienne,pale flax,fibre and oil: ancestor of flax,2012,161,yes,11.5,16.7,20.5,2.6,9.1,13.5,384,644,1066
+Pistacia atlantica,Atlantic pistachio,gathered food: nut tree of the open woodland,422,261,yes,10,17.4,20.7,-0.3,9.1,13.4,98,504,834
+Quercus ithaburensis,Tabor oak,"gathered food: acorns, the Natufian woodland",340,311,yes,10.7,16.4,20.1,0.8,8.3,12.6,388,618,976
+Gazella gazella,mountain gazelle,hunted: main prey of the Natufians,87,87,yes,16.6,19.8,22.6,8.7,12.2,13.9,151,426,616
+Gazella subgutturosa,goitered gazelle,hunted: main prey on the Syrian steppe,36,33,yes,12.7,16.4,25.4,-0.4,3.6,14.2,122,196,544
+Capra aegagrus,wild goat (bezoar),herded: ancestor of the goat,426,94,yes,5.4,18.1,22.7,-5.7,10.5,13.8,76,489,965
+Ovis gmelini,mouflon,herded: ancestor of sheep,393,18,no: fewer than 20 home-region cells,,,,,,,,,

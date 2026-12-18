@@ -1,0 +1,14 @@
+region_id,region_name,lon_min,lat_min,lon_max,lat_max,why_included,n_usable_dates,n_dated_sites,n_fauna_dates,n_adna_individuals,climate_records_inside,local_record_id
+LEV_S,Southern Levant,34,29,37,33.5,"Natufian heartland: Israel, Palestine, Jordan",862,130,10,24,soreq_cave_d18o,soreq_cave_d18o
+LEV_N,Northern Levant and Upper Mesopotamia,35.5,33.5,44.5,38.6,"Lebanon, Syria, southeast Turkey, northern Iraq: Abu Hureyra, Gobekli Tepe",1200,73,8,31,jeita_cave_d18o,jeita_cave_d18o
+ANAT,Central and western Anatolia,26,36,35.5,41,Turkey west of the Euphrates bend,690,41,24,157,eski_acigol_d18o,sofular_cave_d13c
+ZAGROS,Zagros and Iranian plateau,44.5,29,56,38.6,Western Iran and Iraqi Kurdistan,377,40,1,23,zeribar_d18o,zeribar_d18o
+EUR_N,Northern Europe,-11,49,32,62,Britain to the Baltic: reindeer hunters at the edge of the ice,2986,1096,434,53,meerfelder_varve_thickness,meerfelder_varve_thickness
+EUR_S,Southern Europe,-10,36,30,49,"Iberia, France south of Paris, Italy, Balkans",3484,1066,459,109,,
+AFR_N,North Africa and the Nile,-17.5,12,37,35.9,"Maghreb, Sahara, Nile valley",933,268,0,9,,northwest_africa_sst
+CHINA_N,North China,100,32,125,45,Loess Plateau and North China Plain: early pottery and millet,74,25,7,3,hulu_cave_d18o,hulu_cave_d18o
+JAPAN,Japan,128,30,146.5,46,Incipient Jomon pottery-making foragers,2097,626,0,1,suigetsu_temperature,suigetsu_temperature
+BERINGIA,Alaska and Yukon,-170,54,-128,72,Eastern end of the Bering land bridge,382,79,149,4,gulf_of_alaska_d18o,gulf_of_alaska_d18o
+NAM_W,Western North America,-128,25,-95,54,"Great Basin, Plains and Pacific coast: Clovis and Folsom",1863,587,588,4,,
+NAM_E,Eastern North America,-95,25,-60,54,Eastern woodlands: Clovis and later fluted points,871,317,153,0,orca_basin_meltwater,
+SAM,South America,-82,-56,-34,13,"Andes, pampas and Patagonia: fishtail points",1503,448,0,23,cariaco_greyscale; cariaco_titanium; cariaco_sst; chile_margin_sst; sajama_d18o; huascaran_d18o,cariaco_sst

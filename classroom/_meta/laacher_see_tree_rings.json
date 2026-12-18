@@ -1,0 +1,103 @@
+{
+ "file": "causes/laacher_see_tree_rings.csv",
+ "title": "Laacher See eruption: radiocarbon in the rings of trees it buried",
+ "description": "Each row is one radiocarbon measurement on one or a few growth rings of a tree killed and buried by the Laacher See volcano in Germany. This eruption was once suspected of setting off the Younger Dryas; these measurements were made to date it precisely.",
+ "rows": 151,
+ "sources": [
+  "CL24",
+  "CL21"
+ ],
+ "notes": "What it can show: the last ring of each tree grew just before the eruption, so dating the rings dates the eruption. One measurement alone is vague (compare cal_older_BP and cal_younger_BP: often more than a century apart). The trick is that the ring count fixes the spacing between samples exactly, so the whole wiggly series can be slid along a reference curve until it fits (see laacher_see_reference_curve.csv); that gives the narrow modelled_ ranges. The file gives a modelled age of 13008-13006 BP (95% range) for the last dated ring of Poplar 1, which grew 1 year before the eruption. The file does not state the eruption date itself in words, so none is given here. Compare that with the start of the Younger Dryas used in this dataset (12,850 cal BP, itself uncertain by decades). What it cannot show: whether the eruption caused any cooling. Timing alone is not cause, and the table has no climate data. The cal_ columns were calculated here and are not the researchers' result.",
+ "columns": [
+  {
+   "name": "tree",
+   "description": "Name the researchers gave the tree. All three were buried by the eruption's ash flows",
+   "unit": ""
+  },
+  {
+   "name": "wood",
+   "description": "Kind of tree, from its name",
+   "unit": ""
+  },
+  {
+   "name": "find_location",
+   "description": "Where the tree was found, as far as the file says ('unknown' for Poplar 1)",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude of the find spot (blank if unknown)",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude of the find spot (blank if unknown)",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv); blank if the find spot is unknown",
+   "unit": ""
+  },
+  {
+   "name": "material",
+   "description": "What survives of the wood: charcoal, or wood with its cellulose intact",
+   "unit": ""
+  },
+  {
+   "name": "tree_ring_number",
+   "description": "Which growth ring was sampled, counting outward from the centre of the trunk. Half numbers mean two rings were sampled together. Blank for one sample taken at the very centre (the pith)",
+   "unit": "ring"
+  },
+  {
+   "name": "years_before_eruption",
+   "description": "How many years before the eruption this ring grew, from counting rings inward from the last one ('Yrs prior to LSE' in the file)",
+   "unit": "years"
+  },
+  {
+   "name": "rings_in_sample",
+   "description": "Number of rings combined for this measurement (blank for the pith sample)",
+   "unit": "count"
+  },
+  {
+   "name": "lab_number",
+   "description": "Laboratory number of the measurement (ETH = ETH Zurich)",
+   "unit": ""
+  },
+  {
+   "name": "c14_age",
+   "description": "Radiocarbon age as measured",
+   "unit": "radiocarbon years BP"
+  },
+  {
+   "name": "c14_error",
+   "description": "One-sigma laboratory uncertainty",
+   "unit": "radiocarbon years"
+  },
+  {
+   "name": "cal_median_BP",
+   "description": "Added here: middle of the calendar-age range you get by calibrating this ONE measurement on its own (IntCal20)",
+   "unit": "cal BP"
+  },
+  {
+   "name": "cal_older_BP",
+   "description": "Added here: older end of that 95% range",
+   "unit": "cal BP"
+  },
+  {
+   "name": "cal_younger_BP",
+   "description": "Added here: younger end of that 95% range",
+   "unit": "cal BP"
+  },
+  {
+   "name": "modelled_older_BP",
+   "description": "From the file, Poplar 1 only: older end of the 95% age range for this ring after matching the whole ring sequence to a reference tree-ring record",
+   "unit": "BP"
+  },
+  {
+   "name": "modelled_younger_BP",
+   "description": "From the file, Poplar 1 only: younger end of that range",
+   "unit": "BP"
+  }
+ ]
+}

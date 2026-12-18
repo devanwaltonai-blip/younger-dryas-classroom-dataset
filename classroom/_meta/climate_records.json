@@ -1,0 +1,143 @@
+{
+ "file": "climate/climate_records.csv",
+ "title": "Climate records: what each one is",
+ "description": "One row per climate record. Start here to choose records and to learn which way each one reads.",
+ "rows": 37,
+ "sources": [
+  "CL01",
+  "CL02",
+  "CL04",
+  "CL05",
+  "CL06",
+  "CL07",
+  "CL08",
+  "CL09",
+  "CL10",
+  "CL11",
+  "CL12",
+  "CL13",
+  "CL14",
+  "CL15",
+  "CL16",
+  "CL17",
+  "CL22",
+  "CL23",
+  "CL25",
+  "CL39",
+  "CL40",
+  "CL43",
+  "CL44",
+  "CL46",
+  "CL47",
+  "CL48",
+  "CL49",
+  "CL51",
+  "CL52",
+  "CL53",
+  "CL55",
+  "CL63"
+ ],
+ "notes": "",
+ "columns": [
+  {
+   "name": "record_id",
+   "description": "Short name used to join the three climate tables",
+   "unit": ""
+  },
+  {
+   "name": "record_name",
+   "description": "Full name of the record",
+   "unit": ""
+  },
+  {
+   "name": "archive",
+   "description": "What the record was measured in: ice core, cave, lake sediment, lake level, ocean sediment, or reconstruction",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude of the site (blank for global reconstructions)",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude of the site",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "region_id",
+   "description": "Region the site falls in, if any (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "variable",
+   "description": "What was measured",
+   "unit": ""
+  },
+  {
+   "name": "unit",
+   "description": "Unit of the value column",
+   "unit": ""
+  },
+  {
+   "name": "higher_value_means",
+   "description": "Plain-language reading of a HIGHER value. Capitals mark records where higher means colder, drier or weaker",
+   "unit": ""
+  },
+  {
+   "name": "n_points_in_window",
+   "description": "Measurements between 16,000 and 8,000 cal BP",
+   "unit": "count"
+  },
+  {
+   "name": "oldest_age_in_window",
+   "description": "Oldest measurement inside the window",
+   "unit": "cal BP"
+  },
+  {
+   "name": "youngest_age_in_window",
+   "description": "Youngest measurement inside the window",
+   "unit": "cal BP"
+  },
+  {
+   "name": "typical_spacing_years",
+   "description": "Average gap between measurements inside the window",
+   "unit": "years"
+  },
+  {
+   "name": "bins_with_data",
+   "description": "How many of the eighty 100-year bins contain at least one measurement",
+   "unit": "count"
+  },
+  {
+   "name": "mean_bolling_allerod",
+   "description": "Mean of the binned values, 14,650-12,850 cal BP",
+   "unit": "record unit"
+  },
+  {
+   "name": "mean_younger_dryas",
+   "description": "Mean of the binned values, 12,850-11,650 cal BP",
+   "unit": "record unit"
+  },
+  {
+   "name": "mean_early_holocene",
+   "description": "Mean of the binned values, 11,650-8,000 cal BP",
+   "unit": "record unit"
+  },
+  {
+   "name": "change_into_younger_dryas",
+   "description": "mean_younger_dryas minus mean_bolling_allerod",
+   "unit": "record unit"
+  },
+  {
+   "name": "source_id",
+   "description": "Row in catalog/sources.csv with the citation and licence",
+   "unit": ""
+  },
+  {
+   "name": "caveat",
+   "description": "What to keep in mind when using this record",
+   "unit": ""
+  }
+ ]
+}

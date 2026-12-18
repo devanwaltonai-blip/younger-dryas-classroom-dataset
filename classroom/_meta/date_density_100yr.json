@@ -1,0 +1,59 @@
+{
+ "file": "people/date_density_100yr.csv",
+ "title": "Density of dated occupation through time, by region",
+ "description": "A rough stand-in for how many people were around. Compare density_index with constant_population_index before reading any peak or dip as real.",
+ "rows": 1040,
+ "sources": [
+  "HU01",
+  "HU02",
+  "HU03",
+  "HU04",
+  "HU09",
+  "HU27",
+  "HU36",
+  "CL21"
+ ],
+ "notes": "Date density reflects where archaeologists dig and what survives as well as how many people lived. Regions with few dates give noisy curves: check n_dates.",
+ "columns": [
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "bin_calBP",
+   "description": "Midpoint of the 100-year bin",
+   "unit": "cal BP"
+  },
+  {
+   "name": "period",
+   "description": "Named period",
+   "unit": ""
+  },
+  {
+   "name": "date_density",
+   "description": "Summed calibrated probability of site phases in the bin: roughly, how many dated occupation phases fall in this century",
+   "unit": "site phases"
+  },
+  {
+   "name": "density_index",
+   "description": "date_density divided by the region's average over the window (1 = average)",
+   "unit": "ratio"
+  },
+  {
+   "name": "constant_population_index",
+   "description": "What density_index would look like if the true number of sites never changed: the bumps and dips come from the calibration curve alone",
+   "unit": "ratio"
+  },
+  {
+   "name": "n_dates",
+   "description": "Usable dates whose calibrated median falls in the bin",
+   "unit": "count"
+  },
+  {
+   "name": "n_sites",
+   "description": "Sites with at least one such date",
+   "unit": "count"
+  }
+ ]
+}

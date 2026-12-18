@@ -1,0 +1,90 @@
+unit,unit_depth_order,older_calBP,younger_calBP,date_scope,period,animal_group,n_bones,n_fragments,unit_total_bones,share_of_unit_pct,share_of_named_pct,small_sample
+II,2,13850,13650,this unit,bolling_allerod,sheep and goat (wild),302,358,773,39.1,54.9,no
+II,2,13850,13650,this unit,bolling_allerod,medium hoofed mammal (not identified further),191,926,773,24.7,,no
+II,2,13850,13650,this unit,bolling_allerod,deer,157,167,773,20.3,28.5,no
+II,2,13850,13650,this unit,bolling_allerod,small mammal (not identified further),32,49,773,4.1,,no
+II,2,13850,13650,this unit,bolling_allerod,carnivore,28,29,773,3.6,5.1,no
+II,2,13850,13650,this unit,bolling_allerod,bird,25,31,773,3.2,4.5,no
+II,2,13850,13650,this unit,bolling_allerod,wild boar,14,14,773,1.8,2.5,no
+II,2,13850,13650,this unit,bolling_allerod,tortoise,11,80,773,1.4,2,no
+II,2,13850,13650,this unit,bolling_allerod,rodent,8,19,773,1,1.5,no
+II,2,13850,13650,this unit,bolling_allerod,"frog, toad or lizard",3,3,773,0.4,0.5,no
+II,2,13850,13650,this unit,bolling_allerod,hare,2,2,773,0.3,0.4,no
+III,3,13850,13650,this unit,bolling_allerod,sheep and goat (wild),27,31,41,65.9,65.9,yes
+III,3,13850,13650,this unit,bolling_allerod,deer,14,15,41,34.1,34.1,yes
+III-IV,3.5,14450,13650,this unit,bolling_allerod,small mammal (not identified further),14,24,58,24.1,,yes
+III-IV,3.5,14450,13650,this unit,bolling_allerod,medium hoofed mammal (not identified further),14,44,58,24.1,,yes
+III-IV,3.5,14450,13650,this unit,bolling_allerod,bird,7,9,58,12.1,23.3,yes
+III-IV,3.5,14450,13650,this unit,bolling_allerod,sheep and goat (wild),7,9,58,12.1,23.3,yes
+III-IV,3.5,14450,13650,this unit,bolling_allerod,deer,7,7,58,12.1,23.3,yes
+III-IV,3.5,14450,13650,this unit,bolling_allerod,carnivore,3,3,58,5.2,10,yes
+III-IV,3.5,14450,13650,this unit,bolling_allerod,hare,3,3,58,5.2,10,yes
+III-IV,3.5,14450,13650,this unit,bolling_allerod,tortoise,2,2,58,3.4,6.7,yes
+III-IV,3.5,14450,13650,this unit,bolling_allerod,"frog, toad or lizard",1,1,58,1.7,3.3,yes
+IV,4,14450,14050,this unit,bolling_allerod,sheep and goat (wild),355,458,711,49.9,60.3,no
+IV,4,14450,14050,this unit,bolling_allerod,deer,216,271,711,30.4,36.7,no
+IV,4,14450,14050,this unit,bolling_allerod,medium hoofed mammal (not identified further),120,272,711,16.9,,no
+IV,4,14450,14050,this unit,bolling_allerod,bird,16,25,711,2.3,2.7,no
+IV,4,14450,14050,this unit,bolling_allerod,small mammal (not identified further),2,2,711,0.3,,no
+IV,4,14450,14050,this unit,bolling_allerod,tortoise,1,1,711,0.1,0.2,no
+IV,4,14450,14050,this unit,bolling_allerod,carnivore,1,1,711,0.1,0.2,no
+V,5,19790,12900,whole cave sequence only,,medium hoofed mammal (not identified further),19,1682,74,25.7,,yes
+V,5,19790,12900,whole cave sequence only,,sheep and goat (wild),17,23,74,23,34,yes
+V,5,19790,12900,whole cave sequence only,,deer,15,16,74,20.3,30,yes
+V,5,19790,12900,whole cave sequence only,,bird,7,12,74,9.5,14,yes
+V,5,19790,12900,whole cave sequence only,,rodent,6,6,74,8.1,12,yes
+V,5,19790,12900,whole cave sequence only,,small mammal (not identified further),5,7,74,6.8,,yes
+V,5,19790,12900,whole cave sequence only,,carnivore,3,3,74,4.1,6,yes
+V,5,19790,12900,whole cave sequence only,,tortoise,1,2,74,1.4,2,yes
+V,5,19790,12900,whole cave sequence only,,"frog, toad or lizard",1,1,74,1.4,2,yes
+VI,6,19790,12900,whole cave sequence only,,sheep and goat (wild),988,1827,1603,61.6,81.6,no
+VI,6,19790,12900,whole cave sequence only,,medium hoofed mammal (not identified further),381,13862,1603,23.8,,no
+VI,6,19790,12900,whole cave sequence only,,deer,152,192,1603,9.5,12.6,no
+VI,6,19790,12900,whole cave sequence only,,bird,37,68,1603,2.3,3.1,no
+VI,6,19790,12900,whole cave sequence only,,carnivore,12,12,1603,0.7,1,no
+VI,6,19790,12900,whole cave sequence only,,small mammal (not identified further),11,17,1603,0.7,,no
+VI,6,19790,12900,whole cave sequence only,,wild boar,8,11,1603,0.5,0.7,no
+VI,6,19790,12900,whole cave sequence only,,"frog, toad or lizard",5,5,1603,0.3,0.4,no
+VI,6,19790,12900,whole cave sequence only,,rodent,3,3,1603,0.2,0.2,no
+VI,6,19790,12900,whole cave sequence only,,tortoise,3,5,1603,0.2,0.2,no
+VI,6,19790,12900,whole cave sequence only,,hare,3,3,1603,0.2,0.2,no
+VII,7,19790,12900,whole cave sequence only,,sheep and goat (wild),1349,2329,1781,75.7,85.5,no
+VII,7,19790,12900,whole cave sequence only,,medium hoofed mammal (not identified further),200,13630,1781,11.2,,no
+VII,7,19790,12900,whole cave sequence only,,bird,115,190,1781,6.5,7.3,no
+VII,7,19790,12900,whole cave sequence only,,deer,94,105,1781,5.3,6,no
+VII,7,19790,12900,whole cave sequence only,,carnivore,8,11,1781,0.4,0.5,no
+VII,7,19790,12900,whole cave sequence only,,hare,5,5,1781,0.3,0.3,no
+VII,7,19790,12900,whole cave sequence only,,small mammal (not identified further),4,4,1781,0.2,,no
+VII,7,19790,12900,whole cave sequence only,,rodent,3,5,1781,0.2,0.2,no
+VII,7,19790,12900,whole cave sequence only,,wild boar,1,1,1781,0.1,0.1,no
+VII,7,19790,12900,whole cave sequence only,,tortoise,1,3,1781,0.1,0.1,no
+VII,7,19790,12900,whole cave sequence only,,"frog, toad or lizard",1,1,1781,0.1,0.1,no
+VII/VIII,7.5,19790,12900,whole cave sequence only,,sheep and goat (wild),206,472,357,57.7,78,no
+VII/VIII,7.5,19790,12900,whole cave sequence only,,medium hoofed mammal (not identified further),93,6518,357,26.1,,no
+VII/VIII,7.5,19790,12900,whole cave sequence only,,rodent,21,45,357,5.9,8,no
+VII/VIII,7.5,19790,12900,whole cave sequence only,,deer,17,66,357,4.8,6.4,no
+VII/VIII,7.5,19790,12900,whole cave sequence only,,bird,14,18,357,3.9,5.3,no
+VII/VIII,7.5,19790,12900,whole cave sequence only,,"frog, toad or lizard",2,2,357,0.6,0.8,no
+VII/VIII,7.5,19790,12900,whole cave sequence only,,hare,2,2,357,0.6,0.8,no
+VII/VIII,7.5,19790,12900,whole cave sequence only,,carnivore,1,1,357,0.3,0.4,no
+VII/VIII,7.5,19790,12900,whole cave sequence only,,tortoise,1,12,357,0.3,0.4,no
+VIII,8,19790,12900,whole cave sequence only,,sheep and goat (wild),171,754,221,77.4,90.5,no
+VIII,8,19790,12900,whole cave sequence only,,medium hoofed mammal (not identified further),32,1483,221,14.5,,no
+VIII,8,19790,12900,whole cave sequence only,,deer,16,16,221,7.2,8.5,no
+VIII,8,19790,12900,whole cave sequence only,,bird,1,1,221,0.5,0.5,no
+VIII,8,19790,12900,whole cave sequence only,,hare,1,1,221,0.5,0.5,no
+X,10,19790,12900,whole cave sequence only,,sheep and goat (wild),27,36,42,64.3,73,yes
+X,10,19790,12900,whole cave sequence only,,deer,10,11,42,23.8,27,yes
+X,10,19790,12900,whole cave sequence only,,medium hoofed mammal (not identified further),5,6,42,11.9,,yes
+XI,11,19790,12900,whole cave sequence only,,sheep and goat (wild),302,425,521,58,69.4,no
+XI,11,19790,12900,whole cave sequence only,,deer,115,129,521,22.1,26.4,no
+XI,11,19790,12900,whole cave sequence only,,medium hoofed mammal (not identified further),86,1712,521,16.5,,no
+XI,11,19790,12900,whole cave sequence only,,bird,7,7,521,1.3,1.6,no
+XI,11,19790,12900,whole cave sequence only,,carnivore,4,4,521,0.8,0.9,no
+XI,11,19790,12900,whole cave sequence only,,hare,4,6,521,0.8,0.9,no
+XI,11,19790,12900,whole cave sequence only,,wild boar,3,3,521,0.6,0.7,no
+XII,12,19790,12900,whole cave sequence only,,sheep and goat (wild),89,119,204,43.6,60.1,no
+XII,12,19790,12900,whole cave sequence only,,medium hoofed mammal (not identified further),56,1956,204,27.5,,no
+XII,12,19790,12900,whole cave sequence only,,deer,50,69,204,24.5,33.8,no
+XII,12,19790,12900,whole cave sequence only,,hare,5,7,204,2.5,3.4,no
+XII,12,19790,12900,whole cave sequence only,,bird,4,5,204,2,2.7,no

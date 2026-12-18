@@ -1,0 +1,914 @@
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9898272885054428}}, "input_tokens": 391}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9907054631759739}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9911626133512119}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis", "answers": {"point_group": {"label": "clovis", "confidence": 0.9900112511467931}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 441}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9839960960074874}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9911565859318772}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton side notched", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton side notched", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9827339249298609}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform base", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9858993805138189}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.988745398178526}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "redstone", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9879044454865099}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "redstone", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9915212918111189}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "fluted untyped", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.981872910052154}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "fluted untyped", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "coldwater", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "harpeth river", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "harpeth river", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9857789559106404}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "coldwater", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9867598086804923}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.987074884334924}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis base", "answers": {"point_group": {"label": "clovis", "confidence": 0.95}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9893020659362756}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis variant", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9882879331997133}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis variant", "answers": {"point_group": {"label": "clovis", "confidence": 0.9660530566671108}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier/dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9852657254491048}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier/dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9850850664790203}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "undetermined", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "undetermined", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9853807351549582}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton, fluted", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9815956807694153}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9636693829635968}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "hinds", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9896064882197847}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton lanceolate", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "hinds", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton lanceolate", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9796249596627989}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "barnes", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton, fluted", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "barnes", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9875769174172124}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland unfluted", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.8587806953127314}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland base", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland base", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9896910352850562}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9853425608779757}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.98}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton fluted", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9755146219694483}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland unfluted", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.53}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9814347843831159}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier fluted", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton fluted", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier fluted", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.951720973700879}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis unfluted", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.32}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis unfluted", "answers": {"point_group": {"label": "clovis", "confidence": 0.9005588602340598}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis-indet", "answers": {"point_group": {"label": "clovis", "confidence": 0.81}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.95}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis-indet", "answers": {"point_group": {"label": "clovis", "confidence": 0.8607316694159597}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "gainey", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9840066558258969}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "gainey", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/preform", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9910801041761739}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.982291575479775}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "wheeler", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9891244097645148}}, "input_tokens": 391}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "mid-paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.883396532113674}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "mid-paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.52}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9785806585396019}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "wheeler", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9835552160839341}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.97}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform tip", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "ross county/clovis", "answers": {"point_group": {"label": "clovis", "confidence": 0.9782981147961883}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform tip", "answers": {"point_group": {"label": "clovis", "confidence": 0.9880287298780256}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis/redstone", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.92}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis/redstone", "answers": {"point_group": {"label": "clovis", "confidence": 0.9490770192823187}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9729525963923129}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "ross county/clovis", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "undetermined paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9815923463438062}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9355019905089246}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate, unfluted", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9067681943277365}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "undetermined paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "san patrice", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9832262740651478}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "pelican/clovis", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9534200255180617}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "pelican/clovis", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.98}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.98}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate, unfluted", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.5}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland preform", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9912709094994616}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland preform", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "san patrice", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "barnes base", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9891650886359498}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9677525316565296}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland preform base", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland preform base", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9916747607693002}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier base", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9866515747520312}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "barnes base", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier base", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9798582154265851}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.99}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland midsection", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.98646213436495}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland midsection", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9934998026613774}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate, unidentified", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.98}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate, unidentified", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9595370952252603}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform edge", "answers": {"point_group": {"label": "clovis", "confidence": 0.97}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform edge", "answers": {"point_group": {"label": "clovis", "confidence": 0.9835384825108445}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform base fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9856645732637525}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "wheeler/haw river", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.974277750019985}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "fluted lanceolate", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.9727435832440274}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "ross county", "answers": {"point_group": {"label": "clovis", "confidence": 0.9802072666059626}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "plano", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.73}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform base fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "wheeler/haw river", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.97}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "ross county", "answers": {"point_group": {"label": "clovis", "confidence": 0.64}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "plano", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.5977156953011092}}, "input_tokens": 391}
+{"provider": "openai", "model": "gpt-6-luna", "text": "fluted lanceolate", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis midsection", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis midsection", "answers": {"point_group": {"label": "clovis", "confidence": 0.9907869253187865}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "hardaway", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.7138228838275785}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "hardaway", "answers": {"point_group": {"label": "early_archaic", "confidence": 0.22}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9863522796006287}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform midsection", "answers": {"point_group": {"label": "clovis", "confidence": 0.9860086069888142}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform midsection", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "fluted preform", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.9625224266383193}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9822773764869059}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "barnes preform base", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9901666658339237}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "fluted preform", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.97}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "paleo lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9215909873376686}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "paleo lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.84}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "barnes preform base", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "santa fe", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9862318160309752}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "arkabutla", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9855311144477205}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "arkabutla", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform, late paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9478777806087335}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "santa fe", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "unidentified", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.976508154407065}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9737747515682054}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "unidentified", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.94}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform, late paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.94}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaverlake", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9837959390456164}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "coldwater preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9789473666958676}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee/clovis", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9435217630448242}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "coldwater preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9875617333701743}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaverlake", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton base", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton base", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9863777974142278}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.97}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee/clovis", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.95}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9813906035429235}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/preform fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9826632738166112}}, "input_tokens": 398}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9877092371322412}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface preform", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/preform fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis, unfluted", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.24}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis knife base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9726408728744134}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis knife base", "answers": {"point_group": {"label": "clovis", "confidence": 0.93}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis, unfluted", "answers": {"point_group": {"label": "clovis", "confidence": 0.9189431707684751}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis/crowley ridge", "answers": {"point_group": {"label": "clovis", "confidence": 0.9717052588125601}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis/crowley ridge", "answers": {"point_group": {"label": "clovis", "confidence": 0.87}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton/quad", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.92}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton/quad", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9650628243279807}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake/cumberland unfluted", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9580095832563655}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake/cumberland unfluted", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.73}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform early stage", "answers": {"point_group": {"label": "clovis", "confidence": 0.9815538024035197}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/preform proximal", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/preform proximal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9874862595618368}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform early stage", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "redstone/clovis", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9794070503981035}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "indeterminate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9805125445826499}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "sedwick", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.53}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "indeterminate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.97}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "sedwick", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.5806985604908298}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis (possible) (basally thinned)", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 450}
+{"provider": "openai", "model": "gpt-6-luna", "text": "redstone/clovis", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.87}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis (possible) (basally thinned)", "answers": {"point_group": {"label": "clovis", "confidence": 0.9754538930205549}}, "input_tokens": 399}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "redstone base", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9865216591184774}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "redstone base", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland tip", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9892079083180235}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "barnes preform", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9885508053687776}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform/knife", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform/biface distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9761105704277767}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland tip", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.99}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform/knife", "answers": {"point_group": {"label": "clovis", "confidence": 0.9857248213440245}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "barnes preform", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform/biface distal", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform knife", "answers": {"point_group": {"label": "clovis", "confidence": 0.9843864062258993}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform/biface", "answers": {"point_group": {"label": "clovis", "confidence": 0.9827479422579235}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "paleoindian lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.67}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "paleoindian lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9281764536626463}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform knife", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate biface", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9550895175951513}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "folsom", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9873655172316758}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "folsom", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "folsom (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9722244082166133}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform/biface", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "coldwater (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "coldwater (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9699877495886077}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate biface", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.82}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis (possible) preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9854726067595324}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis (possible) preform", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "nuckolls/dalton", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.46401527049767427}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9794554847027854}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "nuckolls/dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.95}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "folsom (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform knife base", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform knife base", "answers": {"point_group": {"label": "clovis", "confidence": 0.975846012541612}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9773080620364436}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis beveled preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.984114369759153}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.92}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis beveled preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "harpeth river base", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9894538415574717}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "harpeth river base", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform, fluted", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.9771414243706619}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform, fluted", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.82}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee ques", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.96442034519036}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis/redstone (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.9664017175161075}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee ques", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.99}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "sedwick/folsom", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.93}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "sedwick/folsom", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.5949585680722662}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton fluted (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9692048007715942}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis/redstone (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.64}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis/coldwater", "answers": {"point_group": {"label": "clovis", "confidence": 0.9590947943954404}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "page-ladson", "answers": {"point_group": {"label": "clovis", "confidence": 0.37301248268116044}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton fluted (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "page-ladson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.73}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "simpsons", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "simpsons", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9728800140440699}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "agate basin", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.6413065966826792}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis/coldwater", "answers": {"point_group": {"label": "clovis", "confidence": 0.94}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9836641053226284}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "agate basin", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.79}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee (possible)/clovis", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.99}}, "input_tokens": 449}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland preform (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9827981229065542}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland preform (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee (possible)/clovis", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9311142814573635}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "simpson (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "simpson (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9729043095544325}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "plano preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.539035001236104}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland fluted base", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9884950941198298}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland fluted", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9837397563692021}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland fluted", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland fluted base", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "plano preform", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.88}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform, paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9723425203951921}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier preform", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9842118510375893}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lerma", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.6211165964336202}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad preform base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.984321374373795}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform, paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.95}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier preform", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "gainey (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9791953819340397}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lerma", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.82}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad preform base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.84}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform/knife base", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform/knife base", "answers": {"point_group": {"label": "clovis", "confidence": 0.982740085052885}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9832339653689067}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "gainey (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis knife", "answers": {"point_group": {"label": "clovis", "confidence": 0.9377892776174085}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton drill", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9486999303792726}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis knife", "answers": {"point_group": {"label": "clovis", "confidence": 0.81}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton drill", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland unfluted/beaver lake", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.8492730897153147}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/preform midsection", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland unfluted/beaver lake", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.92}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/preform midsection", "answers": {"point_group": {"label": "clovis", "confidence": 0.9875549994448969}}, "input_tokens": 398}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis knife/preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9845043096592279}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform distal fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9848503493705986}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "possible clovis", "answers": {"point_group": {"label": "clovis", "confidence": 0.9837594548304758}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "possible clovis", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton (small variety)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9839816539700297}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform distal fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis knife/preform", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "unfluted clovis", "answers": {"point_group": {"label": "clovis", "confidence": 0.8468287046234677}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "wheeler triangular", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9744229073644414}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton (small variety)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "wheeler triangular", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.91}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lauderdale", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.6627081258268418}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "unfluted lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.8880250240246211}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "unfluted clovis", "answers": {"point_group": {"label": "clovis", "confidence": 0.22}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lauderdale", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.51}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "folsom/redstone", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9800878603690649}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis waisted", "answers": {"point_group": {"label": "clovis", "confidence": 0.9248362195230008}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "unfluted lanceolate", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.87}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "simpson [per dunbar & hemmings 2004]", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9816057880552982}}, "input_tokens": 405}
+{"provider": "openai", "model": "gpt-6-luna", "text": "simpson [per dunbar & hemmings 2004]", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 452}
+{"provider": "openai", "model": "gpt-6-luna", "text": "plainview-like", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.99}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "folsom/redstone", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "plainview-like", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.8875097034716886}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis or clovis-like pseudo auriculat", "answers": {"point_group": {"label": "clovis", "confidence": 0.9470322868771444}}, "input_tokens": 401}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis or clovis-like pseudo auriculat", "answers": {"point_group": {"label": "clovis", "confidence": 0.89}}, "input_tokens": 450}
+{"provider": "openai", "model": "gpt-6-luna", "text": "hinds (possible) preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "hinds preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9823001942133033}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis waisted", "answers": {"point_group": {"label": "clovis", "confidence": 0.86}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "hinds (possible) preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9729738535750686}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "hinds preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton or coldwater", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9650285287339212}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad or dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9512204744071374}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform hinds (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9697378640050722}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform hinds (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.98}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform clovis (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.9891581301431308}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad or dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.98}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton or coldwater", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.94}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "coldwater or dalton lake", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9436523096112722}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "coldwater or dalton lake", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform clovis (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis/simpson (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "redstone (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9772893096644695}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis/simpson (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.9707693618543181}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis variant base", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis variant base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9742052362782855}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "redstone (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis base preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9884457362882716}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland (possible) base", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9839336209140231}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake/cumberland", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.91}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake/cumberland", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9628284314144042}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland (possible) base", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland, unfluted", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.86}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis base preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland, unfluted", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9256199515326592}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier fluted/dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9790687168850817}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake/plano", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier fluted/dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis perform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9811544649586507}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake/plano", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9808879246920896}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9821553939693477}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis perform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.95}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake (possible)/quad (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 449}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake (possible)/quad (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9834593758592954}}, "input_tokens": 399}
+{"provider": "openai", "model": "gpt-6-luna", "text": "paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.973744252728271}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis/barnes", "answers": {"point_group": {"label": "clovis", "confidence": 0.9473601963003149}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform/biface proximal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9812664000523429}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform/biface proximal", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake/quad", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9811589357616146}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton preform base", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.98}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton preform base", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9893400090995678}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis/barnes", "answers": {"point_group": {"label": "clovis", "confidence": 0.6}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake/quad", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9791365775373895}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "wheeler base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.982597770891848}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton fluted/greenbrier", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9812701140017716}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "wheeler base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis/quad", "answers": {"point_group": {"label": "clovis", "confidence": 0.82}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton fluted/greenbrier", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.97}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis/quad", "answers": {"point_group": {"label": "clovis", "confidence": 0.9485080288540951}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake distal", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake distal", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9886819223681598}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.93}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis fluted preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "barnes (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "barnes (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.977954005528539}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis fluted preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9800218705750352}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform base beveled", "answers": {"point_group": {"label": "clovis", "confidence": 0.9818289696531346}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland unfluted base", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9456349412478434}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "gainey base", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9888487155536477}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform base beveled", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland knife", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.99}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland knife", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9694309772002127}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "gainey base", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad base (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.82}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland unfluted base", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad base (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9775015949983963}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/preform half", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis fluted preform fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9763130621739037}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/preform half", "answers": {"point_group": {"label": "clovis", "confidence": 0.9775515647987327}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis fluted preform fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.93}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis beveled preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis beveled preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9822811792491577}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform/biface fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9736245191507137}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis unfluted base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9384518145690468}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland preform/knife", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis overshot preform fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland preform/knife", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9858174809370721}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis overshot preform fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9733218512318372}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform/biface fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform, paleo base", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.8}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis unfluted base", "answers": {"point_group": {"label": "clovis", "confidence": 0.52}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform, paleo base", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9671767336427989}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis knife/preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9829138766779518}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform base--fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9865409889717985}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis ovate preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9799213507293251}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis knife/preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad/dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9578152894518442}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform base--fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "hardaway ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.7830901171247779}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "hardaway ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.14}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate, unfluted ques", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.39}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis ovate preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.92}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad/dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.92}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate, unfluted ques", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.7795890014801266}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "redstone/clovis ques", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9495350615485424}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "tallahassee/dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.5092118074355493}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton variant", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9703519275136188}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate, fluted", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.929940097394968}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "tallahassee/dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.95}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate, fluted", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.76}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee/simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9873807296807444}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton variant", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "redstone/clovis ques", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.85}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton (fluted)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton (fluted)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.986087405517516}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee/simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "chattahoochee dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9703506516585132}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "haw river", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.33628781347609504}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "scottsbluff", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.5403336489155711}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cuberland", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9751357934261755}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "chattahoochee dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.91}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "limestone", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.7}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "scottsbluff", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.98}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "limestone", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.7096952117911921}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "haw river", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.97}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis unfinished", "answers": {"point_group": {"label": "clovis", "confidence": 0.94}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cuberland", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis unfinished", "answers": {"point_group": {"label": "clovis", "confidence": 0.9711717143205771}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "fluted", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.9676843693021151}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "unfinished cumber", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9574930909773517}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "other (folsom possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.7513004972678077}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland/coldwater", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9672346708769922}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "unfinished cumber", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.57}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "other (folsom possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.99}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "fluted", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis/sedwick", "answers": {"point_group": {"label": "clovis", "confidence": 0.9647249729530526}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland/coldwater", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.97}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbriar-like suwannee", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.7737893963320188}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee waisted [per dunbar & hemmings 2004]", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 456}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee waisted [per dunbar & hemmings 2004]", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9657509189629144}}, "input_tokens": 408}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis/sedwick", "answers": {"point_group": {"label": "clovis", "confidence": 0.65}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate preform base", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.964114067549908}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbriar-like suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.82}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9916191260503378}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "unnamed lanceloate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9194225088297509}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate preform base", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.98}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee unnamed lanceloate", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.99}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee unnamed lanceloate", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9301811013620482}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "swuannee/simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "swuannee/simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9781867883251246}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "unnamed lanceloate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.77}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9911318735339032}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis/cumberland", "answers": {"point_group": {"label": "clovis", "confidence": 0.81}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "tarced point", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.93}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis/cumberland", "answers": {"point_group": {"label": "clovis", "confidence": 0.95571654086971}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "tarced point", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.8265861935157659}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "angesthra", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.7843845388712174}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "coldwater preform (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "coldwater preform (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9775899276734281}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate fluked", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.48791677225717844}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "san patrice var st. jones", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9847756066080939}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate fluked", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.77}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform dalton (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.95}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "angesthra", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.71}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "san patrice var st. jones", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.92}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform dalton (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9806977540796548}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "hinds (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.973304188555632}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton or quad", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9490817598791815}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "coldwater or beaver lake", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.979186109924308}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "coldwater or beaver lake", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate dalton (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9582495559927271}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton or quad", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.91}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "hinds (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform side n. dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.82}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate dalton (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.84}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "plainview", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9860612327666064}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform side n. dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9728222622676848}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "fluted uniface", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.8510231420396104}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "notched dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "notched dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.972843770101546}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "plainview", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 442}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "side n. dalton lanceolate", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9770283331795903}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "wheeler (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9696206429092279}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "side n. dalton lanceolate", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.93}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "fluted uniface", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.72}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton/san patrice (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9861442114671832}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton/san patrice (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.94}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "hinds/pelican (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform san patrice (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "wheeler (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform san patrice (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9727884214078254}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "hinds/pelican (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9850984606995681}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "unid. redstone", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.99}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "unid. redstone", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.8104653313217377}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "probable suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.96995049221529}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "paleo (possible)", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9655332302767738}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "hardaway-dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9900469061939408}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad (possible)/& suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9827712226240026}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "probable suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "paleo (possible)", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.99}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "undetermined (prob. suwannee)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.6478379242082593}}, "input_tokens": 398}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform (possible)", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9779584620900356}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad (possible)/& suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.98}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "undetermined (prob. suwannee)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.95}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "hardaway-dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "simpson/suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9860805668138979}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "simpson/suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "redstone preform", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9860761086429539}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee/simpson (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9848712247308946}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform (possible)", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "early stage dalton (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9836100836992551}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "early stage dalton (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "redstone preform", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee - simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9847937408281432}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "undetermined fluted", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.9282481445142943}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee/simpson (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 449}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "fluted (probably redstone)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.8831368056466037}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "simpson/quad", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9833088898502274}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee - simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "fluted (probably redstone)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.97}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "undetermined fluted", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.99}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis (possible) knife", "answers": {"point_group": {"label": "clovis", "confidence": 0.9837345602603689}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "simpson/quad", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis midsection fluted", "answers": {"point_group": {"label": "clovis", "confidence": 0.9869142014955846}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis (possible) knife", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "plano/agate basin", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.67}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis fluted base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9708067064866016}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis fluted base", "answers": {"point_group": {"label": "clovis", "confidence": 0.89}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "plano/agate basin", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.5150204723823985}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis midsection fluted", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland distal", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis fluted preform (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.9805818508676563}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland distal", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9874783802845631}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "redstone unfluted", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.8154629968567538}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis fluted preform (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.92}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton (beaver lake (possible))", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9601138829012861}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "redstone unfluted", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.86}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake/dalton fluted", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.98}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform (possible) fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake/dalton fluted", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9363290838712094}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform, paleo, late", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9374597357702902}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform (possible) fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9852677207776354}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton (beaver lake (possible))", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.98}}, "input_tokens": 449}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier/dalton drill", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9776847115611705}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier/dalton or quad", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.959099553822778}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier/dalton or quad", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.82}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform, paleo, late", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.92}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake preform/greenbrier", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9639821258429792}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis distal end", "answers": {"point_group": {"label": "clovis", "confidence": 0.97}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier/dalton drill", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake preform/greenbrier", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.99}}, "input_tokens": 449}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis distal end", "answers": {"point_group": {"label": "clovis", "confidence": 0.9875587149895505}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland distal end (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9855520321575012}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform (possible) fluted midsection", "answers": {"point_group": {"label": "clovis", "confidence": 0.9754635885931487}}, "input_tokens": 398}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "knife/preform, paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9674371907584564}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "knife/preform, paleo", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.89}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier (possible)/harpeth (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9819045015256345}}, "input_tokens": 400}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier/harpeth river", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9851990513825364}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform (possible) fluted midsection", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 451}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland distal end (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland distal end", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9918187602340489}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland distal end", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier (possible)/harpeth (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 451}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier/harpeth river", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.98}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "plano, preform (possible)", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.92}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "plano, preform (possible)", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.6363728287330663}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake (possible)/greenbrier (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9647773348437074}}, "input_tokens": 401}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake (possible)/greenbrier (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 451}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland fluted preform base", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9904065395132542}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad/beaver lake (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9797954339174372}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton preform", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9899083580113882}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad (possible) preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9820446895304156}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland fluted preform base", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton preform", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.98}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad (possible) preform", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.98}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad/beaver lake (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake/simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake/simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9868222785965228}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "ft. payne", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.36657303417090364}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake (possible)/cumberland (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9587686298081693}}, "input_tokens": 400}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake (possible)/cumberland (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.87}}, "input_tokens": 450}
+{"provider": "openai", "model": "gpt-6-luna", "text": "ft. payne", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.64}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton (possible)/hardaway (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9764930518088979}}, "input_tokens": 399}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "plano (possible)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.48409069974723096}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton preform/knife", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.986201797842869}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "plano (possible)", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.76}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton (possible)/hardaway (possible)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.98}}, "input_tokens": 449}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton/beaver lake", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.7}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton/beaver lake", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9650449049367186}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake/quad base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9805673161348646}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake/quad base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis ppk/knife base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9846587838084978}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton preform/knife", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier preform base", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9817901461923298}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis base (possible) beveled preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9684617394332241}}, "input_tokens": 399}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier preform base", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis (possible) preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9862213478206515}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis (possible) preform base", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis ppk/knife base", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform early stage distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9859205363185861}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform early stage distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis base (possible) beveled preform base", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 451}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/preform edge fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "cumberland preform/biface", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/preform edge fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9774178207987269}}, "input_tokens": 399}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis early stage preform/biface", "answers": {"point_group": {"label": "clovis", "confidence": 0.9832539719147704}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis early stage preform/biface", "answers": {"point_group": {"label": "clovis", "confidence": 0.94}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "cumberland preform/biface", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9860002016883881}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform (first stage)", "answers": {"point_group": {"label": "clovis", "confidence": 0.9844215489330385}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis large biface", "answers": {"point_group": {"label": "clovis", "confidence": 0.9384415926227264}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis edge of biface/preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.977092002145637}}, "input_tokens": 399}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis large biface", "answers": {"point_group": {"label": "clovis", "confidence": 0.97}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform (first stage)", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis fire spalled biface edge", "answers": {"point_group": {"label": "clovis", "confidence": 0.9558247455532577}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis edge of biface/preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface proximal preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9801345906582243}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface proximal preform", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform base frag.", "answers": {"point_group": {"label": "clovis", "confidence": 0.985315433148506}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis fire spalled biface edge", "answers": {"point_group": {"label": "clovis", "confidence": 0.5}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis prefrom base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9811697239263454}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "fluted midsection", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.9700572813634226}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform base frag.", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis fluted", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis fluted", "answers": {"point_group": {"label": "clovis", "confidence": 0.9516657778095975}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis prefrom base", "answers": {"point_group": {"label": "clovis", "confidence": 0.95}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "redstone preform/knife", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "redstone preform/knife", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9811112319965445}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "prob. dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9805699431364376}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis unfluted (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.9669547425064381}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "prob. dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "fluted midsection", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.46}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform fluted base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9746027131507887}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform fluted base", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis unfluted (possible)", "answers": {"point_group": {"label": "clovis", "confidence": 0.89}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake knife", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9772265487458843}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "fluted tip", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.9632643857118857}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "redstone knife/preform", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9760990696083329}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "redstone knife/preform", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake knife", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis midsection fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis midsection fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9906750127058772}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/preform distal fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9809975402790957}}, "input_tokens": 399}
+{"provider": "openai", "model": "gpt-6-luna", "text": "fluted tip", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.41}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9809261764228869}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform distal tip", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform distal tip", "answers": {"point_group": {"label": "clovis", "confidence": 0.9829535852862317}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/preform distal fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform - 2 pieces", "answers": {"point_group": {"label": "clovis", "confidence": 0.9850963264294328}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface proximal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9820366756973902}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface proximal", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform early stage base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9845517199878024}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform early stage base", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis lateral edge biface/preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform - 2 pieces", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis lateral edge biface/preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9769667086200775}}, "input_tokens": 399}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/ preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/ preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9828208685835534}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake/preform knife base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9774858962485761}}, "input_tokens": 398}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis fluted preform/knife", "answers": {"point_group": {"label": "clovis", "confidence": 0.9749456456833805}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake/preform knife base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake preform base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9894439204610161}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake preform base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton knife", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9820767591633424}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis fluted preform/knife", "answers": {"point_group": {"label": "clovis", "confidence": 0.91}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "barnes midsection (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9880224937614016}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "barnes midsection (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "barnes knife", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9740197088092022}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad fluted", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.95}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton knife", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad fluted", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.8927149419680847}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "barnes knife", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform (possible) base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9829807232420116}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform (possible) base", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis biface/preform base fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9856614055616347}}, "input_tokens": 399}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis biface/preform base fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis fluted preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9803160163659652}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "unfluted gainey", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "unfluted gainey", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9168539047530709}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "barnes tip (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9868833564844273}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis fluted preform base", "answers": {"point_group": {"label": "clovis", "confidence": 0.93}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform/knife edge", "answers": {"point_group": {"label": "clovis", "confidence": 0.9779872289917185}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform half, prob. distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9818879249303467}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "barnes tip (possible)", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis edge", "answers": {"point_group": {"label": "clovis", "confidence": 0.8701719560983743}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform/knife edge", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform half, prob. distal", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 449}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis beveled preform/knife base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9738415572740271}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis beveled preform/knife base", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 449}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis edge", "answers": {"point_group": {"label": "clovis", "confidence": 0.84}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis base fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9906190887591845}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis basal ear fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "redstone or wheeler", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9471476396886914}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis basal ear fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9890869619127851}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis prefrom distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9806061779916568}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis prefrom distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.95}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis base fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "redstone or wheeler", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.67}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform/biface proximal base", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform/biface proximal base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9740433278291231}}, "input_tokens": 398}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "barnes base fragment", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9914704849215756}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform proximal", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis distal preform", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad/plano", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9713268374808596}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis distal preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9787422051294546}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad/plano", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.57}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis knife fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.973470518257427}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform proximal", "answers": {"point_group": {"label": "clovis", "confidence": 0.989038172404564}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "barnes base fragment", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "barnes knife/preform", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9735262439156058}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform base knife", "answers": {"point_group": {"label": "clovis", "confidence": 0.9816112673646418}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "barnes knife/preform", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis endshot fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9267431700757827}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis overshot biface", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform base knife", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis endshot fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.86}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis ppk edge", "answers": {"point_group": {"label": "clovis", "confidence": 0.9640979405273643}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis overshot biface", "answers": {"point_group": {"label": "clovis", "confidence": 0.9532368184423685}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis ppk edge", "answers": {"point_group": {"label": "clovis", "confidence": 0.76}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis knife fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis fluted tip", "answers": {"point_group": {"label": "clovis", "confidence": 0.9696186975556162}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake/dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9620820839561113}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis fluted tip", "answers": {"point_group": {"label": "clovis", "confidence": 0.97}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis knife/preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9787452358830903}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis knife/preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis knife/preform midsection", "answers": {"point_group": {"label": "clovis", "confidence": 0.9836018694603538}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis knife/preform midsection", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform distal tip missing", "answers": {"point_group": {"label": "clovis", "confidence": 0.9841684161273543}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake/dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad resharpened", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9819804374538407}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis fluted distal ppk", "answers": {"point_group": {"label": "clovis", "confidence": 0.9646335403089193}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis fluted distal ppk", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform distal tip missing", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform end", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform end", "answers": {"point_group": {"label": "clovis", "confidence": 0.9844470256395286}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad preform/knife", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.95}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad preform/knife", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9806424435682929}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton/quad fluted", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9466779494846003}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton/quad fluted", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.71}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "paleo knife late", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.62}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis triangular knife/preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "paleo knife late", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.806165809545794}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis triangular knife/preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9612180447857986}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis ppk/knife distal (tip)", "answers": {"point_group": {"label": "clovis", "confidence": 0.985814776805987}}, "input_tokens": 399}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad resharpened", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.93}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis knife distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9711633380342792}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform tip or distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9829541662610914}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis midsection base", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis ppk/knife distal (tip)", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 449}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis knife distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.81}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis knife midsection", "answers": {"point_group": {"label": "clovis", "confidence": 0.9801106759311162}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad (possible) base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.92}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad (possible) base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9772381669223901}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis midsection base", "answers": {"point_group": {"label": "clovis", "confidence": 0.9873692747990312}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis ovate preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis knife midsection", "answers": {"point_group": {"label": "clovis", "confidence": 0.95}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform tip or distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake/dalton knife base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9682966928401714}}, "input_tokens": 398}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis ovate preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9829287846276307}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake/dalton knife base", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis early stage preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9899297919448901}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis early stage preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.9894705826895276}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis (possible) knife base", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis early stage preform distal", "answers": {"point_group": {"label": "clovis", "confidence": 0.97}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis (possible) knife base", "answers": {"point_group": {"label": "clovis", "confidence": 0.984155170327896}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis preform ovate fragment", "answers": {"point_group": {"label": "clovis", "confidence": 0.9753744998055331}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis early stage preform", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton, basally fluted ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.95}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton, basally fluted ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9658443510155001}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis preform ovate fragment", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate (simpson-like)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.6834587933424986}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "quad-like or simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9601674810125224}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis (preform ques)", "answers": {"point_group": {"label": "clovis", "confidence": 0.9813456582445393}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis ques/dalton, fluted", "answers": {"point_group": {"label": "clovis", "confidence": 0.794249689189365}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate (simpson-like)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.91}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "quad-like or simpson", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "simpson or suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9846928275571646}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis (preform ques)", "answers": {"point_group": {"label": "clovis", "confidence": 0.98}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate/simpson-like", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.6402827077796523}}, "input_tokens": 397}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate - possible dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.67}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis ques/dalton, fluted", "answers": {"point_group": {"label": "clovis", "confidence": 0.89}}, "input_tokens": 449}
+{"provider": "openai", "model": "gpt-6-luna", "text": "simpson or suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton/hardaway ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9516184484574025}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate - possible dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9093604194510019}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton/hardaway ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.87}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate/simpson-like", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton/bolen ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9393321508950389}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton/bolen ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.94}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis ques faintly fluted", "answers": {"point_group": {"label": "clovis", "confidence": 0.8}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "simpson/ross county", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.94}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "simpson/ross county", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9417796902290703}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis ques faintly fluted", "answers": {"point_group": {"label": "clovis", "confidence": 0.9318348193207372}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "beaver lake (unifacial)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.977526746178027}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis or suwannee", "answers": {"point_group": {"label": "clovis", "confidence": 0.9612216399534144}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "llano ques or knife ques", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.62}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "llano ques or knife ques", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.7790079212452178}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis or suwannee", "answers": {"point_group": {"label": "clovis", "confidence": 0.97}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate or suwannee", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.8840915252095332}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate or suwannee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.92}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "hardaway dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9898817657009273}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "beaver lake (unifacial)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "late dalton form", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9700340486730535}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton/greenbrier", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9858695946432923}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton/greenbrier", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "late dalton form", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis-like", "answers": {"point_group": {"label": "clovis", "confidence": 0.8544594389960675}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "hardaway dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis ques lanceolate", "answers": {"point_group": {"label": "clovis", "confidence": 0.8611175898904233}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis-like", "answers": {"point_group": {"label": "clovis", "confidence": 0.58}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton, fluted ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9432228875098918}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "small fluted folsomoid", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.5904952262300636}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "small fluted folsomoid", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.95}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis ques lanceolate", "answers": {"point_group": {"label": "clovis", "confidence": 0.45}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate, unfluted simpson ques", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9483733557543449}}, "input_tokens": 398}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton, fluted ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.95}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "redstone/clovis variant", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9107765307726766}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate, unfluted simpson ques", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 450}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis ques variant", "answers": {"point_group": {"label": "clovis", "confidence": 0.9545911372047093}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "tallahassee dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9778732789558996}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis ques variant", "answers": {"point_group": {"label": "clovis", "confidence": 0.85}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "redstone/clovis variant", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.93}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "simpson/suwannee or early stage dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9577365130712435}}, "input_tokens": 401}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "simpson or clovis", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9409657412412409}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "tallahassee dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate, fluted & reworked", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.9092856817716028}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "simpson or clovis", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.94}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "simpson/suwannee or early stage dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 451}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "simpson (unfluted clovis ques)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9262845082690261}}, "input_tokens": 399}
+{"provider": "openai", "model": "gpt-6-luna", "text": "blade, fluted", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.99}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "blade, fluted", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.9683795330389943}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate, fluted & reworked", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.78}}, "input_tokens": 449}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbriar", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9750463258390202}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "simpson (unfluted clovis ques)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 449}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton, greenbrier", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9893922401761234}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton, greenbrier", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 446}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbriar", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.94}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis/simpson", "answers": {"point_group": {"label": "clovis", "confidence": 0.9672486598266189}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton, hardaway", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton, hardaway", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9772736309669184}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton/lanceolate", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.981679734569284}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis/gainey ques", "answers": {"point_group": {"label": "clovis", "confidence": 0.9309657513446039}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis/gainey ques", "answers": {"point_group": {"label": "clovis", "confidence": 0.72}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton/sante fe", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.71}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis/simpson", "answers": {"point_group": {"label": "clovis", "confidence": 0.73}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton/lanceolate", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.93}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton/sante fe", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9611471774507593}}, "input_tokens": 396}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton (early stage)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.987316585143061}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "fluted biface frag.", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.9686676041490362}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton (early stage)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "wheeker", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9263685828298116}}, "input_tokens": 392}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "tallahassee", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.6938064153511395}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "tallahassee", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.81}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "untyped", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9710534103135271}}, "input_tokens": 392}
+{"provider": "openai", "model": "gpt-6-luna", "text": "fluted biface frag.", "answers": {"point_group": {"label": "fluted_untyped", "confidence": 0.85}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "untyped", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.78}}, "input_tokens": 442}
+{"provider": "openai", "model": "gpt-6-luna", "text": "wheeker", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.52}}, "input_tokens": 443}
+{"provider": "openai", "model": "gpt-6-luna", "text": "sante fe", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 443}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "sante fe", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9786004001481444}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "nuckolls dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9864956993289473}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "preform/cache blade", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9742292909238512}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate (possible dalton)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.6656718273862801}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton (tallahassee)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton (tallahassee)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9739909218730307}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "nuckolls dalton", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.99}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate (possible dalton)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.65}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "preform/cache blade", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.95}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis (late stage preform ques)", "answers": {"point_group": {"label": "clovis", "confidence": 0.9757321778335446}}, "input_tokens": 397}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee (early stage)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9869600275510231}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis (late stage preform ques)", "answers": {"point_group": {"label": "clovis", "confidence": 0.99}}, "input_tokens": 448}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "greenbrier ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.967349126035068}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate preform ques", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9028376831397203}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "greenbrier ques", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 1.0}}, "input_tokens": 444}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee (early stage)", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton or simpson", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.89}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton or simpson", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9608183255315549}}, "input_tokens": 395}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "suwannee/dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9570608847164361}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate preform ques", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.81}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "wheeler dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.9350560326540052}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis ques (rehaft)", "answers": {"point_group": {"label": "clovis", "confidence": 0.9506176022363957}}, "input_tokens": 396}
+{"provider": "openai", "model": "gpt-6-luna", "text": "wheeler dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 0.56}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton (colbert)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.97}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "suwannee/dalton", "answers": {"point_group": {"label": "unfluted_lanceolate", "confidence": 1.0}}, "input_tokens": 447}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "untyped lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9602466363199993}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton (colbert)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9882329367763164}}, "input_tokens": 395}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis ques (rehaft)", "answers": {"point_group": {"label": "clovis", "confidence": 0.73}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "serrated lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.8893421616887465}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "serrated lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.66}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis (waisted)", "answers": {"point_group": {"label": "clovis", "confidence": 0.9632791111184656}}, "input_tokens": 394}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "folsom (replica)", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.9728987368163746}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "untyped lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.84}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "eastern folsom", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.898729627201837}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis (waisted)", "answers": {"point_group": {"label": "clovis", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "folsom (replica)", "answers": {"point_group": {"label": "later_fluted", "confidence": 1.0}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "lanceolate preform", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.98}}, "input_tokens": 445}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton (chattahoochee)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.9785923790898834}}, "input_tokens": 398}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "lanceolate preform", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9640585474566449}}, "input_tokens": 393}
+{"provider": "openai", "model": "gpt-6-luna", "text": "eastern folsom", "answers": {"point_group": {"label": "later_fluted", "confidence": 0.66}}, "input_tokens": 444}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "dalton (wheeler)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.949706540585906}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton (chattahoochee)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.97}}, "input_tokens": 448}
+{"provider": "openai", "model": "gpt-6-luna", "text": "dalton (wheeler)", "answers": {"point_group": {"label": "dalton_and_related", "confidence": 0.82}}, "input_tokens": 446}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "clovis perform", "answers": {"point_group": {"label": "clovis", "confidence": 0.9737323585933956}}, "input_tokens": 393}
+{"provider": "gemini", "model": "gemini-decision-2", "text": "paleo. lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.9499123886613493}}, "input_tokens": 394}
+{"provider": "openai", "model": "gpt-6-luna", "text": "paleo. lanceolate", "answers": {"point_group": {"label": "untyped_or_unknown", "confidence": 0.98}}, "input_tokens": 445}
+{"provider": "openai", "model": "gpt-6-luna", "text": "clovis perform", "answers": {"point_group": {"label": "clovis", "confidence": 0.89}}, "input_tokens": 443}

@@ -1,0 +1,62 @@
+{
+ "file": "stories/myth_motifs.csv",
+ "title": "Story motifs from world mythology, tagged for catastrophe themes",
+ "description": "2,564 recurring story elements from a catalogue of world folklore, each tagged for whether it involves a flood, a world fire, great cold or darkness, things falling from the sky, a destroyed earlier world, or vanishing animals.",
+ "rows": 2564,
+ "sources": [
+  "HU45"
+ ],
+ "notes": "Stories cannot be dated. That a people tells a flood story does not show the story is 12,000 years old or records a real event. The tags are judgments about short summaries.",
+ "columns": [
+  {
+   "name": "motif_id",
+   "description": "Motif code in Berezkin's catalogue",
+   "unit": ""
+  },
+  {
+   "name": "title",
+   "description": "Short title",
+   "unit": ""
+  },
+  {
+   "name": "description",
+   "description": "What happens in the motif",
+   "unit": ""
+  },
+  {
+   "name": "n_groups",
+   "description": "How many of the 958 peoples tell a story with this motif",
+   "unit": "count"
+  },
+  {
+   "name": "flood",
+   "description": "yes, no or unsure: Does this story motif involve a great flood, deluge or rising water that covers the land or the world, or people surviving such a flood?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",
+   "unit": ""
+  },
+  {
+   "name": "world_fire",
+   "description": "yes, no or unsure: Does this story motif involve a great fire that burns the world or the land (a world conflagration), or the sun or heat scorching the earth?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",
+   "unit": ""
+  },
+  {
+   "name": "cold_or_darkness",
+   "description": "yes, no or unsure: Does this story motif involve a long or endless winter, great cold, snow or ice covering the world, or a long darkness in which the sun disappears, is stolen or stops shining?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",
+   "unit": ""
+  },
+  {
+   "name": "sky_object_falls",
+   "description": "yes, no or unsure: Does this story motif involve something falling from the sky to the earth, such as a star, the sky itself, stones or fire from the sky, or an extra sun or moon being shot down?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",
+   "unit": ""
+  },
+  {
+   "name": "earlier_world_destroyed",
+   "description": "yes, no or unsure: Does this story motif describe an earlier world, age or race of people being destroyed or replaced before the present one?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",
+   "unit": ""
+  },
+  {
+   "name": "animals_vanish",
+   "description": "yes, no or unsure: Does this story motif involve game animals disappearing, being hidden away, withheld or released, or giant animals of the past dying out?  Coded by two AI models; doubtful cases reviewed and some left as unsure (see ai_coding/README.md)",
+   "unit": ""
+  }
+ ]
+}

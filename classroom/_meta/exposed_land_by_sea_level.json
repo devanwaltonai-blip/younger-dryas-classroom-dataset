@@ -1,0 +1,47 @@
+{
+ "file": "land_and_sea/exposed_land_by_sea_level.csv",
+ "title": "How much land each landscape gains as the sea drops",
+ "description": "Made by counting seafloor-grid cells above each sea level. Lets students turn any sea level into an area of lost land.",
+ "rows": 324,
+ "sources": [
+  "LS01"
+ ],
+ "notes": "Today's seafloor is used as if it had not moved. Near former ice sheets (North Sea, Hecate Strait, Beringia) the land has risen or sunk by tens of metres since, and rivers have buried old surfaces, so these areas are first estimates. Basins below sea level that were never connected to the ocean count as sea here.",
+ "columns": [
+  {
+   "name": "landscape_id",
+   "description": "Drowned landscape (see curated/drowned_landscapes.csv)",
+   "unit": ""
+  },
+  {
+   "name": "landscape",
+   "description": "Name",
+   "unit": ""
+  },
+  {
+   "name": "sea_level_m",
+   "description": "A sea level relative to today, in 5 m steps",
+   "unit": "m"
+  },
+  {
+   "name": "land_area_km2",
+   "description": "Area inside the landscape's box that lies above that sea level",
+   "unit": "km2"
+  },
+  {
+   "name": "extra_land_km2",
+   "description": "land_area_km2 minus the land area at today's sea level: the ground that has since drowned",
+   "unit": "km2"
+  },
+  {
+   "name": "share_of_box_land_pct",
+   "description": "Land as a share of the whole box",
+   "unit": "percent"
+  },
+  {
+   "name": "grid_resolution_m",
+   "description": "Cell size of the seafloor grid used",
+   "unit": "m"
+  }
+ ]
+}

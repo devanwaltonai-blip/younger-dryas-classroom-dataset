@@ -1,0 +1,207 @@
+level_id,trench,level_number,level_as_dug,phase,phase_number,level_type,level_description,indoors_or_outdoors,total_flint,total_obsidian,total_chipped_stone,obsidian_pct,n_count_sheets,n_flint_bags,obs_blades,obs_knives,obs_retouched,obs_notched,obs_arrowheads,obs_scrapers,obs_flakes_chips,obs_cores,obs_typed_total
+AH-B-070,B,70,73/2,8,8,mudbrick or mud wash; occupation debris,"mudbrick wash, plaster, occupation soil",outdoors,36,0,36,0,1,3,0,0,0,0,0,0,0,0,0
+AH-B-084,B,84,73/15A,8,8,collapsed mudbrick or mudbrick debris,mudbrick collapse,indoors,15,0,15,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-090,B,90,73/21,8,8,mudbrick fill,"fill of mudbrick, plaster fragments, occupation debris (same as 116)",indoors,13,0,13,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-092,B,92,73/23,8,8,mudbrick wall,mudbrick wall,indoors,12,0,12,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-093,B,93,73/24,8,8,pit; mixed deposit,"pit filling, brown, charcoal, stones",indoors,299,0,299,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-094,B,94,73/25,8,8,collapsed mudbrick or mudbrick debris,mudbrick collapse,outdoors,876,0,876,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-096,B,96,73/27,8,8,collapsed mudbrick or mudbrick debris,mudbrick collapse,outdoors,175,0,175,0,1,4,0,0,0,0,0,0,0,0,0
+AH-B-115,B,115,73/46,8,8,mudbrick wall,mudbrick wall between rooms 1 and 2 (same as 157),indoors,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+AH-B-117,B,117,73/48,8,8,mudbrick wall,"mudbrick wall, rebuild of 119",indoors,12,0,12,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-121,B,121,73/52,8,8,mudbrick wall,mudbrick wall,indoors,39,0,39,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-123,B,123,73/54,8,8,collapsed mudbrick or mudbrick debris; occupation debris,"mudbrick collapse and occupation debris (same as 101, 111, 122)",indoors,8,0,8,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-126,B,126,73/57,8,8,burial; collapsed mudbrick or mudbrick debris,"Neolithic burial, mud-brick and plaster collapse, in room 3",indoors,6,0,6,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-133,B,133,73/64,8,8,collapsed mudbrick or mudbrick debris,mudbrick collapse in room 1,indoors,16,0,16,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-134,B,134,73/65,8,8,burial,Neolithic burial pit in room 3,indoors,101,0,101,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-135,B,135,73/66,8,8,animal burrow,burrow in top of wall 92,indoors,32,0,32,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-136,B,136,73/67,8,8,mudbrick fill; occupation debris,"fill of mudbrick, plaster fragments and occupation debris in room",indoors,172,0,172,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-137,B,137,73/68,8,8,mudbrick wall,mudbrick blocking of doorway in wall 139,indoors,68,0,68,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-138,B,138,73/69,8,8,floor,plaster floor in doorway,indoors,13,0,13,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-139,B,139,73/70,8,8,mudbrick wall,mudbrick wall (same as 125),indoors,3,0,3,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-141,B,141,73/72,8,8,hearth or firepit,"firepit, ashy fill",outdoors,3,0,3,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-142,B,142,73/73,8,8,floor,"plaster floor and hard pebbly fill beneath (same as 154, 161)",indoors,11,0,11,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-144,B,144,73/75,8,8,burial,soft brown filling of Neolithic burial pit in room 2 (same as 153),indoors,7,0,7,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-145,B,145,73/76,8,8,floor; collapsed mudbrick or mudbrick debris; occupation debris,white plaster floor and fill beneath in room 1,indoors,137,0,137,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-146,B,146,73/77,8,8,mudbrick wall,mudbrick wall,indoors,191,0,191,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-147,B,147,73/78,8,8,mudbrick or mud wash; floor; occupation debris,"mudwash, occupation material and floor surfaces in lane",outdoors,64,0,64,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-149,B,149,73/80,8,8,pit,black ashy pit filling in room 1,indoors,6,0,6,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-150,B,150,73/81,8,8,floor,patchy plaster floor in room 1,indoors,15,0,15,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-151,B,151,73/82,8,8,mudbrick wall,"mudbrick wall, occupation debris",indoors,38,0,38,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-152,B,152,73/83,8,8,collapsed mudbrick or mudbrick debris; occupation debris,"mudbrick collapse, occupation",indoors,62,0,62,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-020,B,20,72/20,9,9,mudbrick or mud wash; occupation debris,"mudbrick wash, ashes",outdoors,189,0,189,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-021,B,21,72/21,9,9,mudbrick or mud wash,mudbrick wash,outdoors,50,0,50,0,2,3,0,0,0,0,0,0,0,0,0
+AH-B-031,B,31,72/31,9,9,collapsed mudbrick or mudbrick debris,weathered mudbrick wall,indoors,1083,0,1083,0,2,9,0,0,0,0,0,0,0,0,0
+AH-B-040,B,40,72/40,9,9,occupation debris; mudbrick or mud wash; hearth or firepit,"occupation soil, mud-brick wash, hearths (same as 43, 69)",outdoors,410,1,411,0.24,2,7,0,1,0,0,0,0,0,0,1
+AH-B-041,B,41,72/41,9,9,collapsed mudbrick or mudbrick debris,mudbrick collapse,indoors,102,0,102,0,2,4,0,0,0,0,0,0,0,0,0
+AH-B-042,B,42,72/42,9,9,occupation debris; mudbrick or mud wash,"occupation soil, ashy, mudbrick wash",outdoors,70,0,70,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-043,B,43,72/43,9,9,occupation debris; mudbrick or mud wash; hearth or firepit,"occupation soil, ashy mudbrick wash, hearths (same as 40, 69)",outdoors,28,0,28,0,2,4,0,0,0,0,0,0,0,0,0
+AH-B-051,B,51,72/51,9,9,collapsed mudbrick or mudbrick debris,mudbrick collapse,outdoors,38,0,38,0,2,2,0,0,0,0,0,0,0,0,0
+AH-B-053,B,53,72/53,9,9,floor; mudbrick or mud wash; occupation debris,"thin floor surfaces, occupation soil, mudbrick wash, plaster",outdoors,199,1,200,0.5,2,5,0,0,0,0,0,0,0,1,1
+AH-B-054,B,54,72/54,9,9,mudbrick wall,mudbrick wall (same as 85),,44,0,44,0,2,3,0,0,0,0,0,0,0,0,0
+AH-B-056,B,56,72/56,9,9,mudbrick or mud wash; occupation debris,"mudbrick wash, occupation soil",outdoors,50,0,50,0,2,3,0,0,0,0,0,0,0,0,0
+AH-B-062,B,62,72/62,9,9,collapsed mudbrick or mudbrick debris; mudbrick or mud wash,"mudbrick collapse, occupation soil (same as 75)",indoors,5,0,5,0,2,1,0,0,0,0,0,0,0,0,0
+AH-B-065,B,65,72/65,9,9,collapsed mudbrick or mudbrick debris; mudbrick or mud wash,"mudbrick collapse, wash, plaster",outdoors,3,0,3,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-068,B,68,72/68,9,9,occupation debris; mudbrick or mud wash,"occupation soil, mudbrick wash, ash",outdoors,48,0,48,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-073,B,73,73/5,9,9,pit; occupation debris; mudbrick or mud wash,"large pit containing heavily-burned occupation debris, mudbrick wash (same as 102)",outdoors,88,0,88,0,1,3,0,0,0,0,0,0,0,0,0
+AH-B-074,B,74,73/6,9,9,collapsed mudbrick or mudbrick debris; occupation debris,"mudbrick fragments, occupation",indoors,20,0,20,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-075,B,75,73/7,9,9,mudbrick or mud wash,"mudbrick wash, plaster (same as 62)",indoors,162,0,162,0,1,4,0,0,0,0,0,0,0,0,0
+AH-B-076,B,76,73/8,9,9,collapsed mudbrick or mudbrick debris; mixed deposit,collapsed mudbrick,indoors,44,0,44,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-078,B,78,73/10,9,9,burial,Neolithic burial pit,indoors,178,0,178,0,1,4,0,0,0,0,0,0,0,0,0
+AH-B-079,B,79,73/11,9,9,collapsed mudbrick or mudbrick debris,mudbrick collapse,outdoors,46,0,46,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-080,B,80,73/12,9,9,collapsed mudbrick or mudbrick debris,mudbrick collapse,indoors,3,0,3,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-082,B,82,73/14,9,9,floor,trodden earth floor,indoors,8,0,8,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-083,B,83,73/15,9,9,occupation debris,"occupation debris, plaster fragments, room fill",outdoors,17,0,17,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-085,B,85,73/16,9,9,mudbrick wall,mudbrick wall (same as 54),indoors,88,0,88,0,1,3,0,0,0,0,0,0,0,0,0
+AH-B-086,B,86,73/17,9,9,mudbrick wall,mudbrick wall,indoors,13,0,13,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-088,B,88,73/19,9,9,collapsed mudbrick or mudbrick debris,mudbrick collapse of 89,indoors,67,0,67,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-089,B,89,73/20,9,9,mudbrick wall,mudbrick wall (same as 105),indoors,3,0,3,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-095,B,95,73/26,9,9,hearth or firepit,"firepit, ashy, charcoal",outdoors,2025,0,2025,0,1,6,0,0,0,0,0,0,0,0,0
+AH-B-098,B,98,73/29,9,9,hearth or firepit,"firepit, ashy fill",outdoors,42,4,46,8.7,1,2,0,1,0,1,0,0,2,0,4
+AH-B-102,B,102,73/33,9,9,pit; occupation debris; mudbrick or mud wash,"large pit containing heavily-burned occupation debris, ash, charcoal, mudbrick wash and stones (same as 73)",outdoors,5,0,5,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-104,B,104,73/34,9,9,mudbrick wall,mudbrick wall,indoors,45,0,45,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-105,B,105,73/36,9,9,mudbrick wall; collapsed mudbrick or mudbrick debris,mudbrick wall and associated collapse (same as 89),indoors,5,0,5,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-106,B,106,73/37,9,9,mudbrick wall,mudbrick wall,indoors,14,0,14,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-108,B,108,73/39,9,9,mudbrick wall,mudbrick wall (same as 114),indoors,56,0,56,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-109,B,109,73/40,9,9,collapsed mudbrick or mudbrick debris,"mudbrick collapse, plaster",indoors,15,0,15,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-110,B,110,73/41,9,9,mudbrick or mud wash,"mudbrick wash, plaster",indoors,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+AH-B-111,B,111,73/42,9,9,mudbrick wall,mudbrick wall,indoors,7,0,7,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-118,B,118,73/49,9,9,mudbrick wall,"mudbrick wall, rebuild of 117",indoors,28,0,28,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-130,B,130,73/61,9,9,pit,"pit filling, mudbrick fragments and occupation soil",indoors,5,0,5,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-131,B,131,73/62,9,9,pit,"pit filling, mudbrick fragments and occupation soil",indoors,2,0,2,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-006,B,6,72/6,10,10,occupation debris; collapsed mudbrick or mudbrick debris,"grey ashy soil, mudbrick fragments",outdoors,4,0,4,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-007,B,7,72/7,10,10,occupation debris; collapsed mudbrick or mudbrick debris,"ashy soil, decayed mudbrick (same as 16, 17, 18, 19)",outdoors,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-009,B,9,72/9,10,10,occupation debris; collapsed mudbrick or mudbrick debris,"grey ashy soil, mudbrick fragments (same as 13)",outdoors,68,0,68,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-010,B,10,72/10,10,10,occupation debris,dark grey ashy soil,outdoors,10,0,10,0,1,3,0,0,0,0,0,0,0,0,0
+AH-B-011,B,11,72/11,10,10,occupation debris; collapsed mudbrick or mudbrick debris; mixed deposit,"dark grey ashy soil, mudbrick fragments",outdoors,407,0,407,0,1,3,0,0,0,0,0,0,0,0,0
+AH-B-013,B,13,72/13,10,10,occupation debris; collapsed mudbrick or mudbrick debris,"grey ashy soil, mudbrick fragments (same as 9)",outdoors,74,0,74,0,2,4,0,0,0,0,0,0,0,0,0
+AH-B-015,B,15,72/15,10,10,collapsed mudbrick or mudbrick debris,"broken mudbrick, some stones",indoors,101,0,101,0,2,12,0,0,0,0,0,0,0,0,0
+AH-B-016,B,16,72/16,10,10,occupation debris,"grey ashy soil, pebbles (same as 7,17,18,19)",outdoors,116,0,116,0,2,5,0,0,0,0,0,0,0,0,0
+AH-B-017,B,17,72/17,10,10,occupation debris,"grey ashy soil, pebbles (same as 7, 16, 18, 19)",outdoors,168,1,169,0.59,2,3,0,0,0,0,0,0,0,1,1
+AH-B-018,B,18,72/18,10,10,occupation debris,"grey ashy soil, pebbles (same as 7, 16, 17, 19)",outdoors,252,0,252,0,2,5,0,0,0,0,0,0,0,0,0
+AH-B-019,B,19,72/19,10,10,occupation debris; collapsed mudbrick or mudbrick debris,"grey ashy soil, decayed mudbrick, pebbles (same as 7,16,17,18)",outdoors,104,0,104,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-026,B,26,72/26,10,10,occupation debris,"dark grey ashy, some stones (same as 28)",outdoors,40,0,40,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-028,B,28,72/28,10,10,occupation debris,"dark grey ashy occupation soil, some stones (same as 26)",outdoors,313,0,313,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-029,B,29,72/29,10,10,pit,pit filling,outdoors,230,0,230,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-030,B,30,72/30,10,10,mudbrick or mud wash; occupation debris,"mudbrick collapse, wash and ash",outdoors,5879,4,5883,0.07,2,18,0,1,0,0,1,1,0,1,4
+AH-B-032,B,32,72/32,10,10,pit,"pit filling, grey ashy, decayed mudbrick",outdoors,352,9,361,2.49,2,11,1,0,0,0,0,0,8,0,9
+AH-B-033,B,33,72/33,10,10,pit,"grey ashy occupation soil, stones",outdoors,576,1,577,0.17,2,5,1,0,0,0,0,0,0,0,1
+AH-B-034,B,34,72/34,10,10,mudbrick wall; collapsed mudbrick or mudbrick debris; occupation debris,"mudbrick wall, collapse, ashy occupation soil",indoors,92,0,92,0,2,3,0,0,0,0,0,0,0,0,0
+AH-B-037,B,37,72/37,10,10,occupation debris; mixed deposit,grey stony,indoors,6,0,6,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-038,B,38,72/38,10,10,collapsed mudbrick or mudbrick debris,"mudbrick collapse, plaster",indoors,48,0,48,0,2,2,0,0,0,0,0,0,0,0,0
+AH-B-039,B,39,74/39,10,10,occupation debris; floor; hearth or firepit,"occupation soil, floor surfaces, hearths",outdoors,309,2,311,0.64,2,6,0,0,0,0,1,0,0,0,1
+AH-B-044,B,44,72/44,10,10,collapsed mudbrick or mudbrick debris,mudbrick collapse,indoors,62,0,62,0,2,3,0,0,0,0,0,0,0,0,0
+AH-B-047,B,47,72/47,10,10,collapsed mudbrick or mudbrick debris,"mudbrick collapse, plaster (same as 48)",indoors,114,0,114,0,2,4,0,0,0,0,0,0,0,0,0
+AH-B-048,B,48,72/48,10,10,collapsed mudbrick or mudbrick debris,mudbrick collapse (same as 47),indoors,21,0,21,0,2,2,0,0,0,0,0,0,0,0,0
+AH-B-049,B,49,72/49,10,10,pit,pit filling,outdoors,18,0,18,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-055,B,55,72/55,10,10,pit,"pit filling, black occupation soil",outdoors,15,0,15,0,2,2,0,0,0,0,0,0,0,0,0
+AH-B-057,B,57,72/57,10,10,animal burrow; mixed deposit,"animal burrow, occupation soil",,22,0,22,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-058,B,58,72/58,10,10,collapsed mudbrick or mudbrick debris,"mudbrick collapse, plaster (same as 60)",indoors,37,0,37,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-059,B,59,72/59,10,10,mixed deposit,section cleaning,,47,0,47,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-060,B,60,72/60,10,10,collapsed mudbrick or mudbrick debris,"mudbrick collapse, plaster (same as 58)",indoors,16,0,16,0,2,2,0,0,0,0,0,0,0,0,0
+AH-B-061,B,61,72/61,10,10,collapsed mudbrick or mudbrick debris; occupation debris; floor,"mudbrick collapse, plaster, occupation on floor surface",indoors,77,0,77,0,1,3,0,0,0,0,0,0,0,0,0
+AH-B-063,B,63,72/63,10,10,burial,Neolithic burial,indoors,84,0,84,0,1,4,0,0,0,0,0,0,0,0,0
+AH-B-064,B,64,72/64,10,10,collapsed mudbrick or mudbrick debris,mudbrick collapse,outdoors,17,0,17,0,2,2,0,0,0,0,0,0,0,0,0
+AH-B-067,B,67,72/67,10,10,occupation debris; mudbrick or mud wash; mixed deposit,"occupation soil, mudbrick wash, plaster",indoors,51,0,51,0,2,6,0,0,0,0,0,0,0,0,0
+AH-B-001,B,1,72/1,11,11,occupation debris; mixed deposit,grey ashy soil,outdoors,2859,3,2862,0.1,2,14,1,0,0,0,1,0,0,0,2
+AH-B-002,B,2,72/2,11,11,occupation debris; mixed deposit,grey ashy soil,outdoors,1238,1,1239,0.08,2,26,0,0,0,0,1,0,0,0,1
+AH-B-003,B,3,72/3,11,11,burial; mixed deposit,"modern burial, grey ashy soil (same as 4)",outdoors,45,0,45,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-004,B,4,72/4,11,11,burial; mixed deposit,"modern burial, grey ashy soil (same as 3)",outdoors,33,0,33,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-005,B,5,72/5,11,11,burial,modern burial,outdoors,3,0,3,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-012,B,12,72/12,11,11,burial,"modern burial, some stones",outdoors,96,0,96,0,2,3,0,0,0,0,0,0,0,0,0
+AH-B-014,B,14,72/14,11,11,burial,"modern burial, brown ashy soil",outdoors,47,0,47,0,2,2,0,0,0,0,0,0,0,0,0
+AH-B-022,B,22,72/22,11,11,pit,"pit filling, brown ashy soil",outdoors,411,2,413,0.48,1,2,0,0,2,0,0,0,0,0,2
+AH-B-023,B,23,72/23,11,11,burial; mixed deposit,modern burial pit,outdoors,946,1,947,0.11,2,9,1,0,0,0,0,0,0,0,1
+AH-B-024,B,24,72/24,11,11,burial; mixed deposit,"modern burial pit, brown ashy soil",outdoors,306,0,306,0,2,5,0,0,0,0,0,0,0,0,0
+AH-B-025,B,25,72/25,11,11,pit,"pit filling, brown ashy soil, some stones",outdoors,398,0,398,0,2,3,0,0,0,0,0,0,0,0,0
+AH-B-035,B,35,72/35,11,11,burial; mixed deposit,"modern burial pit filling, mudbrick collapse and grey ash",outdoors,9,0,9,0,1,2,0,0,0,0,0,0,0,0,0
+AH-B-036,B,36,72/36,11,11,burial,"modern burial, brown ashy",outdoors,84,0,84,0,2,4,0,0,0,0,0,0,0,0,0
+AH-B-050,B,50,72/50,11,11,burial; mixed deposit,modern burial,outdoors,4,0,4,0,2,1,0,0,0,0,0,0,0,0,0
+AH-B-087,B,87,73/18,11,11,burial,"modern burial, brown soil",outdoors,13,0,13,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-103,B,103,73/34,11,11,burial,modern burial pit,outdoors,12,0,12,0,1,1,0,0,0,0,0,0,0,0,0
+AH-B-099,B,99,73/30,10; 11,,burial; occupation debris; mixed deposit,"extension of trench east, north and west: ashy occupation debris, modern burials",outdoors,125,0,125,0,1,2,0,0,0,0,0,0,0,0,0
+AH-D-005,D,5,72/5,5,5,mudbrick wall,mudbrick wall,indoors,5,0,5,0,1,1,0,0,0,0,0,0,0,0,0
+AH-D-006,D,6,72/6,5,5,occupation debris; hearth or firepit,black ashy occupation soil,outdoors,68,3,71,4.23,1,2,2,0,0,0,0,0,1,0,3
+AH-D-008,D,8,72/8,5,5,mudbrick wall; occupation debris,mudbrick wall and ashy occupation soil,indoors,9,0,9,0,1,1,0,0,0,0,0,0,0,0,0
+AH-D-022,D,22,72/22,5,5,mudbrick or mud wash; occupation debris,mudbrick fragments with occupation debris,outdoors,11,0,11,0,1,1,0,0,0,0,0,0,0,0,0
+AH-D-001,D,1,72/1,6,6,occupation debris; mixed deposit,weathered grey ashy soil,outdoors,8419,71,8490,0.84,2,30,35,24,4,0,1,0,11,0,75
+AH-E-055,E,55,72/55,0,0,pit; occupation debris; foundation trench,occupation soil fill of pit in complex 2,,569,49,618,7.93,2,10,17,19,3,1,0,0,3,0,43
+AH-E-053,E,53,72/53,2,2,occupation debris; floor,grey-brown occupation soil and floor surface,,320,4,324,1.23,2,3,0,0,0,0,0,0,0,0,0
+AH-E-054,E,54,72/54,2,2,occupation debris; foundation trench,dark brown occupation soil,,1756,4,1760,0.23,2,5,0,1,0,0,0,0,0,0,1
+AH-E-051,E,51,72/51,3,3,occupation debris,brown occupation soil with clay patches,,141,3,144,2.08,2,2,1,2,0,0,0,0,0,0,3
+AH-E-052,E,52,71/52,3,3,occupation debris; floor; foundation trench,grey ashy occupation soil and floor surface,,510,6,516,1.16,2,2,1,1,0,0,0,0,1,0,3
+AH-E-043,E,43,72/43,4,4,occupation debris; mudbrick or mud wash; foundation trench,occupation soil and wash,indoors,89,6,95,6.32,3,4,5,1,0,0,0,0,0,0,6
+AH-E-044,E,44,72/44,4,4,floor; mudbrick or mud wash; foundation trench,"clay floor, mud wash, white plaster floor",indoors,145,5,150,3.33,3,4,1,0,0,1,0,0,0,0,2
+AH-E-048,E,48,72/48,4,4,floor; mudbrick or mud wash; foundation trench,clay floor make-up and mud wash,indoors,102,8,110,7.27,3,4,6,1,0,0,0,0,1,0,8
+AH-E-050,E,50,72/50,4,4,floor; occupation debris,"clay floor with pebbles, occupation soil",indoors,79,5,84,5.95,3,4,4,1,0,0,0,0,0,0,5
+AH-E-026,E,26,72/26,5,5,collapsed mudbrick or mudbrick debris; occupation debris; foundation trench,mudbrick collapse and occupation debris (same as 332),indoors,237,25,262,9.54,3,6,18,7,0,0,0,0,0,0,25
+AH-E-034,E,34,72/34,5,5,mudbrick or mud wash; occupation debris,mudbrick wash and occupation debris (same as 337),outdoors,46,2,48,4.17,1,1,2,0,0,0,0,0,0,0,2
+AH-E-035,E,35,72/35,5,5,clay fill; occupation debris; foundation trench,soft clay fill with occupation debris (same as 336),indoors,237,27,264,10.23,3,5,15,9,0,2,0,1,0,0,27
+AH-E-036,E,36,72/36,5,5,mudbrick or mud wash; occupation debris; foundation trench,mud wash and occupation debris,outdoors,174,10,184,5.43,3,7,8,2,0,0,0,0,0,0,10
+AH-E-038,E,38,72/38,5,5,mudbrick wall; collapsed mudbrick or mudbrick debris; foundation trench,mudbrick wall and collapse (same as 339),outdoors,27,5,32,15.62,2,2,1,3,0,0,0,0,0,0,4
+AH-E-039,E,39,72/39,5,5,mudbrick or mud wash; occupation debris; foundation trench,mud wash and occupation debris,outdoors,284,5,289,1.73,3,7,3,0,0,0,0,0,1,0,4
+AH-E-040,E,40,72/40,5,5,floor,gray plaster floor and clay make-up (same as 350),indoors,181,13,194,6.7,3,5,7,2,0,0,0,0,1,1,11
+AH-E-042,E,42,72/42,5,5,burial; clay fill,burial pit with dark clay fill,indoors,123,16,139,11.51,2,4,14,0,0,0,0,0,2,0,16
+AH-E-045,E,45,72/45,5,5,mudbrick or mud wash; occupation debris,mud wash and occupation debris (same as 358),outdoors,16,4,20,20,2,3,0,1,3,0,0,0,0,0,4
+AH-E-046,E,46,72/46,5,5,clay fill; occupation debris,brown clay fill with occupation debris (same as 351),indoors,21,2,23,8.7,2,2,0,2,0,0,0,0,0,0,2
+AH-E-047,E,47,72/47,5,5,floor; foundation trench,clay floor,outdoors,125,5,130,3.85,2,3,4,1,0,0,0,0,0,0,5
+AH-E-049,E,49,72/49,5,5,hearth or firepit; foundation trench,hearth of burned clay and ash,indoors,114,7,121,5.79,3,4,2,1,0,0,0,0,0,0,3
+AH-E-021,E,21,72/21,6,6,mudbrick fill; clay fill; foundation trench,mudbrick and clay fill,indoors,486,14,500,2.8,2,9,9,4,0,1,0,0,0,0,14
+AH-E-022,E,22,72/22,6,6,mudbrick fill; clay fill; foundation trench,mudbrick and clay fill,indoors,452,14,466,3,3,5,11,3,0,0,0,0,0,0,14
+AH-E-023,E,23,72/23,6,6,mudbrick or mud wash; occupation debris,mud wash and occupation debris,outdoors,21,4,25,16,2,2,2,0,0,0,0,0,1,0,3
+AH-E-024,E,24,72/24,6,6,mudbrick or mud wash; occupation debris,mudbrick wash and ash,outdoors,168,16,184,8.7,2,3,8,1,2,0,0,1,1,0,13
+AH-E-025,E,25,72/25,6,6,mudbrick or mud wash; occupation debris; foundation trench,mud wash and occupation debris,outdoors,59,0,59,0,2,2,0,0,0,0,0,0,0,0,0
+AH-E-027,E,27,72/27,6,6,mudbrick fill,mudbrick fill,indoors,15,1,16,6.25,1,3,1,0,0,0,0,0,0,0,1
+AH-E-028,E,28,72/28,6,6,mudbrick or mud wash; occupation debris; floor,"mud wash, ash, floor surfaces",outdoors,344,13,357,3.64,2,2,12,0,0,0,0,0,1,0,13
+AH-E-029,E,29,72/29,6,6,occupation debris; foundation trench,channel filled with ash (same as 220),outdoors,797,47,844,5.57,3,5,41,2,0,1,0,1,0,1,46
+AH-E-030,E,30,72/30,6,6,mudbrick or mud wash; occupation debris; floor,"mud wash, ash, plaster floor",outdoors,335,20,355,5.63,2,4,16,0,1,2,0,0,0,1,20
+AH-E-031,E,31,72/31,6,6,mudbrick or mud wash; occupation debris; floor,"mud wash, ash, floor surfaces",outdoors,298,24,322,7.45,2,3,22,0,0,0,0,0,2,0,24
+AH-E-032,E,32,72/32,6,6,mudbrick or mud wash; occupation debris,mud wash and ash,outdoors,636,16,652,2.45,2,5,13,2,0,0,0,0,1,0,16
+AH-E-033,E,33,72/33,6,6,mudbrick or mud wash; occupation debris; foundation trench,mud wash and ash,outdoors,405,17,422,4.03,2,6,15,0,0,1,0,0,0,0,16
+AH-E-037,E,37,72/37,6,6,burial; clay fill,"burial pit, soft clay fill",indoors,94,4,98,4.08,3,3,2,1,1,0,0,0,0,0,4
+AH-E-041,E,41,72/41,6,6,mudbrick wall,mudbrick wall,indoors,50,2,52,3.85,3,3,0,1,0,0,0,0,1,0,2
+AH-E-056,E,56,72/56,6,6,mudbrick wall,mudbrick wall,indoors,309,15,324,4.63,2,2,6,5,1,0,0,0,3,0,15
+AH-E-057,E,57,72/57,6,6,mudbrick wall,mudbrick wall,indoors,218,7,225,3.11,2,5,5,2,0,0,0,0,0,0,7
+AH-E-018,E,18,72/18,7,7,occupation debris,ash and occupation debris,outdoors,79,16,95,16.84,2,3,10,2,1,2,0,0,1,0,16
+AH-E-019,E,19,72/19,7,7,collapsed mudbrick or mudbrick debris; mudbrick or mud wash; occupation debris,"mudbrick collapse, mud wash and occupation debris",outdoors,312,19,331,5.74,1,8,12,1,0,2,0,0,0,0,15
+AH-E-020,E,20,72/20,7,7,collapsed mudbrick or mudbrick debris; mudbrick or mud wash,mudbrick collapse and wash,outdoors,440,57,497,11.47,3,10,38,4,4,3,0,0,0,0,49
+AH-E-004,E,4,72/4,8,8,collapsed mudbrick or mudbrick debris; floor; occupation debris,"mudbrick debris, floor surfaces and ash patches (same as 7)",outdoors,2026,48,2074,2.31,2,10,35,1,4,1,0,0,5,0,46
+AH-E-006,E,6,72/6,8,8,occupation debris; floor,"gray ashy occupation debris, floor surfaces",outdoors,782,38,820,4.63,3,6,32,1,0,1,0,0,2,2,38
+AH-E-007,E,7,72/7,8,8,collapsed mudbrick or mudbrick debris; floor; occupation debris,"mudbrick debris, floor surfaces and ash patches (same as 4)",outdoors,1083,15,1098,1.37,2,7,10,0,0,1,0,0,3,0,14
+AH-E-008,E,8,72/8,8,8,mudbrick or mud wash; occupation debris,"mud wash and ash patches (same as 13, 15)",outdoors,362,12,374,3.21,2,2,7,4,0,0,0,0,1,0,12
+AH-E-012,E,12,72/12,8,8,floor; occupation debris,trodden surfaces and occupation debris,outdoors,908,42,950,4.42,3,10,33,3,1,0,0,0,2,0,39
+AH-E-013,E,13,72/13,8,8,mudbrick or mud wash; occupation debris; collapsed mudbrick or mudbrick debris,"mud wash, ash patches, occupation debris and mudbrick",outdoors,106,10,116,8.62,2,3,9,1,0,0,0,0,0,0,10
+AH-E-015,E,15,72/15,8,8,mudbrick or mud wash; occupation debris; collapsed mudbrick or mudbrick debris,"mud wash, ash patches, occupation debris and mudbrick collapse (same as 8,13)",outdoors,309,33,342,9.65,3,5,15,7,2,1,0,0,6,0,31
+AH-E-064,E,64,73/E3/7,8,8,mudbrick or mud wash; occupation debris; mixed deposit,dark brown wash and occupation debris,outdoors,80,4,84,4.76,1,3,3,0,1,0,0,0,0,0,4
+AH-E-065,E,65,73/E3/8,8,8,mudbrick or mud wash; occupation debris; mixed deposit; foundation trench,brown wash and occupation debris,outdoors,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0
+AH-E-066,E,66,73/E3/9,8,8,pit; occupation debris,"pit fill, dark brown soil and pebbles",outdoors,46,7,53,13.21,1,4,4,2,0,0,0,0,0,0,6
+AH-E-069,E,69,73/E3/12,8,8,pit; occupation debris,"pit fill, dark ashy with stones",outdoors,6,0,6,0,1,1,0,0,0,0,0,0,0,0,0
+AH-E-070,E,70,73/E3/13,8,8,mudbrick or mud wash; occupation debris; foundation trench,gray ashy wash,outdoors,20,2,22,9.09,1,1,1,1,0,0,0,0,0,0,2
+AH-E-071,E,71,73/E3/14,8,8,mudbrick or mud wash; occupation debris; foundation trench,brown silty wash and occupation debris,outdoors,31,4,35,11.43,1,1,1,1,0,0,0,0,2,0,4
+AH-E-072,E,72,73/E3/15,8,8,occupation debris; mudbrick or mud wash; foundation trench,"gray ashy occupation soil, mud wash and plaster fragments",outdoors,8,2,10,20,1,2,0,0,0,0,0,0,0,0,0
+AH-E-001,E,1,72/1,9,9,collapsed mudbrick or mudbrick debris,"mudbrick fragments, brown soil",outdoors,332,10,342,2.92,3,5,8,0,1,0,0,0,1,0,10
+AH-E-002,E,2,72/2,9,9,burial,brown fill of burial pit,outdoors,1949,79,2028,3.9,3,8,53,3,0,4,0,0,17,1,78
+AH-E-003,E,3,72/3,9,9,mudbrick wall,"mudbricks and fill, remains",indoors,1982,46,2028,2.27,2,10,29,0,5,1,0,0,9,0,44
+AH-E-005,E,5,72/5,9,9,mudbrick wall,mudbrick wall and fill,indoors,674,33,707,4.67,2,5,27,3,1,1,0,0,0,1,33
+AH-E-009,E,9,72/9,9,9,burial,dark brown fill of burial pit,outdoors,502,14,516,2.71,3,5,9,2,0,0,0,0,1,0,12
+AH-E-010,E,10,72/10,9,9,pit; collapsed mudbrick or mudbrick debris,brown pit fill with mudbrick fragments,outdoors,1180,21,1201,1.75,3,5,15,1,1,0,0,0,3,0,20
+AH-E-011,E,11,72/11,9,9,burial,brown fill of burial pit,outdoors,372,27,399,6.77,1,7,13,10,2,0,0,0,1,0,26
+AH-E-014,E,14,72/14,9,9,burial; pit; occupation debris,"burial pit fill of soft brown soil (same as 9,17)",outdoors,193,14,207,6.76,3,4,9,3,0,0,0,0,1,0,13
+AH-E-016,E,16,72/16,9,9,pit; occupation debris,pit fill of soft brown soil,outdoors,124,4,128,3.12,2,2,4,0,0,0,0,0,0,0,4
+AH-E-017,E,17,72/17,9,9,burial; pit; occupation debris,"soft brown soil with clay in burial pit (same as 9,14)",outdoors,28,2,30,6.67,1,1,1,1,0,0,0,0,0,0,2
+AH-E-059,E,59,73/E3/2,9,9,collapsed mudbrick or mudbrick debris; mudbrick or mud wash; mixed deposit,red-brown mudbrick collapse,outdoors,113,13,126,10.32,1,1,11,2,0,0,0,0,0,0,13
+AH-E-060,E,60,73/E3/3,9,9,mudbrick or mud wash; occupation debris; mixed deposit,red-brown wash and occupation debris,outdoors,56,12,68,17.65,2,2,6,5,0,0,1,0,0,0,12
+AH-E-062,E,62,73/E3/5,9,9,mudbrick or mud wash; mixed deposit,weathered brown wash,outdoors,12,3,15,20,1,1,0,2,0,0,0,0,1,0,3
+AH-E-063,E,63,73/E3/6,9,9,clay fill,"burial, brown fill",outdoors,7,0,7,0,1,1,0,0,0,0,0,0,0,0,0
+AH-E-067,E,67,73/E3/10,9,9,burial; clay fill,"burial, soft red clay fill",outdoors,6,4,10,40,1,1,2,2,0,0,0,0,0,0,4
+AH-E-068,E,68,73/E3/11,9,9,burial; clay fill,"burial, soft red clay fill",outdoors,18,0,18,0,1,1,0,0,0,0,0,0,0,0,0
+AH-G-006,G,6,,3,3,floor,plaster floor,indoors,32,12,44,27.27,1,1,11,0,0,0,0,0,1,0,12
+AH-G-007,G,7,,3,3,hearth or firepit,firepit with ashes and stones,indoors,5,0,5,0,1,1,0,0,0,0,0,0,0,0,0
+AH-G-008,G,8,,3,3,collapsed mudbrick or mudbrick debris,mudbrick collapse of wall 42,indoors,6,1,7,14.29,1,1,1,0,0,0,0,0,0,0,1
+AH-G-009,G,9,,3,3,mudbrick or mud wash; occupation debris,mudwash and occupation soil,outdoors,2,0,2,0,1,1,0,0,0,0,0,0,0,0,0
+AH-G-010,G,10,,3,3,mudbrick or mud wash; occupation debris,"mudwash, occupation, surfaces",outdoors,1,1,2,50,1,1,0,0,0,0,0,0,0,0,0
+AH-G-011,G,11,,3,3,hearth or firepit,ashy fill of small firepit,indoors,3,1,4,25,1,1,0,0,0,0,0,0,0,0,0
+AH-G-012,G,12,,3,3,mudbrick or mud wash; occupation debris,mudwash and occupation soil,outdoors,2,1,3,33.33,1,1,0,0,0,0,0,0,0,0,0
+AH-G-005,G,5,,4,4,mudbrick or mud wash; occupation debris,"mudbrick and mud wash, occupation soil, same as 19",outdoors,59,6,65,9.23,1,2,5,0,0,0,0,0,1,0,6
+AH-G-004,G,4,,5,5,occupation debris,occupation soil,outdoors,102,7,109,6.42,1,2,3,0,0,0,2,0,0,0,5
+AH-G-001,G,1,,6,6,mudbrick or mud wash; occupation debris,weathered topsoil and mudwash capped with grass and stones,outdoors,2963,23,2986,0.77,1,11,18,0,0,0,1,0,4,0,23
+AH-G-003,G,3,,6,6,mudbrick or mud wash; occupation debris,weathered mudwash and occupation soil,outdoors,156,3,159,1.89,1,2,1,2,0,0,0,0,0,0,3

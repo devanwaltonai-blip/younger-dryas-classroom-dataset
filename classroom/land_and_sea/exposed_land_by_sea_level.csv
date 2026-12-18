@@ -1,0 +1,325 @@
+landscape_id,landscape,sea_level_m,land_area_km2,extra_land_km2,share_of_box_land_pct,grid_resolution_m
+D01,Doggerland (southern North Sea),0,107752,0,27.4,488
+D01,Doggerland (southern North Sea),-5,123445,15694,31.4,488
+D01,Doggerland (southern North Sea),-10,128191,20439,32.6,488
+D01,Doggerland (southern North Sea),-15,134182,26431,34.1,488
+D01,Doggerland (southern North Sea),-20,145252,37501,36.9,488
+D01,Doggerland (southern North Sea),-25,164549,56797,41.8,488
+D01,Doggerland (southern North Sea),-30,195455,87704,49.7,488
+D01,Doggerland (southern North Sea),-35,223378,115627,56.8,488
+D01,Doggerland (southern North Sea),-40,253254,145502,64.4,488
+D01,Doggerland (southern North Sea),-45,286289,178537,72.8,488
+D01,Doggerland (southern North Sea),-50,307412,199660,78.2,488
+D01,Doggerland (southern North Sea),-55,317239,209487,80.7,488
+D01,Doggerland (southern North Sea),-60,325911,218159,82.9,488
+D01,Doggerland (southern North Sea),-65,335723,227971,85.4,488
+D01,Doggerland (southern North Sea),-70,348946,241195,88.7,488
+D01,Doggerland (southern North Sea),-75,363000,255248,92.3,488
+D01,Doggerland (southern North Sea),-80,373618,265867,95,488
+D01,Doggerland (southern North Sea),-85,382674,274922,97.3,488
+D01,Doggerland (southern North Sea),-90,388411,280660,98.7,488
+D01,Doggerland (southern North Sea),-95,391498,283746,99.5,488
+D01,Doggerland (southern North Sea),-100,392681,284930,99.8,488
+D01,Doggerland (southern North Sea),-105,392867,285115,99.9,488
+D01,Doggerland (southern North Sea),-110,392950,285198,99.9,488
+D01,Doggerland (southern North Sea),-115,393009,285258,99.9,488
+D01,Doggerland (southern North Sea),-120,393057,285305,99.9,488
+D01,Doggerland (southern North Sea),-125,393103,285352,99.9,488
+D01,Doggerland (southern North Sea),-130,393145,285393,100,488
+D02,Beringia land bridge (Bering and Chukchi shelves),0,1354368,0,46.1,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-5,1384163,29795,47.1,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-10,1417316,62948,48.3,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-15,1460932,106564,49.7,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-20,1521663,167295,51.8,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-25,1594877,240509,54.3,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-30,1681105,326737,57.2,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-35,1772020,417652,60.3,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-40,1877380,523012,63.9,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-45,2008619,654251,68.4,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-50,2147527,793159,73.1,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-55,2253779,899411,76.7,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-60,2296449,942081,78.2,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-65,2331461,977093,79.4,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-70,2363921,1009553,80.5,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-75,2391057,1036689,81.4,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-80,2419352,1064984,82.4,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-85,2445549,1091181,83.3,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-90,2467913,1113545,84,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-95,2488305,1133937,84.7,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-100,2506362,1151993,85.3,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-105,2521943,1167575,85.9,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-110,2534974,1180606,86.3,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-115,2546787,1192419,86.7,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-120,2557159,1202791,87.1,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-125,2566824,1212456,87.4,3904
+D02,Beringia land bridge (Bering and Chukchi shelves),-130,2577956,1223588,87.8,3904
+D03,Sundaland (Sunda Shelf),0,2193741,0,29.7,1952
+D03,Sundaland (Sunda Shelf),-5,2299718,105977,31.1,1952
+D03,Sundaland (Sunda Shelf),-10,2402044,208303,32.5,1952
+D03,Sundaland (Sunda Shelf),-15,2504444,310703,33.9,1952
+D03,Sundaland (Sunda Shelf),-20,2620811,427070,35.5,1952
+D03,Sundaland (Sunda Shelf),-25,2762684,568944,37.4,1952
+D03,Sundaland (Sunda Shelf),-30,2919150,725409,39.5,1952
+D03,Sundaland (Sunda Shelf),-35,3084744,891003,41.8,1952
+D03,Sundaland (Sunda Shelf),-40,3242177,1048436,43.9,1952
+D03,Sundaland (Sunda Shelf),-45,3390584,1196843,45.9,1952
+D03,Sundaland (Sunda Shelf),-50,3547673,1353932,48,1952
+D03,Sundaland (Sunda Shelf),-55,3709909,1516169,50.2,1952
+D03,Sundaland (Sunda Shelf),-60,3860093,1666352,52.3,1952
+D03,Sundaland (Sunda Shelf),-65,3997078,1803337,54.1,1952
+D03,Sundaland (Sunda Shelf),-70,4119461,1925720,55.8,1952
+D03,Sundaland (Sunda Shelf),-75,4220054,2026313,57.2,1952
+D03,Sundaland (Sunda Shelf),-80,4296490,2102750,58.2,1952
+D03,Sundaland (Sunda Shelf),-85,4354134,2160393,59,1952
+D03,Sundaland (Sunda Shelf),-90,4399206,2205466,59.6,1952
+D03,Sundaland (Sunda Shelf),-95,4435906,2242165,60.1,1952
+D03,Sundaland (Sunda Shelf),-100,4468224,2274483,60.5,1952
+D03,Sundaland (Sunda Shelf),-105,4498664,2304923,60.9,1952
+D03,Sundaland (Sunda Shelf),-110,4524218,2330477,61.3,1952
+D03,Sundaland (Sunda Shelf),-115,4546224,2352483,61.6,1952
+D03,Sundaland (Sunda Shelf),-120,4563850,2370109,61.8,1952
+D03,Sundaland (Sunda Shelf),-125,4579392,2385652,62,1952
+D03,Sundaland (Sunda Shelf),-130,4593415,2399674,62.2,1952
+D04,Sahul Shelf and Lake Carpentaria,0,1949462,0,43,1952
+D04,Sahul Shelf and Lake Carpentaria,-5,2007029,57567,44.2,1952
+D04,Sahul Shelf and Lake Carpentaria,-10,2074991,125529,45.7,1952
+D04,Sahul Shelf and Lake Carpentaria,-15,2145190,195728,47.3,1952
+D04,Sahul Shelf and Lake Carpentaria,-20,2235788,286326,49.3,1952
+D04,Sahul Shelf and Lake Carpentaria,-25,2315579,366117,51,1952
+D04,Sahul Shelf and Lake Carpentaria,-30,2386776,437314,52.6,1952
+D04,Sahul Shelf and Lake Carpentaria,-35,2456482,507020,54.1,1952
+D04,Sahul Shelf and Lake Carpentaria,-40,2523832,574370,55.6,1952
+D04,Sahul Shelf and Lake Carpentaria,-45,2597670,648208,57.2,1952
+D04,Sahul Shelf and Lake Carpentaria,-50,2683437,733975,59.1,1952
+D04,Sahul Shelf and Lake Carpentaria,-55,2813760,864298,62,1952
+D04,Sahul Shelf and Lake Carpentaria,-60,2945733,996271,64.9,1952
+D04,Sahul Shelf and Lake Carpentaria,-65,3061889,1112427,67.5,1952
+D04,Sahul Shelf and Lake Carpentaria,-70,3131191,1181729,69,1952
+D04,Sahul Shelf and Lake Carpentaria,-75,3171892,1222430,69.9,1952
+D04,Sahul Shelf and Lake Carpentaria,-80,3215081,1265619,70.8,1952
+D04,Sahul Shelf and Lake Carpentaria,-85,3255503,1306041,71.7,1952
+D04,Sahul Shelf and Lake Carpentaria,-90,3294135,1344673,72.6,1952
+D04,Sahul Shelf and Lake Carpentaria,-95,3328699,1379237,73.3,1952
+D04,Sahul Shelf and Lake Carpentaria,-100,3359287,1409825,74,1952
+D04,Sahul Shelf and Lake Carpentaria,-105,3384813,1435351,74.6,1952
+D04,Sahul Shelf and Lake Carpentaria,-110,3405409,1455947,75,1952
+D04,Sahul Shelf and Lake Carpentaria,-115,3421999,1472537,75.4,1952
+D04,Sahul Shelf and Lake Carpentaria,-120,3435926,1486464,75.7,1952
+D04,Sahul Shelf and Lake Carpentaria,-125,3447707,1498245,76,1952
+D04,Sahul Shelf and Lake Carpentaria,-130,3458141,1508679,76.2,1952
+D05,Bassian Plain (Bass Strait),0,45820,0,22.8,488
+D05,Bassian Plain (Bass Strait),-5,47974,2154,23.9,488
+D05,Bassian Plain (Bass Strait),-10,49737,3916,24.8,488
+D05,Bassian Plain (Bass Strait),-15,51563,5743,25.7,488
+D05,Bassian Plain (Bass Strait),-20,54036,8216,26.9,488
+D05,Bassian Plain (Bass Strait),-25,57037,11217,28.4,488
+D05,Bassian Plain (Bass Strait),-30,59317,13497,29.6,488
+D05,Bassian Plain (Bass Strait),-35,62423,16603,31.1,488
+D05,Bassian Plain (Bass Strait),-40,66730,20910,33.3,488
+D05,Bassian Plain (Bass Strait),-45,72360,26539,36.1,488
+D05,Bassian Plain (Bass Strait),-50,79991,34171,39.9,488
+D05,Bassian Plain (Bass Strait),-55,89137,43317,44.4,488
+D05,Bassian Plain (Bass Strait),-60,99145,53325,49.4,488
+D05,Bassian Plain (Bass Strait),-65,108865,63045,54.3,488
+D05,Bassian Plain (Bass Strait),-70,118365,72545,59,488
+D05,Bassian Plain (Bass Strait),-75,132236,86415,65.9,488
+D05,Bassian Plain (Bass Strait),-80,151970,106149,75.8,488
+D05,Bassian Plain (Bass Strait),-85,161800,115980,80.7,488
+D05,Bassian Plain (Bass Strait),-90,164277,118456,81.9,488
+D05,Bassian Plain (Bass Strait),-95,166767,120946,83.1,488
+D05,Bassian Plain (Bass Strait),-100,169038,123218,84.3,488
+D05,Bassian Plain (Bass Strait),-105,171746,125925,85.6,488
+D05,Bassian Plain (Bass Strait),-110,173490,127670,86.5,488
+D05,Bassian Plain (Bass Strait),-115,174875,129054,87.2,488
+D05,Bassian Plain (Bass Strait),-120,176188,130368,87.8,488
+D05,Bassian Plain (Bass Strait),-125,177087,131267,88.3,488
+D05,Bassian Plain (Bass Strait),-130,177632,131811,88.6,488
+D06,Persian / Arabian Gulf basin,0,481520,0,65.5,976
+D06,Persian / Arabian Gulf basin,-5,510242,28722,69.4,976
+D06,Persian / Arabian Gulf basin,-10,535683,54162,72.8,976
+D06,Persian / Arabian Gulf basin,-15,550871,69351,74.9,976
+D06,Persian / Arabian Gulf basin,-20,570667,89147,77.6,976
+D06,Persian / Arabian Gulf basin,-25,589545,108024,80.2,976
+D06,Persian / Arabian Gulf basin,-30,603991,122471,82.1,976
+D06,Persian / Arabian Gulf basin,-35,616910,135390,83.9,976
+D06,Persian / Arabian Gulf basin,-40,629714,148194,85.6,976
+D06,Persian / Arabian Gulf basin,-45,640716,159196,87.1,976
+D06,Persian / Arabian Gulf basin,-50,651459,169938,88.6,976
+D06,Persian / Arabian Gulf basin,-55,664061,182541,90.3,976
+D06,Persian / Arabian Gulf basin,-60,677737,196216,92.2,976
+D06,Persian / Arabian Gulf basin,-65,688103,206583,93.6,976
+D06,Persian / Arabian Gulf basin,-70,697683,216162,94.9,976
+D06,Persian / Arabian Gulf basin,-75,706781,225261,96.1,976
+D06,Persian / Arabian Gulf basin,-80,714097,232576,97.1,976
+D06,Persian / Arabian Gulf basin,-85,719903,238383,97.9,976
+D06,Persian / Arabian Gulf basin,-90,724112,242592,98.5,976
+D06,Persian / Arabian Gulf basin,-95,726791,245270,98.8,976
+D06,Persian / Arabian Gulf basin,-100,728549,247029,99.1,976
+D06,Persian / Arabian Gulf basin,-105,729755,248234,99.2,976
+D06,Persian / Arabian Gulf basin,-110,730419,248899,99.3,976
+D06,Persian / Arabian Gulf basin,-115,730897,249376,99.4,976
+D06,Persian / Arabian Gulf basin,-120,731232,249712,99.4,976
+D06,Persian / Arabian Gulf basin,-125,731476,249956,99.5,976
+D06,Persian / Arabian Gulf basin,-130,731618,250097,99.5,976
+D07,Northern Adriatic plain,0,71428,0,49.9,488
+D07,Northern Adriatic plain,-5,75978,4550,53.1,488
+D07,Northern Adriatic plain,-10,77817,6389,54.4,488
+D07,Northern Adriatic plain,-15,80520,9092,56.3,488
+D07,Northern Adriatic plain,-20,83359,11931,58.2,488
+D07,Northern Adriatic plain,-25,86294,14866,60.3,488
+D07,Northern Adriatic plain,-30,89291,17863,62.4,488
+D07,Northern Adriatic plain,-35,92759,21330,64.8,488
+D07,Northern Adriatic plain,-40,95583,24155,66.8,488
+D07,Northern Adriatic plain,-45,99348,27919,69.4,488
+D07,Northern Adriatic plain,-50,102054,30625,71.3,488
+D07,Northern Adriatic plain,-55,104714,33286,73.2,488
+D07,Northern Adriatic plain,-60,106979,35551,74.7,488
+D07,Northern Adriatic plain,-65,109996,38567,76.8,488
+D07,Northern Adriatic plain,-70,113300,41871,79.2,488
+D07,Northern Adriatic plain,-75,116588,45159,81.4,488
+D07,Northern Adriatic plain,-80,119069,47640,83.2,488
+D07,Northern Adriatic plain,-85,120987,49559,84.5,488
+D07,Northern Adriatic plain,-90,122735,51306,85.7,488
+D07,Northern Adriatic plain,-95,124369,52941,86.9,488
+D07,Northern Adriatic plain,-100,125518,54089,87.7,488
+D07,Northern Adriatic plain,-105,126620,55192,88.5,488
+D07,Northern Adriatic plain,-110,127591,56163,89.1,488
+D07,Northern Adriatic plain,-115,128529,57100,89.8,488
+D07,Northern Adriatic plain,-120,129667,58239,90.6,488
+D07,Northern Adriatic plain,-125,130938,59510,91.5,488
+D07,Northern Adriatic plain,-130,132198,60770,92.4,488
+D09,West Florida shelf and Apalachee Bay,0,52023,0,17.2,488
+D09,West Florida shelf and Apalachee Bay,-5,60731,8708,20.1,488
+D09,West Florida shelf and Apalachee Bay,-10,67481,15459,22.3,488
+D09,West Florida shelf and Apalachee Bay,-15,74959,22937,24.8,488
+D09,West Florida shelf and Apalachee Bay,-20,82584,30561,27.3,488
+D09,West Florida shelf and Apalachee Bay,-25,94795,42772,31.3,488
+D09,West Florida shelf and Apalachee Bay,-30,106332,54310,35.1,488
+D09,West Florida shelf and Apalachee Bay,-35,116535,64512,38.5,488
+D09,West Florida shelf and Apalachee Bay,-40,126379,74356,41.8,488
+D09,West Florida shelf and Apalachee Bay,-45,133560,81537,44.1,488
+D09,West Florida shelf and Apalachee Bay,-50,139985,87962,46.3,488
+D09,West Florida shelf and Apalachee Bay,-55,145613,93590,48.1,488
+D09,West Florida shelf and Apalachee Bay,-60,151298,99275,50,488
+D09,West Florida shelf and Apalachee Bay,-65,156383,104360,51.7,488
+D09,West Florida shelf and Apalachee Bay,-70,160244,108221,53,488
+D09,West Florida shelf and Apalachee Bay,-75,163154,111131,53.9,488
+D09,West Florida shelf and Apalachee Bay,-80,165664,113641,54.8,488
+D09,West Florida shelf and Apalachee Bay,-85,167429,115406,55.3,488
+D09,West Florida shelf and Apalachee Bay,-90,168774,116752,55.8,488
+D09,West Florida shelf and Apalachee Bay,-95,169991,117969,56.2,488
+D09,West Florida shelf and Apalachee Bay,-100,171188,119166,56.6,488
+D09,West Florida shelf and Apalachee Bay,-105,172316,120293,57,488
+D09,West Florida shelf and Apalachee Bay,-110,173469,121447,57.3,488
+D09,West Florida shelf and Apalachee Bay,-115,174579,122557,57.7,488
+D09,West Florida shelf and Apalachee Bay,-120,175806,123784,58.1,488
+D09,West Florida shelf and Apalachee Bay,-125,177209,125187,58.6,488
+D09,West Florida shelf and Apalachee Bay,-130,178601,126579,59,488
+D10,Hecate Strait and Haida Gwaii,0,49723,0,27.8,488
+D10,Hecate Strait and Haida Gwaii,-5,50547,824,28.2,488
+D10,Hecate Strait and Haida Gwaii,-10,51591,1868,28.8,488
+D10,Hecate Strait and Haida Gwaii,-15,53091,3368,29.7,488
+D10,Hecate Strait and Haida Gwaii,-20,55045,5322,30.7,488
+D10,Hecate Strait and Haida Gwaii,-25,57281,7558,32,488
+D10,Hecate Strait and Haida Gwaii,-30,59418,9695,33.2,488
+D10,Hecate Strait and Haida Gwaii,-35,61234,11511,34.2,488
+D10,Hecate Strait and Haida Gwaii,-40,62720,12997,35,488
+D10,Hecate Strait and Haida Gwaii,-45,64273,14550,35.9,488
+D10,Hecate Strait and Haida Gwaii,-50,65818,16095,36.8,488
+D10,Hecate Strait and Haida Gwaii,-55,67040,17318,37.4,488
+D10,Hecate Strait and Haida Gwaii,-60,68292,18569,38.1,488
+D10,Hecate Strait and Haida Gwaii,-65,69466,19743,38.8,488
+D10,Hecate Strait and Haida Gwaii,-70,70597,20874,39.4,488
+D10,Hecate Strait and Haida Gwaii,-75,71727,22004,40.1,488
+D10,Hecate Strait and Haida Gwaii,-80,72823,23100,40.7,488
+D10,Hecate Strait and Haida Gwaii,-85,73950,24227,41.3,488
+D10,Hecate Strait and Haida Gwaii,-90,75119,25396,42,488
+D10,Hecate Strait and Haida Gwaii,-95,76321,26598,42.6,488
+D10,Hecate Strait and Haida Gwaii,-100,77527,27804,43.3,488
+D10,Hecate Strait and Haida Gwaii,-105,78777,29054,44,488
+D10,Hecate Strait and Haida Gwaii,-110,80023,30300,44.7,488
+D10,Hecate Strait and Haida Gwaii,-115,81369,31646,45.4,488
+D10,Hecate Strait and Haida Gwaii,-120,82709,32986,46.2,488
+D10,Hecate Strait and Haida Gwaii,-125,84163,34440,47,488
+D10,Hecate Strait and Haida Gwaii,-130,85640,35917,47.8,488
+D11,Yellow Sea and East China Sea shelf,0,593374,0,44.7,976
+D11,Yellow Sea and East China Sea shelf,-5,629305,35932,47.4,976
+D11,Yellow Sea and East China Sea shelf,-10,670944,77571,50.5,976
+D11,Yellow Sea and East China Sea shelf,-15,713443,120069,53.7,976
+D11,Yellow Sea and East China Sea shelf,-20,764487,171114,57.6,976
+D11,Yellow Sea and East China Sea shelf,-25,809977,216604,61,976
+D11,Yellow Sea and East China Sea shelf,-30,845600,252226,63.7,976
+D11,Yellow Sea and East China Sea shelf,-35,879815,286442,66.3,976
+D11,Yellow Sea and East China Sea shelf,-40,911395,318021,68.7,976
+D11,Yellow Sea and East China Sea shelf,-45,940331,346958,70.8,976
+D11,Yellow Sea and East China Sea shelf,-50,971797,378423,73.2,976
+D11,Yellow Sea and East China Sea shelf,-55,1007327,413954,75.9,976
+D11,Yellow Sea and East China Sea shelf,-60,1039245,445872,78.3,976
+D11,Yellow Sea and East China Sea shelf,-65,1072657,479284,80.8,976
+D11,Yellow Sea and East China Sea shelf,-70,1117970,524597,84.2,976
+D11,Yellow Sea and East China Sea shelf,-75,1162792,569418,87.6,976
+D11,Yellow Sea and East China Sea shelf,-80,1199323,605949,90.4,976
+D11,Yellow Sea and East China Sea shelf,-85,1227293,633919,92.5,976
+D11,Yellow Sea and East China Sea shelf,-90,1247067,653694,93.9,976
+D11,Yellow Sea and East China Sea shelf,-95,1262418,669044,95.1,976
+D11,Yellow Sea and East China Sea shelf,-100,1278316,684942,96.3,976
+D11,Yellow Sea and East China Sea shelf,-105,1293286,699913,97.4,976
+D11,Yellow Sea and East China Sea shelf,-110,1304894,711520,98.3,976
+D11,Yellow Sea and East China Sea shelf,-115,1312745,719371,98.9,976
+D11,Yellow Sea and East China Sea shelf,-120,1316754,723381,99.2,976
+D11,Yellow Sea and East China Sea shelf,-125,1319314,725941,99.4,976
+D11,Yellow Sea and East China Sea shelf,-130,1320876,727502,99.5,976
+D12,Santarosae (northern Channel Islands),0,521,0,9.7,122
+D12,Santarosae (northern Channel Islands),-5,565,44,10.5,122
+D12,Santarosae (northern Channel Islands),-10,603,83,11.2,122
+D12,Santarosae (northern Channel Islands),-15,642,122,12,122
+D12,Santarosae (northern Channel Islands),-20,707,186,13.2,122
+D12,Santarosae (northern Channel Islands),-25,794,273,14.8,122
+D12,Santarosae (northern Channel Islands),-30,871,350,16.2,122
+D12,Santarosae (northern Channel Islands),-35,949,429,17.7,122
+D12,Santarosae (northern Channel Islands),-40,1002,482,18.7,122
+D12,Santarosae (northern Channel Islands),-45,1063,543,19.8,122
+D12,Santarosae (northern Channel Islands),-50,1137,617,21.2,122
+D12,Santarosae (northern Channel Islands),-55,1196,675,22.3,122
+D12,Santarosae (northern Channel Islands),-60,1264,743,23.5,122
+D12,Santarosae (northern Channel Islands),-65,1334,813,24.8,122
+D12,Santarosae (northern Channel Islands),-70,1406,885,26.2,122
+D12,Santarosae (northern Channel Islands),-75,1491,971,27.8,122
+D12,Santarosae (northern Channel Islands),-80,1593,1073,29.7,122
+D12,Santarosae (northern Channel Islands),-85,1735,1215,32.3,122
+D12,Santarosae (northern Channel Islands),-90,1875,1355,34.9,122
+D12,Santarosae (northern Channel Islands),-95,2005,1484,37.3,122
+D12,Santarosae (northern Channel Islands),-100,2127,1607,39.6,122
+D12,Santarosae (northern Channel Islands),-105,2254,1734,42,122
+D12,Santarosae (northern Channel Islands),-110,2334,1814,43.5,122
+D12,Santarosae (northern Channel Islands),-115,2401,1881,44.7,122
+D12,Santarosae (northern Channel Islands),-120,2452,1931,45.7,122
+D12,Santarosae (northern Channel Islands),-125,2490,1969,46.4,122
+D12,Santarosae (northern Channel Islands),-130,2525,2005,47,122
+D13,Carmel coast shelf (southern Levant),0,1128,0,26.8,122
+D13,Carmel coast shelf (southern Levant),-5,1139,11,27.1,122
+D13,Carmel coast shelf (southern Levant),-10,1184,55,28.1,122
+D13,Carmel coast shelf (southern Levant),-15,1252,124,29.7,122
+D13,Carmel coast shelf (southern Levant),-20,1314,185,31.2,122
+D13,Carmel coast shelf (southern Levant),-25,1363,235,32.4,122
+D13,Carmel coast shelf (southern Levant),-30,1421,293,33.7,122
+D13,Carmel coast shelf (southern Levant),-35,1526,398,36.2,122
+D13,Carmel coast shelf (southern Levant),-40,1621,493,38.5,122
+D13,Carmel coast shelf (southern Levant),-45,1705,577,40.5,122
+D13,Carmel coast shelf (southern Levant),-50,1802,673,42.8,122
+D13,Carmel coast shelf (southern Levant),-55,1893,765,45,122
+D13,Carmel coast shelf (southern Levant),-60,1969,841,46.8,122
+D13,Carmel coast shelf (southern Levant),-65,2025,897,48.1,122
+D13,Carmel coast shelf (southern Levant),-70,2074,946,49.3,122
+D13,Carmel coast shelf (southern Levant),-75,2114,986,50.2,122
+D13,Carmel coast shelf (southern Levant),-80,2147,1019,51,122
+D13,Carmel coast shelf (southern Levant),-85,2171,1043,51.6,122
+D13,Carmel coast shelf (southern Levant),-90,2192,1064,52.1,122
+D13,Carmel coast shelf (southern Levant),-95,2213,1085,52.6,122
+D13,Carmel coast shelf (southern Levant),-100,2234,1105,53.1,122
+D13,Carmel coast shelf (southern Levant),-105,2254,1126,53.5,122
+D13,Carmel coast shelf (southern Levant),-110,2274,1146,54,122
+D13,Carmel coast shelf (southern Levant),-115,2293,1164,54.5,122
+D13,Carmel coast shelf (southern Levant),-120,2310,1182,54.9,122
+D13,Carmel coast shelf (southern Levant),-125,2326,1198,55.2,122
+D13,Carmel coast shelf (southern Levant),-130,2339,1210,55.5,122

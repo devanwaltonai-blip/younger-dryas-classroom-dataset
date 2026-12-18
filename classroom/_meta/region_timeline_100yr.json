@@ -1,0 +1,125 @@
+{
+ "file": "region_timeline_100yr.csv",
+ "title": "Everything by region and century",
+ "description": "The table that ties the collection together: for each of 13 regions and each century from 16,000 to 8,000 cal BP, the climate, the sea, the people and the animals side by side.",
+ "rows": 1040,
+ "sources": [
+  "CL01",
+  "CL02",
+  "CL18",
+  "CL58",
+  "CL19",
+  "CL50",
+  "CL21",
+  "HU01",
+  "HU02",
+  "HU03",
+  "HU04",
+  "HU27",
+  "HU36",
+  "HU42"
+ ],
+ "notes": "regional_temp_C comes from a smooth reconstruction that mutes the Younger Dryas; compare it with greenland_temp_C, the pollen column and local_climate_index. Each column has its own resolution and its own dating error; lining them up in 100-year rows makes them look more exact than they are. A dip in people at the same time as a dip in temperature is a starting point for a question, not proof of cause.",
+ "columns": [
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "bin_calBP",
+   "description": "Midpoint of the 100-year bin",
+   "unit": "cal BP"
+  },
+  {
+   "name": "period",
+   "description": "Named period",
+   "unit": ""
+  },
+  {
+   "name": "greenland_temp_C",
+   "description": "Temperature on the Greenland ice sheet (GISP2 ice core): the same for every region, the pacemaker of the North Atlantic",
+   "unit": "deg C"
+  },
+  {
+   "name": "greenland_d18o",
+   "description": "Oxygen-isotope ratio of Greenland ice (NGRIP): higher means warmer; the same for every region",
+   "unit": "per mil"
+  },
+  {
+   "name": "regional_temp_C",
+   "description": "Mean annual temperature of the region from the LGMR reconstruction, interpolated from 200-year steps",
+   "unit": "deg C"
+  },
+  {
+   "name": "regional_temp_vs_BA_C",
+   "description": "regional_temp_C minus the region's Bolling-Allerod average",
+   "unit": "deg C"
+  },
+  {
+   "name": "pollen_july_temp_anomaly_C",
+   "description": "July temperature from fossil pollen relative to each site's average; one value per 500 years, repeated; blank if fewer than 5 sites",
+   "unit": "deg C"
+  },
+  {
+   "name": "pollen_n_sites",
+   "description": "Pollen sites behind that value",
+   "unit": "count"
+  },
+  {
+   "name": "local_record_id",
+   "description": "The nearest detailed climate record (see climate/climate_records.csv); blank where the collection has none nearby",
+   "unit": ""
+  },
+  {
+   "name": "local_climate_index",
+   "description": "That record's 100-year value as a z-score, flipped where needed so that positive always means milder (warmer or wetter) and negative harsher",
+   "unit": "standard deviations"
+  },
+  {
+   "name": "sea_level_m",
+   "description": "Global sea level relative to today: the same for every region",
+   "unit": "m"
+  },
+  {
+   "name": "sea_rise_this_century_m",
+   "description": "Rise since the previous bin",
+   "unit": "m per 100 years"
+  },
+  {
+   "name": "date_density",
+   "description": "Dated occupation phases in the century (see people/date_density_100yr.csv)",
+   "unit": "site phases"
+  },
+  {
+   "name": "density_index",
+   "description": "date_density relative to the region's average (1 = average)",
+   "unit": "ratio"
+  },
+  {
+   "name": "constant_population_index",
+   "description": "What density_index would do with no change in population at all",
+   "unit": "ratio"
+  },
+  {
+   "name": "n_dates",
+   "description": "Usable archaeological dates with a median in the bin",
+   "unit": "count"
+  },
+  {
+   "name": "n_sites",
+   "description": "Sites with such a date",
+   "unit": "count"
+  },
+  {
+   "name": "n_fauna_dates_extinct",
+   "description": "Dated finds of large mammals of species now extinct, in the region",
+   "unit": "count"
+  },
+  {
+   "name": "n_fauna_dates_surviving",
+   "description": "Dated finds of large mammals of species that survive today, in the region",
+   "unit": "count"
+  }
+ ]
+}

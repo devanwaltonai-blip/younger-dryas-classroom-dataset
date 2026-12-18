@@ -1,0 +1,77 @@
+{
+ "file": "dossiers/okuzini_by_layer.csv",
+ "title": "Okuzini Cave: animal groups per layer",
+ "description": "Counts and shares of each animal group in each geological unit, from the top of the cave fill (II) to the bottom (XII). Follow one group down the table to see whether the hunters' prey changed through time.",
+ "rows": 89,
+ "sources": [
+  "HU10"
+ ],
+ "notes": "A group that is missing from a unit had no bones there. Units are in stratigraphic order (deeper = older); only II to IV have their own dates. Units III, III-IV, V and X have fewer than 100 bones each.",
+ "columns": [
+  {
+   "name": "unit",
+   "description": "Geological unit (layer), Roman numeral. II is near the top, XII the deepest",
+   "unit": ""
+  },
+  {
+   "name": "unit_depth_order",
+   "description": "The unit as a number for sorting: bigger = deeper = older",
+   "unit": ""
+  },
+  {
+   "name": "older_calBP",
+   "description": "Start of the date range the file gives for the unit",
+   "unit": "cal BP"
+  },
+  {
+   "name": "younger_calBP",
+   "description": "End of that range",
+   "unit": "cal BP"
+  },
+  {
+   "name": "date_scope",
+   "description": "'this unit' if the unit has its own dates; 'whole cave sequence only' if the file just repeats the range for the whole cave",
+   "unit": ""
+  },
+  {
+   "name": "period",
+   "description": "Named climate period, only where the unit has its own dates",
+   "unit": ""
+  },
+  {
+   "name": "animal_group",
+   "description": "Simple animal group (see okuzini_bones.csv)",
+   "unit": ""
+  },
+  {
+   "name": "n_bones",
+   "description": "Bone records of this group in this unit",
+   "unit": "count"
+  },
+  {
+   "name": "n_fragments",
+   "description": "Pieces counted under those records",
+   "unit": "count"
+  },
+  {
+   "name": "unit_total_bones",
+   "description": "All bone records in the unit",
+   "unit": "count"
+  },
+  {
+   "name": "share_of_unit_pct",
+   "description": "n_bones as a share of all bone records in the unit",
+   "unit": "percent"
+  },
+  {
+   "name": "share_of_named_pct",
+   "description": "n_bones as a share of the bones that could be put in a named animal group (leaves out the two 'not identified further' size classes). Blank for those two classes",
+   "unit": "percent"
+  },
+  {
+   "name": "small_sample",
+   "description": "yes if the unit has fewer than 100 bones: its percentages can swing a lot by chance",
+   "unit": ""
+  }
+ ]
+}

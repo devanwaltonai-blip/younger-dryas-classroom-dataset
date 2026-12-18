@@ -1,0 +1,133 @@
+{
+ "file": "animals/megafauna_dates.csv",
+ "title": "Radiocarbon dates on large mammals, 20,000-8,000 cal BP",
+ "description": "Each row is one dated bone, tooth or dung sample from a wild mammal in the Northern Hemisphere. Use it to ask when each animal was last present, and where.",
+ "rows": 2285,
+ "sources": [
+  "HU42",
+  "CL21"
+ ],
+ "notes": "Reaches back to 20,000 cal BP, further than the other tables. Domestic animals and marine finds are removed. The youngest date for an animal is not the moment it died out: the last survivors are almost never found.",
+ "columns": [
+  {
+   "name": "fauna_id",
+   "description": "Row identifier",
+   "unit": ""
+  },
+  {
+   "name": "genus",
+   "description": "Genus. 'gen.' or 'cf.' mean the bone could not be identified to genus",
+   "unit": ""
+  },
+  {
+   "name": "species",
+   "description": "Genus and species as given",
+   "unit": ""
+  },
+  {
+   "name": "common_name",
+   "description": "Everyday name for the genus (added here)",
+   "unit": ""
+  },
+  {
+   "name": "family",
+   "description": "Zoological family",
+   "unit": ""
+  },
+  {
+   "name": "body_size",
+   "description": "megafauna (adults over about 45 kg) or mesofauna",
+   "unit": ""
+  },
+  {
+   "name": "global_status",
+   "description": "Whether the species is extinct or extant today. A genus can survive on one continent and vanish from another",
+   "unit": ""
+  },
+  {
+   "name": "continent",
+   "description": "North America, Europe (west of 60 E) or Asia, from the coordinates",
+   "unit": ""
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv); blank if outside all regions",
+   "unit": ""
+  },
+  {
+   "name": "site_name",
+   "description": "Find site",
+   "unit": ""
+  },
+  {
+   "name": "country",
+   "description": "Country",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lab_id",
+   "description": "Laboratory number",
+   "unit": ""
+  },
+  {
+   "name": "c14_age",
+   "description": "Radiocarbon age as measured",
+   "unit": "radiocarbon years BP"
+  },
+  {
+   "name": "c14_error",
+   "description": "One-sigma laboratory uncertainty",
+   "unit": "radiocarbon years"
+  },
+  {
+   "name": "cal_median_BP",
+   "description": "Middle of the calibrated age distribution (IntCal20)",
+   "unit": "cal BP"
+  },
+  {
+   "name": "cal_older_BP",
+   "description": "Older end of the 95% range",
+   "unit": "cal BP"
+  },
+  {
+   "name": "cal_younger_BP",
+   "description": "Younger end of the 95% range",
+   "unit": "cal BP"
+  },
+  {
+   "name": "period",
+   "description": "Named period of cal_median_BP (blank before 16,000 is not used: ages before 14,650 are late_glacial)",
+   "unit": ""
+  },
+  {
+   "name": "material",
+   "description": "Bone, tooth, dung and so on",
+   "unit": ""
+  },
+  {
+   "name": "reliability",
+   "description": "The database authors' quality flag, simplified: no problem flagged, caution, or unreliable",
+   "unit": ""
+  },
+  {
+   "name": "reliability_note",
+   "description": "Their reason, where given",
+   "unit": ""
+  },
+  {
+   "name": "reference",
+   "description": "First publication of the date",
+   "unit": ""
+  }
+ ]
+}

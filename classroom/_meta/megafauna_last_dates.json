@@ -1,0 +1,78 @@
+{
+ "file": "animals/megafauna_last_dates.csv",
+ "title": "Youngest dated find of each large mammal, by continent",
+ "description": "A first look at who disappeared and when. Animals still alive today show dates right up to the 8,000 cut-off.",
+ "rows": 79,
+ "sources": [
+  "HU42",
+  "CL21"
+ ],
+ "notes": "With few dates the youngest one is a poor guide: an animal known from 5 dates will seem to vanish earlier than one known from 200.",
+ "columns": [
+  {
+   "name": "continent",
+   "description": "North America, Europe or Asia",
+   "unit": ""
+  },
+  {
+   "name": "genus",
+   "description": "Genus",
+   "unit": ""
+  },
+  {
+   "name": "common_name",
+   "description": "Everyday name",
+   "unit": ""
+  },
+  {
+   "name": "species_status",
+   "description": "extinct or extant: the commonest status among this genus's dated species on this continent",
+   "unit": ""
+  },
+  {
+   "name": "n_dates",
+   "description": "Dated finds 20,000-8,000 cal BP, excluding unreliable",
+   "unit": "count"
+  },
+  {
+   "name": "youngest_median_BP",
+   "description": "Calibrated median of the youngest date in the window",
+   "unit": "cal BP"
+  },
+  {
+   "name": "youngest_older_BP",
+   "description": "Older end of that date's 95% range",
+   "unit": "cal BP"
+  },
+  {
+   "name": "youngest_younger_BP",
+   "description": "Younger end of that date's 95% range",
+   "unit": "cal BP"
+  },
+  {
+   "name": "youngest_period",
+   "description": "Named period of the youngest date",
+   "unit": ""
+  },
+  {
+   "name": "youngest_fauna_id",
+   "description": "Row of that date in megafauna_dates.csv",
+   "unit": ""
+  },
+  {
+   "name": "dates_before_younger_dryas",
+   "description": "Dates older than 12,850",
+   "unit": "count"
+  },
+  {
+   "name": "dates_during_younger_dryas",
+   "description": "Dates in 12,850-11,650",
+   "unit": "count"
+  },
+  {
+   "name": "dates_after_younger_dryas",
+   "description": "Dates younger than 11,650 (down to 8,000 only)",
+   "unit": "count"
+  }
+ ]
+}

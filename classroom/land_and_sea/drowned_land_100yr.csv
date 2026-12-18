@@ -1,0 +1,961 @@
+landscape_id,landscape,bin_calBP,period,sea_level_m,extra_land_km2,land_lost_this_century_km2
+D01,Doggerland (southern North Sea),15950,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),15850,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),15750,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),15650,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),15550,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),15450,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),15350,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),15250,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),15150,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),15050,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),14950,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),14850,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),14750,late_glacial,-96.3,284054,0
+D01,Doggerland (southern North Sea),14650,bolling_allerod,-96.3,284054,0
+D01,Doggerland (southern North Sea),14550,bolling_allerod,-96.3,284054,0
+D01,Doggerland (southern North Sea),14450,bolling_allerod,-96.3,284054,0
+D01,Doggerland (southern North Sea),14350,bolling_allerod,-96.3,284054,0
+D01,Doggerland (southern North Sea),14250,bolling_allerod,-96.1,283999,55
+D01,Doggerland (southern North Sea),14150,bolling_allerod,-95.3,283813,185
+D01,Doggerland (southern North Sea),14050,bolling_allerod,-92.1,281956,1857
+D01,Doggerland (southern North Sea),13950,bolling_allerod,-85,274941,7015
+D01,Doggerland (southern North Sea),13850,bolling_allerod,-78.5,262646,12296
+D01,Doggerland (southern North Sea),13750,bolling_allerod,-74.3,253421,9225
+D01,Doggerland (southern North Sea),13650,bolling_allerod,-74.3,253421,0
+D01,Doggerland (southern North Sea),13550,bolling_allerod,-74.3,253281,141
+D01,Doggerland (southern North Sea),13450,bolling_allerod,-74.2,252953,328
+D01,Doggerland (southern North Sea),13350,bolling_allerod,-72.8,249158,3794
+D01,Doggerland (southern North Sea),13250,bolling_allerod,-71.5,245504,3654
+D01,Doggerland (southern North Sea),13150,bolling_allerod,-70,241195,4310
+D01,Doggerland (southern North Sea),13050,bolling_allerod,-69.7,240401,793
+D01,Doggerland (southern North Sea),12950,bolling_allerod,-69.4,239608,793
+D01,Doggerland (southern North Sea),12850,younger_dryas,-69.3,239255,353
+D01,Doggerland (southern North Sea),12750,younger_dryas,-69.1,238903,353
+D01,Doggerland (southern North Sea),12650,younger_dryas,-69,238550,353
+D01,Doggerland (southern North Sea),12550,younger_dryas,-68,235861,2689
+D01,Doggerland (southern North Sea),12450,younger_dryas,-65.6,229558,6303
+D01,Doggerland (southern North Sea),12350,younger_dryas,-63.2,224439,5119
+D01,Doggerland (southern North Sea),12250,younger_dryas,-61.8,221724,2715
+D01,Doggerland (southern North Sea),12150,younger_dryas,-61.8,221692,33
+D01,Doggerland (southern North Sea),12050,younger_dryas,-61.8,221692,0
+D01,Doggerland (southern North Sea),11950,younger_dryas,-61.8,221692,0
+D01,Doggerland (southern North Sea),11850,younger_dryas,-61.7,221495,196
+D01,Doggerland (southern North Sea),11750,younger_dryas,-60.6,219304,2191
+D01,Doggerland (southern North Sea),11650,early_holocene,-59.4,217119,2185
+D01,Doggerland (southern North Sea),11550,early_holocene,-58.3,215240,1879
+D01,Doggerland (southern North Sea),11450,early_holocene,-58.2,215095,145
+D01,Doggerland (southern North Sea),11350,early_holocene,-58,214690,405
+D01,Doggerland (southern North Sea),11250,early_holocene,-56.8,212522,2168
+D01,Doggerland (southern North Sea),11150,early_holocene,-55,209516,3006
+D01,Doggerland (southern North Sea),11050,early_holocene,-52.1,203755,5761
+D01,Doggerland (southern North Sea),10950,early_holocene,-49.2,196140,7615
+D01,Doggerland (southern North Sea),10850,early_holocene,-46.8,185930,10210
+D01,Doggerland (southern North Sea),10750,early_holocene,-45.5,180509,5422
+D01,Doggerland (southern North Sea),10650,early_holocene,-45.2,179312,1197
+D01,Doggerland (southern North Sea),10550,early_holocene,-44.9,177876,1435
+D01,Doggerland (southern North Sea),10450,early_holocene,-44.9,177876,0
+D01,Doggerland (southern North Sea),10350,early_holocene,-44.9,177876,0
+D01,Doggerland (southern North Sea),10250,early_holocene,-43.3,167085,10791
+D01,Doggerland (southern North Sea),10150,early_holocene,-41,151889,15196
+D01,Doggerland (southern North Sea),10050,early_holocene,-38.7,137535,14354
+D01,Doggerland (southern North Sea),9950,early_holocene,-37.5,130564,6971
+D01,Doggerland (southern North Sea),9850,early_holocene,-36.8,126083,4481
+D01,Doggerland (southern North Sea),9750,early_holocene,-36,121602,4481
+D01,Doggerland (southern North Sea),9650,early_holocene,-35.5,118614,2988
+D01,Doggerland (southern North Sea),9550,early_holocene,-34.6,113579,5035
+D01,Doggerland (southern North Sea),9450,early_holocene,-33.8,108739,4840
+D01,Doggerland (southern North Sea),9350,early_holocene,-32.4,100921,7818
+D01,Doggerland (southern North Sea),9250,early_holocene,-30.3,89472,11448
+D01,Doggerland (southern North Sea),9150,early_holocene,-28.3,76990,12483
+D01,Doggerland (southern North Sea),9050,early_holocene,-26.4,65451,11538
+D01,Doggerland (southern North Sea),8950,early_holocene,-25.7,61330,4121
+D01,Doggerland (southern North Sea),8850,early_holocene,-25,56900,4430
+D01,Doggerland (southern North Sea),8750,early_holocene,-24.9,56411,489
+D01,Doggerland (southern North Sea),8650,early_holocene,-24.7,55768,643
+D01,Doggerland (southern North Sea),8550,early_holocene,-24.6,55318,450
+D01,Doggerland (southern North Sea),8450,early_holocene,-24.3,54224,1093
+D01,Doggerland (southern North Sea),8350,early_holocene,-24.2,53581,643
+D01,Doggerland (southern North Sea),8250,early_holocene,-23.1,49507,4074
+D01,Doggerland (southern North Sea),8150,early_holocene,-21.3,42646,6861
+D01,Doggerland (southern North Sea),8050,early_holocene,-18.7,34549,8098
+D02,Beringia land bridge (Bering and Chukchi shelves),15950,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),15850,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),15750,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),15650,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),15550,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),15450,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),15350,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),15250,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),15150,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),15050,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),14950,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),14850,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),14750,late_glacial,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),14650,bolling_allerod,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),14550,bolling_allerod,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),14450,bolling_allerod,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),14350,bolling_allerod,-96.3,1138632,0
+D02,Beringia land bridge (Bering and Chukchi shelves),14250,bolling_allerod,-96.1,1137789,843
+D02,Beringia land bridge (Bering and Chukchi shelves),14150,bolling_allerod,-95.3,1134960,2829
+D02,Beringia land bridge (Bering and Chukchi shelves),14050,bolling_allerod,-92.1,1122110,12851
+D02,Beringia land bridge (Bering and Chukchi shelves),13950,bolling_allerod,-85,1091256,30854
+D02,Beringia land bridge (Bering and Chukchi shelves),13850,bolling_allerod,-78.5,1056401,34855
+D02,Beringia land bridge (Bering and Chukchi shelves),13750,bolling_allerod,-74.3,1033161,23239
+D02,Beringia land bridge (Bering and Chukchi shelves),13650,bolling_allerod,-74.3,1033161,0
+D02,Beringia land bridge (Bering and Chukchi shelves),13550,bolling_allerod,-74.3,1032890,271
+D02,Beringia land bridge (Bering and Chukchi shelves),13450,bolling_allerod,-74.2,1032257,633
+D02,Beringia land bridge (Bering and Chukchi shelves),13350,bolling_allerod,-72.8,1024930,7327
+D02,Beringia land bridge (Bering and Chukchi shelves),13250,bolling_allerod,-71.5,1017875,7055
+D02,Beringia land bridge (Bering and Chukchi shelves),13150,bolling_allerod,-70,1009553,8322
+D02,Beringia land bridge (Bering and Chukchi shelves),13050,bolling_allerod,-69.7,1007605,1948
+D02,Beringia land bridge (Bering and Chukchi shelves),12950,bolling_allerod,-69.4,1005658,1948
+D02,Beringia land bridge (Bering and Chukchi shelves),12850,younger_dryas,-69.3,1004792,866
+D02,Beringia land bridge (Bering and Chukchi shelves),12750,younger_dryas,-69.1,1003927,866
+D02,Beringia land bridge (Bering and Chukchi shelves),12650,younger_dryas,-69,1003061,866
+D02,Beringia land bridge (Bering and Chukchi shelves),12550,younger_dryas,-68,996461,6600
+D02,Beringia land bridge (Bering and Chukchi shelves),12450,younger_dryas,-65.6,980988,15473
+D02,Beringia land bridge (Bering and Chukchi shelves),12350,younger_dryas,-63.2,964489,16500
+D02,Beringia land bridge (Bering and Chukchi shelves),12250,younger_dryas,-61.8,954802,9687
+D02,Beringia land bridge (Bering and Chukchi shelves),12150,younger_dryas,-61.8,954685,117
+D02,Beringia land bridge (Bering and Chukchi shelves),12050,younger_dryas,-61.8,954685,0
+D02,Beringia land bridge (Bering and Chukchi shelves),11950,younger_dryas,-61.8,954685,0
+D02,Beringia land bridge (Bering and Chukchi shelves),11850,younger_dryas,-61.7,953985,700
+D02,Beringia land bridge (Bering and Chukchi shelves),11750,younger_dryas,-60.6,946165,7819
+D02,Beringia land bridge (Bering and Chukchi shelves),11650,early_holocene,-59.4,936960,9205
+D02,Beringia land bridge (Bering and Chukchi shelves),11550,early_holocene,-58.3,927715,9245
+D02,Beringia land bridge (Bering and Chukchi shelves),11450,early_holocene,-58.2,927004,711
+D02,Beringia land bridge (Bering and Chukchi shelves),11350,early_holocene,-58,925013,1991
+D02,Beringia land bridge (Bering and Chukchi shelves),11250,early_holocene,-56.8,914346,10667
+D02,Beringia land bridge (Bering and Chukchi shelves),11150,early_holocene,-55,899553,14792
+D02,Beringia land bridge (Bering and Chukchi shelves),11050,early_holocene,-52.1,837431,62123
+D02,Beringia land bridge (Bering and Chukchi shelves),10950,early_holocene,-49.2,770007,67423
+D02,Beringia land bridge (Bering and Chukchi shelves),10850,early_holocene,-46.8,702869,67139
+D02,Beringia land bridge (Bering and Chukchi shelves),10750,early_holocene,-45.5,667216,35653
+D02,Beringia land bridge (Bering and Chukchi shelves),10650,early_holocene,-45.2,659345,7871
+D02,Beringia land bridge (Bering and Chukchi shelves),10550,early_holocene,-44.9,651626,7718
+D02,Beringia land bridge (Bering and Chukchi shelves),10450,early_holocene,-44.9,651626,0
+D02,Beringia land bridge (Bering and Chukchi shelves),10350,early_holocene,-44.9,651626,0
+D02,Beringia land bridge (Bering and Chukchi shelves),10250,early_holocene,-43.3,608755,42872
+D02,Beringia land bridge (Bering and Chukchi shelves),10150,early_holocene,-41,548385,60370
+D02,Beringia land bridge (Bering and Chukchi shelves),10050,early_holocene,-38.7,494916,53469
+D02,Beringia land bridge (Bering and Chukchi shelves),9950,early_holocene,-37.5,470332,24584
+D02,Beringia land bridge (Bering and Chukchi shelves),9850,early_holocene,-36.8,454528,15804
+D02,Beringia land bridge (Bering and Chukchi shelves),9750,early_holocene,-36,438724,15804
+D02,Beringia land bridge (Bering and Chukchi shelves),9650,early_holocene,-35.5,428188,10536
+D02,Beringia land bridge (Bering and Chukchi shelves),9550,early_holocene,-34.6,410985,17203
+D02,Beringia land bridge (Bering and Chukchi shelves),9450,early_holocene,-33.8,395226,15759
+D02,Beringia land bridge (Bering and Chukchi shelves),9350,early_holocene,-32.4,369770,25456
+D02,Beringia land bridge (Bering and Chukchi shelves),9250,early_holocene,-30.3,332495,37275
+D02,Beringia land bridge (Bering and Chukchi shelves),9150,early_holocene,-28.3,296845,35650
+D02,Beringia land bridge (Bering and Chukchi shelves),9050,early_holocene,-26.4,264653,32192
+D02,Beringia land bridge (Bering and Chukchi shelves),8950,early_holocene,-25.7,253156,11497
+D02,Beringia land bridge (Bering and Chukchi shelves),8850,early_holocene,-25,240797,12359
+D02,Beringia land bridge (Bering and Chukchi shelves),8750,early_holocene,-24.9,239045,1752
+D02,Beringia land bridge (Bering and Chukchi shelves),8650,early_holocene,-24.7,236605,2440
+D02,Beringia land bridge (Bering and Chukchi shelves),8550,early_holocene,-24.6,234896,1708
+D02,Beringia land bridge (Bering and Chukchi shelves),8450,early_holocene,-24.3,230747,4149
+D02,Beringia land bridge (Bering and Chukchi shelves),8350,early_holocene,-24.2,228307,2440
+D02,Beringia land bridge (Bering and Chukchi shelves),8250,early_holocene,-23.1,212851,15456
+D02,Beringia land bridge (Bering and Chukchi shelves),8150,early_holocene,-21.3,186819,26032
+D02,Beringia land bridge (Bering and Chukchi shelves),8050,early_holocene,-18.7,151100,35719
+D03,Sundaland (Sunda Shelf),15950,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),15850,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),15750,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),15650,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),15550,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),15450,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),15350,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),15250,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),15150,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),15050,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),14950,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),14850,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),14750,late_glacial,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),14650,bolling_allerod,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),14550,bolling_allerod,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),14450,bolling_allerod,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),14350,bolling_allerod,-96.3,2250568,0
+D03,Sundaland (Sunda Shelf),14250,bolling_allerod,-96.1,2249060,1508
+D03,Sundaland (Sunda Shelf),14150,bolling_allerod,-95.3,2243996,5063
+D03,Sundaland (Sunda Shelf),14050,bolling_allerod,-92.1,2220879,23117
+D03,Sundaland (Sunda Shelf),13950,bolling_allerod,-85,2160544,60336
+D03,Sundaland (Sunda Shelf),13850,bolling_allerod,-78.5,2079564,80980
+D03,Sundaland (Sunda Shelf),13750,bolling_allerod,-74.3,2013236,66328
+D03,Sundaland (Sunda Shelf),13650,bolling_allerod,-74.3,2013236,0
+D03,Sundaland (Sunda Shelf),13550,bolling_allerod,-74.3,2012230,1006
+D03,Sundaland (Sunda Shelf),13450,bolling_allerod,-74.2,2009883,2347
+D03,Sundaland (Sunda Shelf),13350,bolling_allerod,-72.8,1982723,27160
+D03,Sundaland (Sunda Shelf),13250,bolling_allerod,-71.5,1956568,26154
+D03,Sundaland (Sunda Shelf),13150,bolling_allerod,-70,1925720,30849
+D03,Sundaland (Sunda Shelf),13050,bolling_allerod,-69.7,1918377,7343
+D03,Sundaland (Sunda Shelf),12950,bolling_allerod,-69.4,1911034,7343
+D03,Sundaland (Sunda Shelf),12850,younger_dryas,-69.3,1907770,3264
+D03,Sundaland (Sunda Shelf),12750,younger_dryas,-69.1,1904507,3264
+D03,Sundaland (Sunda Shelf),12650,younger_dryas,-69,1901243,3264
+D03,Sundaland (Sunda Shelf),12550,younger_dryas,-68,1876359,24884
+D03,Sundaland (Sunda Shelf),12450,younger_dryas,-65.6,1818023,58336
+D03,Sundaland (Sunda Shelf),12350,younger_dryas,-63.2,1754022,64001
+D03,Sundaland (Sunda Shelf),12250,younger_dryas,-61.8,1716123,37899
+D03,Sundaland (Sunda Shelf),12150,younger_dryas,-61.8,1715667,457
+D03,Sundaland (Sunda Shelf),12050,younger_dryas,-61.8,1715667,0
+D03,Sundaland (Sunda Shelf),11950,younger_dryas,-61.8,1715667,0
+D03,Sundaland (Sunda Shelf),11850,younger_dryas,-61.7,1712927,2740
+D03,Sundaland (Sunda Shelf),11750,younger_dryas,-60.6,1682333,30593
+D03,Sundaland (Sunda Shelf),11650,early_holocene,-59.4,1648330,34004
+D03,Sundaland (Sunda Shelf),11550,early_holocene,-58.3,1615790,32540
+D03,Sundaland (Sunda Shelf),11450,early_holocene,-58.2,1613287,2503
+D03,Sundaland (Sunda Shelf),11350,early_holocene,-58,1606279,7009
+D03,Sundaland (Sunda Shelf),11250,early_holocene,-56.8,1568733,37546
+D03,Sundaland (Sunda Shelf),11150,early_holocene,-55,1516669,52064
+D03,Sundaland (Sunda Shelf),11050,early_holocene,-52.1,1421530,95139
+D03,Sundaland (Sunda Shelf),10950,early_holocene,-49.2,1327750,93780
+D03,Sundaland (Sunda Shelf),10850,early_holocene,-46.8,1251824,75926
+D03,Sundaland (Sunda Shelf),10750,early_holocene,-45.5,1211505,40319
+D03,Sundaland (Sunda Shelf),10650,early_holocene,-45.2,1202603,8902
+D03,Sundaland (Sunda Shelf),10550,early_holocene,-44.9,1193875,8728
+D03,Sundaland (Sunda Shelf),10450,early_holocene,-44.9,1193875,0
+D03,Sundaland (Sunda Shelf),10350,early_holocene,-44.9,1193875,0
+D03,Sundaland (Sunda Shelf),10250,early_holocene,-43.3,1145395,48480
+D03,Sundaland (Sunda Shelf),10150,early_holocene,-41,1077128,68267
+D03,Sundaland (Sunda Shelf),10050,early_holocene,-38.7,1006454,70674
+D03,Sundaland (Sunda Shelf),9950,early_holocene,-37.5,969720,36734
+D03,Sundaland (Sunda Shelf),9850,early_holocene,-36.8,946105,23615
+D03,Sundaland (Sunda Shelf),9750,early_holocene,-36,922490,23615
+D03,Sundaland (Sunda Shelf),9650,early_holocene,-35.5,906747,15743
+D03,Sundaland (Sunda Shelf),9550,early_holocene,-34.6,878860,27887
+D03,Sundaland (Sunda Shelf),9450,early_holocene,-33.8,850157,28703
+D03,Sundaland (Sunda Shelf),9350,early_holocene,-32.4,803790,46366
+D03,Sundaland (Sunda Shelf),9250,early_holocene,-30.3,735897,67894
+D03,Sundaland (Sunda Shelf),9150,early_holocene,-28.3,671168,64729
+D03,Sundaland (Sunda Shelf),9050,early_holocene,-26.4,612754,58414
+D03,Sundaland (Sunda Shelf),8950,early_holocene,-25.7,591892,20862
+D03,Sundaland (Sunda Shelf),8850,early_holocene,-25,569465,22427
+D03,Sundaland (Sunda Shelf),8750,early_holocene,-24.9,566106,3359
+D03,Sundaland (Sunda Shelf),8650,early_holocene,-24.7,561377,4729
+D03,Sundaland (Sunda Shelf),8550,early_holocene,-24.6,558067,3310
+D03,Sundaland (Sunda Shelf),8450,early_holocene,-24.3,550027,8040
+D03,Sundaland (Sunda Shelf),8350,early_holocene,-24.2,545298,4729
+D03,Sundaland (Sunda Shelf),8250,early_holocene,-23.1,515347,29951
+D03,Sundaland (Sunda Shelf),8150,early_holocene,-21.3,464903,50444
+D03,Sundaland (Sunda Shelf),8050,early_holocene,-18.7,396039,68864
+D04,Sahul Shelf and Lake Carpentaria,15950,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,15850,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,15750,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,15650,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,15550,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,15450,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,15350,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,15250,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,15150,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,15050,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,14950,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,14850,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,14750,late_glacial,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,14650,bolling_allerod,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,14550,bolling_allerod,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,14450,bolling_allerod,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,14350,bolling_allerod,-96.3,1387190,0
+D04,Sahul Shelf and Lake Carpentaria,14250,bolling_allerod,-96.1,1385763,1427
+D04,Sahul Shelf and Lake Carpentaria,14150,bolling_allerod,-95.3,1380971,4792
+D04,Sahul Shelf and Lake Carpentaria,14050,bolling_allerod,-92.1,1359190,21781
+D04,Sahul Shelf and Lake Carpentaria,13950,bolling_allerod,-85,1306170,53020
+D04,Sahul Shelf and Lake Carpentaria,13850,bolling_allerod,-78.5,1252519,53651
+D04,Sahul Shelf and Lake Carpentaria,13750,bolling_allerod,-74.3,1217139,35380
+D04,Sahul Shelf and Lake Carpentaria,13650,bolling_allerod,-74.3,1217139,0
+D04,Sahul Shelf and Lake Carpentaria,13550,bolling_allerod,-74.3,1216732,407
+D04,Sahul Shelf and Lake Carpentaria,13450,bolling_allerod,-74.2,1215782,950
+D04,Sahul Shelf and Lake Carpentaria,13350,bolling_allerod,-72.8,1204793,10989
+D04,Sahul Shelf and Lake Carpentaria,13250,bolling_allerod,-71.5,1194211,10582
+D04,Sahul Shelf and Lake Carpentaria,13150,bolling_allerod,-70,1181729,12482
+D04,Sahul Shelf and Lake Carpentaria,13050,bolling_allerod,-69.7,1177571,4158
+D04,Sahul Shelf and Lake Carpentaria,12950,bolling_allerod,-69.4,1173413,4158
+D04,Sahul Shelf and Lake Carpentaria,12850,younger_dryas,-69.3,1171565,1848
+D04,Sahul Shelf and Lake Carpentaria,12750,younger_dryas,-69.1,1169716,1848
+D04,Sahul Shelf and Lake Carpentaria,12650,younger_dryas,-69,1167868,1848
+D04,Sahul Shelf and Lake Carpentaria,12550,younger_dryas,-68,1153777,14091
+D04,Sahul Shelf and Lake Carpentaria,12450,younger_dryas,-65.6,1120743,33034
+D04,Sahul Shelf and Lake Carpentaria,12350,younger_dryas,-63.2,1070611,50133
+D04,Sahul Shelf and Lake Carpentaria,12250,younger_dryas,-61.8,1038474,32137
+D04,Sahul Shelf and Lake Carpentaria,12150,younger_dryas,-61.8,1038087,387
+D04,Sahul Shelf and Lake Carpentaria,12050,younger_dryas,-61.8,1038087,0
+D04,Sahul Shelf and Lake Carpentaria,11950,younger_dryas,-61.8,1038087,0
+D04,Sahul Shelf and Lake Carpentaria,11850,younger_dryas,-61.7,1035764,2323
+D04,Sahul Shelf and Lake Carpentaria,11750,younger_dryas,-60.6,1009822,25942
+D04,Sahul Shelf and Lake Carpentaria,11650,early_holocene,-59.4,980434,29388
+D04,Sahul Shelf and Lake Carpentaria,11550,early_holocene,-58.3,951840,28594
+D04,Sahul Shelf and Lake Carpentaria,11450,early_holocene,-58.2,949640,2200
+D04,Sahul Shelf and Lake Carpentaria,11350,early_holocene,-58,943482,6159
+D04,Sahul Shelf and Lake Carpentaria,11250,early_holocene,-56.8,910489,32993
+D04,Sahul Shelf and Lake Carpentaria,11150,early_holocene,-55,864738,45750
+D04,Sahul Shelf and Lake Carpentaria,11050,early_holocene,-52.1,788276,76462
+D04,Sahul Shelf and Lake Carpentaria,10950,early_holocene,-49.2,719681,68596
+D04,Sahul Shelf and Lake Carpentaria,10850,early_holocene,-46.8,678227,41454
+D04,Sahul Shelf and Lake Carpentaria,10750,early_holocene,-45.5,656213,22013
+D04,Sahul Shelf and Lake Carpentaria,10650,early_holocene,-45.2,651353,4860
+D04,Sahul Shelf and Lake Carpentaria,10550,early_holocene,-44.9,646732,4622
+D04,Sahul Shelf and Lake Carpentaria,10450,early_holocene,-44.9,646732,0
+D04,Sahul Shelf and Lake Carpentaria,10350,early_holocene,-44.9,646732,0
+D04,Sahul Shelf and Lake Carpentaria,10250,early_holocene,-43.3,622611,24121
+D04,Sahul Shelf and Lake Carpentaria,10150,early_holocene,-41,588645,33966
+D04,Sahul Shelf and Lake Carpentaria,10050,early_holocene,-38.7,556410,32235
+D04,Sahul Shelf and Lake Carpentaria,9950,early_holocene,-37.5,540695,15715
+D04,Sahul Shelf and Lake Carpentaria,9850,early_holocene,-36.8,530593,10102
+D04,Sahul Shelf and Lake Carpentaria,9750,early_holocene,-36,520490,10102
+D04,Sahul Shelf and Lake Carpentaria,9650,early_holocene,-35.5,513755,6735
+D04,Sahul Shelf and Lake Carpentaria,9550,early_holocene,-34.6,501908,11847
+D04,Sahul Shelf and Lake Carpentaria,9450,early_holocene,-33.8,489826,12082
+D04,Sahul Shelf and Lake Carpentaria,9350,early_holocene,-32.4,470308,19518
+D04,Sahul Shelf and Lake Carpentaria,9250,early_holocene,-30.3,441729,28579
+D04,Sahul Shelf and Lake Carpentaria,9150,early_holocene,-28.3,412633,29096
+D04,Sahul Shelf and Lake Carpentaria,9050,early_holocene,-26.4,386052,26580
+D04,Sahul Shelf and Lake Carpentaria,8950,early_holocene,-25.7,376559,9493
+D04,Sahul Shelf and Lake Carpentaria,8850,early_holocene,-25,366355,10205
+D04,Sahul Shelf and Lake Carpentaria,8750,early_holocene,-24.9,364521,1833
+D04,Sahul Shelf and Lake Carpentaria,8650,early_holocene,-24.7,361862,2660
+D04,Sahul Shelf and Lake Carpentaria,8550,early_holocene,-24.6,360000,1862
+D04,Sahul Shelf and Lake Carpentaria,8450,early_holocene,-24.3,355478,4521
+D04,Sahul Shelf and Lake Carpentaria,8350,early_holocene,-24.2,352819,2660
+D04,Sahul Shelf and Lake Carpentaria,8250,early_holocene,-23.1,335974,16845
+D04,Sahul Shelf and Lake Carpentaria,8150,early_holocene,-21.3,307604,28370
+D04,Sahul Shelf and Lake Carpentaria,8050,early_holocene,-18.7,262167,45437
+D05,Bassian Plain (Bass Strait),15950,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),15850,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),15750,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),15650,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),15550,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),15450,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),15350,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),15250,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),15150,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),15050,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),14950,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),14850,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),14750,late_glacial,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),14650,bolling_allerod,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),14550,bolling_allerod,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),14450,bolling_allerod,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),14350,bolling_allerod,-96.3,121537,0
+D05,Bassian Plain (Bass Strait),14250,bolling_allerod,-96.1,121431,106
+D05,Bassian Plain (Bass Strait),14150,bolling_allerod,-95.3,121075,356
+D05,Bassian Plain (Bass Strait),14050,bolling_allerod,-92.1,119502,1573
+D05,Bassian Plain (Bass Strait),13950,bolling_allerod,-85,115988,3514
+D05,Bassian Plain (Bass Strait),13850,bolling_allerod,-78.5,100163,15825
+D05,Bassian Plain (Bass Strait),13750,bolling_allerod,-74.3,84612,15551
+D05,Bassian Plain (Bass Strait),13650,bolling_allerod,-74.3,84612,0
+D05,Bassian Plain (Bass Strait),13550,bolling_allerod,-74.3,84473,139
+D05,Bassian Plain (Bass Strait),13450,bolling_allerod,-74.2,84150,324
+D05,Bassian Plain (Bass Strait),13350,bolling_allerod,-72.8,80405,3745
+D05,Bassian Plain (Bass Strait),13250,bolling_allerod,-71.5,76798,3606
+D05,Bassian Plain (Bass Strait),13150,bolling_allerod,-70,72545,4254
+D05,Bassian Plain (Bass Strait),13050,bolling_allerod,-69.7,71975,570
+D05,Bassian Plain (Bass Strait),12950,bolling_allerod,-69.4,71405,570
+D05,Bassian Plain (Bass Strait),12850,younger_dryas,-69.3,71151,253
+D05,Bassian Plain (Bass Strait),12750,younger_dryas,-69.1,70898,253
+D05,Bassian Plain (Bass Strait),12650,younger_dryas,-69,70645,253
+D05,Bassian Plain (Bass Strait),12550,younger_dryas,-68,68713,1932
+D05,Bassian Plain (Bass Strait),12450,younger_dryas,-65.6,64185,4528
+D05,Bassian Plain (Bass Strait),12350,younger_dryas,-63.2,59546,4639
+D05,Bassian Plain (Bass Strait),12250,younger_dryas,-61.8,56856,2689
+D05,Bassian Plain (Bass Strait),12150,younger_dryas,-61.8,56824,32
+D05,Bassian Plain (Bass Strait),12050,younger_dryas,-61.8,56824,0
+D05,Bassian Plain (Bass Strait),11950,younger_dryas,-61.8,56824,0
+D05,Bassian Plain (Bass Strait),11850,younger_dryas,-61.7,56630,194
+D05,Bassian Plain (Bass Strait),11750,younger_dryas,-60.6,54459,2171
+D05,Bassian Plain (Bass Strait),11650,early_holocene,-59.4,52124,2335
+D05,Bassian Plain (Bass Strait),11550,early_holocene,-58.3,49955,2168
+D05,Bassian Plain (Bass Strait),11450,early_holocene,-58.2,49789,167
+D05,Bassian Plain (Bass Strait),11350,early_holocene,-58,49322,467
+D05,Bassian Plain (Bass Strait),11250,early_holocene,-56.8,46820,2502
+D05,Bassian Plain (Bass Strait),11150,early_holocene,-55,43350,3469
+D05,Bassian Plain (Bass Strait),11050,early_holocene,-52.1,37982,5369
+D05,Bassian Plain (Bass Strait),10950,early_holocene,-49.2,32899,5083
+D05,Bassian Plain (Bass Strait),10850,early_holocene,-46.8,29210,3689
+D05,Bassian Plain (Bass Strait),10750,early_holocene,-45.5,27252,1959
+D05,Bassian Plain (Bass Strait),10650,early_holocene,-45.2,26819,432
+D05,Bassian Plain (Bass Strait),10550,early_holocene,-44.9,26427,392
+D05,Bassian Plain (Bass Strait),10450,early_holocene,-44.9,26427,0
+D05,Bassian Plain (Bass Strait),10350,early_holocene,-44.9,26427,0
+D05,Bassian Plain (Bass Strait),10250,early_holocene,-43.3,24588,1839
+D05,Bassian Plain (Bass Strait),10150,early_holocene,-41,21998,2590
+D05,Bassian Plain (Bass Strait),10050,early_holocene,-38.7,19761,2237
+D05,Bassian Plain (Bass Strait),9950,early_holocene,-37.5,18756,1005
+D05,Bassian Plain (Bass Strait),9850,early_holocene,-36.8,18110,646
+D05,Bassian Plain (Bass Strait),9750,early_holocene,-36,17464,646
+D05,Bassian Plain (Bass Strait),9650,early_holocene,-35.5,17033,431
+D05,Bassian Plain (Bass Strait),9550,early_holocene,-34.6,16375,658
+D05,Bassian Plain (Bass Strait),9450,early_holocene,-33.8,15837,538
+D05,Bassian Plain (Bass Strait),9350,early_holocene,-32.4,14967,870
+D05,Bassian Plain (Bass Strait),9250,early_holocene,-30.3,13694,1273
+D05,Bassian Plain (Bass Strait),9150,early_holocene,-28.3,12707,987
+D05,Bassian Plain (Bass Strait),9050,early_holocene,-26.4,11855,851
+D05,Bassian Plain (Bass Strait),8950,early_holocene,-25.7,11551,304
+D05,Bassian Plain (Bass Strait),8850,early_holocene,-25,11224,327
+D05,Bassian Plain (Bass Strait),8750,early_holocene,-24.9,11157,68
+D05,Bassian Plain (Bass Strait),8650,early_holocene,-24.7,11057,100
+D05,Bassian Plain (Bass Strait),8550,early_holocene,-24.6,10987,70
+D05,Bassian Plain (Bass Strait),8450,early_holocene,-24.3,10817,170
+D05,Bassian Plain (Bass Strait),8350,early_holocene,-24.2,10717,100
+D05,Bassian Plain (Bass Strait),8250,early_holocene,-23.1,10083,634
+D05,Bassian Plain (Bass Strait),8150,early_holocene,-21.3,9016,1067
+D05,Bassian Plain (Bass Strait),8050,early_holocene,-18.7,7556,1460
+D06,Persian / Arabian Gulf basin,15950,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,15850,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,15750,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,15650,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,15550,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,15450,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,15350,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,15250,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,15150,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,15050,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,14950,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,14850,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,14750,late_glacial,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,14650,bolling_allerod,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,14550,bolling_allerod,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,14450,bolling_allerod,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,14350,bolling_allerod,-96.3,245727,0
+D06,Persian / Arabian Gulf basin,14250,bolling_allerod,-96.1,245645,82
+D06,Persian / Arabian Gulf basin,14150,bolling_allerod,-95.3,245370,275
+D06,Persian / Arabian Gulf basin,14050,bolling_allerod,-92.1,243717,1653
+D06,Persian / Arabian Gulf basin,13950,bolling_allerod,-85,238397,5320
+D06,Persian / Arabian Gulf basin,13850,bolling_allerod,-78.5,230357,8039
+D06,Persian / Arabian Gulf basin,13750,bolling_allerod,-74.3,224078,6279
+D06,Persian / Arabian Gulf basin,13650,bolling_allerod,-74.3,224078,0
+D06,Persian / Arabian Gulf basin,13550,bolling_allerod,-74.3,223987,91
+D06,Persian / Arabian Gulf basin,13450,bolling_allerod,-74.2,223775,212
+D06,Persian / Arabian Gulf basin,13350,bolling_allerod,-72.8,221318,2457
+D06,Persian / Arabian Gulf basin,13250,bolling_allerod,-71.5,218952,2366
+D06,Persian / Arabian Gulf basin,13150,bolling_allerod,-70,216162,2790
+D06,Persian / Arabian Gulf basin,13050,bolling_allerod,-69.7,215587,575
+D06,Persian / Arabian Gulf basin,12950,bolling_allerod,-69.4,215013,575
+D06,Persian / Arabian Gulf basin,12850,younger_dryas,-69.3,214757,255
+D06,Persian / Arabian Gulf basin,12750,younger_dryas,-69.1,214502,255
+D06,Persian / Arabian Gulf basin,12650,younger_dryas,-69,214246,255
+D06,Persian / Arabian Gulf basin,12550,younger_dryas,-68,212299,1948
+D06,Persian / Arabian Gulf basin,12450,younger_dryas,-65.6,207732,4566
+D06,Persian / Arabian Gulf basin,12350,younger_dryas,-63.2,202851,4881
+D06,Persian / Arabian Gulf basin,12250,younger_dryas,-61.8,199983,2868
+D06,Persian / Arabian Gulf basin,12150,younger_dryas,-61.8,199948,35
+D06,Persian / Arabian Gulf basin,12050,younger_dryas,-61.8,199948,0
+D06,Persian / Arabian Gulf basin,11950,younger_dryas,-61.8,199948,0
+D06,Persian / Arabian Gulf basin,11850,younger_dryas,-61.7,199741,207
+D06,Persian / Arabian Gulf basin,11750,younger_dryas,-60.6,197426,2315
+D06,Persian / Arabian Gulf basin,11650,early_holocene,-59.4,194575,2850
+D06,Persian / Arabian Gulf basin,11550,early_holocene,-58.3,191612,2963
+D06,Persian / Arabian Gulf basin,11450,early_holocene,-58.2,191384,228
+D06,Persian / Arabian Gulf basin,11350,early_holocene,-58,190746,638
+D06,Persian / Arabian Gulf basin,11250,early_holocene,-56.8,187327,3419
+D06,Persian / Arabian Gulf basin,11150,early_holocene,-55,182586,4741
+D06,Persian / Arabian Gulf basin,11050,early_holocene,-52.1,175189,7397
+D06,Persian / Arabian Gulf basin,10950,early_holocene,-49.2,168148,7041
+D06,Persian / Arabian Gulf basin,10850,early_holocene,-46.8,162956,5192
+D06,Persian / Arabian Gulf basin,10750,early_holocene,-45.5,160198,2757
+D06,Persian / Arabian Gulf basin,10650,early_holocene,-45.2,159590,609
+D06,Persian / Arabian Gulf basin,10550,early_holocene,-44.9,158976,614
+D06,Persian / Arabian Gulf basin,10450,early_holocene,-44.9,158976,0
+D06,Persian / Arabian Gulf basin,10350,early_holocene,-44.9,158976,0
+D06,Persian / Arabian Gulf basin,10250,early_holocene,-43.3,155382,3594
+D06,Persian / Arabian Gulf basin,10150,early_holocene,-41,150321,5061
+D06,Persian / Arabian Gulf basin,10050,early_holocene,-38.7,144780,5542
+D06,Persian / Arabian Gulf basin,9950,early_holocene,-37.5,141792,2988
+D06,Persian / Arabian Gulf basin,9850,early_holocene,-36.8,139871,1921
+D06,Persian / Arabian Gulf basin,9750,early_holocene,-36,137950,1921
+D06,Persian / Arabian Gulf basin,9650,early_holocene,-35.5,136670,1280
+D06,Persian / Arabian Gulf basin,9550,early_holocene,-34.6,134442,2228
+D06,Persian / Arabian Gulf basin,9450,early_holocene,-33.8,132203,2239
+D06,Persian / Arabian Gulf basin,9350,early_holocene,-32.4,128586,3617
+D06,Persian / Arabian Gulf basin,9250,early_holocene,-30.3,123289,5297
+D06,Persian / Arabian Gulf basin,9150,early_holocene,-28.3,117463,5826
+D06,Persian / Arabian Gulf basin,9050,early_holocene,-26.4,112069,5393
+D06,Persian / Arabian Gulf basin,8950,early_holocene,-25.7,110143,1926
+D06,Persian / Arabian Gulf basin,8850,early_holocene,-25,108072,2071
+D06,Persian / Arabian Gulf basin,8750,early_holocene,-24.9,107647,426
+D06,Persian / Arabian Gulf basin,8650,early_holocene,-24.7,107017,629
+D06,Persian / Arabian Gulf basin,8550,early_holocene,-24.6,106577,440
+D06,Persian / Arabian Gulf basin,8450,early_holocene,-24.3,105507,1070
+D06,Persian / Arabian Gulf basin,8350,early_holocene,-24.2,104878,629
+D06,Persian / Arabian Gulf basin,8250,early_holocene,-23.1,100893,3985
+D06,Persian / Arabian Gulf basin,8150,early_holocene,-21.3,94181,6712
+D06,Persian / Arabian Gulf basin,8050,early_holocene,-18.7,83868,10313
+D07,Northern Adriatic plain,15950,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,15850,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,15750,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,15650,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,15550,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,15450,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,15350,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,15250,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,15150,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,15050,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,14950,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,14850,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,14750,late_glacial,-96.3,53239,0
+D07,Northern Adriatic plain,14650,bolling_allerod,-96.3,53239,0
+D07,Northern Adriatic plain,14550,bolling_allerod,-96.3,53239,0
+D07,Northern Adriatic plain,14450,bolling_allerod,-96.3,53239,0
+D07,Northern Adriatic plain,14350,bolling_allerod,-96.3,53239,0
+D07,Northern Adriatic plain,14250,bolling_allerod,-96.1,53186,54
+D07,Northern Adriatic plain,14150,bolling_allerod,-95.3,53006,180
+D07,Northern Adriatic plain,14050,bolling_allerod,-92.1,51993,1013
+D07,Northern Adriatic plain,13950,bolling_allerod,-85,49564,2428
+D07,Northern Adriatic plain,13850,bolling_allerod,-78.5,46888,2677
+D07,Northern Adriatic plain,13750,bolling_allerod,-74.3,44732,2156
+D07,Northern Adriatic plain,13650,bolling_allerod,-74.3,44732,0
+D07,Northern Adriatic plain,13550,bolling_allerod,-74.3,44699,33
+D07,Northern Adriatic plain,13450,bolling_allerod,-74.2,44622,77
+D07,Northern Adriatic plain,13350,bolling_allerod,-72.8,43734,888
+D07,Northern Adriatic plain,13250,bolling_allerod,-71.5,42880,855
+D07,Northern Adriatic plain,13150,bolling_allerod,-70,41871,1008
+D07,Northern Adriatic plain,13050,bolling_allerod,-69.7,41673,198
+D07,Northern Adriatic plain,12950,bolling_allerod,-69.4,41475,198
+D07,Northern Adriatic plain,12850,younger_dryas,-69.3,41387,88
+D07,Northern Adriatic plain,12750,younger_dryas,-69.1,41299,88
+D07,Northern Adriatic plain,12650,younger_dryas,-69,41210,88
+D07,Northern Adriatic plain,12550,younger_dryas,-68,40539,672
+D07,Northern Adriatic plain,12450,younger_dryas,-65.6,38964,1575
+D07,Northern Adriatic plain,12350,younger_dryas,-63.2,37481,1482
+D07,Northern Adriatic plain,12250,younger_dryas,-61.8,36647,835
+D07,Northern Adriatic plain,12150,younger_dryas,-61.8,36637,10
+D07,Northern Adriatic plain,12050,younger_dryas,-61.8,36637,0
+D07,Northern Adriatic plain,11950,younger_dryas,-61.8,36637,0
+D07,Northern Adriatic plain,11850,younger_dryas,-61.7,36576,60
+D07,Northern Adriatic plain,11750,younger_dryas,-60.6,35903,674
+D07,Northern Adriatic plain,11650,early_holocene,-59.4,35279,624
+D07,Northern Adriatic plain,11550,early_holocene,-58.3,34788,491
+D07,Northern Adriatic plain,11450,early_holocene,-58.2,34750,38
+D07,Northern Adriatic plain,11350,early_holocene,-58,34645,106
+D07,Northern Adriatic plain,11250,early_holocene,-56.8,34078,566
+D07,Northern Adriatic plain,11150,early_holocene,-55,33293,785
+D07,Northern Adriatic plain,11050,early_holocene,-52.1,31734,1559
+D07,Northern Adriatic plain,10950,early_holocene,-49.2,30174,1559
+D07,Northern Adriatic plain,10850,early_holocene,-46.8,28866,1308
+D07,Northern Adriatic plain,10750,early_holocene,-45.5,28172,695
+D07,Northern Adriatic plain,10650,early_holocene,-45.2,28018,153
+D07,Northern Adriatic plain,10550,early_holocene,-44.9,27844,175
+D07,Northern Adriatic plain,10450,early_holocene,-44.9,27844,0
+D07,Northern Adriatic plain,10350,early_holocene,-44.9,27844,0
+D07,Northern Adriatic plain,10250,early_holocene,-43.3,26614,1230
+D07,Northern Adriatic plain,10150,early_holocene,-41,24883,1731
+D07,Northern Adriatic plain,10050,early_holocene,-38.7,23402,1481
+D07,Northern Adriatic plain,9950,early_holocene,-37.5,22743,659
+D07,Northern Adriatic plain,9850,early_holocene,-36.8,22319,424
+D07,Northern Adriatic plain,9750,early_holocene,-36,21895,424
+D07,Northern Adriatic plain,9650,early_holocene,-35.5,21613,282
+D07,Northern Adriatic plain,9550,early_holocene,-34.6,21076,537
+D07,Northern Adriatic plain,9450,early_holocene,-33.8,20475,601
+D07,Northern Adriatic plain,9350,early_holocene,-32.4,19504,971
+D07,Northern Adriatic plain,9250,early_holocene,-30.3,18082,1422
+D07,Northern Adriatic plain,9150,early_holocene,-28.3,16824,1259
+D07,Northern Adriatic plain,9050,early_holocene,-26.4,15705,1119
+D07,Northern Adriatic plain,8950,early_holocene,-25.7,15305,400
+D07,Northern Adriatic plain,8850,early_holocene,-25,14876,430
+D07,Northern Adriatic plain,8750,early_holocene,-24.9,14807,69
+D07,Northern Adriatic plain,8650,early_holocene,-24.7,14709,98
+D07,Northern Adriatic plain,8550,early_holocene,-24.6,14641,68
+D07,Northern Adriatic plain,8450,early_holocene,-24.3,14474,166
+D07,Northern Adriatic plain,8350,early_holocene,-24.2,14377,98
+D07,Northern Adriatic plain,8250,early_holocene,-23.1,13757,620
+D07,Northern Adriatic plain,8150,early_holocene,-21.3,12713,1044
+D07,Northern Adriatic plain,8050,early_holocene,-18.7,11174,1540
+D09,West Florida shelf and Apalachee Bay,15950,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,15850,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,15750,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,15650,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,15550,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,15450,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,15350,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,15250,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,15150,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,15050,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,14950,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,14850,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,14750,late_glacial,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,14650,bolling_allerod,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,14550,bolling_allerod,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,14450,bolling_allerod,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,14350,bolling_allerod,-96.3,118280,0
+D09,West Florida shelf and Apalachee Bay,14250,bolling_allerod,-96.1,118224,56
+D09,West Florida shelf and Apalachee Bay,14150,bolling_allerod,-95.3,118037,188
+D09,West Florida shelf and Apalachee Bay,14050,bolling_allerod,-92.1,117263,774
+D09,West Florida shelf and Apalachee Bay,13950,bolling_allerod,-85,115410,1853
+D09,West Florida shelf and Apalachee Bay,13850,bolling_allerod,-78.5,112880,2531
+D09,West Florida shelf and Apalachee Bay,13750,bolling_allerod,-74.3,110753,2127
+D09,West Florida shelf and Apalachee Bay,13650,bolling_allerod,-74.3,110753,0
+D09,West Florida shelf and Apalachee Bay,13550,bolling_allerod,-74.3,110724,29
+D09,West Florida shelf and Apalachee Bay,13450,bolling_allerod,-74.2,110656,68
+D09,West Florida shelf and Apalachee Bay,13350,bolling_allerod,-72.8,109870,786
+D09,West Florida shelf and Apalachee Bay,13250,bolling_allerod,-71.5,109114,757
+D09,West Florida shelf and Apalachee Bay,13150,bolling_allerod,-70,108221,892
+D09,West Florida shelf and Apalachee Bay,13050,bolling_allerod,-69.7,107989,232
+D09,West Florida shelf and Apalachee Bay,12950,bolling_allerod,-69.4,107758,232
+D09,West Florida shelf and Apalachee Bay,12850,younger_dryas,-69.3,107655,103
+D09,West Florida shelf and Apalachee Bay,12750,younger_dryas,-69.1,107552,103
+D09,West Florida shelf and Apalachee Bay,12650,younger_dryas,-69,107449,103
+D09,West Florida shelf and Apalachee Bay,12550,younger_dryas,-68,106664,785
+D09,West Florida shelf and Apalachee Bay,12450,younger_dryas,-65.6,104824,1840
+D09,West Florida shelf and Apalachee Bay,12350,younger_dryas,-63.2,102530,2294
+D09,West Florida shelf and Apalachee Bay,12250,younger_dryas,-61.8,101123,1407
+D09,West Florida shelf and Apalachee Bay,12150,younger_dryas,-61.8,101106,17
+D09,West Florida shelf and Apalachee Bay,12050,younger_dryas,-61.8,101106,0
+D09,West Florida shelf and Apalachee Bay,11950,younger_dryas,-61.8,101106,0
+D09,West Florida shelf and Apalachee Bay,11850,younger_dryas,-61.7,101004,102
+D09,West Florida shelf and Apalachee Bay,11750,younger_dryas,-60.6,99868,1136
+D09,West Florida shelf and Apalachee Bay,11650,early_holocene,-59.4,98593,1275
+D09,West Florida shelf and Apalachee Bay,11550,early_holocene,-58.3,97361,1232
+D09,West Florida shelf and Apalachee Bay,11450,early_holocene,-58.2,97266,95
+D09,West Florida shelf and Apalachee Bay,11350,early_holocene,-58,97001,265
+D09,West Florida shelf and Apalachee Bay,11250,early_holocene,-56.8,95580,1421
+D09,West Florida shelf and Apalachee Bay,11150,early_holocene,-55,93609,1971
+D09,West Florida shelf and Apalachee Bay,11050,early_holocene,-52.1,90307,3302
+D09,West Florida shelf and Apalachee Bay,10950,early_holocene,-49.2,86891,3416
+D09,West Florida shelf and Apalachee Bay,10850,early_holocene,-46.8,83786,3105
+D09,West Florida shelf and Apalachee Bay,10750,early_holocene,-45.5,82137,1649
+D09,West Florida shelf and Apalachee Bay,10650,early_holocene,-45.2,81773,364
+D09,West Florida shelf and Apalachee Bay,10550,early_holocene,-44.9,81394,379
+D09,West Florida shelf and Apalachee Bay,10450,early_holocene,-44.9,81394,0
+D09,West Florida shelf and Apalachee Bay,10350,early_holocene,-44.9,81394,0
+D09,West Florida shelf and Apalachee Bay,10250,early_holocene,-43.3,79048,2346
+D09,West Florida shelf and Apalachee Bay,10150,early_holocene,-41,75744,3303
+D09,West Florida shelf and Apalachee Bay,10050,early_holocene,-38.7,71731,4013
+D09,West Florida shelf and Apalachee Bay,9950,early_holocene,-37.5,69434,2297
+D09,West Florida shelf and Apalachee Bay,9850,early_holocene,-36.8,67957,1477
+D09,West Florida shelf and Apalachee Bay,9750,early_holocene,-36,66481,1477
+D09,West Florida shelf and Apalachee Bay,9650,early_holocene,-35.5,65496,984
+D09,West Florida shelf and Apalachee Bay,9550,early_holocene,-34.6,63764,1733
+D09,West Florida shelf and Apalachee Bay,9450,early_holocene,-33.8,61995,1768
+D09,West Florida shelf and Apalachee Bay,9350,early_holocene,-32.4,59139,2857
+D09,West Florida shelf and Apalachee Bay,9250,early_holocene,-30.3,54956,4183
+D09,West Florida shelf and Apalachee Bay,9150,early_holocene,-28.3,50310,4646
+D09,West Florida shelf and Apalachee Bay,9050,early_holocene,-26.4,46003,4307
+D09,West Florida shelf and Apalachee Bay,8950,early_holocene,-25.7,44464,1538
+D09,West Florida shelf and Apalachee Bay,8850,early_holocene,-25,42811,1654
+D09,West Florida shelf and Apalachee Bay,8750,early_holocene,-24.9,42528,283
+D09,West Florida shelf and Apalachee Bay,8650,early_holocene,-24.7,42121,407
+D09,West Florida shelf and Apalachee Bay,8550,early_holocene,-24.6,41836,285
+D09,West Florida shelf and Apalachee Bay,8450,early_holocene,-24.3,41144,692
+D09,West Florida shelf and Apalachee Bay,8350,early_holocene,-24.2,40737,407
+D09,West Florida shelf and Apalachee Bay,8250,early_holocene,-23.1,38159,2578
+D09,West Florida shelf and Apalachee Bay,8150,early_holocene,-21.3,33817,4342
+D09,West Florida shelf and Apalachee Bay,8050,early_holocene,-18.7,28528,5290
+D10,Hecate Strait and Haida Gwaii,15950,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,15850,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,15750,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,15650,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,15550,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,15450,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,15350,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,15250,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,15150,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,15050,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,14950,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,14850,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,14750,late_glacial,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,14650,bolling_allerod,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,14550,bolling_allerod,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,14450,bolling_allerod,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,14350,bolling_allerod,-96.3,26912,0
+D10,Hecate Strait and Haida Gwaii,14250,bolling_allerod,-96.1,26856,56
+D10,Hecate Strait and Haida Gwaii,14150,bolling_allerod,-95.3,26667,189
+D10,Hecate Strait and Haida Gwaii,14050,bolling_allerod,-92.1,25901,766
+D10,Hecate Strait and Haida Gwaii,13950,bolling_allerod,-85,24231,1670
+D10,Hecate Strait and Haida Gwaii,13850,bolling_allerod,-78.5,22767,1463
+D10,Hecate Strait and Haida Gwaii,13750,bolling_allerod,-74.3,21857,910
+D10,Hecate Strait and Haida Gwaii,13650,bolling_allerod,-74.3,21857,0
+D10,Hecate Strait and Haida Gwaii,13550,bolling_allerod,-74.3,21846,11
+D10,Hecate Strait and Haida Gwaii,13450,bolling_allerod,-74.2,21819,26
+D10,Hecate Strait and Haida Gwaii,13350,bolling_allerod,-72.8,21514,305
+D10,Hecate Strait and Haida Gwaii,13250,bolling_allerod,-71.5,21221,294
+D10,Hecate Strait and Haida Gwaii,13150,bolling_allerod,-70,20874,346
+D10,Hecate Strait and Haida Gwaii,13050,bolling_allerod,-69.7,20806,68
+D10,Hecate Strait and Haida Gwaii,12950,bolling_allerod,-69.4,20739,68
+D10,Hecate Strait and Haida Gwaii,12850,younger_dryas,-69.3,20708,30
+D10,Hecate Strait and Haida Gwaii,12750,younger_dryas,-69.1,20678,30
+D10,Hecate Strait and Haida Gwaii,12650,younger_dryas,-69,20648,30
+D10,Hecate Strait and Haida Gwaii,12550,younger_dryas,-68,20418,230
+D10,Hecate Strait and Haida Gwaii,12450,younger_dryas,-65.6,19879,539
+D10,Hecate Strait and Haida Gwaii,12350,younger_dryas,-63.2,19320,558
+D10,Hecate Strait and Haida Gwaii,12250,younger_dryas,-61.8,18996,325
+D10,Hecate Strait and Haida Gwaii,12150,younger_dryas,-61.8,18992,4
+D10,Hecate Strait and Haida Gwaii,12050,younger_dryas,-61.8,18992,0
+D10,Hecate Strait and Haida Gwaii,11950,younger_dryas,-61.8,18992,0
+D10,Hecate Strait and Haida Gwaii,11850,younger_dryas,-61.7,18968,23
+D10,Hecate Strait and Haida Gwaii,11750,younger_dryas,-60.6,18706,262
+D10,Hecate Strait and Haida Gwaii,11650,early_holocene,-59.4,18419,287
+D10,Hecate Strait and Haida Gwaii,11550,early_holocene,-58.3,18148,271
+D10,Hecate Strait and Haida Gwaii,11450,early_holocene,-58.2,18127,21
+D10,Hecate Strait and Haida Gwaii,11350,early_holocene,-58,18068,58
+D10,Hecate Strait and Haida Gwaii,11250,early_holocene,-56.8,17756,313
+D10,Hecate Strait and Haida Gwaii,11150,early_holocene,-55,17322,434
+D10,Hecate Strait and Haida Gwaii,11050,early_holocene,-52.1,16604,717
+D10,Hecate Strait and Haida Gwaii,10950,early_holocene,-49.2,15837,767
+D10,Hecate Strait and Haida Gwaii,10850,early_holocene,-46.8,15090,747
+D10,Hecate Strait and Haida Gwaii,10750,early_holocene,-45.5,14694,397
+D10,Hecate Strait and Haida Gwaii,10650,early_holocene,-45.2,14606,88
+D10,Hecate Strait and Haida Gwaii,10550,early_holocene,-44.9,14519,88
+D10,Hecate Strait and Haida Gwaii,10450,early_holocene,-44.9,14519,0
+D10,Hecate Strait and Haida Gwaii,10350,early_holocene,-44.9,14519,0
+D10,Hecate Strait and Haida Gwaii,10250,early_holocene,-43.3,14011,507
+D10,Hecate Strait and Haida Gwaii,10150,early_holocene,-41,13297,714
+D10,Hecate Strait and Haida Gwaii,10050,early_holocene,-38.7,12601,696
+D10,Hecate Strait and Haida Gwaii,9950,early_holocene,-37.5,12254,347
+D10,Hecate Strait and Haida Gwaii,9850,early_holocene,-36.8,12031,223
+D10,Hecate Strait and Haida Gwaii,9750,early_holocene,-36,11808,223
+D10,Hecate Strait and Haida Gwaii,9650,early_holocene,-35.5,11660,149
+D10,Hecate Strait and Haida Gwaii,9550,early_holocene,-34.6,11378,282
+D10,Hecate Strait and Haida Gwaii,9450,early_holocene,-33.8,11063,315
+D10,Hecate Strait and Haida Gwaii,9350,early_holocene,-32.4,10555,509
+D10,Hecate Strait and Haida Gwaii,9250,early_holocene,-30.3,9810,745
+D10,Hecate Strait and Haida Gwaii,9150,early_holocene,-28.3,8954,856
+D10,Hecate Strait and Haida Gwaii,9050,early_holocene,-26.4,8156,798
+D10,Hecate Strait and Haida Gwaii,8950,early_holocene,-25.7,7872,285
+D10,Hecate Strait and Haida Gwaii,8850,early_holocene,-25,7565,306
+D10,Hecate Strait and Haida Gwaii,8750,early_holocene,-24.9,7513,52
+D10,Hecate Strait and Haida Gwaii,8650,early_holocene,-24.7,7439,75
+D10,Hecate Strait and Haida Gwaii,8550,early_holocene,-24.6,7387,52
+D10,Hecate Strait and Haida Gwaii,8450,early_holocene,-24.3,7260,127
+D10,Hecate Strait and Haida Gwaii,8350,early_holocene,-24.2,7185,75
+D10,Hecate Strait and Haida Gwaii,8250,early_holocene,-23.1,6713,472
+D10,Hecate Strait and Haida Gwaii,8150,early_holocene,-21.3,5918,795
+D10,Hecate Strait and Haida Gwaii,8050,early_holocene,-18.7,4801,1117
+D11,Yellow Sea and East China Sea shelf,15950,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,15850,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,15750,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,15650,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,15550,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,15450,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,15350,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,15250,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,15150,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,15050,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,14950,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,14850,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,14750,late_glacial,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,14650,bolling_allerod,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,14550,bolling_allerod,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,14450,bolling_allerod,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,14350,bolling_allerod,-96.3,673178,0
+D11,Yellow Sea and East China Sea shelf,14250,bolling_allerod,-96.1,672436,742
+D11,Yellow Sea and East China Sea shelf,14150,bolling_allerod,-95.3,669945,2491
+D11,Yellow Sea and East China Sea shelf,14050,bolling_allerod,-92.1,660141,9804
+D11,Yellow Sea and East China Sea shelf,13950,bolling_allerod,-85,633985,26156
+D11,Yellow Sea and East China Sea shelf,13850,bolling_allerod,-78.5,594868,39117
+D11,Yellow Sea and East China Sea shelf,13750,bolling_allerod,-74.3,563592,31277
+D11,Yellow Sea and East China Sea shelf,13650,bolling_allerod,-74.3,563592,0
+D11,Yellow Sea and East China Sea shelf,13550,bolling_allerod,-74.3,563143,448
+D11,Yellow Sea and East China Sea shelf,13450,bolling_allerod,-74.2,562098,1046
+D11,Yellow Sea and East China Sea shelf,13350,bolling_allerod,-72.8,549996,12102
+D11,Yellow Sea and East China Sea shelf,13250,bolling_allerod,-71.5,538342,11654
+D11,Yellow Sea and East China Sea shelf,13150,bolling_allerod,-70,524597,13745
+D11,Yellow Sea and East China Sea shelf,13050,bolling_allerod,-69.7,521878,2719
+D11,Yellow Sea and East China Sea shelf,12950,bolling_allerod,-69.4,519159,2719
+D11,Yellow Sea and East China Sea shelf,12850,younger_dryas,-69.3,517951,1208
+D11,Yellow Sea and East China Sea shelf,12750,younger_dryas,-69.1,516743,1208
+D11,Yellow Sea and East China Sea shelf,12650,younger_dryas,-69,515534,1208
+D11,Yellow Sea and East China Sea shelf,12550,younger_dryas,-68,506321,9214
+D11,Yellow Sea and East China Sea shelf,12450,younger_dryas,-65.6,484721,21599
+D11,Yellow Sea and East China Sea shelf,12350,younger_dryas,-63.2,467255,17466
+D11,Yellow Sea and East China Sea shelf,12250,younger_dryas,-61.8,458011,9244
+D11,Yellow Sea and East China Sea shelf,12150,younger_dryas,-61.8,457900,111
+D11,Yellow Sea and East China Sea shelf,12050,younger_dryas,-61.8,457900,0
+D11,Yellow Sea and East China Sea shelf,11950,younger_dryas,-61.8,457900,0
+D11,Yellow Sea and East China Sea shelf,11850,younger_dryas,-61.7,457232,668
+D11,Yellow Sea and East China Sea shelf,11750,younger_dryas,-60.6,449770,7462
+D11,Yellow Sea and East China Sea shelf,11650,early_holocene,-59.4,442041,7728
+D11,Yellow Sea and East China Sea shelf,11550,early_holocene,-58.3,435126,6916
+D11,Yellow Sea and East China Sea shelf,11450,early_holocene,-58.2,434594,532
+D11,Yellow Sea and East China Sea shelf,11350,early_holocene,-58,433104,1490
+D11,Yellow Sea and East China Sea shelf,11250,early_holocene,-56.8,425125,7980
+D11,Yellow Sea and East China Sea shelf,11150,early_holocene,-55,414060,11065
+D11,Yellow Sea and East China Sea shelf,11050,early_holocene,-52.1,393228,20832
+D11,Yellow Sea and East China Sea shelf,10950,early_holocene,-49.2,373179,20049
+D11,Yellow Sea and East China Sea shelf,10850,early_holocene,-46.8,357971,15208
+D11,Yellow Sea and East China Sea shelf,10750,early_holocene,-45.5,349894,8076
+D11,Yellow Sea and East China Sea shelf,10650,early_holocene,-45.2,348111,1783
+D11,Yellow Sea and East China Sea shelf,10550,early_holocene,-44.9,346379,1732
+D11,Yellow Sea and East China Sea shelf,10450,early_holocene,-44.9,346379,0
+D11,Yellow Sea and East China Sea shelf,10350,early_holocene,-44.9,346379,0
+D11,Yellow Sea and East China Sea shelf,10250,early_holocene,-43.3,336926,9452
+D11,Yellow Sea and East China Sea shelf,10150,early_holocene,-41,323616,13311
+D11,Yellow Sea and East China Sea shelf,10050,early_holocene,-38.7,309600,14016
+D11,Yellow Sea and East China Sea shelf,9950,early_holocene,-37.5,302232,7369
+D11,Yellow Sea and East China Sea shelf,9850,early_holocene,-36.8,297495,4737
+D11,Yellow Sea and East China Sea shelf,9750,early_holocene,-36,292758,4737
+D11,Yellow Sea and East China Sea shelf,9650,early_holocene,-35.5,289600,3158
+D11,Yellow Sea and East China Sea shelf,9550,early_holocene,-34.6,283932,5667
+D11,Yellow Sea and East China Sea shelf,9450,early_holocene,-33.8,278002,5931
+D11,Yellow Sea and East China Sea shelf,9350,early_holocene,-32.4,268421,9580
+D11,Yellow Sea and East China Sea shelf,9250,early_holocene,-30.3,254393,14028
+D11,Yellow Sea and East China Sea shelf,9150,early_holocene,-28.3,239877,14516
+D11,Yellow Sea and East China Sea shelf,9050,early_holocene,-26.4,226578,13299
+D11,Yellow Sea and East China Sea shelf,8950,early_holocene,-25.7,221828,4750
+D11,Yellow Sea and East China Sea shelf,8850,early_holocene,-25,216722,5106
+D11,Yellow Sea and East China Sea shelf,8750,early_holocene,-24.9,215694,1029
+D11,Yellow Sea and East China Sea shelf,8650,early_holocene,-24.7,214178,1516
+D11,Yellow Sea and East China Sea shelf,8550,early_holocene,-24.6,213116,1061
+D11,Yellow Sea and East China Sea shelf,8450,early_holocene,-24.3,210538,2578
+D11,Yellow Sea and East China Sea shelf,8350,early_holocene,-24.2,209022,1516
+D11,Yellow Sea and East China Sea shelf,8250,early_holocene,-23.1,199419,9603
+D11,Yellow Sea and East China Sea shelf,8150,early_holocene,-21.3,183244,16174
+D11,Yellow Sea and East China Sea shelf,8050,early_holocene,-18.7,157502,25743
+D12,Santarosae (northern Channel Islands),15950,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),15850,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),15750,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),15650,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),15550,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),15450,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),15350,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),15250,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),15150,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),15050,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),14950,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),14850,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),14750,late_glacial,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),14650,bolling_allerod,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),14550,bolling_allerod,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),14450,bolling_allerod,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),14350,bolling_allerod,-96.3,1516,0
+D12,Santarosae (northern Channel Islands),14250,bolling_allerod,-96.1,1510,6
+D12,Santarosae (northern Channel Islands),14150,bolling_allerod,-95.3,1491,19
+D12,Santarosae (northern Channel Islands),14050,bolling_allerod,-92.1,1409,82
+D12,Santarosae (northern Channel Islands),13950,bolling_allerod,-85,1215,194
+D12,Santarosae (northern Channel Islands),13850,bolling_allerod,-78.5,1042,173
+D12,Santarosae (northern Channel Islands),13750,bolling_allerod,-74.3,960,82
+D12,Santarosae (northern Channel Islands),13650,bolling_allerod,-74.3,960,0
+D12,Santarosae (northern Channel Islands),13550,bolling_allerod,-74.3,959,1
+D12,Santarosae (northern Channel Islands),13450,bolling_allerod,-74.2,957,2
+D12,Santarosae (northern Channel Islands),13350,bolling_allerod,-72.8,934,23
+D12,Santarosae (northern Channel Islands),13250,bolling_allerod,-71.5,912,22
+D12,Santarosae (northern Channel Islands),13150,bolling_allerod,-70,885,26
+D12,Santarosae (northern Channel Islands),13050,bolling_allerod,-69.7,881,4
+D12,Santarosae (northern Channel Islands),12950,bolling_allerod,-69.4,877,4
+D12,Santarosae (northern Channel Islands),12850,younger_dryas,-69.3,875,2
+D12,Santarosae (northern Channel Islands),12750,younger_dryas,-69.1,873,2
+D12,Santarosae (northern Channel Islands),12650,younger_dryas,-69,871,2
+D12,Santarosae (northern Channel Islands),12550,younger_dryas,-68,856,15
+D12,Santarosae (northern Channel Islands),12450,younger_dryas,-65.6,822,35
+D12,Santarosae (northern Channel Islands),12350,younger_dryas,-63.2,788,34
+D12,Santarosae (northern Channel Islands),12250,younger_dryas,-61.8,769,19
+D12,Santarosae (northern Channel Islands),12150,younger_dryas,-61.8,768,0
+D12,Santarosae (northern Channel Islands),12050,younger_dryas,-61.8,768,0
+D12,Santarosae (northern Channel Islands),11950,younger_dryas,-61.8,768,0
+D12,Santarosae (northern Channel Islands),11850,younger_dryas,-61.7,767,1
+D12,Santarosae (northern Channel Islands),11750,younger_dryas,-60.6,751,16
+D12,Santarosae (northern Channel Islands),11650,early_holocene,-59.4,735,16
+D12,Santarosae (northern Channel Islands),11550,early_holocene,-58.3,720,15
+D12,Santarosae (northern Channel Islands),11450,early_holocene,-58.2,719,1
+D12,Santarosae (northern Channel Islands),11350,early_holocene,-58,716,3
+D12,Santarosae (northern Channel Islands),11250,early_holocene,-56.8,699,17
+D12,Santarosae (northern Channel Islands),11150,early_holocene,-55,675,24
+D12,Santarosae (northern Channel Islands),11050,early_holocene,-52.1,641,34
+D12,Santarosae (northern Channel Islands),10950,early_holocene,-49.2,604,37
+D12,Santarosae (northern Channel Islands),10850,early_holocene,-46.8,569,36
+D12,Santarosae (northern Channel Islands),10750,early_holocene,-45.5,550,19
+D12,Santarosae (northern Channel Islands),10650,early_holocene,-45.2,546,4
+D12,Santarosae (northern Channel Islands),10550,early_holocene,-44.9,542,4
+D12,Santarosae (northern Channel Islands),10450,early_holocene,-44.9,542,0
+D12,Santarosae (northern Channel Islands),10350,early_holocene,-44.9,542,0
+D12,Santarosae (northern Channel Islands),10250,early_holocene,-43.3,522,20
+D12,Santarosae (northern Channel Islands),10150,early_holocene,-41,494,28
+D12,Santarosae (northern Channel Islands),10050,early_holocene,-38.7,468,26
+D12,Santarosae (northern Channel Islands),9950,early_holocene,-37.5,455,12
+D12,Santarosae (northern Channel Islands),9850,early_holocene,-36.8,447,8
+D12,Santarosae (northern Channel Islands),9750,early_holocene,-36,439,8
+D12,Santarosae (northern Channel Islands),9650,early_holocene,-35.5,434,5
+D12,Santarosae (northern Channel Islands),9550,early_holocene,-34.6,423,11
+D12,Santarosae (northern Channel Islands),9450,early_holocene,-33.8,409,14
+D12,Santarosae (northern Channel Islands),9350,early_holocene,-32.4,387,22
+D12,Santarosae (northern Channel Islands),9250,early_holocene,-30.3,355,32
+D12,Santarosae (northern Channel Islands),9150,early_holocene,-28.3,324,32
+D12,Santarosae (northern Channel Islands),9050,early_holocene,-26.4,295,29
+D12,Santarosae (northern Channel Islands),8950,early_holocene,-25.7,285,10
+D12,Santarosae (northern Channel Islands),8850,early_holocene,-25,274,11
+D12,Santarosae (northern Channel Islands),8750,early_holocene,-24.9,272,2
+D12,Santarosae (northern Channel Islands),8650,early_holocene,-24.7,269,3
+D12,Santarosae (northern Channel Islands),8550,early_holocene,-24.6,267,2
+D12,Santarosae (northern Channel Islands),8450,early_holocene,-24.3,262,5
+D12,Santarosae (northern Channel Islands),8350,early_holocene,-24.2,259,3
+D12,Santarosae (northern Channel Islands),8250,early_holocene,-23.1,240,18
+D12,Santarosae (northern Channel Islands),8150,early_holocene,-21.3,209,31
+D12,Santarosae (northern Channel Islands),8050,early_holocene,-18.7,169,40
+D13,Carmel coast shelf (southern Levant),15950,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),15850,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),15750,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),15650,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),15550,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),15450,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),15350,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),15250,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),15150,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),15050,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),14950,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),14850,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),14750,late_glacial,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),14650,bolling_allerod,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),14550,bolling_allerod,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),14450,bolling_allerod,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),14350,bolling_allerod,-96.3,1090,0
+D13,Carmel coast shelf (southern Levant),14250,bolling_allerod,-96.1,1089,1
+D13,Carmel coast shelf (southern Levant),14150,bolling_allerod,-95.3,1086,3
+D13,Carmel coast shelf (southern Levant),14050,bolling_allerod,-92.1,1073,13
+D13,Carmel coast shelf (southern Levant),13950,bolling_allerod,-85,1043,30
+D13,Carmel coast shelf (southern Levant),13850,bolling_allerod,-78.5,1009,34
+D13,Carmel coast shelf (southern Levant),13750,bolling_allerod,-74.3,981,28
+D13,Carmel coast shelf (southern Levant),13650,bolling_allerod,-74.3,981,0
+D13,Carmel coast shelf (southern Levant),13550,bolling_allerod,-74.3,980,0
+D13,Carmel coast shelf (southern Levant),13450,bolling_allerod,-74.2,979,1
+D13,Carmel coast shelf (southern Levant),13350,bolling_allerod,-72.8,968,11
+D13,Carmel coast shelf (southern Levant),13250,bolling_allerod,-71.5,958,10
+D13,Carmel coast shelf (southern Levant),13150,bolling_allerod,-70,946,12
+D13,Carmel coast shelf (southern Levant),13050,bolling_allerod,-69.7,943,3
+D13,Carmel coast shelf (southern Levant),12950,bolling_allerod,-69.4,940,3
+D13,Carmel coast shelf (southern Levant),12850,younger_dryas,-69.3,939,1
+D13,Carmel coast shelf (southern Levant),12750,younger_dryas,-69.1,937,1
+D13,Carmel coast shelf (southern Levant),12650,younger_dryas,-69,936,1
+D13,Carmel coast shelf (southern Levant),12550,younger_dryas,-68,926,10
+D13,Carmel coast shelf (southern Levant),12450,younger_dryas,-65.6,903,23
+D13,Carmel coast shelf (southern Levant),12350,younger_dryas,-63.2,877,26
+D13,Carmel coast shelf (southern Levant),12250,younger_dryas,-61.8,861,15
+D13,Carmel coast shelf (southern Levant),12150,younger_dryas,-61.8,861,0
+D13,Carmel coast shelf (southern Levant),12050,younger_dryas,-61.8,861,0
+D13,Carmel coast shelf (southern Levant),11950,younger_dryas,-61.8,861,0
+D13,Carmel coast shelf (southern Levant),11850,younger_dryas,-61.7,860,1
+D13,Carmel coast shelf (southern Levant),11750,younger_dryas,-60.6,848,12
+D13,Carmel coast shelf (southern Levant),11650,early_holocene,-59.4,832,16
+D13,Carmel coast shelf (southern Levant),11550,early_holocene,-58.3,816,16
+D13,Carmel coast shelf (southern Levant),11450,early_holocene,-58.2,814,1
+D13,Carmel coast shelf (southern Levant),11350,early_holocene,-58,811,4
+D13,Carmel coast shelf (southern Levant),11250,early_holocene,-56.8,792,19
+D13,Carmel coast shelf (southern Levant),11150,early_holocene,-55,765,26
+D13,Carmel coast shelf (southern Levant),11050,early_holocene,-52.1,712,54
+D13,Carmel coast shelf (southern Levant),10950,early_holocene,-49.2,657,54
+D13,Carmel coast shelf (southern Levant),10850,early_holocene,-46.8,611,47
+D13,Carmel coast shelf (southern Levant),10750,early_holocene,-45.5,586,25
+D13,Carmel coast shelf (southern Levant),10650,early_holocene,-45.2,580,5
+D13,Carmel coast shelf (southern Levant),10550,early_holocene,-44.9,575,5
+D13,Carmel coast shelf (southern Levant),10450,early_holocene,-44.9,575,0
+D13,Carmel coast shelf (southern Levant),10350,early_holocene,-44.9,575,0
+D13,Carmel coast shelf (southern Levant),10250,early_holocene,-43.3,548,28
+D13,Carmel coast shelf (southern Levant),10150,early_holocene,-41,509,39
+D13,Carmel coast shelf (southern Levant),10050,early_holocene,-38.7,467,42
+D13,Carmel coast shelf (southern Levant),9950,early_holocene,-37.5,445,22
+D13,Carmel coast shelf (southern Levant),9850,early_holocene,-36.8,431,14
+D13,Carmel coast shelf (southern Levant),9750,early_holocene,-36,417,14
+D13,Carmel coast shelf (southern Levant),9650,early_holocene,-35.5,407,9
+D13,Carmel coast shelf (southern Levant),9550,early_holocene,-34.6,390,17
+D13,Carmel coast shelf (southern Levant),9450,early_holocene,-33.8,372,18
+D13,Carmel coast shelf (southern Levant),9350,early_holocene,-32.4,342,29
+D13,Carmel coast shelf (southern Levant),9250,early_holocene,-30.3,299,43
+D13,Carmel coast shelf (southern Levant),9150,early_holocene,-28.3,273,27
+D13,Carmel coast shelf (southern Levant),9050,early_holocene,-26.4,251,22
+D13,Carmel coast shelf (southern Levant),8950,early_holocene,-25.7,243,8
+D13,Carmel coast shelf (southern Levant),8850,early_holocene,-25,235,8
+D13,Carmel coast shelf (southern Levant),8750,early_holocene,-24.9,234,1
+D13,Carmel coast shelf (southern Levant),8650,early_holocene,-24.7,232,2
+D13,Carmel coast shelf (southern Levant),8550,early_holocene,-24.6,231,1
+D13,Carmel coast shelf (southern Levant),8450,early_holocene,-24.3,228,3
+D13,Carmel coast shelf (southern Levant),8350,early_holocene,-24.2,227,2
+D13,Carmel coast shelf (southern Levant),8250,early_holocene,-23.1,216,10
+D13,Carmel coast shelf (southern Levant),8150,early_holocene,-21.3,199,18
+D13,Carmel coast shelf (southern Levant),8050,early_holocene,-18.7,169,30

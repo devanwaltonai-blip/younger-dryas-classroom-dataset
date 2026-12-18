@@ -1,0 +1,33 @@
+{
+ "task": "culture_groups",
+ "labels": 1062,
+ "decisions": 1062,
+ "how_decided": {
+  "both models agree": 833,
+  "third review": 229
+ },
+ "input_tokens": {
+  "openai": 686370,
+  "gemini": 645481
+ },
+ "models": {
+  "openai": "gpt-6-luna",
+  "gemini": "gemini-decision-2"
+ },
+ "prompt": "Archaeological culture label for a European site at the end of the last ice age: \"{}\"",
+ "instructions": "Sort this culture label into one group. Labels may be in English, German, French or Spanish and may be misspelled. Ignore question marks and words like 'probably'.",
+ "categories": {
+  "magdalenian": "Magdalenian of any stage (Middle, Upper, Late, Final), including Badegoulian-to-Magdalenian labels where Magdalenian is the main one.",
+  "hamburgian_creswellian": "Hamburgian (including Havelte) or Creswellian: the first reindeer and horse hunters of the north European plain and Britain after the ice retreated.",
+  "federmesser_azilian": "Federmesser, Azilian, Tjongerian, arch-backed point (ABP) or curved-backed point groups, Rueckenspitzen: the forest-adapted hunters of the warm Allerod interval.",
+  "bromme": "Brommean, Bromme or Lyngby: large tanged points of Denmark and the western Baltic.",
+  "ahrensburgian_swiderian": "Ahrensburgian, Swiderian, Swidry, Desna, Belloisian, long-blade industries, Laborian: tanged-point and related groups of the Younger Dryas cold period.",
+  "epigravettian": "Epigravettian of any stage (Italy, the Balkans, eastern Europe).",
+  "mesolithic": "Mesolithic of any kind, Sauveterrian, Maglemosian, Beuronian, Tardenoisian, Castelnovian, Epi-Ahrensburgian, Asturian.",
+  "neolithic_or_later": "Neolithic, pottery-using farmers, Bronze Age or anything later.",
+  "earlier_palaeolithic": "Clearly older cultures: Gravettian, Solutrean, Badegoulian, Aurignacian, Mousterian, Middle Palaeolithic.",
+  "generic_late_palaeolithic": "A general period label with no named culture: Late, Final or Upper Palaeolithic, Epipalaeolithic, Spaetpalaeolithikum, Endpalaeolithikum, Tardiglacial, 'Palaeolithic art'.",
+  "several_cultures": "Two or more different named cultures from the list above given equal weight (for example 'Magdalenian, Azilian, Laborian'), where no single one is clearly the main attribution.",
+  "unknown_or_other": "Blank, 'unspecified', a question mark, a culture from outside Europe, or anything that fits none of the groups."
+ }
+}

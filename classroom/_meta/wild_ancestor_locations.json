@@ -1,0 +1,93 @@
+{
+ "file": "plants_and_prey/wild_ancestor_locations.csv",
+ "title": "Where the wild ancestors of the first crops and herds live today",
+ "description": "Modern sightings and specimens of 18 wild species, thinned to one row per grid cell, with the climate of each cell today and in two past periods.",
+ "rows": 6505,
+ "sources": [
+  "BI01",
+  "CL57"
+ ],
+ "notes": "Records pile up where naturalists are active (Israel has far more than Iran or Syria). Records marked as introduced and those located to worse than 20 km are dropped. Some species also grow as weeds or escapes outside their natural range.",
+ "columns": [
+  {
+   "name": "species",
+   "description": "Scientific name",
+   "unit": ""
+  },
+  {
+   "name": "common_name",
+   "description": "Everyday name",
+   "unit": ""
+  },
+  {
+   "name": "cell_lat",
+   "description": "Latitude of the centre of an 18 km grid cell where the species has been recorded",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "cell_lon",
+   "description": "Longitude of the cell centre",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "n_records",
+   "description": "Records in the cell",
+   "unit": "count"
+  },
+  {
+   "name": "in_home_region",
+   "description": "yes if the cell lies in the Near East and eastern Mediterranean (20-65 E, 25-45 N); only these cells define the comfort range",
+   "unit": ""
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "temp_now",
+   "description": "Mean annual temperature of the grid cell today (1979-2013)",
+   "unit": "deg C"
+  },
+  {
+   "name": "wintertemp_now",
+   "description": "Mean temperature of the coldest three months today (1979-2013)",
+   "unit": "deg C"
+  },
+  {
+   "name": "precip_now",
+   "description": "Yearly precipitation today (1979-2013)",
+   "unit": "mm"
+  },
+  {
+   "name": "temp_YD",
+   "description": "Mean annual temperature of the grid cell in the Younger Dryas (model)",
+   "unit": "deg C"
+  },
+  {
+   "name": "wintertemp_YD",
+   "description": "Mean temperature of the coldest three months in the Younger Dryas (model)",
+   "unit": "deg C"
+  },
+  {
+   "name": "precip_YD",
+   "description": "Yearly precipitation in the Younger Dryas (model)",
+   "unit": "mm"
+  },
+  {
+   "name": "temp_BA",
+   "description": "Mean annual temperature of the grid cell in the Bolling-Allerod (model)",
+   "unit": "deg C"
+  },
+  {
+   "name": "wintertemp_BA",
+   "description": "Mean temperature of the coldest three months in the Bolling-Allerod (model)",
+   "unit": "deg C"
+  },
+  {
+   "name": "precip_BA",
+   "description": "Yearly precipitation in the Bolling-Allerod (model)",
+   "unit": "mm"
+  }
+ ]
+}

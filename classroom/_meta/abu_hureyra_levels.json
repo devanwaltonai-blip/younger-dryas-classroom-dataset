@@ -1,0 +1,132 @@
+{
+ "file": "dossiers/abu_hureyra_levels.csv",
+ "title": "Abu Hureyra, Syria: chipped stone counted per excavation level",
+ "description": "One row per excavation level that has stone counts (206 of the 1,483 levels in the archive). Use it to compare how much flint and imported obsidian turned up in different kinds of deposit, indoors and outdoors, and from phase to phase.",
+ "rows": 206,
+ "sources": [
+  "HU39"
+ ],
+ "notes": "IMPORTANT LIMITS. (1) In this export the tool-type columns count OBSIDIAN pieces only; flint, which is 98% of the stone, is given only as a total, so there are no counts of flint arrowheads, sickle blades or scrapers here. Sickle blades, borers, burins, points, composite tools, denticulates, choppers, hammers and firestones are recorded as 0 for obsidian in every level and are left out. (2) The file gives each level a phase number but does not say what the phases mean or how old they are; the only clue in the file is that Trench E 'was the only trench which yielded evidence for the Abu Hureyra 1 (Epipalaeolithic) settlement' and that the whole site spans about 11,000-5,000 BC. No dates were invented. (3) Phase 5 in one trench is not the same as phase 5 in another. (4) Counts depend on how much soil was dug and sieved, which the file does not record. Where a level had several count sheets the numbers were added.",
+ "columns": [
+  {
+   "name": "level_id",
+   "description": "Row identifier made here: AH, trench letter, level number",
+   "unit": ""
+  },
+  {
+   "name": "trench",
+   "description": "Excavation trench (B, D, E or G: the only trenches with stone counts in this file)",
+   "unit": ""
+  },
+  {
+   "name": "level_number",
+   "description": "Level number given by the excavators. Within a trench, low numbers are near the surface and high numbers are deep",
+   "unit": ""
+  },
+  {
+   "name": "level_as_dug",
+   "description": "The label used in the field (year/number)",
+   "unit": ""
+  },
+  {
+   "name": "phase",
+   "description": "The excavators' building phase for this level, as written. Phases are numbered separately in each trench, from 1 at the bottom (oldest) upward. The file does not give dates for phases",
+   "unit": ""
+  },
+  {
+   "name": "phase_number",
+   "description": "The phase as a number; blank if the level is assigned to more than one phase",
+   "unit": ""
+  },
+  {
+   "name": "level_type",
+   "description": "What kind of deposit it was: floor, pit, hearth, mudbrick wall, burial, occupation debris and so on",
+   "unit": ""
+  },
+  {
+   "name": "level_description",
+   "description": "The excavators' short description",
+   "unit": ""
+  },
+  {
+   "name": "indoors_or_outdoors",
+   "description": "Whether the level was inside a building or outside; blank if not recorded",
+   "unit": ""
+  },
+  {
+   "name": "total_flint",
+   "description": "Pieces of chipped flint counted from this level (tools and waste together)",
+   "unit": "count"
+  },
+  {
+   "name": "total_obsidian",
+   "description": "Pieces of obsidian (volcanic glass brought from far away) counted from this level",
+   "unit": "count"
+  },
+  {
+   "name": "total_chipped_stone",
+   "description": "Flint plus obsidian",
+   "unit": "count"
+  },
+  {
+   "name": "obsidian_pct",
+   "description": "Obsidian as a share of all chipped stone",
+   "unit": "percent"
+  },
+  {
+   "name": "n_count_sheets",
+   "description": "How many count sheets in the archive were added together for this level",
+   "unit": "count"
+  },
+  {
+   "name": "n_flint_bags",
+   "description": "How many finds bags from this level are listed in the archive",
+   "unit": "count"
+  },
+  {
+   "name": "obs_blades",
+   "description": "Obsidian blades (long narrow flakes) with no further shaping",
+   "unit": "count"
+  },
+  {
+   "name": "obs_knives",
+   "description": "Obsidian 'blade and flake knives'",
+   "unit": "count"
+  },
+  {
+   "name": "obs_retouched",
+   "description": "Obsidian blades or flakes with a reworked (retouched) edge",
+   "unit": "count"
+  },
+  {
+   "name": "obs_notched",
+   "description": "Obsidian pieces with a notch chipped into the edge",
+   "unit": "count"
+  },
+  {
+   "name": "obs_arrowheads",
+   "description": "Obsidian arrowheads",
+   "unit": "count"
+  },
+  {
+   "name": "obs_scrapers",
+   "description": "Obsidian scrapers (end scrapers on blades plus flake scrapers)",
+   "unit": "count"
+  },
+  {
+   "name": "obs_flakes_chips",
+   "description": "Obsidian flakes, chips and splintered pieces: waste from working the stone",
+   "unit": "count"
+  },
+  {
+   "name": "obs_cores",
+   "description": "Obsidian cores and core-trimming pieces (cores, core tablets, crested blades): evidence that obsidian was worked on the spot",
+   "unit": "count"
+  },
+  {
+   "name": "obs_typed_total",
+   "description": "Sum of the eight obs_ columns. Equal to total_obsidian in 172 of the 206 levels; a few fewer in 33 (not every piece was sorted by type) and a few more in one",
+   "unit": "count"
+  }
+ ]
+}

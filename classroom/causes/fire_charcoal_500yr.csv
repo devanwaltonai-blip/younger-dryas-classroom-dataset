@@ -1,0 +1,272 @@
+area_type,area,bin500_calBP,period,charcoal_z,charcoal_z_log,n_sites,n_records,n_samples
+world,World,15750,late_glacial,-0.37,-0.683,70,78,323
+world,World,15250,late_glacial,-0.194,-0.367,75,83,347
+world,World,14750,late_glacial,-0.23,-0.398,89,99,390
+world,World,14250,bolling_allerod,-0.257,-0.447,106,116,515
+world,World,13750,bolling_allerod,-0.098,-0.163,111,122,708
+world,World,13250,bolling_allerod,-0.175,-0.152,113,125,701
+world,World,12750,younger_dryas,0.013,-0.014,130,143,796
+world,World,12250,younger_dryas,-0.14,-0.085,141,154,669
+world,World,11750,younger_dryas,-0.047,-0.024,166,178,809
+world,World,11250,early_holocene,0.024,-0.033,191,203,1179
+world,World,10750,early_holocene,0.053,0.046,207,222,1305
+world,World,10250,early_holocene,0.062,0.054,230,246,1378
+world,World,9750,early_holocene,0.104,0.111,236,251,1637
+world,World,9250,early_holocene,0.097,0.156,246,264,1825
+world,World,8750,early_holocene,0.019,0.045,252,266,2066
+world,World,8250,early_holocene,0.232,0.234,249,265,2100
+continent,Africa,15750,late_glacial,0.274,0.308,4,4,4
+continent,Africa,15250,late_glacial,0.429,0.308,6,6,8
+continent,Africa,14750,late_glacial,-0.015,-0.342,5,5,8
+continent,Africa,14250,bolling_allerod,0.069,-0.112,6,6,11
+continent,Africa,13750,bolling_allerod,-0.003,-0.002,6,6,7
+continent,Africa,13250,bolling_allerod,0.175,0.169,6,6,13
+continent,Africa,12750,younger_dryas,0.516,0.453,7,7,15
+continent,Africa,12250,younger_dryas,0.006,0.056,7,7,23
+continent,Africa,11750,younger_dryas,0.221,0.191,6,6,28
+continent,Africa,11250,early_holocene,0.278,0.165,9,9,21
+continent,Africa,10750,early_holocene,0.442,0.358,8,8,17
+continent,Africa,10250,early_holocene,-0.217,-0.094,7,7,18
+continent,Africa,9750,early_holocene,0.005,-0.086,8,8,14
+continent,Africa,9250,early_holocene,-0.013,0.078,8,8,17
+continent,Africa,8750,early_holocene,-0.026,0.056,7,7,13
+continent,Africa,8250,early_holocene,-0.069,-0.124,7,7,16
+continent,Asia,15750,late_glacial,0.043,-0.022,10,11,58
+continent,Asia,15250,late_glacial,0.074,0.071,11,12,67
+continent,Asia,14750,late_glacial,0.153,0.137,14,16,67
+continent,Asia,14250,bolling_allerod,0.001,0.044,13,15,79
+continent,Asia,13750,bolling_allerod,0.113,0.193,14,16,91
+continent,Asia,13250,bolling_allerod,0.063,0.125,18,20,96
+continent,Asia,12750,younger_dryas,0.248,0.234,19,21,115
+continent,Asia,12250,younger_dryas,0.018,0.012,20,22,112
+continent,Asia,11750,younger_dryas,-0.101,-0.119,28,30,126
+continent,Asia,11250,early_holocene,0.011,-0.003,30,32,130
+continent,Asia,10750,early_holocene,-0.035,-0.066,33,35,126
+continent,Asia,10250,early_holocene,-0.083,-0.105,36,38,117
+continent,Asia,9750,early_holocene,-0.015,0.039,33,35,135
+continent,Asia,9250,early_holocene,0.043,0.032,34,36,128
+continent,Asia,8750,early_holocene,-0.272,-0.287,33,35,111
+continent,Asia,8250,early_holocene,-0.07,-0.054,34,36,116
+continent,Europe,15750,late_glacial,-0.56,-1.218,12,14,25
+continent,Europe,15250,late_glacial,-0.489,-0.726,16,18,45
+continent,Europe,14750,late_glacial,-0.218,-0.296,17,19,50
+continent,Europe,14250,bolling_allerod,-0.352,-0.467,22,25,89
+continent,Europe,13750,bolling_allerod,-0.152,-0.274,24,28,206
+continent,Europe,13250,bolling_allerod,-0.08,-0.053,27,31,191
+continent,Europe,12750,younger_dryas,0.041,0.053,33,38,232
+continent,Europe,12250,younger_dryas,-0.084,-0.081,40,45,182
+continent,Europe,11750,younger_dryas,-0.121,-0.103,47,51,209
+continent,Europe,11250,early_holocene,0.004,-0.06,59,63,414
+continent,Europe,10750,early_holocene,-0.072,-0.1,71,77,474
+continent,Europe,10250,early_holocene,0.069,0.014,78,85,480
+continent,Europe,9750,early_holocene,0.014,0.012,81,87,563
+continent,Europe,9250,early_holocene,0.049,0.118,83,91,589
+continent,Europe,8750,early_holocene,0.027,0.061,85,92,637
+continent,Europe,8250,early_holocene,0.233,0.266,84,90,625
+continent,North America,15750,late_glacial,-0.531,-0.989,14,14,87
+continent,North America,15250,late_glacial,-0.366,-0.599,15,15,97
+continent,North America,14750,late_glacial,-0.508,-0.761,23,23,148
+continent,North America,14250,bolling_allerod,-0.398,-0.736,28,28,220
+continent,North America,13750,bolling_allerod,-0.187,-0.282,31,31,252
+continent,North America,13250,bolling_allerod,-0.367,-0.229,30,30,244
+continent,North America,12750,younger_dryas,0.124,0.04,31,31,285
+continent,North America,12250,younger_dryas,-0.291,-0.237,38,38,239
+continent,North America,11750,younger_dryas,0.003,-0,44,44,316
+continent,North America,11250,early_holocene,0.043,-0.072,49,49,442
+continent,North America,10750,early_holocene,0.073,0.106,51,51,501
+continent,North America,10250,early_holocene,0.064,0.045,59,59,559
+continent,North America,9750,early_holocene,0.176,0.162,70,71,730
+continent,North America,9250,early_holocene,0.087,0.149,74,75,879
+continent,North America,8750,early_holocene,0.064,0.132,82,85,1086
+continent,North America,8250,early_holocene,0.326,0.26,83,86,1128
+continent,Oceania,15750,late_glacial,-0.507,-0.754,14,14,29
+continent,Oceania,15250,late_glacial,-0.076,-0.362,12,12,27
+continent,Oceania,14750,late_glacial,0.036,0.121,10,10,25
+continent,Oceania,14250,bolling_allerod,0.183,-0.017,16,16,32
+continent,Oceania,13750,bolling_allerod,0.291,0.303,14,14,30
+continent,Oceania,13250,bolling_allerod,-0.067,-0.004,12,12,43
+continent,Oceania,12750,younger_dryas,-0.164,-0.134,17,17,46
+continent,Oceania,12250,younger_dryas,-0.273,-0.07,13,13,32
+continent,Oceania,11750,younger_dryas,-0.383,-0.272,17,17,31
+continent,Oceania,11250,early_holocene,-0.251,-0.402,16,16,36
+continent,Oceania,10750,early_holocene,0.292,0.28,12,12,25
+continent,Oceania,10250,early_holocene,0.09,0.125,19,19,28
+continent,Oceania,9750,early_holocene,0.001,0.125,12,12,22
+continent,Oceania,9250,early_holocene,0.36,0.353,15,15,27
+continent,Oceania,8750,early_holocene,-0.115,-0.185,15,15,23
+continent,Oceania,8250,early_holocene,0.242,0.248,16,16,30
+continent,South America,15750,late_glacial,-0.383,-0.611,16,21,120
+continent,South America,15250,late_glacial,-0.25,-0.346,15,20,103
+continent,South America,14750,late_glacial,-0.377,-0.714,20,26,92
+continent,South America,14250,bolling_allerod,-0.56,-0.767,21,26,84
+continent,South America,13750,bolling_allerod,-0.323,-0.442,22,27,122
+continent,South America,13250,bolling_allerod,-0.397,-0.606,20,26,114
+continent,South America,12750,younger_dryas,-0.392,-0.443,23,29,103
+continent,South America,12250,younger_dryas,-0.094,0.023,23,29,81
+continent,South America,11750,younger_dryas,0.237,0.32,24,30,99
+continent,South America,11250,early_holocene,0.122,0.203,28,34,136
+continent,South America,10750,early_holocene,0.206,0.227,32,39,162
+continent,South America,10250,early_holocene,0.251,0.346,31,38,176
+continent,South America,9750,early_holocene,0.362,0.365,32,38,173
+continent,South America,9250,early_holocene,0.209,0.329,32,39,185
+continent,South America,8750,early_holocene,0.274,0.24,30,32,196
+continent,South America,8250,early_holocene,0.404,0.523,25,30,185
+region,AFR_N,15750,late_glacial,-0.83,-0.898,1,1,1
+region,AFR_N,14750,late_glacial,-0.872,-0.993,1,1,1
+region,AFR_N,14250,bolling_allerod,-0.837,-0.915,1,1,1
+region,AFR_N,13750,bolling_allerod,-0.539,-0.369,1,1,1
+region,AFR_N,12750,younger_dryas,-0.549,-0.433,1,1,2
+region,AFR_N,12250,younger_dryas,-0.486,-0.618,2,2,13
+region,AFR_N,11750,younger_dryas,-0.097,-0.047,1,1,18
+region,AFR_N,11250,early_holocene,0.109,0.057,2,2,8
+region,AFR_N,10750,early_holocene,0.084,0.156,2,2,6
+region,AFR_N,10250,early_holocene,-0.241,-0.141,1,1,6
+region,AFR_N,9750,early_holocene,0.918,0.997,2,2,7
+region,AFR_N,9250,early_holocene,0.674,0.486,2,2,6
+region,AFR_N,8750,early_holocene,-0.414,-0.373,1,1,4
+region,AFR_N,8250,early_holocene,0.69,0.625,2,2,5
+region,ANAT,14750,late_glacial,-0.252,-0.342,1,1,5
+region,ANAT,14250,bolling_allerod,-0.175,0.11,1,1,9
+region,ANAT,13750,bolling_allerod,-0.057,0.597,1,1,9
+region,ANAT,13250,bolling_allerod,-0.27,-0.58,1,1,9
+region,ANAT,12750,younger_dryas,1.012,0.946,1,1,14
+region,ANAT,12250,younger_dryas,-0.191,-0.188,1,1,11
+region,ANAT,11750,younger_dryas,-0.153,-0.009,1,1,7
+region,ANAT,11250,early_holocene,-0.309,-1.068,1,1,7
+region,ANAT,10750,early_holocene,-0.28,-0.628,1,1,5
+region,ANAT,10250,early_holocene,-0.267,-0.505,1,1,5
+region,ANAT,9750,early_holocene,-0.063,0.518,1,1,5
+region,BERINGIA,15750,late_glacial,0.266,0.536,2,2,34
+region,BERINGIA,15250,late_glacial,0.746,0.598,3,3,33
+region,BERINGIA,14750,late_glacial,-0.346,-0.704,3,3,40
+region,BERINGIA,14250,bolling_allerod,-0.285,-0.532,3,3,68
+region,BERINGIA,13750,bolling_allerod,-0.158,-0.123,4,4,79
+region,BERINGIA,13250,bolling_allerod,-0.058,0.094,4,4,73
+region,BERINGIA,12750,younger_dryas,0.136,0.054,3,3,110
+region,BERINGIA,12250,younger_dryas,0.052,0.142,4,4,63
+region,BERINGIA,11750,younger_dryas,-0.197,-0.325,5,5,74
+region,BERINGIA,11250,early_holocene,-0.053,-0.082,8,8,146
+region,BERINGIA,10750,early_holocene,-0.118,-0.062,8,8,118
+region,BERINGIA,10250,early_holocene,0.114,-0.022,9,9,129
+region,BERINGIA,9750,early_holocene,-0.23,-0.283,11,12,176
+region,BERINGIA,9250,early_holocene,-0.088,-0.089,11,12,224
+region,BERINGIA,8750,early_holocene,0.047,0.193,12,13,225
+region,BERINGIA,8250,early_holocene,1.365,0.843,12,13,193
+region,CHINA_N,15250,late_glacial,0.357,0.39,1,1,1
+region,CHINA_N,14750,late_glacial,0.875,0.782,2,3,5
+region,CHINA_N,14250,bolling_allerod,1.375,1.274,2,3,5
+region,CHINA_N,13750,bolling_allerod,-0.27,-0.242,3,4,5
+region,CHINA_N,13250,bolling_allerod,0.355,0.347,4,5,8
+region,CHINA_N,12750,younger_dryas,-0.135,-0.133,5,6,14
+region,CHINA_N,12250,younger_dryas,-0.393,-0.37,6,7,13
+region,CHINA_N,11750,younger_dryas,-0.578,-0.683,9,10,27
+region,CHINA_N,11250,early_holocene,-0.198,-0.146,11,12,29
+region,CHINA_N,10750,early_holocene,-0.016,-0.009,13,14,38
+region,CHINA_N,10250,early_holocene,-0.079,-0.101,14,15,39
+region,CHINA_N,9750,early_holocene,0.16,0.223,13,14,43
+region,CHINA_N,9250,early_holocene,-0.035,-0.004,14,15,57
+region,CHINA_N,8750,early_holocene,-0.081,-0.042,14,15,50
+region,CHINA_N,8250,early_holocene,-0.004,-0.082,14,15,49
+region,EUR_N,15750,late_glacial,-0.692,-1.948,2,2,7
+region,EUR_N,15250,late_glacial,-0.409,-0.495,4,4,10
+region,EUR_N,14750,late_glacial,0.077,-0.217,5,5,22
+region,EUR_N,14250,bolling_allerod,-0.436,-0.378,7,8,21
+region,EUR_N,13750,bolling_allerod,-0.159,-0.258,8,9,95
+region,EUR_N,13250,bolling_allerod,-0.013,0.097,10,11,87
+region,EUR_N,12750,younger_dryas,-0.209,-0.218,14,16,107
+region,EUR_N,12250,younger_dryas,-0.285,-0.17,17,19,88
+region,EUR_N,11750,younger_dryas,-0.203,-0.173,22,23,94
+region,EUR_N,11250,early_holocene,-0.082,-0.104,30,32,219
+region,EUR_N,10750,early_holocene,-0.154,-0.182,35,37,256
+region,EUR_N,10250,early_holocene,0.111,0.027,39,41,208
+region,EUR_N,9750,early_holocene,0.149,0.104,41,43,257
+region,EUR_N,9250,early_holocene,0.128,0.222,39,41,247
+region,EUR_N,8750,early_holocene,0.144,0.162,39,40,243
+region,EUR_N,8250,early_holocene,-0.02,0.051,39,40,224
+region,EUR_S,15750,late_glacial,-0.454,-1.037,9,10,14
+region,EUR_S,15250,late_glacial,-0.448,-0.749,11,12,29
+region,EUR_S,14750,late_glacial,-0.309,-0.307,11,12,24
+region,EUR_S,14250,bolling_allerod,-0.317,-0.539,14,15,64
+region,EUR_S,13750,bolling_allerod,-0.16,-0.314,15,17,108
+region,EUR_S,13250,bolling_allerod,-0.171,-0.197,16,18,100
+region,EUR_S,12750,younger_dryas,0.179,0.19,17,19,121
+region,EUR_S,12250,younger_dryas,-0.092,-0.181,20,22,90
+region,EUR_S,11750,younger_dryas,-0.061,-0.019,21,23,106
+region,EUR_S,11250,early_holocene,-0.008,-0.091,24,25,177
+region,EUR_S,10750,early_holocene,0.011,-0.013,29,32,190
+region,EUR_S,10250,early_holocene,-0.043,-0.06,30,34,238
+region,EUR_S,9750,early_holocene,-0.178,-0.148,31,34,274
+region,EUR_S,9250,early_holocene,0.051,0.14,32,37,275
+region,EUR_S,8750,early_holocene,-0.031,0.029,34,39,289
+region,EUR_S,8250,early_holocene,0.539,0.505,33,37,319
+region,JAPAN,14750,late_glacial,0.81,1.342,1,1,1
+region,JAPAN,13250,bolling_allerod,-0.439,-0.372,1,1,1
+region,JAPAN,12750,younger_dryas,2.786,2.035,1,1,1
+region,JAPAN,11750,younger_dryas,-0.556,-1.384,1,1,1
+region,JAPAN,10750,early_holocene,-0.506,-0.793,1,1,1
+region,JAPAN,10250,early_holocene,-0.524,-0.96,1,1,1
+region,JAPAN,9750,early_holocene,-0.267,0.189,1,1,2
+region,JAPAN,9250,early_holocene,-0.425,-0.308,1,1,2
+region,JAPAN,8250,early_holocene,-0.187,0.372,1,1,1
+region,LEV_N,15750,late_glacial,-0.454,-0.241,1,1,1
+region,LEV_N,15250,late_glacial,-0.17,0.175,1,1,1
+region,LEV_N,14750,late_glacial,-0.739,-1.062,1,1,2
+region,LEV_N,14250,bolling_allerod,-0.36,-0.085,1,1,1
+region,LEV_N,13750,bolling_allerod,-0.265,0.052,1,1,1
+region,LEV_N,13250,bolling_allerod,-0.36,-0.085,1,1,1
+region,LEV_N,12750,younger_dryas,-0.644,-0.634,1,1,1
+region,LEV_N,12250,younger_dryas,-0.36,-0.085,1,1,1
+region,LEV_N,11750,younger_dryas,-0.644,-0.634,1,1,1
+region,LEV_N,11250,early_holocene,-1.024,-2.511,1,1,1
+region,LEV_N,10250,early_holocene,0.115,0.481,1,1,1
+region,LEV_N,9250,early_holocene,1.317,1.075,1,1,3
+region,LEV_N,8750,early_holocene,0.732,0.754,1,1,2
+region,LEV_N,8250,early_holocene,0.115,0.478,1,1,2
+region,NAM_E,15750,late_glacial,-0.893,-1.778,7,7,36
+region,NAM_E,15250,late_glacial,-0.627,-0.857,10,10,43
+region,NAM_E,14750,late_glacial,-0.454,-0.648,11,11,68
+region,NAM_E,14250,bolling_allerod,-0.117,-0.405,14,14,73
+region,NAM_E,13750,bolling_allerod,-0.023,-0.063,16,16,84
+region,NAM_E,13250,bolling_allerod,-0.411,-0.303,15,15,83
+region,NAM_E,12750,younger_dryas,0.033,-0.108,16,16,86
+region,NAM_E,12250,younger_dryas,-0.503,-0.5,22,22,98
+region,NAM_E,11750,younger_dryas,-0.009,0.001,24,24,145
+region,NAM_E,11250,early_holocene,-0.052,-0.13,26,26,183
+region,NAM_E,10750,early_holocene,-0.011,0.005,28,28,227
+region,NAM_E,10250,early_holocene,0.035,0.005,31,31,280
+region,NAM_E,9750,early_holocene,0.275,0.255,37,37,351
+region,NAM_E,9250,early_holocene,0.23,0.279,39,39,409
+region,NAM_E,8750,early_holocene,0.112,0.118,46,46,544
+region,NAM_E,8250,early_holocene,0.073,0.113,46,46,607
+region,NAM_W,15750,late_glacial,-0.324,-0.56,4,4,16
+region,NAM_W,15250,late_glacial,-0.727,-1.104,2,2,21
+region,NAM_W,14750,late_glacial,-0.655,-1.012,8,8,39
+region,NAM_W,14250,bolling_allerod,-0.816,-1.281,10,10,78
+region,NAM_W,13750,bolling_allerod,-0.427,-0.65,10,10,86
+region,NAM_W,13250,bolling_allerod,-0.418,-0.246,11,11,88
+region,NAM_W,12750,younger_dryas,0.243,0.235,12,12,89
+region,NAM_W,12250,younger_dryas,-0.017,0.121,12,12,78
+region,NAM_W,11750,younger_dryas,0.162,0.197,13,13,94
+region,NAM_W,11250,early_holocene,0.358,0.113,13,13,111
+region,NAM_W,10750,early_holocene,0.441,0.518,13,13,152
+region,NAM_W,10250,early_holocene,0.041,0.078,17,17,146
+region,NAM_W,9750,early_holocene,0.161,0.16,20,20,199
+region,NAM_W,9250,early_holocene,-0.052,0.074,21,21,239
+region,NAM_W,8750,early_holocene,-0.06,0.056,20,22,303
+region,NAM_W,8250,early_holocene,0.289,0.269,21,23,293
+region,SAM,15750,late_glacial,-0.383,-0.611,16,21,120
+region,SAM,15250,late_glacial,-0.225,-0.342,14,19,102
+region,SAM,14750,late_glacial,-0.377,-0.714,20,26,92
+region,SAM,14250,bolling_allerod,-0.561,-0.789,20,25,83
+region,SAM,13750,bolling_allerod,-0.28,-0.369,21,26,121
+region,SAM,13250,bolling_allerod,-0.397,-0.606,20,26,114
+region,SAM,12750,younger_dryas,-0.373,-0.427,22,28,101
+region,SAM,12250,younger_dryas,-0.094,0.023,23,29,81
+region,SAM,11750,younger_dryas,0.281,0.365,23,29,98
+region,SAM,11250,early_holocene,0.109,0.185,27,33,135
+region,SAM,10750,early_holocene,0.219,0.237,31,38,159
+region,SAM,10250,early_holocene,0.255,0.344,30,37,175
+region,SAM,9750,early_holocene,0.358,0.356,31,37,171
+region,SAM,9250,early_holocene,0.209,0.329,32,39,185
+region,SAM,8750,early_holocene,0.217,0.198,29,31,194
+region,SAM,8250,early_holocene,0.404,0.523,25,30,185

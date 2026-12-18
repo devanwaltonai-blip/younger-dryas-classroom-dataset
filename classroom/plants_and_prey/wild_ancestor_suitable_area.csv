@@ -1,0 +1,321 @@
+species,common_name,map_period,area_id,suitable_area_km2,share_of_land_pct
+Hordeum spontaneum,wild barley,bolling_allerod,NEAR_EAST,1274656,27.9
+Hordeum spontaneum,wild barley,bolling_allerod,LEV_S,65391,51
+Hordeum spontaneum,wild barley,bolling_allerod,LEV_N,284149,61.7
+Hordeum spontaneum,wild barley,bolling_allerod,ANAT,90911,21.7
+Hordeum spontaneum,wild barley,bolling_allerod,ZAGROS,322741,29.5
+Hordeum spontaneum,wild barley,younger_dryas,NEAR_EAST,995244,22
+Hordeum spontaneum,wild barley,younger_dryas,LEV_S,66287,51.7
+Hordeum spontaneum,wild barley,younger_dryas,LEV_N,243027,52.8
+Hordeum spontaneum,wild barley,younger_dryas,ANAT,104120,25
+Hordeum spontaneum,wild barley,younger_dryas,ZAGROS,199403,18.3
+Hordeum spontaneum,wild barley,early_holocene,NEAR_EAST,1168917,26.2
+Hordeum spontaneum,wild barley,early_holocene,LEV_S,63065,49.6
+Hordeum spontaneum,wild barley,early_holocene,LEV_N,280198,61
+Hordeum spontaneum,wild barley,early_holocene,ANAT,123831,30.1
+Hordeum spontaneum,wild barley,early_holocene,ZAGROS,276837,25.8
+Hordeum spontaneum,wild barley,present,NEAR_EAST,1677796,36.3
+Hordeum spontaneum,wild barley,present,LEV_S,49593,39.2
+Hordeum spontaneum,wild barley,present,LEV_N,265279,57.7
+Hordeum spontaneum,wild barley,present,ANAT,238980,57.1
+Hordeum spontaneum,wild barley,present,ZAGROS,437755,39
+Triticum dicoccoides,wild emmer wheat,bolling_allerod,NEAR_EAST,190918,4.2
+Triticum dicoccoides,wild emmer wheat,bolling_allerod,LEV_S,33806,26.4
+Triticum dicoccoides,wild emmer wheat,bolling_allerod,LEV_N,36514,7.9
+Triticum dicoccoides,wild emmer wheat,bolling_allerod,ANAT,14396,3.4
+Triticum dicoccoides,wild emmer wheat,bolling_allerod,ZAGROS,28217,2.6
+Triticum dicoccoides,wild emmer wheat,younger_dryas,NEAR_EAST,154249,3.4
+Triticum dicoccoides,wild emmer wheat,younger_dryas,LEV_S,33523,26.1
+Triticum dicoccoides,wild emmer wheat,younger_dryas,LEV_N,12937,2.8
+Triticum dicoccoides,wild emmer wheat,younger_dryas,ANAT,21692,5.2
+Triticum dicoccoides,wild emmer wheat,younger_dryas,ZAGROS,13653,1.3
+Triticum dicoccoides,wild emmer wheat,early_holocene,NEAR_EAST,180846,4.1
+Triticum dicoccoides,wild emmer wheat,early_holocene,LEV_S,31756,25
+Triticum dicoccoides,wild emmer wheat,early_holocene,LEV_N,28359,6.2
+Triticum dicoccoides,wild emmer wheat,early_holocene,ANAT,32674,7.9
+Triticum dicoccoides,wild emmer wheat,early_holocene,ZAGROS,21772,2
+Triticum dicoccoides,wild emmer wheat,present,NEAR_EAST,479953,10.4
+Triticum dicoccoides,wild emmer wheat,present,LEV_S,24453,19.3
+Triticum dicoccoides,wild emmer wheat,present,LEV_N,109976,23.9
+Triticum dicoccoides,wild emmer wheat,present,ANAT,81824,19.6
+Triticum dicoccoides,wild emmer wheat,present,ZAGROS,124088,11
+Triticum boeoticum,wild einkorn wheat,bolling_allerod,NEAR_EAST,507184,11.1
+Triticum boeoticum,wild einkorn wheat,bolling_allerod,LEV_S,3769,2.9
+Triticum boeoticum,wild einkorn wheat,bolling_allerod,LEV_N,109727,23.8
+Triticum boeoticum,wild einkorn wheat,bolling_allerod,ANAT,201726,48.2
+Triticum boeoticum,wild einkorn wheat,bolling_allerod,ZAGROS,94106,8.6
+Triticum boeoticum,wild einkorn wheat,younger_dryas,NEAR_EAST,413388,9.1
+Triticum boeoticum,wild einkorn wheat,younger_dryas,LEV_S,5811,4.5
+Triticum boeoticum,wild einkorn wheat,younger_dryas,LEV_N,90199,19.6
+Triticum boeoticum,wild einkorn wheat,younger_dryas,ANAT,177394,42.6
+Triticum boeoticum,wild einkorn wheat,younger_dryas,ZAGROS,72572,6.7
+Triticum boeoticum,wild einkorn wheat,early_holocene,NEAR_EAST,518986,11.7
+Triticum boeoticum,wild einkorn wheat,early_holocene,LEV_S,4057,3.2
+Triticum boeoticum,wild einkorn wheat,early_holocene,LEV_N,103026,22.4
+Triticum boeoticum,wild einkorn wheat,early_holocene,ANAT,223953,54.4
+Triticum boeoticum,wild einkorn wheat,early_holocene,ZAGROS,82729,7.7
+Triticum boeoticum,wild einkorn wheat,present,NEAR_EAST,663377,14.4
+Triticum boeoticum,wild einkorn wheat,present,LEV_S,1150,0.9
+Triticum boeoticum,wild einkorn wheat,present,LEV_N,104059,22.6
+Triticum boeoticum,wild einkorn wheat,present,ANAT,230941,55.2
+Triticum boeoticum,wild einkorn wheat,present,ZAGROS,162735,14.5
+Triticum urartu,red wild einkorn,bolling_allerod,NEAR_EAST,1330940,29.2
+Triticum urartu,red wild einkorn,bolling_allerod,LEV_S,36154,28.2
+Triticum urartu,red wild einkorn,bolling_allerod,LEV_N,238278,51.7
+Triticum urartu,red wild einkorn,bolling_allerod,ANAT,174686,41.8
+Triticum urartu,red wild einkorn,bolling_allerod,ZAGROS,372475,34
+Triticum urartu,red wild einkorn,younger_dryas,NEAR_EAST,1110165,24.5
+Triticum urartu,red wild einkorn,younger_dryas,LEV_S,41722,32.5
+Triticum urartu,red wild einkorn,younger_dryas,LEV_N,251620,54.7
+Triticum urartu,red wild einkorn,younger_dryas,ANAT,152708,36.7
+Triticum urartu,red wild einkorn,younger_dryas,ZAGROS,287110,26.3
+Triticum urartu,red wild einkorn,early_holocene,NEAR_EAST,1240686,27.9
+Triticum urartu,red wild einkorn,early_holocene,LEV_S,34990,27.5
+Triticum urartu,red wild einkorn,early_holocene,LEV_N,208539,45.4
+Triticum urartu,red wild einkorn,early_holocene,ANAT,219790,53.4
+Triticum urartu,red wild einkorn,early_holocene,ZAGROS,310343,28.9
+Triticum urartu,red wild einkorn,present,NEAR_EAST,1588919,34.4
+Triticum urartu,red wild einkorn,present,LEV_S,14556,11.5
+Triticum urartu,red wild einkorn,present,LEV_N,153537,33.4
+Triticum urartu,red wild einkorn,present,ANAT,271110,64.8
+Triticum urartu,red wild einkorn,present,ZAGROS,466576,41.5
+Secale strictum,wild mountain rye,bolling_allerod,NEAR_EAST,1178212,25.8
+Secale strictum,wild mountain rye,bolling_allerod,LEV_S,9286,7.2
+Secale strictum,wild mountain rye,bolling_allerod,LEV_N,215929,46.9
+Secale strictum,wild mountain rye,bolling_allerod,ANAT,377625,90.3
+Secale strictum,wild mountain rye,bolling_allerod,ZAGROS,275552,25.2
+Secale strictum,wild mountain rye,younger_dryas,NEAR_EAST,1021586,22.5
+Secale strictum,wild mountain rye,younger_dryas,LEV_S,11605,9.1
+Secale strictum,wild mountain rye,younger_dryas,LEV_N,200412,43.5
+Secale strictum,wild mountain rye,younger_dryas,ANAT,388164,93.3
+Secale strictum,wild mountain rye,younger_dryas,ZAGROS,196731,18.1
+Secale strictum,wild mountain rye,early_holocene,NEAR_EAST,1138206,25.6
+Secale strictum,wild mountain rye,early_holocene,LEV_S,8417,6.6
+Secale strictum,wild mountain rye,early_holocene,LEV_N,199791,43.5
+Secale strictum,wild mountain rye,early_holocene,ANAT,373592,90.8
+Secale strictum,wild mountain rye,early_holocene,ZAGROS,270690,25.2
+Secale strictum,wild mountain rye,present,NEAR_EAST,1235770,26.8
+Secale strictum,wild mountain rye,present,LEV_S,1729,1.4
+Secale strictum,wild mountain rye,present,LEV_N,171013,37.2
+Secale strictum,wild mountain rye,present,ANAT,340445,81.4
+Secale strictum,wild mountain rye,present,ZAGROS,316994,28.2
+Secale vavilovii,wild annual rye,bolling_allerod,NEAR_EAST,672477,14.7
+Secale vavilovii,wild annual rye,bolling_allerod,LEV_S,287,0.2
+Secale vavilovii,wild annual rye,bolling_allerod,LEV_N,54347,11.8
+Secale vavilovii,wild annual rye,bolling_allerod,ANAT,238551,57
+Secale vavilovii,wild annual rye,bolling_allerod,ZAGROS,177512,16.2
+Secale vavilovii,wild annual rye,younger_dryas,NEAR_EAST,576745,12.7
+Secale vavilovii,wild annual rye,younger_dryas,LEV_S,287,0.2
+Secale vavilovii,wild annual rye,younger_dryas,LEV_N,58827,12.8
+Secale vavilovii,wild annual rye,younger_dryas,ANAT,255357,61.4
+Secale vavilovii,wild annual rye,younger_dryas,ZAGROS,97921,9
+Secale vavilovii,wild annual rye,early_holocene,NEAR_EAST,620484,13.9
+Secale vavilovii,wild annual rye,early_holocene,LEV_S,287,0.2
+Secale vavilovii,wild annual rye,early_holocene,LEV_N,49179,10.7
+Secale vavilovii,wild annual rye,early_holocene,ANAT,223374,54.3
+Secale vavilovii,wild annual rye,early_holocene,ZAGROS,164500,15.3
+Secale vavilovii,wild annual rye,present,NEAR_EAST,593359,12.8
+Secale vavilovii,wild annual rye,present,LEV_S,0,0
+Secale vavilovii,wild annual rye,present,LEV_N,54760,11.9
+Secale vavilovii,wild annual rye,present,ANAT,155294,37.1
+Secale vavilovii,wild annual rye,present,ZAGROS,135465,12.1
+Lens culinaris subsp. orientalis,wild lentil,bolling_allerod,NEAR_EAST,1119354,24.5
+Lens culinaris subsp. orientalis,wild lentil,bolling_allerod,LEV_S,20650,16.1
+Lens culinaris subsp. orientalis,wild lentil,bolling_allerod,LEV_N,219689,47.7
+Lens culinaris subsp. orientalis,wild lentil,bolling_allerod,ANAT,319600,76.4
+Lens culinaris subsp. orientalis,wild lentil,bolling_allerod,ZAGROS,225604,20.6
+Lens culinaris subsp. orientalis,wild lentil,younger_dryas,NEAR_EAST,941439,20.8
+Lens culinaris subsp. orientalis,wild lentil,younger_dryas,LEV_S,24432,19.1
+Lens culinaris subsp. orientalis,wild lentil,younger_dryas,LEV_N,203290,44.2
+Lens culinaris subsp. orientalis,wild lentil,younger_dryas,ANAT,305969,73.5
+Lens culinaris subsp. orientalis,wild lentil,younger_dryas,ZAGROS,167685,15.4
+Lens culinaris subsp. orientalis,wild lentil,early_holocene,NEAR_EAST,1050698,23.6
+Lens culinaris subsp. orientalis,wild lentil,early_holocene,LEV_S,20942,16.5
+Lens culinaris subsp. orientalis,wild lentil,early_holocene,LEV_N,199942,43.5
+Lens culinaris subsp. orientalis,wild lentil,early_holocene,ANAT,332700,80.8
+Lens culinaris subsp. orientalis,wild lentil,early_holocene,ZAGROS,201824,18.8
+Lens culinaris subsp. orientalis,wild lentil,present,NEAR_EAST,1348478,29.2
+Lens culinaris subsp. orientalis,wild lentil,present,LEV_S,12198,9.6
+Lens culinaris subsp. orientalis,wild lentil,present,LEV_N,184663,40.2
+Lens culinaris subsp. orientalis,wild lentil,present,ANAT,333825,79.8
+Lens culinaris subsp. orientalis,wild lentil,present,ZAGROS,420893,37.5
+Pisum elatius,wild pea,bolling_allerod,NEAR_EAST,928380,20.3
+Pisum elatius,wild pea,bolling_allerod,LEV_S,21485,16.8
+Pisum elatius,wild pea,bolling_allerod,LEV_N,173174,37.6
+Pisum elatius,wild pea,bolling_allerod,ANAT,363966,87
+Pisum elatius,wild pea,bolling_allerod,ZAGROS,160489,14.7
+Pisum elatius,wild pea,younger_dryas,NEAR_EAST,781655,17.2
+Pisum elatius,wild pea,younger_dryas,LEV_S,22069,17.2
+Pisum elatius,wild pea,younger_dryas,LEV_N,147087,32
+Pisum elatius,wild pea,younger_dryas,ANAT,322359,77.5
+Pisum elatius,wild pea,younger_dryas,ZAGROS,127126,11.7
+Pisum elatius,wild pea,early_holocene,NEAR_EAST,867945,19.5
+Pisum elatius,wild pea,early_holocene,LEV_S,15666,12.3
+Pisum elatius,wild pea,early_holocene,LEV_N,170604,37.1
+Pisum elatius,wild pea,early_holocene,ANAT,333172,80.9
+Pisum elatius,wild pea,early_holocene,ZAGROS,156331,14.5
+Pisum elatius,wild pea,present,NEAR_EAST,1004106,21.7
+Pisum elatius,wild pea,present,LEV_S,9279,7.3
+Pisum elatius,wild pea,present,LEV_N,166989,36.3
+Pisum elatius,wild pea,present,ANAT,303429,72.5
+Pisum elatius,wild pea,present,ZAGROS,238453,21.2
+Pisum fulvum,tawny pea,bolling_allerod,NEAR_EAST,323298,7.1
+Pisum fulvum,tawny pea,bolling_allerod,LEV_S,49254,38.4
+Pisum fulvum,tawny pea,bolling_allerod,LEV_N,80325,17.4
+Pisum fulvum,tawny pea,bolling_allerod,ANAT,62827,15
+Pisum fulvum,tawny pea,bolling_allerod,ZAGROS,24226,2.2
+Pisum fulvum,tawny pea,younger_dryas,NEAR_EAST,228163,5
+Pisum fulvum,tawny pea,younger_dryas,LEV_S,48386,37.7
+Pisum fulvum,tawny pea,younger_dryas,LEV_N,18274,4
+Pisum fulvum,tawny pea,younger_dryas,ANAT,51817,12.5
+Pisum fulvum,tawny pea,younger_dryas,ZAGROS,10720,1
+Pisum fulvum,tawny pea,early_holocene,NEAR_EAST,282978,6.4
+Pisum fulvum,tawny pea,early_holocene,LEV_S,45193,35.6
+Pisum fulvum,tawny pea,early_holocene,LEV_N,62892,13.7
+Pisum fulvum,tawny pea,early_holocene,ANAT,66040,16
+Pisum fulvum,tawny pea,early_holocene,ZAGROS,19385,1.8
+Pisum fulvum,tawny pea,present,NEAR_EAST,732264,15.9
+Pisum fulvum,tawny pea,present,LEV_S,36118,28.6
+Pisum fulvum,tawny pea,present,LEV_N,153588,33.4
+Pisum fulvum,tawny pea,present,ANAT,132731,31.7
+Pisum fulvum,tawny pea,present,ZAGROS,169840,15.1
+Vicia ervilia,bitter vetch,bolling_allerod,NEAR_EAST,989435,21.7
+Vicia ervilia,bitter vetch,bolling_allerod,LEV_S,21497,16.8
+Vicia ervilia,bitter vetch,bolling_allerod,LEV_N,201378,43.7
+Vicia ervilia,bitter vetch,bolling_allerod,ANAT,353735,84.6
+Vicia ervilia,bitter vetch,bolling_allerod,ZAGROS,171099,15.6
+Vicia ervilia,bitter vetch,younger_dryas,NEAR_EAST,828606,18.3
+Vicia ervilia,bitter vetch,younger_dryas,LEV_S,29943,23.4
+Vicia ervilia,bitter vetch,younger_dryas,LEV_N,172784,37.5
+Vicia ervilia,bitter vetch,younger_dryas,ANAT,307158,73.8
+Vicia ervilia,bitter vetch,younger_dryas,ZAGROS,134588,12.4
+Vicia ervilia,bitter vetch,early_holocene,NEAR_EAST,953917,21.4
+Vicia ervilia,bitter vetch,early_holocene,LEV_S,20040,15.8
+Vicia ervilia,bitter vetch,early_holocene,LEV_N,187037,40.7
+Vicia ervilia,bitter vetch,early_holocene,ANAT,358559,87.1
+Vicia ervilia,bitter vetch,early_holocene,ZAGROS,158950,14.8
+Vicia ervilia,bitter vetch,present,NEAR_EAST,1273920,27.6
+Vicia ervilia,bitter vetch,present,LEV_S,12483,9.9
+Vicia ervilia,bitter vetch,present,LEV_N,185730,40.4
+Vicia ervilia,bitter vetch,present,ANAT,368807,88.1
+Vicia ervilia,bitter vetch,present,ZAGROS,374666,33.3
+Linum bienne,pale flax,bolling_allerod,NEAR_EAST,293335,6.4
+Linum bienne,pale flax,bolling_allerod,LEV_S,23535,18.4
+Linum bienne,pale flax,bolling_allerod,LEV_N,44143,9.6
+Linum bienne,pale flax,bolling_allerod,ANAT,115532,27.6
+Linum bienne,pale flax,bolling_allerod,ZAGROS,46487,4.2
+Linum bienne,pale flax,younger_dryas,NEAR_EAST,202088,4.5
+Linum bienne,pale flax,younger_dryas,LEV_S,23827,18.6
+Linum bienne,pale flax,younger_dryas,LEV_N,34393,7.5
+Linum bienne,pale flax,younger_dryas,ANAT,84286,20.3
+Linum bienne,pale flax,younger_dryas,ZAGROS,17795,1.6
+Linum bienne,pale flax,early_holocene,NEAR_EAST,280754,6.3
+Linum bienne,pale flax,early_holocene,LEV_S,21496,16.9
+Linum bienne,pale flax,early_holocene,LEV_N,43592,9.5
+Linum bienne,pale flax,early_holocene,ANAT,120747,29.3
+Linum bienne,pale flax,early_holocene,ZAGROS,35629,3.3
+Linum bienne,pale flax,present,NEAR_EAST,573132,12.4
+Linum bienne,pale flax,present,LEV_S,16545,13.1
+Linum bienne,pale flax,present,LEV_N,119038,25.9
+Linum bienne,pale flax,present,ANAT,180956,43.2
+Linum bienne,pale flax,present,ZAGROS,131928,11.7
+Pistacia atlantica,Atlantic pistachio,bolling_allerod,NEAR_EAST,1375051,30.1
+Pistacia atlantica,Atlantic pistachio,bolling_allerod,LEV_S,71556,55.8
+Pistacia atlantica,Atlantic pistachio,bolling_allerod,LEV_N,283576,61.6
+Pistacia atlantica,Atlantic pistachio,bolling_allerod,ANAT,147660,35.3
+Pistacia atlantica,Atlantic pistachio,bolling_allerod,ZAGROS,321184,29.3
+Pistacia atlantica,Atlantic pistachio,younger_dryas,NEAR_EAST,1128326,24.9
+Pistacia atlantica,Atlantic pistachio,younger_dryas,LEV_S,74212,57.9
+Pistacia atlantica,Atlantic pistachio,younger_dryas,LEV_N,244455,53.1
+Pistacia atlantica,Atlantic pistachio,younger_dryas,ANAT,137438,33
+Pistacia atlantica,Atlantic pistachio,younger_dryas,ZAGROS,216050,19.8
+Pistacia atlantica,Atlantic pistachio,early_holocene,NEAR_EAST,1312773,29.5
+Pistacia atlantica,Atlantic pistachio,early_holocene,LEV_S,69225,54.5
+Pistacia atlantica,Atlantic pistachio,early_holocene,LEV_N,282449,61.4
+Pistacia atlantica,Atlantic pistachio,early_holocene,ANAT,164079,39.9
+Pistacia atlantica,Atlantic pistachio,early_holocene,ZAGROS,305945,28.5
+Pistacia atlantica,Atlantic pistachio,present,NEAR_EAST,1950766,42.2
+Pistacia atlantica,Atlantic pistachio,present,LEV_S,55442,43.8
+Pistacia atlantica,Atlantic pistachio,present,LEV_N,272664,59.3
+Pistacia atlantica,Atlantic pistachio,present,ANAT,322675,77.1
+Pistacia atlantica,Atlantic pistachio,present,ZAGROS,493130,43.9
+Quercus ithaburensis,Tabor oak,bolling_allerod,NEAR_EAST,408820,9
+Quercus ithaburensis,Tabor oak,bolling_allerod,LEV_S,23237,18.1
+Quercus ithaburensis,Tabor oak,bolling_allerod,LEV_N,75938,16.5
+Quercus ithaburensis,Tabor oak,bolling_allerod,ANAT,152850,36.5
+Quercus ithaburensis,Tabor oak,bolling_allerod,ZAGROS,67575,6.2
+Quercus ithaburensis,Tabor oak,younger_dryas,NEAR_EAST,296769,6.5
+Quercus ithaburensis,Tabor oak,younger_dryas,LEV_S,23237,18.1
+Quercus ithaburensis,Tabor oak,younger_dryas,LEV_N,41624,9
+Quercus ithaburensis,Tabor oak,younger_dryas,ANAT,127302,30.6
+Quercus ithaburensis,Tabor oak,younger_dryas,ZAGROS,44412,4.1
+Quercus ithaburensis,Tabor oak,early_holocene,NEAR_EAST,398364,8.9
+Quercus ithaburensis,Tabor oak,early_holocene,LEV_S,20914,16.5
+Quercus ithaburensis,Tabor oak,early_holocene,LEV_N,79527,17.3
+Quercus ithaburensis,Tabor oak,early_holocene,ANAT,156664,38.1
+Quercus ithaburensis,Tabor oak,early_holocene,ZAGROS,60373,5.6
+Quercus ithaburensis,Tabor oak,present,NEAR_EAST,675655,14.6
+Quercus ithaburensis,Tabor oak,present,LEV_S,13053,10.3
+Quercus ithaburensis,Tabor oak,present,LEV_N,137144,29.8
+Quercus ithaburensis,Tabor oak,present,ANAT,228769,54.7
+Quercus ithaburensis,Tabor oak,present,ZAGROS,159848,14.2
+Gazella gazella,mountain gazelle,bolling_allerod,NEAR_EAST,117223,2.6
+Gazella gazella,mountain gazelle,bolling_allerod,LEV_S,20495,16
+Gazella gazella,mountain gazelle,bolling_allerod,LEV_N,0,0
+Gazella gazella,mountain gazelle,bolling_allerod,ANAT,276,0.1
+Gazella gazella,mountain gazelle,bolling_allerod,ZAGROS,1790,0.2
+Gazella gazella,mountain gazelle,younger_dryas,NEAR_EAST,85289,1.9
+Gazella gazella,mountain gazelle,younger_dryas,LEV_S,17577,13.7
+Gazella gazella,mountain gazelle,younger_dryas,LEV_N,0,0
+Gazella gazella,mountain gazelle,younger_dryas,ANAT,0,0
+Gazella gazella,mountain gazelle,younger_dryas,ZAGROS,0,0
+Gazella gazella,mountain gazelle,early_holocene,NEAR_EAST,90920,2
+Gazella gazella,mountain gazelle,early_holocene,LEV_S,20196,15.9
+Gazella gazella,mountain gazelle,early_holocene,LEV_N,0,0
+Gazella gazella,mountain gazelle,early_holocene,ANAT,1109,0.3
+Gazella gazella,mountain gazelle,early_holocene,ZAGROS,298,0
+Gazella gazella,mountain gazelle,present,NEAR_EAST,125234,2.7
+Gazella gazella,mountain gazelle,present,LEV_S,28640,22.6
+Gazella gazella,mountain gazelle,present,LEV_N,7611,1.7
+Gazella gazella,mountain gazelle,present,ANAT,11226,2.7
+Gazella gazella,mountain gazelle,present,ZAGROS,20197,1.8
+Gazella subgutturosa,goitered gazelle,bolling_allerod,NEAR_EAST,1523264,33.4
+Gazella subgutturosa,goitered gazelle,bolling_allerod,LEV_S,53516,41.7
+Gazella subgutturosa,goitered gazelle,bolling_allerod,LEV_N,267196,58
+Gazella subgutturosa,goitered gazelle,bolling_allerod,ANAT,552,0.1
+Gazella subgutturosa,goitered gazelle,bolling_allerod,ZAGROS,511490,46.7
+Gazella subgutturosa,goitered gazelle,younger_dryas,NEAR_EAST,1242023,27.4
+Gazella subgutturosa,goitered gazelle,younger_dryas,LEV_S,53814,42
+Gazella subgutturosa,goitered gazelle,younger_dryas,LEV_N,232370,50.5
+Gazella subgutturosa,goitered gazelle,younger_dryas,ANAT,1367,0.3
+Gazella subgutturosa,goitered gazelle,younger_dryas,ZAGROS,384752,35.3
+Gazella subgutturosa,goitered gazelle,early_holocene,NEAR_EAST,1436675,32.3
+Gazella subgutturosa,goitered gazelle,early_holocene,LEV_S,51467,40.5
+Gazella subgutturosa,goitered gazelle,early_holocene,LEV_N,273865,59.6
+Gazella subgutturosa,goitered gazelle,early_holocene,ANAT,3270,0.8
+Gazella subgutturosa,goitered gazelle,early_holocene,ZAGROS,475499,44.2
+Gazella subgutturosa,goitered gazelle,present,NEAR_EAST,1430065,31
+Gazella subgutturosa,goitered gazelle,present,LEV_S,48796,38.6
+Gazella subgutturosa,goitered gazelle,present,LEV_N,263246,57.3
+Gazella subgutturosa,goitered gazelle,present,ANAT,32458,7.8
+Gazella subgutturosa,goitered gazelle,present,ZAGROS,399882,35.6
+Capra aegagrus,wild goat (bezoar),bolling_allerod,NEAR_EAST,2822327,61.8
+Capra aegagrus,wild goat (bezoar),bolling_allerod,LEV_S,81877,63.9
+Capra aegagrus,wild goat (bezoar),bolling_allerod,LEV_N,404806,87.9
+Capra aegagrus,wild goat (bezoar),bolling_allerod,ANAT,385298,92.1
+Capra aegagrus,wild goat (bezoar),bolling_allerod,ZAGROS,617909,56.5
+Capra aegagrus,wild goat (bezoar),younger_dryas,NEAR_EAST,2718470,60
+Capra aegagrus,wild goat (bezoar),younger_dryas,LEV_S,84846,66.2
+Capra aegagrus,wild goat (bezoar),younger_dryas,LEV_N,377958,82.1
+Capra aegagrus,wild goat (bezoar),younger_dryas,ANAT,374708,90
+Capra aegagrus,wild goat (bezoar),younger_dryas,ZAGROS,593238,54.4
+Capra aegagrus,wild goat (bezoar),early_holocene,NEAR_EAST,2721747,61.1
+Capra aegagrus,wild goat (bezoar),early_holocene,LEV_S,81026,63.8
+Capra aegagrus,wild goat (bezoar),early_holocene,LEV_N,408104,88.8
+Capra aegagrus,wild goat (bezoar),early_holocene,ANAT,386684,93.9
+Capra aegagrus,wild goat (bezoar),early_holocene,ZAGROS,589541,54.9
+Capra aegagrus,wild goat (bezoar),present,NEAR_EAST,2987717,64.7
+Capra aegagrus,wild goat (bezoar),present,LEV_S,70429,55.7
+Capra aegagrus,wild goat (bezoar),present,LEV_N,414514,90.2
+Capra aegagrus,wild goat (bezoar),present,ANAT,399774,95.5
+Capra aegagrus,wild goat (bezoar),present,ZAGROS,837036,74.5

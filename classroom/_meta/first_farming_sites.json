@@ -1,0 +1,87 @@
+{
+ "file": "people/first_farming_sites.csv",
+ "title": "Earliest farming sites from the Near East to Europe",
+ "description": "The oldest dated farming settlement at each of about 730 places. Plot age against distance to see how fast farming spread after the Younger Dryas ended.",
+ "rows": 765,
+ "sources": [
+  "HU25"
+ ],
+ "notes": "Calibrated ages are the source's own (2005 calibration), so they can differ by a century or two from the IntCal20 ages elsewhere in this collection. Straight-line distance ignores seas and mountains. Abu Hureyra is one reasonable starting point, not a proven origin.",
+ "columns": [
+  {
+   "name": "farm_site_id",
+   "description": "Row identifier",
+   "unit": ""
+  },
+  {
+   "name": "site_name",
+   "description": "Site",
+   "unit": ""
+  },
+  {
+   "name": "country",
+   "description": "Country",
+   "unit": ""
+  },
+  {
+   "name": "area",
+   "description": "Broad area given by the source",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "culture_or_period",
+   "description": "Culture or period label from the source",
+   "unit": ""
+  },
+  {
+   "name": "lab_id",
+   "description": "Laboratory number of the date",
+   "unit": ""
+  },
+  {
+   "name": "c14_age",
+   "description": "Radiocarbon age of the earliest farming layer",
+   "unit": "radiocarbon years BP"
+  },
+  {
+   "name": "c14_error",
+   "description": "Laboratory uncertainty",
+   "unit": "radiocarbon years"
+  },
+  {
+   "name": "cal_BP",
+   "description": "Calibrated age as published by the source in 2005",
+   "unit": "cal BP"
+  },
+  {
+   "name": "cal_error",
+   "description": "Uncertainty of the calibrated age",
+   "unit": "years"
+  },
+  {
+   "name": "material",
+   "description": "What was dated",
+   "unit": ""
+  },
+  {
+   "name": "distance_from_abu_hureyra_km",
+   "description": "Straight-line (great-circle) distance from Abu Hureyra on the Syrian Euphrates, calculated here",
+   "unit": "km"
+  }
+ ]
+}

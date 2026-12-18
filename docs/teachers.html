@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teaching notes: The Cold Came Back</title>
+<meta name="description" content="How to teach with the Younger Dryas classroom dataset: a five-lesson arc, routines for using AI well, and what has and has not been checked.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;600&family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero">
+  <header class="wrap top">
+    <a href="index.html">← The Cold Came Back</a>
+    <nav aria-label="Sections"><a href="#arc">Lesson arc</a><a href="#ai">Using AI</a><a href="#limits">What is not checked</a><a href="index.html#data">Data</a></nav>
+  </header>
+  <div class="wrap opening">
+    <div class="stack">
+      <h1>Teaching <em>notes.</em></h1>
+      <p class="lead">One real climate event, real research data, and a set of questions where the quick answer is wrong. Built for classes that use AI assistants and want students to check them, not trust them.</p>
+    </div>
+  </div>
+</div>
+<div class="coreband"></div>
+
+<main id="main">
+<section aria-labelledby="what-h">
+  <div class="wrap stack">
+    <p class="eyebrow">At a glance</p>
+    <h2 id="what-h">What you are getting.</h2>
+    <div class="three wide">
+      <div class="card line"><h3>The question</h3><p>When the climate changed abruptly 12,850 years ago, what happened to people? It links an earth system (ice, ocean, sea level) to human systems (where people lived, what they hunted, when they began to farm).</p></div>
+      <div class="card line"><h3>The material</h3><p>Cleaned CSV tables small enough for a spreadsheet, three one-minute films, and interactives on the <a href="index.html">main page</a> that need only a browser.</p></div>
+      <div class="card line"><h3>The stance</h3><p>The data is authentic, so it is patchy and it disagrees with itself. Every investigation comes with a named trap. Finding the trap is the lesson.</p></div>
+    </div>
+    <p><b>Who it suits.</b> Written for ages 14 to 18. The interactives work for younger students; the tables reward older ones. Students need a browser, and for the investigations a spreadsheet, a notebook, or an AI assistant that accepts uploaded files.</p>
+    <p><b>Curriculum links.</b> The material fits Earth science units on climate change and human activity (in the US Next Generation Science Standards: HS-ESS2-2, HS-ESS2-4 and HS-ESS3-1) and the practices of analysing data and arguing from evidence. Check the wording against your own framework.</p>
+  </div>
+</section>
+
+<section id="arc" class="on-ice" aria-labelledby="arc-h">
+  <div class="wrap stack">
+    <p class="eyebrow">A way through</p>
+    <h2 id="arc-h">Five lessons.</h2>
+    <div class="inv">
+      <article><h3>The cold came back</h3><p>Students scrub the ice core, then draw their prediction before the reveal. Watch film one. Ask: which readings changed together, and which did not?</p><p class="files">Page: Read the ice · Draw what happens next<br>Table: climate/climate_100yr.csv</p></article>
+      <article><h3>Did people leave?</h3><p>Play the map. Then compare regions on the people chart, first without and then with the steady-population line. Students write one claim they would defend and one they would not.</p><p class="files">Page: Watch the world change · Did people leave?<br>Table: people/date_density_100yr.csv</p></article>
+      <article><h3>Who did it?</h3><p>Watch film two. Groups take a suspect each, read its evidence table, and argue the case. Then each group asks an AI assistant to argue against them and judges how good its argument was.</p><p class="files">Page: Who did it?<br>Tables: causes/</p></article>
+      <article><h3>Check the machine</h3><p>Students label 20 items in the audit game and compare themselves with two models. Then they put three challenge questions to an AI assistant and score its answers against the key.</p><p class="files">Page: Check the machine<br>Tables: ai_coding/ · ai_challenge/questions.csv</p></article>
+      <article><h3>Your own investigation</h3><p>Pairs choose one of the twelve investigations, work it with the tables, and present a finding together with the trap they had to avoid.</p><p class="files">Page: Twelve investigations<br>Start with: region_period_summary.csv</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="ai" aria-labelledby="ai-h">
+  <div class="wrap stack">
+    <p class="eyebrow">AI in the classroom</p>
+    <h2 id="ai-h">Six routines for using an assistant well.</h2>
+    <ol class="lead" style="max-width:32em">
+      <li><b>Predict first.</b> Write down what you expect before you ask. Surprise is information.</li>
+      <li><b>Ask for the calculation, not the conclusion.</b> “Show the rows you used and the arithmetic.”</li>
+      <li><b>Check one number by hand.</b> Open the table and confirm a single value.</li>
+      <li><b>Make it argue the other side.</b> Then decide which argument used the data better.</li>
+      <li><b>Ask what the data cannot show.</b> A good answer names the gaps without being asked. Ask anyway.</li>
+      <li><b>Give it the codebook.</b> Most wrong answers come from guessing what a column means.</li>
+    </ol>
+    <h3>The challenge set</h3>
+    <p><code>classroom/ai_challenge/questions.csv</code> holds twelve questions with two answers each: the one a careless analysis gives and a careful one, both calculated from the tables by a script. Give students the question and the tables, not the key. Score an assistant’s answer as careless, careful, or better than the key. The last happens, and is worth celebrating.</p>
+    <p class="trap">Assistants differ and change month to month. Do not tell students which tool is “best”. Let them measure it.</p>
+    <h3>How AI was used to build the dataset</h3>
+    <p>Four messy text fields were sorted into fixed categories by two AI models working separately, with a third deciding disagreements. Every answer and every decision is published in <code>classroom/ai_coding/</code>. The films use a synthetic voice, and the page illustrations were made with an image generator and are labelled as imagined scenes. All charts, maps and numbers are computed from the research data.</p>
+  </div>
+</section>
+
+<section id="limits" class="on-sand" aria-labelledby="lim-h">
+  <div class="wrap stack">
+    <p class="eyebrow">Before you rely on it</p>
+    <h2 id="lim-h">What has not been checked.</h2>
+    <ul>
+      <li><b>No human specialist has reviewed the AI-coded columns</b> (<code>material_group</code>, <code>culture_group</code>, <code>point_group</code> and the story themes). The original text is always kept beside them.</li>
+      <li><b>The approximate ages of North American point styles</b> were written from general knowledge of the literature, not taken from a source file. Verify before teaching them as fact.</li>
+      <li><b><code>curated/hypotheses.csv</code> and <code>curated/drowned_landscapes.csv</code></b> were written for this collection and have not been independently fact-checked.</li>
+      <li><b>Several quantities were constructed for teaching:</b> the smooth sea-level curve, drowned-land areas, the wild-cereal habitat model and the date-density index. They are reasonable, simple and not published results.</li>
+      <li><b>The film scripts simplify.</b> In particular, the cause of the Younger Dryas is still debated, and the films say so.</li>
+    </ul>
+    <h3>Handle with care</h3>
+    <ul>
+      <li><b>Stories belong to living peoples.</b> The myth tables come from a scholar’s catalogue of short motif summaries, sorted by AI. They are a way to practise critical thinking about evidence, not a record of what any community believes.</li>
+      <li><b>Ancient DNA and burials are human remains.</b> The tables hold only published sample details.</li>
+      <li><b>Fringe claims.</b> Students may arrive with ideas about lost civilisations destroyed in the Younger Dryas. The suspects activity is a good place to ask what evidence would be needed, and whether the tables contain it.</li>
+    </ul>
+    <h3>Reuse</h3>
+    <p>Source licences are mixed: many are CC BY, the climate-model maps are non-commercial share-alike, and a few sources state no licence. Classroom use is the intended purpose. Check <code>classroom/tables.csv</code> before republishing a derived table.</p>
+    <div class="row"><a class="tag" href="index.html">Back to the main page</a><a class="tag ice" data-repo="/blob/main/classroom/DATA_GUIDE.md" href="#">Data guide</a></div>
+  </div>
+</section>
+</main>
+<div class="coreband"></div>
+<footer class="on-ink foot"><div class="wrap"><p><b>The Cold Came Back.</b> A classroom dataset on the Younger Dryas and early human societies. <a data-repo="" href="#">GitHub repository</a></p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

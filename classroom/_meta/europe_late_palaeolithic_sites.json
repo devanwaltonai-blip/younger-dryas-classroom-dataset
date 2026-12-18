@@ -1,0 +1,82 @@
+{
+ "file": "people/europe_late_palaeolithic_sites.csv",
+ "title": "Late Palaeolithic sites of western and central Europe by phase",
+ "description": "1,788 find spots assigned by regional specialists to the warm phase before the Younger Dryas, to the Younger Dryas itself, or both. Unlike the radiocarbon tables, most of these sites are dated by the style of their stone tools.",
+ "rows": 1788,
+ "sources": [
+  "HU05"
+ ],
+ "notes": "Coverage follows where the specialists worked: dense in Germany, the Netherlands and Poland, thin elsewhere. A site dated by tool style inherits every assumption about when that style was made.",
+ "columns": [
+  {
+   "name": "fp_site_id",
+   "description": "Site identifier in this table (not the same as site_id in dated_sites.csv)",
+   "unit": ""
+  },
+  {
+   "name": "site_name",
+   "description": "Site name",
+   "unit": ""
+  },
+  {
+   "name": "country",
+   "description": "Country",
+   "unit": ""
+  },
+  {
+   "name": "province",
+   "description": "Province or state",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "coordinate_precision",
+   "description": "How well the position is known",
+   "unit": ""
+  },
+  {
+   "name": "attribution",
+   "description": "Archaeological culture as written by the regional specialist",
+   "unit": ""
+  },
+  {
+   "name": "culture_group",
+   "description": "attribution sorted into one of twelve groups by two AI models, disagreements settled by a third review (see ai_coding/README.md)",
+   "unit": ""
+  },
+  {
+   "name": "allerod",
+   "description": "1 if the finds are assigned to the warm Allerod interval (Greenland Interstadial 1d-a, about 14,000-12,850 cal BP)",
+   "unit": "0 or 1"
+  },
+  {
+   "name": "younger_dryas",
+   "description": "1 if the finds are assigned to the Younger Dryas (Greenland Stadial 1, about 12,850-11,650 cal BP)",
+   "unit": "0 or 1"
+  },
+  {
+   "name": "general_dating_only",
+   "description": "yes if the site can only be placed somewhere in the Final Palaeolithic or its transition to the Holocene",
+   "unit": ""
+  },
+  {
+   "name": "phase",
+   "description": "allerod only, younger dryas only, allerod and younger dryas, or not dated to one phase",
+   "unit": ""
+  }
+ ]
+}

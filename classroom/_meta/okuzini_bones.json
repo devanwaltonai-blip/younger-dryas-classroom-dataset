@@ -1,0 +1,137 @@
+{
+ "file": "dossiers/okuzini_bones.csv",
+ "title": "Okuzini Cave, Turkey: every identified animal bone",
+ "description": "One row per recorded bone or tooth from a cave in southwest Turkey that hunters used again and again between about 19,800 and 12,900 years ago. Use it to ask what people hunted and which parts of the animal they brought back.",
+ "rows": 6386,
+ "sources": [
+  "HU10"
+ ],
+ "notes": "The file has no columns for burning or cut marks, so those flags are absent. Only units II to IV carry their own dates in the file (about 14,450 to 13,650 cal BP, inside the warm Bolling-Allerod); units V to XII lie below them, so they should be older, but the file only gives them the range for the whole cave. None of these bones is dated to the Younger Dryas itself. animal_group, common_name, body_region and unit_depth_order were added here. A bone count is not a count of animals: one animal can leave many bones, and small fragile bones survive less often.",
+ "columns": [
+  {
+   "name": "bone_id",
+   "description": "Row identifier made here (OKZ0001 is in the top unit)",
+   "unit": ""
+  },
+  {
+   "name": "label",
+   "description": "The excavators' bag label: grid square, digging level and a running number. A few labels are used twice",
+   "unit": ""
+  },
+  {
+   "name": "unit",
+   "description": "Geological unit (layer) the bone came from, as a Roman numeral. Unit II is near the top of the cave fill and XII is the deepest. III-IV and VII/VIII mean the bone is from the boundary of two units",
+   "unit": ""
+  },
+  {
+   "name": "unit_depth_order",
+   "description": "The Roman numeral as a number so the units sort from top (2) to bottom (12); boundary units get a half step. Bigger number = deeper = older",
+   "unit": ""
+  },
+  {
+   "name": "horizon",
+   "description": "The excavators' thin digging level inside the unit, as written. Numbers rise with depth. The value 1213 is copied as it stands in the file",
+   "unit": ""
+  },
+  {
+   "name": "square",
+   "description": "Grid square of the excavation",
+   "unit": ""
+  },
+  {
+   "name": "date_early_BCE",
+   "description": "Start of the date range the file gives for this bone's unit",
+   "unit": "years BC"
+  },
+  {
+   "name": "date_late_BCE",
+   "description": "End of that date range",
+   "unit": "years BC"
+  },
+  {
+   "name": "older_calBP",
+   "description": "Start of the range in years before present (BC year + 1950)",
+   "unit": "cal BP"
+  },
+  {
+   "name": "younger_calBP",
+   "description": "End of the range in years before present",
+   "unit": "cal BP"
+  },
+  {
+   "name": "date_scope",
+   "description": "'this unit' if the file gives the unit its own dates (units II, III, III-IV, IV). 'whole cave sequence only' if the file just repeats the range for the whole cave (units V to XII): those units are NOT dated one by one",
+   "unit": ""
+  },
+  {
+   "name": "period",
+   "description": "Named climate period of the middle of the date range, only where the unit has its own dates",
+   "unit": ""
+  },
+  {
+   "name": "taxon_as_written",
+   "description": "The animal as the bone specialist recorded it (scientific name or size class)",
+   "unit": ""
+  },
+  {
+   "name": "taxon_linked_name",
+   "description": "The standard name the archive linked it to",
+   "unit": ""
+  },
+  {
+   "name": "animal_group",
+   "description": "A simple group added here: sheep and goat (wild), deer, wild boar, hare, bird, rodent, carnivore, tortoise, frog/toad/lizard, or one of two 'not identified further' size classes",
+   "unit": ""
+  },
+  {
+   "name": "common_name",
+   "description": "Everyday name, added here from the scientific name",
+   "unit": ""
+  },
+  {
+   "name": "body_part",
+   "description": "Bone or tooth as the specialist recorded it (anatomical terms, some in Latin)",
+   "unit": ""
+  },
+  {
+   "name": "body_part_plain",
+   "description": "The same body part in the archive's standard English wording",
+   "unit": ""
+  },
+  {
+   "name": "body_region",
+   "description": "Broad part of the body, grouped here: head, backbone and ribs, front leg or wing, back leg, foot, shell",
+   "unit": ""
+  },
+  {
+   "name": "side",
+   "description": "left, right or central, where it could be told",
+   "unit": ""
+  },
+  {
+   "name": "n_fragments",
+   "description": "Number of pieces counted under this record (usually 1)",
+   "unit": "count"
+  },
+  {
+   "name": "growth_end_near_body",
+   "description": "Whether the growth cap at the end of the bone nearer the body had fused: fused = adult, unfused = young animal. Blank if it could not be seen",
+   "unit": ""
+  },
+  {
+   "name": "growth_end_far_from_body",
+   "description": "The same for the end further from the body",
+   "unit": ""
+  },
+  {
+   "name": "sex",
+   "description": "male or female, in the few cases it could be told",
+   "unit": ""
+  },
+  {
+   "name": "record_uri",
+   "description": "Web address of the original record in the Open Context archive",
+   "unit": ""
+  }
+ ]
+}

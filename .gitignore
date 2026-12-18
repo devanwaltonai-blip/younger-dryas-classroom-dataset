@@ -1,0 +1,14 @@
+# secrets: never commit
+.env
+.env.*
+
+# downloaded source files: 1.3 GB, mixed licences. Rebuild with scripts/fetch_*.py
+raw/
+
+# local tooling
+.claude/
+__pycache__/
+*.pyc
+.venv/
+Thumbs.db
+desktop.ini

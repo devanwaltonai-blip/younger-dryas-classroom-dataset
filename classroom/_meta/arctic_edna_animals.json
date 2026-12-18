@@ -1,0 +1,112 @@
+{
+ "file": "causes/arctic_edna_animals.csv",
+ "title": "Animal DNA in dated Arctic sediment, 20,000-6,500 cal BP",
+ "description": "Each row is one sample of frozen ground or lake mud from the Arctic, with its age and whether DNA of eight animals was found in it. Animals shed DNA into soil, so this tracks them without needing bones. Use it to ask whether mammoths, horses and others vanished at the Younger Dryas or carried on.",
+ "rows": 169,
+ "sources": [
+  "CL66"
+ ],
+ "notes": "1 means DNA was detected; 0 means it was not detected in that sample, which is weaker than 'the animal was absent': DNA is patchy and breaks down. Old DNA can also be washed out of older ground into younger layers, so a late 'presence' needs support from several samples. Samples are few: count rows per period before comparing percentages (only about 10 samples fall in the warm period before the Younger Dryas). The source covers the last 50,000 years; samples older than 20,000 or younger than 6,500 cal BP, and samples without a number for an age ('modern', '>50'), are left out here. The file gives animal results for 495 of the study's 535 samples. Ages are taken to be calendar years BP: the file's age types are calibrated radiocarbon dates, age-depth models and a few luminescence dates. Not used: the plant table (132 plant groups), the DNA read counts, and a site-by-thousand-years table of 0s and 1s whose meaning the file does not explain.",
+ "columns": [
+  {
+   "name": "sample_id",
+   "description": "Sample identifier used by the researchers",
+   "unit": ""
+  },
+  {
+   "name": "site_code",
+   "description": "Short code of the site",
+   "unit": ""
+  },
+  {
+   "name": "site_name",
+   "description": "Site and country",
+   "unit": ""
+  },
+  {
+   "name": "arctic_area",
+   "description": "The researchers' four areas: North Atlantic, Northwest and central Siberia, Northeast Siberia, North America",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude of the site",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude of the site",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv); blank for most Arctic sites, which lie outside the 13 regions",
+   "unit": ""
+  },
+  {
+   "name": "sediment",
+   "description": "permafrost (frozen ground) or lake sediment",
+   "unit": ""
+  },
+  {
+   "name": "age_calBP",
+   "description": "Age of the sediment sample (the file's 'Age (ka BP)' times 1,000)",
+   "unit": "cal BP"
+  },
+  {
+   "name": "age_basis",
+   "description": "How the sample was dated",
+   "unit": ""
+  },
+  {
+   "name": "period",
+   "description": "Named period of the age (ages before 14,650 are late_glacial, back to 20,000 here)",
+   "unit": ""
+  },
+  {
+   "name": "mammoth",
+   "description": "1 if woolly mammoth DNA was found in the sample, 0 if not",
+   "unit": "0 or 1"
+  },
+  {
+   "name": "horse",
+   "description": "1 if horse DNA was found, 0 if not",
+   "unit": "0 or 1"
+  },
+  {
+   "name": "woolly_rhinoceros",
+   "description": "1 if woolly rhinoceros DNA was found, 0 if not",
+   "unit": "0 or 1"
+  },
+  {
+   "name": "bison",
+   "description": "1 if bison DNA was found, 0 if not",
+   "unit": "0 or 1"
+  },
+  {
+   "name": "reindeer",
+   "description": "1 if reindeer (caribou) DNA was found, 0 if not",
+   "unit": "0 or 1"
+  },
+  {
+   "name": "hare",
+   "description": "1 if hare DNA was found, 0 if not",
+   "unit": "0 or 1"
+  },
+  {
+   "name": "wolf",
+   "description": "1 if wolf DNA was found, 0 if not",
+   "unit": "0 or 1"
+  },
+  {
+   "name": "vole",
+   "description": "1 if vole DNA was found, 0 if not",
+   "unit": "0 or 1"
+  },
+  {
+   "name": "n_animals_detected",
+   "description": "How many of the eight animals were found in the sample",
+   "unit": "count"
+  }
+ ]
+}

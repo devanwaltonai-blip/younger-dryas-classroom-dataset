@@ -1,0 +1,7 @@
+numpy
+pillow
+openpyxl
+# needed for a few tables (regional temperature, fishtail dates, first farming, myths):
+h5py
+xlrd
+pandas

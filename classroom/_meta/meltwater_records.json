@@ -1,0 +1,129 @@
+{
+ "file": "causes/meltwater_records.csv",
+ "title": "Meltwater records: which way did the water go?",
+ "description": "One row per sea-floor record from the two routes glacial meltwater could have taken when the Younger Dryas began: east down the St Lawrence to the Atlantic, or north down the Mackenzie River to the Arctic Ocean. Each row says what was measured, how to read it, and its average before, during and after.",
+ "rows": 10,
+ "sources": [
+  "CL41",
+  "CL42",
+  "CL67"
+ ],
+ "notes": "A blank average means no measurements fall in that time. The two routes were studied by different teams who each argue for their own route; these tables let students compare the evidence but cannot settle it. Ages of sea-floor mud are uncertain by a century or more, which is as long as the events being timed. Left out: four St Lawrence series whose meaning the file does not explain well enough (carbon isotopes, sea temperature, and the raw shell values), bottom-dwelling shells and carbon isotopes from the Beaufort cores, Beaufort cores JPC2 and JPC6 (no ages in the files; one date each), and lead-isotope cores JPC19 and JPC32 (no age column in the file).",
+ "columns": [
+  {
+   "name": "record_id",
+   "description": "Short code for the record; links to meltwater_series.csv. SL = St Lawrence (eastern route), BF = Beaufort Sea (northern, Mackenzie route)",
+   "unit": ""
+  },
+  {
+   "name": "name",
+   "description": "Plain name of the record",
+   "unit": ""
+  },
+  {
+   "name": "place",
+   "description": "Where the sediment core was taken",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude of the core",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude of the core",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv); blank if outside all regions. These are sea-floor cores, so the region is only the nearest land",
+   "unit": ""
+  },
+  {
+   "name": "measured",
+   "description": "What was measured",
+   "unit": ""
+  },
+  {
+   "name": "unit",
+   "description": "Unit of the values",
+   "unit": ""
+  },
+  {
+   "name": "higher_value_means",
+   "description": "How to read the numbers: which direction means more fresh water, where the file lets us say",
+   "unit": ""
+  },
+  {
+   "name": "age_scale",
+   "description": "Where the ages come from",
+   "unit": ""
+  },
+  {
+   "name": "n_points",
+   "description": "Measurements between 17,500 and 6,500 cal BP",
+   "unit": "count"
+  },
+  {
+   "name": "oldest_age_calBP",
+   "description": "Age of the oldest of those measurements",
+   "unit": "cal BP"
+  },
+  {
+   "name": "youngest_age_calBP",
+   "description": "Age of the youngest",
+   "unit": "cal BP"
+  },
+  {
+   "name": "mean_before_YD",
+   "description": "Average value in the warm period before the Younger Dryas (14,650-12,850 cal BP)",
+   "unit": "same as unit"
+  },
+  {
+   "name": "n_before",
+   "description": "Measurements in that average",
+   "unit": "count"
+  },
+  {
+   "name": "mean_during_YD",
+   "description": "Average value during the Younger Dryas (12,850-11,650 cal BP)",
+   "unit": "same as unit"
+  },
+  {
+   "name": "n_during",
+   "description": "Measurements in that average",
+   "unit": "count"
+  },
+  {
+   "name": "mean_after_YD",
+   "description": "Average value after the Younger Dryas (11,650-8,000 cal BP)",
+   "unit": "same as unit"
+  },
+  {
+   "name": "n_after",
+   "description": "Measurements in that average",
+   "unit": "count"
+  },
+  {
+   "name": "mean_500yr_before_onset",
+   "description": "Average value in the 500 years just before the cold began (13,350-12,850 cal BP)",
+   "unit": "same as unit"
+  },
+  {
+   "name": "mean_500yr_after_onset",
+   "description": "Average value in the first 500 years of the cold (12,850-12,350 cal BP)",
+   "unit": "same as unit"
+  },
+  {
+   "name": "source_id",
+   "description": "Source (see catalog/sources.csv)",
+   "unit": ""
+  },
+  {
+   "name": "caveat",
+   "description": "The main weakness of this record",
+   "unit": ""
+  }
+ ]
+}

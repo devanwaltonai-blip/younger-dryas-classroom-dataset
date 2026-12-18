@@ -1,0 +1,39 @@
+{
+ "file": "land_and_sea/sea_level_100yr.csv",
+ "title": "Sea level in 100-year steps",
+ "description": "One global curve for joining to the other tables. The Younger Dryas shows as a slowdown in the rise.",
+ "rows": 80,
+ "sources": [
+  "CL19",
+  "CL50",
+  "CL20"
+ ],
+ "notes": "sea_level_m is a teaching curve built here (median of shallow-water corals within 300 years, forced never to fall, lightly smoothed), not a published reconstruction. The two columns differ by several metres: that gap is a fair picture of the real uncertainty.",
+ "columns": [
+  {
+   "name": "bin_calBP",
+   "description": "Midpoint of the 100-year bin",
+   "unit": "cal BP"
+  },
+  {
+   "name": "period",
+   "description": "Named period",
+   "unit": ""
+  },
+  {
+   "name": "sea_level_m",
+   "description": "Global sea level relative to today, from a curve fitted here through shallow-water corals from Barbados and Tahiti",
+   "unit": "m"
+  },
+  {
+   "name": "rise_this_century_m",
+   "description": "Rise since the previous (older) bin",
+   "unit": "m per 100 years"
+  },
+  {
+   "name": "sea_level_stack_m",
+   "description": "For comparison: a published stack of ocean-sediment records, which has only one value per 1,000 years, interpolated",
+   "unit": "m"
+  }
+ ]
+}

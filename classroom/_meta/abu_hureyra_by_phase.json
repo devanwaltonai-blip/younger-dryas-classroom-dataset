@@ -1,0 +1,127 @@
+{
+ "file": "dossiers/abu_hureyra_by_phase.csv",
+ "title": "Abu Hureyra: chipped stone per trench and phase",
+ "description": "Totals for each phase of each trench, with how many levels were dug and how many were counted. Shows how unevenly the counts cover the site.",
+ "rows": 79,
+ "sources": [
+  "HU39"
+ ],
+ "notes": "The file does not date the phases and does not say how phases in different trenches match up, so compare phases within one trench only. Tool-type columns are obsidian only (see abu_hureyra_levels.csv). Shares based on a handful of pieces mean little: check obs_typed_total first.",
+ "columns": [
+  {
+   "name": "trench",
+   "description": "Excavation trench",
+   "unit": ""
+  },
+  {
+   "name": "phase",
+   "description": "The excavators' phase, as written. Numbered separately in each trench, 1 = lowest and oldest. 'a; b' means levels shared between phases; 'subsoil' is the natural ground below the site; blank means no phase was given",
+   "unit": ""
+  },
+  {
+   "name": "phase_number",
+   "description": "The phase as a number; blank if not a single phase",
+   "unit": ""
+  },
+  {
+   "name": "n_levels_in_archive",
+   "description": "All excavation levels recorded for this trench and phase",
+   "unit": "count"
+  },
+  {
+   "name": "n_levels_with_counts",
+   "description": "How many of them have stone counts in the file. If 0, the count columns are blank",
+   "unit": "count"
+  },
+  {
+   "name": "n_indoors",
+   "description": "Counted levels that were inside buildings",
+   "unit": "count"
+  },
+  {
+   "name": "n_outdoors",
+   "description": "Counted levels that were outside",
+   "unit": "count"
+  },
+  {
+   "name": "total_flint",
+   "description": "Chipped flint pieces in the counted levels",
+   "unit": "count"
+  },
+  {
+   "name": "total_obsidian",
+   "description": "Obsidian pieces in the counted levels",
+   "unit": "count"
+  },
+  {
+   "name": "total_chipped_stone",
+   "description": "Flint plus obsidian",
+   "unit": "count"
+  },
+  {
+   "name": "obsidian_pct",
+   "description": "Obsidian as a share of all chipped stone",
+   "unit": "percent"
+  },
+  {
+   "name": "obs_blades",
+   "description": "Obsidian blades (long narrow flakes) with no further shaping",
+   "unit": "count"
+  },
+  {
+   "name": "obs_knives",
+   "description": "Obsidian 'blade and flake knives'",
+   "unit": "count"
+  },
+  {
+   "name": "obs_retouched",
+   "description": "Obsidian blades or flakes with a reworked (retouched) edge",
+   "unit": "count"
+  },
+  {
+   "name": "obs_notched",
+   "description": "Obsidian pieces with a notch chipped into the edge",
+   "unit": "count"
+  },
+  {
+   "name": "obs_arrowheads",
+   "description": "Obsidian arrowheads",
+   "unit": "count"
+  },
+  {
+   "name": "obs_scrapers",
+   "description": "Obsidian scrapers (end scrapers on blades plus flake scrapers)",
+   "unit": "count"
+  },
+  {
+   "name": "obs_flakes_chips",
+   "description": "Obsidian flakes, chips and splintered pieces: waste from working the stone",
+   "unit": "count"
+  },
+  {
+   "name": "obs_cores",
+   "description": "Obsidian cores and core-trimming pieces (cores, core tablets, crested blades): evidence that obsidian was worked on the spot",
+   "unit": "count"
+  },
+  {
+   "name": "obs_typed_total",
+   "description": "Sum of the eight obs_ columns. Equal to total_obsidian in 172 of the 206 levels; a few fewer in 33 (not every piece was sorted by type) and a few more in one",
+   "unit": "count"
+  },
+  {
+   "name": "obs_blades_share_pct",
+   "description": "Plain blades as a share of the obsidian pieces sorted by type",
+   "unit": "percent"
+  },
+  {
+   "name": "obs_tools_share_pct",
+   "description": "Shaped tools (knives, retouched pieces, notched pieces, arrowheads, scrapers) as a share of the obsidian pieces sorted by type",
+   "unit": "percent"
+  },
+  {
+   "name": "obs_waste_share_pct",
+   "description": "Working waste (flakes, chips, cores and core trimmings) as a share of the obsidian pieces sorted by type",
+   "unit": "percent"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "file": "plants_and_prey/wild_ancestor_suitable_area.csv",
+ "title": "How much land suited each wild ancestor in each period",
+ "description": "A simple habitat model built here: take each species' comfort range from today's climate, then ask where the modelled climate of each past period fell inside it.",
+ "rows": 320,
+ "sources": [
+  "BI01",
+  "CL57"
+ ],
+ "notes": "A deliberately simple model (three climate numbers, a yes-or-no box). It ignores soils, carbon dioxide, which was about a third lower than today and limited plant growth, and how fast plants can move. Treat changes between periods as a hypothesis to test, not a result.",
+ "columns": [
+  {
+   "name": "species",
+   "description": "Scientific name",
+   "unit": ""
+  },
+  {
+   "name": "common_name",
+   "description": "Everyday name",
+   "unit": ""
+  },
+  {
+   "name": "map_period",
+   "description": "bolling_allerod, younger_dryas, early_holocene or present",
+   "unit": ""
+  },
+  {
+   "name": "area_id",
+   "description": "NEAR_EAST (25-60 E, 27-42 N) or one of the regions LEV_S, LEV_N, ANAT, ZAGROS",
+   "unit": ""
+  },
+  {
+   "name": "suitable_area_km2",
+   "description": "Land where annual temperature, winter temperature and precipitation all fall inside the species' comfort range",
+   "unit": "km2"
+  },
+  {
+   "name": "share_of_land_pct",
+   "description": "That area as a share of all land in the box",
+   "unit": "percent"
+  }
+ ]
+}

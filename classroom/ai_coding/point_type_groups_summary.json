@@ -1,0 +1,28 @@
+{
+ "task": "point_type_groups",
+ "labels": 457,
+ "decisions": 457,
+ "how_decided": {
+  "both models agree": 434,
+  "third review": 23
+ },
+ "input_tokens": {
+  "gemini": 180481,
+  "openai": 203520
+ },
+ "models": {
+  "openai": "gpt-6-luna",
+  "gemini": "gemini-decision-2"
+ },
+ "prompt": "Type name given to a Paleoindian stone projectile point from the southeastern United States: \"{}\"",
+ "instructions": "Sort this point type name into one group. Ignore words describing the fragment (base, tip, midsection, preform) and ignore capital letters. If two types are named, use the first.",
+ "categories": {
+  "clovis": "Clovis points and Clovis preforms, including possible or variant Clovis and regional names for Clovis (Ross County).",
+  "later_fluted": "Fluted points that come after Clovis: Cumberland, Redstone, Barnes, Gainey, Folsom, Crowfield.",
+  "unfluted_lanceolate": "Named unfluted lance-shaped points of the middle Paleoindian period: Quad, Beaver Lake, Suwannee, Simpson, Coldwater, Hinds, Wheeler, Arkabutla, Santa Fe, Pelican, Plainview.",
+  "dalton_and_related": "Dalton in any form (lanceolate, fluted, side notched), Greenbrier, Harpeth River, San Patrice, Hardaway-Dalton and close relatives: late Paleoindian.",
+  "early_archaic": "Early Archaic notched or stemmed points: Hardaway Side Notched, Big Sandy, Kirk, Palmer, Bolen, Taylor, Lost Lake, Thebes, Decatur, Hardin.",
+  "fluted_untyped": "Described only as fluted, a fluted preform or a fluted lanceolate, with no type name.",
+  "untyped_or_unknown": "Blank, undetermined, 'Paleo', 'lanceolate' with no type name, a preform with no type, or a label that fits no group."
+ }
+}

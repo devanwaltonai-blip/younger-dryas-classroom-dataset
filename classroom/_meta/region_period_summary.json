@@ -1,0 +1,132 @@
+{
+ "file": "region_period_summary.csv",
+ "title": "Before, during and after: each region in four periods",
+ "description": "The simplest way in: 13 regions by 4 periods. Start here, then open region_timeline_100yr.csv to see what the averages hide.",
+ "rows": 52,
+ "sources": [
+  "CL18",
+  "CL57",
+  "CL58",
+  "CL21",
+  "HU01",
+  "HU02",
+  "HU03",
+  "HU04",
+  "HU27",
+  "HU36",
+  "HU42"
+ ],
+ "notes": "The temperature columns disagree with each other about the Younger Dryas, and that is real: the LGMR reconstruction is smooth (200-year steps, built mostly from ocean records) and shows a pause in warming where ice cores, pollen and the model maps show a return to cold. Working out which to trust, and why, is part of the exercise. Averages over periods of very different length (the early Holocene part is three times as long as the Younger Dryas). Site continuity is a floor: a site can be lived in without leaving a date.",
+ "columns": [
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "period",
+   "description": "late_glacial, bolling_allerod, younger_dryas or early_holocene",
+   "unit": ""
+  },
+  {
+   "name": "older_limit_calBP",
+   "description": "Start of the period within the study window",
+   "unit": "cal BP"
+  },
+  {
+   "name": "younger_limit_calBP",
+   "description": "End of the period within the study window",
+   "unit": "cal BP"
+  },
+  {
+   "name": "centuries",
+   "description": "Length of the period in 100-year bins: periods differ in length, so compare rates, not totals",
+   "unit": "count"
+  },
+  {
+   "name": "regional_temp_C",
+   "description": "Average regional temperature (LGMR)",
+   "unit": "deg C"
+  },
+  {
+   "name": "regional_temp_vs_BA_C",
+   "description": "The same relative to the Bolling-Allerod",
+   "unit": "deg C"
+  },
+  {
+   "name": "model_map_temp_C",
+   "description": "Mean annual temperature of the region from the PaleoClim model map for the period (a second opinion; see places/regional_model_climate.csv)",
+   "unit": "deg C"
+  },
+  {
+   "name": "model_map_winter_temp_C",
+   "description": "Mean temperature of the coldest three months from the same map",
+   "unit": "deg C"
+  },
+  {
+   "name": "model_map_precip_mm",
+   "description": "Yearly precipitation from the same map",
+   "unit": "mm"
+  },
+  {
+   "name": "pollen_july_temp_anomaly_C",
+   "description": "Average pollen-based July temperature anomaly",
+   "unit": "deg C"
+  },
+  {
+   "name": "local_climate_index",
+   "description": "Average of the local record's index (positive = milder)",
+   "unit": "standard deviations"
+  },
+  {
+   "name": "sea_level_m",
+   "description": "Average global sea level",
+   "unit": "m"
+  },
+  {
+   "name": "density_index",
+   "description": "Average density of dated occupation (1 = the region's average over the whole window)",
+   "unit": "ratio"
+  },
+  {
+   "name": "constant_population_index",
+   "description": "What that would be with no change in population",
+   "unit": "ratio"
+  },
+  {
+   "name": "n_dates",
+   "description": "Usable dates with a median in the period",
+   "unit": "count"
+  },
+  {
+   "name": "dates_per_century",
+   "description": "n_dates divided by centuries",
+   "unit": "dates per 100 years"
+  },
+  {
+   "name": "n_sites",
+   "description": "Sites with a usable date in the period",
+   "unit": "count"
+  },
+  {
+   "name": "sites_also_dated_in_previous_period",
+   "description": "How many of those sites also have a date in the period before",
+   "unit": "count"
+  },
+  {
+   "name": "share_of_previous_sites_still_dated_pct",
+   "description": "Of the sites dated in the previous period, the share that also have a date in this one",
+   "unit": "percent"
+  },
+  {
+   "name": "n_fauna_dates_extinct",
+   "description": "Dated finds of now-extinct large mammal species",
+   "unit": "count"
+  },
+  {
+   "name": "n_fauna_dates_surviving",
+   "description": "Dated finds of surviving large mammal species",
+   "unit": "count"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "file": "dossiers/shubayqa_tool_use.csv",
+ "title": "Shubayqa, Jordan: what each stone tool was used for",
+ "description": "One row per stone tool studied under the microscope for traces of use, from Natufian hunter-gatherer layers and early Neolithic layers. Use it to ask whether people did different jobs with their tools before and after the Younger Dryas.",
+ "rows": 1054,
+ "sources": [
+  "HU29"
+ ],
+ "notes": "Built from the 'Final interpretation' table; plant_gloss is joined from the 'Climate resilience' table by tool number. The files contain NO dates and NO confidence score: the 'undetermined' values are the analyst's own statement of doubt. The files also do not say how tools were chosen for study, so the mix of tool types may partly reflect the analyst's choices rather than what people made. For rough timing, curated/sites.csv describes Shubayqa 1 as occupied between about 14,600 and 11,600 cal BP, but it does not date these tool groups one by one.",
+ "columns": [
+  {
+   "name": "tool_id",
+   "description": "The analyst's number for the stone tool",
+   "unit": ""
+  },
+  {
+   "name": "site",
+   "description": "Shubayqa 1 or Shubayqa 6: two neighbouring sites in the Black Desert of Jordan",
+   "unit": ""
+  },
+  {
+   "name": "culture",
+   "description": "The cultural period the tool's layer is assigned to, as written: Early, Late and Final Natufian (hunter-gatherers), then EPPNA, MPPNA and LPPNA (the excavators' labels for stages of the Pre-Pottery Neolithic A, the first farmers' period). 'Mixed' = layers that mix periods",
+   "unit": ""
+  },
+  {
+   "name": "culture_order",
+   "description": "1 (oldest) to 7 (youngest), following the names of the periods. Blank for Mixed. An ordering only: the files give no dates",
+   "unit": ""
+  },
+  {
+   "name": "phase_or_space",
+   "description": "The excavators' phase number (Shubayqa 1) or building space (Shubayqa 6, 'Sp'), as written",
+   "unit": ""
+  },
+  {
+   "name": "context",
+   "description": "Number of the excavated deposit the tool came from",
+   "unit": ""
+  },
+  {
+   "name": "context_type",
+   "description": "Kind of deposit: occupation layer, midden (rubbish heap), hearth, ash layer and so on",
+   "unit": ""
+  },
+  {
+   "name": "raw_material",
+   "description": "flint, chalcedony or obsidian",
+   "unit": ""
+  },
+  {
+   "name": "blank_type",
+   "description": "The kind of stone flake the tool was made on (blade, bladelet = small blade, flake, lunate = crescent-shaped piece...)",
+   "unit": ""
+  },
+  {
+   "name": "tool_type",
+   "description": "The archaeologists' name for the tool's shape. A name describes shape, not proven use: that is what the microscope study tests",
+   "unit": ""
+  },
+  {
+   "name": "microlith_type",
+   "description": "For very small tools (microliths): geometric or non-geometric shape. Blank for other tools",
+   "unit": ""
+  },
+  {
+   "name": "preservation",
+   "description": "complete or broken",
+   "unit": ""
+  },
+  {
+   "name": "use_motion",
+   "description": "How the tool was moved in use, judged from microscopic wear: longitudinal, transversal, rotational, projectile, piercing, whittling, multiple, undetermined or unused",
+   "unit": ""
+  },
+  {
+   "name": "use_motion_plain",
+   "description": "The same in everyday words (wording added here)",
+   "unit": ""
+  },
+  {
+   "name": "second_motions",
+   "description": "The motions involved when use_motion is 'multiple'",
+   "unit": ""
+  },
+  {
+   "name": "contact_hardness",
+   "description": "How hard the worked material was: soft (such as meat or fresh hide), soft-medium, medium (such as wood or plants), hard (such as bone, antler or stone), or undetermined. Blank for unused tools. The files give hardness only, not the exact material; the examples in brackets are general guidance, not from the files",
+   "unit": ""
+  },
+  {
+   "name": "plant_gloss",
+   "description": "yes if the edge has the bright 'sickle gloss' left by cutting plant stems such as cereals or reeds; no if not; blank if the tool is not in the file that records gloss",
+   "unit": ""
+  },
+  {
+   "name": "recycled_or_resharpened",
+   "description": "yes if the tool was re-shaped or re-sharpened after first use",
+   "unit": ""
+  },
+  {
+   "name": "result",
+   "description": "How far the microscope study got for this tool (summary made here from the two columns above)",
+   "unit": ""
+  }
+ ]
+}

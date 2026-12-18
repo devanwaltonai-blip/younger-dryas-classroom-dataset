@@ -1,0 +1,102 @@
+{
+ "file": "people/ancient_dna_individuals.csv",
+ "title": "People with ancient DNA, 16,000-8,000 cal BP",
+ "description": "One row per person whose genome has been published. Lineage labels let students see which groups appear, persist or are replaced.",
+ "rows": 560,
+ "sources": [
+  "HU06"
+ ],
+ "notes": "This is sample information only, not genomes. Sampling is very uneven: where and when skeletons survive and get studied.",
+ "columns": [
+  {
+   "name": "individual_id",
+   "description": "Identifier of the person",
+   "unit": ""
+  },
+  {
+   "name": "genetic_id",
+   "description": "Identifier of the best data set for that person in the source archive",
+   "unit": ""
+  },
+  {
+   "name": "group_label",
+   "description": "Label given by the geneticists: place, culture and period",
+   "unit": ""
+  },
+  {
+   "name": "locality",
+   "description": "Site",
+   "unit": ""
+  },
+  {
+   "name": "country",
+   "description": "Country",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "date_mean_BP",
+   "description": "Mean age of the individual",
+   "unit": "cal BP"
+  },
+  {
+   "name": "date_sd",
+   "description": "Uncertainty of that age",
+   "unit": "years"
+  },
+  {
+   "name": "period",
+   "description": "Named period of date_mean_BP",
+   "unit": ""
+  },
+  {
+   "name": "date_basis",
+   "description": "Whether the skeleton itself was dated or the age comes from its archaeological layer",
+   "unit": ""
+  },
+  {
+   "name": "sex",
+   "description": "Genetic sex: M, F or U (unknown)",
+   "unit": ""
+  },
+  {
+   "name": "y_haplogroup",
+   "description": "Paternal lineage (males only)",
+   "unit": ""
+  },
+  {
+   "name": "mt_haplogroup",
+   "description": "Maternal lineage",
+   "unit": ""
+  },
+  {
+   "name": "snps_covered",
+   "description": "How many of about 1.2 million genome positions were read: a measure of data quality",
+   "unit": "count"
+  },
+  {
+   "name": "quality",
+   "description": "The archive's assessment of the sample",
+   "unit": ""
+  },
+  {
+   "name": "publication",
+   "description": "Short code of the publication",
+   "unit": ""
+  }
+ ]
+}

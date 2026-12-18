@@ -1,0 +1,99 @@
+{
+ "file": "people/dated_sites.csv",
+ "title": "Dated archaeological sites",
+ "description": "One row per site, summarising its dates. Use periods_present to ask which sites were used before, during and after the Younger Dryas.",
+ "rows": 6491,
+ "sources": [
+  "HU01",
+  "HU02",
+  "HU03",
+  "HU04",
+  "HU09",
+  "HU27",
+  "HU36",
+  "CL21"
+ ],
+ "notes": "Absence of a date is not absence of people: most sites have only a handful of dates.",
+ "columns": [
+  {
+   "name": "site_id",
+   "description": "Site identifier",
+   "unit": ""
+  },
+  {
+   "name": "site_name",
+   "description": "Most common spelling",
+   "unit": ""
+  },
+  {
+   "name": "country",
+   "description": "Country",
+   "unit": ""
+  },
+  {
+   "name": "lat",
+   "description": "Latitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "lon",
+   "description": "Longitude",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "n_dates",
+   "description": "Dates in the window",
+   "unit": "count"
+  },
+  {
+   "name": "n_usable_dates",
+   "description": "Dates marked usable",
+   "unit": "count"
+  },
+  {
+   "name": "oldest_median_BP",
+   "description": "Oldest calibrated median",
+   "unit": "cal BP"
+  },
+  {
+   "name": "youngest_median_BP",
+   "description": "Youngest calibrated median",
+   "unit": "cal BP"
+  },
+  {
+   "name": "n_phases",
+   "description": "Separate occupation phases (dates more than 200 radiocarbon years apart)",
+   "unit": "count"
+  },
+  {
+   "name": "dates_late_glacial",
+   "description": "Usable dates with a median before 14,650",
+   "unit": "count"
+  },
+  {
+   "name": "dates_bolling_allerod",
+   "description": "Usable dates with a median in 14,650-12,850",
+   "unit": "count"
+  },
+  {
+   "name": "dates_younger_dryas",
+   "description": "Usable dates with a median in 12,850-11,650",
+   "unit": "count"
+  },
+  {
+   "name": "dates_early_holocene",
+   "description": "Usable dates with a median after 11,650",
+   "unit": "count"
+  },
+  {
+   "name": "periods_present",
+   "description": "Which periods have at least one usable date: LG, BA, YD, EH joined by +",
+   "unit": ""
+  }
+ ]
+}

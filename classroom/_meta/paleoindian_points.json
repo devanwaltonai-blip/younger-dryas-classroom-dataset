@@ -1,0 +1,87 @@
+{
+ "file": "people/paleoindian_points.csv",
+ "title": "Paleoindian stone points of the southeastern United States",
+ "description": "Nine thousand spear points recorded from private and museum collections. Point styles changed through the Younger Dryas, so counting styles is a way to follow people where almost nothing is radiocarbon dated.",
+ "rows": 9018,
+ "sources": [
+  "HU38"
+ ],
+ "notes": "Points are surface finds collected by many people: counties with keen collectors and ploughed fields have more. The styles are not dated one by one; see paleoindian_point_groups.csv for their approximate ages.",
+ "columns": [
+  {
+   "name": "point_id",
+   "description": "Identifier in the Paleoindian Database of the Americas",
+   "unit": ""
+  },
+  {
+   "name": "state",
+   "description": "US state",
+   "unit": ""
+  },
+  {
+   "name": "county",
+   "description": "County where the point was found",
+   "unit": ""
+  },
+  {
+   "name": "county_lat",
+   "description": "Latitude of the county centre (exact find spots are not published)",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "county_lon",
+   "description": "Longitude of the county centre",
+   "unit": "decimal degrees"
+  },
+  {
+   "name": "point_type",
+   "description": "Type name as recorded",
+   "unit": ""
+  },
+  {
+   "name": "database_type_group",
+   "description": "The database's own grouping, where it gives one",
+   "unit": ""
+  },
+  {
+   "name": "point_group",
+   "description": "point_type sorted into one of seven groups by two AI models, disagreements settled by a third review (see ai_coding/README.md and paleoindian_point_groups.csv)",
+   "unit": ""
+  },
+  {
+   "name": "sequence_order",
+   "description": "Rough order in time of the group: 1 oldest, 4 youngest; blank if it cannot be placed",
+   "unit": ""
+  },
+  {
+   "name": "raw_material",
+   "description": "Stone the point is made of",
+   "unit": ""
+  },
+  {
+   "name": "length_mm",
+   "description": "Length, only where the point is complete along that dimension",
+   "unit": "mm"
+  },
+  {
+   "name": "width_mm",
+   "description": "Greatest width, where complete",
+   "unit": "mm"
+  },
+  {
+   "name": "thickness_mm",
+   "description": "Greatest thickness, where complete",
+   "unit": "mm"
+  },
+  {
+   "name": "base_width_mm",
+   "description": "Width of the base, where complete",
+   "unit": "mm"
+  },
+  {
+   "name": "reworked",
+   "description": "Whether the point was resharpened or reworked, as recorded",
+   "unit": ""
+  }
+ ]
+}

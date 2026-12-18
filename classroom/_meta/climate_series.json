@@ -1,0 +1,63 @@
+{
+ "file": "climate/climate_series.csv",
+ "title": "Climate records at their original resolution",
+ "description": "Every measurement between 17,500 and 6,500 cal BP, unsmoothed. Use this to study how abrupt the changes were.",
+ "rows": 27554,
+ "sources": [
+  "CL01",
+  "CL02",
+  "CL04",
+  "CL05",
+  "CL06",
+  "CL07",
+  "CL08",
+  "CL09",
+  "CL10",
+  "CL11",
+  "CL12",
+  "CL13",
+  "CL14",
+  "CL15",
+  "CL16",
+  "CL17",
+  "CL22",
+  "CL23",
+  "CL25",
+  "CL39",
+  "CL40",
+  "CL43",
+  "CL44",
+  "CL46",
+  "CL47",
+  "CL48",
+  "CL49",
+  "CL51",
+  "CL52",
+  "CL53",
+  "CL55",
+  "CL63"
+ ],
+ "notes": "Records differ hugely in spacing, from yearly to one point per thousand years.",
+ "columns": [
+  {
+   "name": "record_id",
+   "description": "Record (see climate_records.csv)",
+   "unit": ""
+  },
+  {
+   "name": "age_calBP",
+   "description": "Age of the measurement",
+   "unit": "cal BP"
+  },
+  {
+   "name": "value",
+   "description": "Measured value in the record's own unit",
+   "unit": "see climate_records.csv"
+  },
+  {
+   "name": "period",
+   "description": "Named period the age falls in",
+   "unit": ""
+  }
+ ]
+}

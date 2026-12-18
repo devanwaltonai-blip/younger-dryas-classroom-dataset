@@ -1,0 +1,541 @@
+state,county,county_lat,county_lon,n_points,n_clovis,n_later_fluted,n_unfluted_lanceolate,n_dalton_and_related,n_early_archaic,n_fluted_untyped,n_untyped_or_unknown
+Alabama,Blount,33.981,-86.567,3,0,1,2,0,0,0,0
+Alabama,Butler,31.752,-86.68,1,0,0,1,0,0,0,0
+Alabama,Calhoun,33.771,-85.826,4,1,0,3,0,0,0,0
+Alabama,Choctaw,32.02,-88.263,5,1,0,4,0,0,0,0
+Alabama,Colbert,34.7,-87.805,205,89,65,46,0,0,0,5
+Alabama,Covington,31.249,-86.451,1,1,0,0,0,0,0,0
+Alabama,Cullman,34.132,-86.868,51,16,13,21,0,0,0,1
+Alabama,Dale,31.432,-85.611,4,2,1,0,0,0,0,1
+Alabama,Dallas,32.326,-87.106,2,2,0,0,0,0,0,0
+Alabama,Fayette,33.721,-87.739,1,1,0,0,0,0,0,0
+Alabama,Franklin,34.442,-87.844,4,4,0,0,0,0,0,0
+Alabama,Hale,32.763,-87.629,1,1,0,0,0,0,0,0
+Alabama,Houston,31.153,-85.303,3,3,0,0,0,0,0,0
+Alabama,Jackson,34.779,-85.999,5,1,2,2,0,0,0,0
+Alabama,Lamar,33.779,-88.097,1,0,1,0,0,0,0,0
+Alabama,Lauderdale,34.902,-87.654,186,45,61,77,0,0,0,3
+Alabama,Lawrence,34.522,-87.311,25,10,11,4,0,0,0,0
+Alabama,Limestone,34.81,-86.981,193,111,64,16,0,0,0,2
+Alabama,Madison,34.763,-86.55,100,22,38,39,0,0,0,1
+Alabama,Marshall,34.367,-86.307,5,3,1,1,0,0,0,0
+Alabama,Morgan,34.453,-86.853,27,10,10,7,0,0,0,0
+Alabama,Winston,34.149,-87.374,1,0,1,0,0,0,0,0
+Arkansas,Arkansas,34.291,-91.375,1,1,0,0,0,0,0,0
+Arkansas,Clay,36.368,-90.417,17,15,1,0,0,0,0,1
+Arkansas,Craighead,35.831,-90.633,47,31,8,4,0,0,0,4
+Arkansas,Crawford,35.589,-94.243,1,1,0,0,0,0,0,0
+Arkansas,Cross,35.296,-90.771,2,0,0,0,1,0,0,1
+Arkansas,Greene,36.118,-90.559,26,18,2,5,1,0,0,0
+Arkansas,Hempstead,33.735,-93.668,5,5,0,0,0,0,0,0
+Arkansas,Howard,34.089,-93.993,1,1,0,0,0,0,0,0
+Arkansas,Independence,35.742,-91.57,2,2,0,0,0,0,0,0
+Arkansas,Jackson,35.599,-91.215,5,4,0,1,0,0,0,0
+Arkansas,Lawrence,36.041,-91.107,15,8,3,2,0,0,0,2
+Arkansas,Logan,35.215,-93.716,1,1,0,0,0,0,0,0
+Arkansas,Miller,33.312,-93.892,1,1,0,0,0,0,0,0
+Arkansas,Mississippi,35.764,-90.054,2,1,0,1,0,0,0,0
+Arkansas,Phillips,34.428,-90.848,5,3,0,2,0,0,0,0
+Arkansas,Poinsett,35.574,-90.663,16,11,1,1,0,0,1,2
+Arkansas,Prairie,34.83,-91.553,2,0,0,1,0,0,0,1
+Arkansas,Pulaski,34.77,-92.312,2,2,0,0,0,0,0,0
+Arkansas,Randolph,36.342,-91.028,2,2,0,0,0,0,0,0
+Arkansas,Scott,34.861,-94.063,1,1,0,0,0,0,0,0
+Arkansas,Searcy,35.911,-92.699,1,1,0,0,0,0,0,0
+Arkansas,Sharp,36.161,-91.48,2,2,0,0,0,0,0,0
+Arkansas,St. Francis,35.022,-90.748,4,3,0,0,0,0,0,1
+Arkansas,Stone,35.86,-92.157,1,1,0,0,0,0,0,0
+Arkansas,Van Buren,35.581,-92.516,1,1,0,0,0,0,0,0
+Arkansas,Woodruff,35.186,-91.243,1,1,0,0,0,0,0,0
+Delaware,Kent,39.086,-75.568,26,13,0,0,4,0,0,9
+Delaware,New Castle,39.577,-75.653,18,6,0,0,2,0,0,10
+Delaware,Sussex,38.662,-75.4,5,3,0,0,0,0,0,2
+Florida,Alachua,29.675,-82.358,20,2,0,18,0,0,0,0
+Florida,Calhoun,30.406,-85.197,5,1,0,4,0,0,0,0
+Florida,Columbia,30.224,-82.622,5,2,0,3,0,0,0,0
+Florida,Duval,30.332,-81.671,1,1,0,0,0,0,0,0
+Florida,Gilchrist,29.726,-82.8,31,2,0,29,0,0,0,0
+Florida,Hillsborough,27.93,-82.308,12,1,0,11,0,0,0,0
+Florida,Jefferson,30.438,-83.895,22,6,0,11,0,0,0,5
+Florida,Leon,30.458,-84.278,4,1,0,1,0,0,0,2
+Florida,Levy,29.322,-82.739,4,0,0,4,0,0,0,0
+Florida,Madison,30.444,-83.47,1,0,0,1,0,0,0,0
+Florida,Marion,29.21,-82.057,2,0,0,2,0,0,0,0
+Florida,Pinellas,27.931,-82.722,5,0,0,5,0,0,0,0
+Florida,Suwannee,30.196,-82.992,10,0,0,10,0,0,0,0
+Georgia,Atkinson,31.297,-82.88,1,0,0,0,1,0,0,0
+Georgia,Baker,31.326,-84.445,7,2,0,3,2,0,0,0
+Georgia,Baldwin,33.069,-83.25,22,3,0,1,17,0,0,1
+Georgia,Barrow,33.993,-83.713,2,0,0,0,2,0,0,0
+Georgia,Bartow,34.238,-84.841,17,7,2,0,8,0,0,0
+Georgia,Ben Hill,31.76,-83.221,6,1,0,2,3,0,0,0
+Georgia,Berrien,31.276,-83.23,3,2,0,1,0,0,0,0
+Georgia,Bibb,32.807,-83.698,11,1,2,2,5,0,1,0
+Georgia,Bleckley,32.434,-83.328,7,3,0,1,3,0,0,0
+Georgia,Brooks,30.842,-83.58,1,0,0,0,1,0,0,0
+Georgia,Bryan,32.017,-81.447,1,1,0,0,0,0,0,0
+Georgia,Bulloch,32.397,-81.743,2,0,0,0,1,0,0,1
+Georgia,Burke,33.061,-82.001,205,49,10,30,92,0,3,21
+Georgia,Butts,33.289,-83.957,2,0,0,0,2,0,0,0
+Georgia,Calhoun,31.529,-84.625,2,2,0,0,0,0,0,0
+Georgia,Candler,32.403,-82.074,5,1,1,0,2,0,1,0
+Georgia,Charlton,30.782,-82.138,1,0,0,1,0,0,0,0
+Georgia,Chatham,32.009,-81.134,2,1,0,1,0,0,0,0
+Georgia,Chattahoochee,32.347,-84.787,2,2,0,0,0,0,0,0
+Georgia,Cherokee,34.244,-84.476,18,2,1,2,9,0,1,3
+Georgia,Clarke,33.951,-83.367,14,2,0,1,10,0,1,0
+Georgia,Clay,31.626,-84.98,8,3,0,3,1,0,1,0
+Georgia,Clayton,33.542,-84.358,7,1,0,0,6,0,0,0
+Georgia,Clinch,30.915,-82.706,2,1,0,0,1,0,0,0
+Georgia,Cobb,33.941,-84.577,4,0,0,1,3,0,0,0
+Georgia,Coffee,31.549,-82.849,18,10,0,2,6,0,0,0
+Georgia,Colquitt,31.188,-83.769,4,1,0,1,1,0,0,1
+Georgia,Columbia,33.544,-82.264,86,12,1,3,64,0,0,6
+Georgia,Cook,31.154,-83.43,11,2,0,7,0,0,0,2
+Georgia,Crawford,32.714,-83.986,4,2,0,1,1,0,0,0
+Georgia,Crisp,31.923,-83.768,31,9,0,10,8,0,1,3
+Georgia,Dawson,34.444,-84.17,2,0,0,0,1,0,0,1
+Georgia,De Kalb,33.772,-84.227,2,0,0,0,2,0,0,0
+Georgia,Decatur,30.878,-84.579,2,0,1,0,0,0,0,1
+Georgia,Dodge,32.172,-83.168,26,14,0,0,12,0,0,0
+Georgia,Dooly,32.157,-83.799,31,7,0,8,15,0,0,1
+Georgia,Dougherty,31.533,-84.216,43,11,2,11,9,0,1,9
+Georgia,Early,31.323,-84.904,19,2,0,5,10,0,0,2
+Georgia,Echols,30.71,-82.894,4,4,0,0,0,0,0,0
+Georgia,Effingham,32.367,-81.341,6,1,0,0,4,0,1,0
+Georgia,Elbert,34.117,-82.84,14,5,0,1,6,0,0,2
+Georgia,Emanuel,32.59,-82.302,6,3,0,1,1,0,0,1
+Georgia,Evans,32.157,-81.887,1,1,0,0,0,0,0,0
+Georgia,Fannin,34.864,-84.32,1,1,0,0,0,0,0,0
+Georgia,Floyd,34.263,-85.214,19,5,1,4,8,0,0,1
+Georgia,Glascock,33.229,-82.611,15,0,0,1,13,0,0,1
+Georgia,Gordon,34.503,-84.876,9,4,0,4,1,0,0,0
+Georgia,Greene,33.579,-83.167,57,14,1,3,36,0,0,3
+Georgia,Gwinnett,33.962,-84.024,5,0,0,0,5,0,0,0
+Georgia,Habersham,34.631,-83.531,2,1,1,0,0,0,0,0
+Georgia,Hall,34.317,-83.82,7,2,0,1,3,0,0,1
+Georgia,Hancock,33.27,-83.001,15,1,0,2,10,0,1,1
+Georgia,Haralson,33.794,-85.211,2,0,0,0,2,0,0,0
+Georgia,Harris,32.736,-84.909,2,1,0,0,1,0,0,0
+Georgia,Henry,33.453,-84.155,2,1,0,0,1,0,0,0
+Georgia,Houston,32.459,-83.666,46,7,2,11,20,0,4,2
+Georgia,Irwin,31.602,-83.276,9,7,0,1,0,0,0,1
+Georgia,Jackson,34.134,-83.566,2,1,0,1,0,0,0,0
+Georgia,Jasper,33.316,-83.688,2,1,0,0,0,0,1,0
+Georgia,Jefferson,33.055,-82.418,17,3,0,4,9,0,0,1
+Georgia,Jenkins,32.792,-81.964,17,5,0,3,9,0,0,0
+Georgia,Johnson,32.701,-82.66,2,0,0,1,1,0,0,0
+Georgia,Jones,33.025,-83.561,9,2,0,0,6,0,0,1
+Georgia,Lanier,31.038,-83.063,1,1,0,0,0,0,0,0
+Georgia,Laurens,32.464,-82.922,16,4,0,1,9,0,0,2
+Georgia,Lee,31.779,-84.141,15,5,0,3,6,0,0,1
+Georgia,Lincoln,33.794,-82.451,20,5,0,2,11,0,0,2
+Georgia,Lowndes,30.834,-83.268,3,1,0,2,0,0,0,0
+Georgia,Lumpkin,34.572,-84.003,1,0,0,1,0,0,0,0
+Georgia,Macon,32.358,-84.043,17,5,0,1,9,0,1,1
+Georgia,Madison,34.128,-83.209,1,1,0,0,0,0,0,0
+Georgia,Marion,32.353,-84.525,1,0,0,0,1,0,0,0
+Georgia,McDuffie,33.483,-82.481,7,1,0,2,4,0,0,0
+Georgia,McIntosh,31.501,-81.414,1,1,0,0,0,0,0,0
+Georgia,Meriwether,33.041,-84.688,1,0,0,0,0,0,0,1
+Georgia,Miller,31.164,-84.731,34,13,0,6,11,0,0,4
+Georgia,Mitchell,31.225,-84.194,4,1,0,1,2,0,0,0
+Georgia,Monroe,33.014,-83.919,4,1,0,1,2,0,0,0
+Georgia,Morgan,33.591,-83.492,11,1,0,0,9,0,1,0
+Georgia,Muscogee,32.51,-84.877,10,1,0,0,9,0,0,0
+Georgia,Newton,33.555,-83.85,3,2,0,0,1,0,0,0
+Georgia,Oconee,33.835,-83.437,43,4,0,5,29,0,1,4
+Georgia,Oglethorpe,33.881,-83.081,16,2,0,3,10,0,0,1
+Georgia,Paulding,33.92,-84.867,1,0,0,0,1,0,0,0
+Georgia,Pike,33.092,-84.389,1,0,1,0,0,0,0,0
+Georgia,Polk,34.002,-85.188,2,0,0,1,1,0,0,0
+Georgia,Pulaski,32.233,-83.476,9,3,0,3,3,0,0,0
+Georgia,Putnam,33.322,-83.373,19,3,0,2,14,0,0,0
+Georgia,Quitman,31.868,-85.019,1,1,0,0,0,0,0,0
+Georgia,Randolph,31.763,-84.754,1,1,0,0,0,0,0,0
+Georgia,Richmond,33.36,-82.074,19,7,0,0,9,0,1,2
+Georgia,Schley,32.262,-84.315,1,0,0,0,1,0,0,0
+Georgia,Screven,32.751,-81.612,12,3,0,0,9,0,0,0
+Georgia,Seminole,30.939,-84.869,2,1,0,0,1,0,0,0
+Georgia,Stephens,34.554,-83.293,1,0,0,0,0,0,0,1
+Georgia,Stewart,32.079,-84.835,5,3,0,0,2,0,0,0
+Georgia,Sumter,32.04,-84.197,8,1,0,2,5,0,0,0
+Georgia,Taliaferro,33.566,-82.879,2,0,0,0,2,0,0,0
+Georgia,Tattnall,32.046,-82.058,2,1,0,1,0,0,0,0
+Georgia,Taylor,32.555,-84.251,12,1,0,0,10,0,0,1
+Georgia,Telfair,31.93,-82.939,17,4,0,1,9,0,0,3
+Georgia,Terrell,31.777,-84.437,6,2,0,0,4,0,0,0
+Georgia,Tift,31.457,-83.527,5,3,0,0,2,0,0,0
+Georgia,Towns,34.917,-83.737,1,1,0,0,0,0,0,0
+Georgia,Treutlen,32.404,-82.567,3,1,0,0,1,0,0,1
+Georgia,Turner,31.716,-83.624,23,7,0,4,10,0,0,2
+Georgia,Twiggs,32.667,-83.427,30,2,0,4,23,0,1,0
+Georgia,Upson,32.881,-84.299,5,0,0,1,4,0,0,0
+Georgia,Walker,34.736,-85.301,1,0,0,1,0,0,0,0
+Georgia,Walton,33.782,-83.734,3,1,0,0,2,0,0,0
+Georgia,Warren,33.409,-82.677,2,0,0,0,1,0,0,1
+Georgia,Washington,32.97,-82.796,27,3,0,2,21,0,1,0
+Georgia,Webster,32.047,-84.551,1,0,0,1,0,0,0,0
+Georgia,White,34.646,-83.747,5,0,0,2,2,0,0,1
+Georgia,Wilcox,31.973,-83.432,9,4,0,1,4,0,0,0
+Georgia,Wilkes,33.782,-82.743,13,2,0,3,8,0,0,0
+Georgia,Wilkinson,32.802,-83.171,7,1,0,2,4,0,0,0
+Georgia,Worth,31.552,-83.851,22,12,0,4,5,0,0,1
+Georgia,bartow,34.238,-84.841,1,1,0,0,0,0,0,0
+Georgia,burke,33.061,-82.001,8,0,0,0,7,0,1,0
+Georgia,early,31.323,-84.904,3,1,0,1,1,0,0,0
+Georgia,irwin,31.602,-83.276,1,1,0,0,0,0,0,0
+Georgia,macon,32.358,-84.043,1,0,0,0,0,0,0,1
+Georgia,morgan,33.591,-83.492,1,0,0,0,1,0,0,0
+Mississippi,Alcorn,34.881,-88.58,1,1,0,0,0,0,0,0
+Mississippi,Amite,31.174,-90.804,5,0,0,1,4,0,0,0
+Mississippi,Attala,33.086,-89.582,3,0,0,1,2,0,0,0
+Mississippi,Bolivar,33.796,-90.88,18,0,0,1,12,0,1,4
+Mississippi,Calhoun,33.936,-89.336,9,2,0,3,4,0,0,0
+Mississippi,Carroll,33.449,-89.92,5,2,0,0,3,0,0,0
+Mississippi,Chickasaw,33.921,-88.948,1,0,0,0,1,0,0,0
+Mississippi,Choctaw,33.347,-89.248,1,0,1,0,0,0,0,0
+Mississippi,Claiborne,31.974,-90.912,5,0,0,3,2,0,0,0
+Mississippi,Clarke,32.041,-88.689,6,0,0,0,3,0,0,3
+Mississippi,Clay,33.656,-88.782,11,1,1,3,6,0,0,0
+Mississippi,Coahoma,34.229,-90.603,1,0,0,0,1,0,0,0
+Mississippi,Copiah,31.869,-90.449,48,2,0,9,36,0,0,1
+Mississippi,De Soto,34.875,-89.992,49,8,0,11,25,0,0,5
+Mississippi,Forrest,31.189,-89.258,1,0,0,1,0,0,0,0
+Mississippi,Franklin,31.477,-90.898,2,0,0,0,2,0,0,0
+Mississippi,George,30.863,-88.644,1,0,0,0,1,0,0,0
+Mississippi,Greene,31.214,-88.639,13,0,0,0,13,0,0,0
+Mississippi,Grenada,33.77,-89.802,87,11,0,13,59,0,1,3
+Mississippi,Hancock,30.416,-89.489,3,0,0,2,1,0,0,0
+Mississippi,Harrison,30.512,-89.117,1,0,0,0,1,0,0,0
+Mississippi,Hinds,32.267,-90.443,70,15,1,7,41,0,0,6
+Mississippi,Holmes,33.124,-90.092,12,2,0,2,8,0,0,0
+Mississippi,Itawamba,34.28,-88.361,7,2,1,2,2,0,0,0
+Mississippi,Jackson,30.542,-88.636,5,1,0,0,2,0,0,2
+Mississippi,Jasper,32.019,-89.119,5,0,0,0,5,0,0,0
+Mississippi,Jefferson,31.734,-91.037,5,1,0,0,3,0,0,1
+Mississippi,Jones,31.623,-89.169,3,1,0,1,1,0,0,0
+Mississippi,LaFayette,34.357,-89.485,15,0,0,2,13,0,0,0
+Mississippi,Lafayette,34.357,-89.485,88,3,0,43,41,0,0,1
+Mississippi,Lamar,31.206,-89.509,3,0,0,0,3,0,0,0
+Mississippi,Lauderdale,32.404,-88.663,1,0,0,1,0,0,0,0
+Mississippi,Lawrence,31.55,-90.107,12,0,0,0,12,0,0,0
+Mississippi,Leake,32.754,-89.524,7,0,0,0,7,0,0,0
+Mississippi,Lee,34.29,-88.68,2,2,0,0,0,0,0,0
+Mississippi,Leflore,33.551,-90.301,1,0,0,1,0,0,0,0
+Mississippi,Lowndes,33.473,-88.443,29,3,3,6,17,0,0,0
+Mississippi,Madison,32.635,-90.034,75,4,0,23,43,0,0,5
+Mississippi,Marion,31.231,-89.822,2,0,0,0,2,0,0,0
+Mississippi,Monroe,33.892,-88.48,52,3,2,7,40,0,0,0
+Mississippi,Montgomery,33.494,-89.616,10,1,0,5,4,0,0,0
+Mississippi,Neshoba,32.754,-89.118,1,0,0,0,1,0,0,0
+Mississippi,Noxubee,33.11,-88.57,1,1,0,0,0,0,0,0
+Mississippi,Oktibbeha,33.425,-88.879,1,0,0,0,1,0,0,0
+Mississippi,Panola,34.364,-89.951,40,8,1,20,7,0,0,4
+Mississippi,Pearl River,30.769,-89.59,2,1,0,0,1,0,0,0
+Mississippi,Perry,31.172,-88.992,27,0,0,0,27,0,0,0
+Mississippi,Pike,31.175,-90.404,2,0,0,0,2,0,0,0
+Mississippi,Pontotoc,34.225,-89.037,1,0,0,1,0,0,0,0
+Mississippi,Prentiss,34.618,-88.52,1,0,0,1,0,0,0,0
+Mississippi,Quitman,34.251,-90.289,2,0,0,0,1,0,0,1
+Mississippi,Rankin,32.264,-89.946,20,0,0,5,14,0,0,1
+Mississippi,Simpson,31.913,-89.92,13,2,0,1,9,0,0,1
+Mississippi,Smith,32.018,-89.507,1,0,0,0,1,0,0,0
+Mississippi,Sunflower,33.602,-90.589,1,0,0,1,0,0,0,0
+Mississippi,Tallahatchie,33.95,-90.173,2,0,0,1,1,0,0,0
+Mississippi,Tate,34.65,-89.945,74,13,1,31,24,0,0,5
+Mississippi,Tippah,34.768,-88.909,1,0,1,0,0,0,0,0
+Mississippi,Tishomingo,34.74,-88.239,18,6,1,2,8,0,0,1
+Mississippi,Warren,32.357,-90.852,31,10,0,8,12,0,0,1
+Mississippi,Washington,33.284,-90.947,32,0,0,1,30,0,0,1
+Mississippi,Wayne,31.641,-88.696,3,1,0,0,2,0,0,0
+Mississippi,Winston,33.088,-89.034,1,0,1,0,0,0,0,0
+Mississippi,Yalobusha,34.028,-89.708,102,8,1,34,57,0,0,2
+Mississippi,Yazoo,32.78,-90.397,72,5,0,18,48,0,1,0
+Missouri,Butler,36.716,-90.407,5,5,0,0,0,0,0,0
+Missouri,Dunklin,36.272,-90.091,2,1,0,0,0,0,0,1
+Missouri,New Madrid,36.594,-89.652,1,1,0,0,0,0,0,0
+Missouri,Scott,37.053,-89.569,1,1,0,0,0,0,0,0
+Missouri,Stoddard,36.856,-89.944,2,2,0,0,0,0,0,0
+North Carolina,Alamance,36.044,-79.399,11,8,1,1,0,0,0,1
+North Carolina,Anson,34.974,-80.103,1,1,0,0,0,0,0,0
+North Carolina,Ashe,36.435,-81.501,1,1,0,0,0,0,0,0
+North Carolina,Beaufort,35.495,-76.863,1,0,1,0,0,0,0,0
+North Carolina,Bertie,36.066,-76.979,1,1,0,0,0,0,0,0
+North Carolina,Bladen,34.614,-78.563,1,1,0,0,0,0,0,0
+North Carolina,Buncombe,35.611,-82.53,7,5,1,1,0,0,0,0
+North Carolina,Burke,35.749,-81.705,3,3,0,0,0,0,0,0
+North Carolina,Cabarrus,35.387,-80.552,3,2,1,0,0,0,0,0
+North Carolina,Camden,36.39,-76.21,4,4,0,0,0,0,0,0
+North Carolina,Caswell,36.393,-79.334,2,2,0,0,0,0,0,0
+North Carolina,Chatham,35.703,-79.255,4,3,1,0,0,0,0,0
+North Carolina,Cherokee,35.134,-84.064,5,5,0,0,0,0,0,0
+North Carolina,Chowan,36.151,-76.608,1,1,0,0,0,0,0,0
+North Carolina,Clay,35.057,-83.75,1,1,0,0,0,0,0,0
+North Carolina,Cumberland,35.049,-78.827,1,1,0,0,0,0,0,0
+North Carolina,Currituck,36.401,-76.015,1,1,0,0,0,0,0,0
+North Carolina,Dare,35.771,-75.802,1,1,0,0,0,0,0,0
+North Carolina,Davidson,35.793,-80.213,4,1,1,0,0,0,0,2
+North Carolina,Davie,35.929,-80.545,1,1,0,0,0,0,0,0
+North Carolina,Durham,36.036,-78.876,9,7,2,0,0,0,0,0
+North Carolina,Edgecombe,35.913,-77.597,2,1,1,0,0,0,0,0
+North Carolina,Franklin,36.083,-78.286,5,4,1,0,0,0,0,0
+North Carolina,Gates,36.445,-76.7,1,1,0,0,0,0,0,0
+North Carolina,Graham,35.35,-83.834,2,1,1,0,0,0,0,0
+North Carolina,Granville,36.304,-78.653,15,13,2,0,0,0,0,0
+North Carolina,Greene,35.485,-77.676,2,1,1,0,0,0,0,0
+North Carolina,Guilford,36.079,-79.789,4,3,1,0,0,0,0,0
+North Carolina,Halifax,36.257,-77.652,4,3,1,0,0,0,0,0
+North Carolina,Harnett,35.369,-78.869,41,36,4,0,0,0,0,1
+North Carolina,Haywood,35.556,-82.982,1,1,0,0,0,0,0,0
+North Carolina,Hoke,35.017,-79.237,4,2,2,0,0,0,0,0
+North Carolina,Iredell,35.807,-80.874,2,2,0,0,0,0,0,0
+North Carolina,Jackson,35.287,-83.141,4,4,0,0,0,0,0,0
+North Carolina,Johnston,35.518,-78.366,1,0,1,0,0,0,0,0
+North Carolina,Lincoln,35.486,-81.224,1,1,0,0,0,0,0,0
+North Carolina,Madison,35.858,-82.706,5,5,0,0,0,0,0,0
+North Carolina,McDowell,35.681,-82.049,1,1,0,0,0,0,0,0
+North Carolina,Mecklenburg,35.247,-80.833,1,1,0,0,0,0,0,0
+North Carolina,Montgomery,35.332,-79.906,1,1,0,0,0,0,0,0
+North Carolina,Moore,35.311,-79.481,3,3,0,0,0,0,0,0
+North Carolina,Nash,35.967,-77.987,4,4,0,0,0,0,0,0
+North Carolina,Northampton,36.418,-77.397,4,4,0,0,0,0,0,0
+North Carolina,Onslow,34.738,-77.434,2,2,0,0,0,0,0,0
+North Carolina,Orange,36.061,-79.12,7,4,0,0,0,0,0,3
+North Carolina,Pasquotank,36.297,-76.287,4,4,0,0,0,0,0,0
+North Carolina,Person,36.39,-78.972,2,2,0,0,0,0,0,0
+North Carolina,Pitt,35.594,-77.375,3,3,0,0,0,0,0,0
+North Carolina,Randolph,35.71,-79.806,12,8,3,0,0,0,0,1
+North Carolina,Richmond,35.006,-79.748,8,5,3,0,0,0,0,0
+North Carolina,Robeson,34.64,-79.104,1,1,0,0,0,0,0,0
+North Carolina,Rockingham,36.396,-79.775,3,2,0,0,0,0,0,1
+North Carolina,Rowan,35.64,-80.525,4,2,2,0,0,0,0,0
+North Carolina,Sampson,34.992,-78.371,1,1,0,0,0,0,0,0
+North Carolina,Stanly,35.312,-80.251,5,4,1,0,0,0,0,0
+North Carolina,Stokes,36.402,-80.24,3,2,0,0,0,0,0,1
+North Carolina,Transylvania,35.202,-82.798,3,0,3,0,0,0,0,0
+North Carolina,Tyrrell,35.816,-76.212,1,1,0,0,0,0,0,0
+North Carolina,Vance,36.365,-78.408,2,2,0,0,0,0,0,0
+North Carolina,Wake,35.79,-78.65,9,8,1,0,0,0,0,0
+North Carolina,Warren,36.397,-78.107,4,4,0,0,0,0,0,0
+North Carolina,Wayne,35.364,-78.004,2,2,0,0,0,0,0,0
+North Carolina,Wilson,35.705,-77.918,1,0,1,0,0,0,0,0
+North Carolina,Yadkin,36.161,-80.665,2,2,0,0,0,0,0,0
+North Carolina,Yancey,35.899,-82.308,2,2,0,0,0,0,0,0
+South Carolina,Abbeville,34.223,-82.459,6,4,0,0,0,0,0,2
+South Carolina,Aiken,33.544,-81.635,19,8,2,8,0,0,0,1
+South Carolina,Allendale,32.988,-81.358,47,20,7,12,1,0,0,7
+South Carolina,Anderson,34.519,-82.638,5,2,1,1,0,0,0,1
+South Carolina,Bamberg,33.215,-81.054,2,2,0,0,0,0,0,0
+South Carolina,Barnwell,33.266,-81.435,3,2,0,0,0,0,0,1
+South Carolina,Beaufort,32.386,-80.738,18,13,1,2,0,0,0,2
+South Carolina,Berkeley,33.2,-79.951,25,17,3,3,0,0,0,2
+South Carolina,Charleston,32.832,-79.965,9,7,2,0,0,0,0,0
+South Carolina,Cherokee,35.048,-81.62,1,0,0,1,0,0,0,0
+South Carolina,Chester,34.692,-81.16,4,2,0,1,0,0,1,0
+South Carolina,Chesterfield,34.64,-80.159,8,7,0,0,0,0,0,1
+South Carolina,Clarendon,33.666,-80.216,8,6,1,0,0,0,0,1
+South Carolina,Colleton,32.864,-80.667,9,3,1,2,0,0,0,3
+South Carolina,Darlington,34.332,-79.958,8,6,0,0,0,0,0,2
+South Carolina,Dillon,34.392,-79.379,5,2,0,1,0,0,0,2
+South Carolina,Dorchester,33.08,-80.406,4,2,1,0,0,0,0,1
+South Carolina,Edgefield,33.772,-81.967,14,6,1,6,0,0,0,1
+South Carolina,Fairfield,34.395,-81.121,6,2,1,0,0,0,0,3
+South Carolina,Florence,34.024,-79.703,5,3,0,0,0,0,0,2
+South Carolina,Georgetown,33.438,-79.335,5,3,0,1,0,0,0,1
+South Carolina,Greenville,34.894,-82.371,5,3,0,0,0,0,0,2
+South Carolina,Greenwood,34.154,-82.126,9,4,1,2,0,0,0,2
+South Carolina,Hampton,32.776,-81.141,22,12,0,9,0,0,0,1
+South Carolina,Horry,33.922,-78.997,3,3,0,0,0,0,0,0
+South Carolina,Jasper,32.438,-81.033,7,5,0,1,0,0,0,1
+South Carolina,Kershaw,34.339,-80.59,23,11,1,1,0,0,0,10
+South Carolina,Lancaster,34.687,-80.705,11,7,0,0,0,0,0,4
+South Carolina,Laurens,34.484,-82.006,6,4,0,2,0,0,0,0
+South Carolina,Lee,34.163,-80.255,1,0,0,0,0,0,0,1
+South Carolina,Lexington,33.902,-81.272,33,18,3,6,0,0,0,6
+South Carolina,Marion,34.08,-79.362,8,6,0,0,0,0,0,2
+South Carolina,Marlboro,34.602,-79.679,4,3,1,0,0,0,0,0
+South Carolina,McCormick,33.9,-82.31,14,7,0,4,0,0,0,3
+South Carolina,Newberry,34.29,-81.6,5,3,0,0,0,0,0,2
+South Carolina,Oconee,34.753,-83.066,7,3,0,1,0,0,0,3
+South Carolina,Orangeburg,33.439,-80.8,20,7,2,9,1,0,0,1
+South Carolina,Pickens,34.887,-82.725,4,3,0,0,0,0,0,1
+South Carolina,Richland,34.022,-80.903,9,4,1,0,0,0,0,4
+South Carolina,Saluda,34.006,-81.727,5,1,1,2,0,0,0,1
+South Carolina,Spartanburg,34.931,-81.991,2,1,0,1,0,0,0,0
+South Carolina,Sumter,33.916,-80.382,10,4,0,1,0,0,0,5
+South Carolina,Union,34.689,-81.619,7,5,0,0,0,0,0,2
+South Carolina,York,34.975,-81.184,17,9,1,4,0,0,0,3
+Tennessee,Bedford,35.514,-86.459,35,5,12,18,0,0,0,0
+Tennessee,Benton,36.07,-88.068,989,666,82,130,97,0,0,14
+Tennessee,Bledsoe,35.596,-85.205,2,2,0,0,0,0,0,0
+Tennessee,Blount,35.687,-83.926,3,0,2,1,0,0,0,0
+Tennessee,Cannon,35.809,-86.062,10,10,0,0,0,0,0,0
+Tennessee,Carroll,35.973,-88.45,29,16,3,3,7,0,0,0
+Tennessee,Carter,36.293,-82.127,1,1,0,0,0,0,0,0
+Tennessee,Cheatham,36.261,-87.087,53,19,13,11,9,0,0,1
+Tennessee,Chester,35.421,-88.613,16,5,2,0,3,0,0,6
+Tennessee,Clay,36.551,-85.544,2,1,1,0,0,0,0,0
+Tennessee,Coffee,35.491,-86.075,16,3,5,5,3,0,0,0
+Tennessee,Crockett,35.814,-89.14,4,2,1,1,0,0,0,0
+Tennessee,Cumberland,35.95,-84.998,1,0,1,0,0,0,0,0
+Tennessee,Davidson,36.169,-86.785,132,56,15,26,32,0,2,1
+Tennessee,De Kalb,35.98,-85.833,22,11,4,2,5,0,0,0
+Tennessee,Decatur,35.603,-88.109,26,2,9,5,9,0,0,1
+Tennessee,Dickson,36.149,-87.357,70,24,11,16,18,0,0,1
+Tennessee,Dyer,36.059,-89.414,1,1,0,0,0,0,0,0
+Tennessee,Fentress,36.38,-84.932,2,1,0,1,0,0,0,0
+Tennessee,Franklin,35.155,-86.092,6,3,2,0,1,0,0,0
+Tennessee,Gibson,35.997,-88.933,40,19,5,9,7,0,0,0
+Tennessee,Giles,35.202,-87.035,5,3,2,0,0,0,0,0
+Tennessee,Grainger,36.276,-83.51,1,0,0,1,0,0,0,0
+Tennessee,Greene,36.175,-82.846,13,3,0,1,1,0,0,8
+Tennessee,Hamblen,36.217,-83.267,4,2,2,0,0,0,0,0
+Tennessee,Hamilton,35.181,-85.165,62,11,22,21,8,0,0,0
+Tennessee,Hardin,35.199,-88.185,27,9,10,3,5,0,0,0
+Tennessee,Hawkins,36.441,-82.945,2,1,1,0,0,0,0,0
+Tennessee,Haywood,35.583,-89.284,4,1,2,0,1,0,0,0
+Tennessee,Henderson,35.654,-88.388,4,2,2,0,0,0,0,0
+Tennessee,Henry,36.332,-88.301,67,32,8,13,14,0,0,0
+Tennessee,Hickman,35.803,-87.473,10,3,4,2,1,0,0,0
+Tennessee,Houston,36.286,-87.717,134,9,13,18,86,0,0,8
+Tennessee,Humphreys,36.041,-87.776,963,167,117,205,460,0,1,13
+Tennessee,Jackson,36.359,-85.673,34,3,3,23,5,0,0,0
+Tennessee,Jefferson,36.051,-83.446,2,2,0,0,0,0,0,0
+Tennessee,Johnson,36.455,-81.852,1,1,0,0,0,0,0,0
+Tennessee,Knox,35.993,-83.937,9,4,5,0,0,0,0,0
+Tennessee,Lauderdale,35.761,-89.631,7,0,0,2,5,0,0,0
+Tennessee,Lawrence,35.217,-87.396,60,16,33,10,1,0,0,0
+Tennessee,Lewis,35.527,-87.493,3,0,2,1,0,0,0,0
+Tennessee,Lincoln,35.141,-86.589,8,2,3,0,3,0,0,0
+Tennessee,Macon,36.532,-86.007,1,0,0,0,1,0,0,0
+Tennessee,Madison,35.608,-88.838,13,2,4,3,4,0,0,0
+Tennessee,Marion,35.129,-85.622,16,4,5,3,4,0,0,0
+Tennessee,Marshall,35.469,-86.765,7,3,3,1,0,0,0,0
+Tennessee,Maury,35.617,-87.077,29,9,14,4,2,0,0,0
+Tennessee,McMinn,35.425,-84.617,1,0,1,0,0,0,0,0
+Tennessee,McNairy,35.175,-88.564,1,0,0,1,0,0,0,0
+Tennessee,Meigs,35.513,-84.813,4,1,3,0,0,0,0,0
+Tennessee,Monroe,35.443,-84.253,1,0,0,0,1,0,0,0
+Tennessee,Montgomery,36.497,-87.383,60,17,15,15,13,0,0,0
+Tennessee,Moore,35.285,-86.359,1,0,1,0,0,0,0,0
+Tennessee,Morgan,36.135,-84.649,1,0,1,0,0,0,0,0
+Tennessee,Obion,36.358,-89.149,4,3,0,0,1,0,0,0
+Tennessee,Overton,36.345,-85.288,12,2,4,4,2,0,0,0
+Tennessee,Perry,35.643,-87.859,15,6,4,3,2,0,0,0
+Tennessee,Polk,35.12,-84.523,4,3,1,0,0,0,0,0
+Tennessee,Putnam,36.141,-85.495,3,0,2,1,0,0,0,0
+Tennessee,Rhea,35.609,-84.924,5,1,4,0,0,0,0,0
+Tennessee,Roane,35.848,-84.523,2,1,1,0,0,0,0,0
+Tennessee,Robertson,36.525,-86.871,193,113,19,27,32,0,0,2
+Tennessee,Rutherford,35.843,-86.417,18,6,3,6,3,0,0,0
+Tennessee,Sevier,35.785,-83.524,3,1,1,1,0,0,0,0
+Tennessee,Shelby,35.184,-89.895,6,3,0,1,2,0,0,0
+Tennessee,Smith,36.251,-85.957,72,21,35,12,4,0,0,0
+Tennessee,Stewart,36.501,-87.839,90,41,14,10,24,0,1,0
+Tennessee,Sullivan,36.513,-82.304,2,2,0,0,0,0,0,0
+Tennessee,Sumner,36.469,-86.46,75,25,32,16,2,0,0,0
+Tennessee,Tipton,35.497,-89.759,2,2,0,0,0,0,0,0
+Tennessee,Trousdale,36.392,-86.157,13,5,5,1,1,0,0,1
+Tennessee,Unicoi,36.111,-82.432,1,1,0,0,0,0,0,0
+Tennessee,Van Buren,35.696,-85.453,12,2,4,5,1,0,0,0
+Tennessee,Warren,35.679,-85.778,23,10,3,9,1,0,0,0
+Tennessee,Washington,36.293,-82.497,3,3,0,0,0,0,0,0
+Tennessee,Wayne,35.24,-87.788,14,5,4,5,0,0,0,0
+Tennessee,Weakley,36.298,-88.718,11,8,2,0,1,0,0,0
+Tennessee,White,35.926,-85.455,16,6,3,7,0,0,0,0
+Tennessee,Williamson,35.894,-86.899,31,15,5,4,6,0,0,1
+Tennessee,Wilson,36.155,-86.298,6,0,4,2,0,0,0,0
+Virginia,Accomack,37.764,-75.649,2,0,0,0,0,0,0,2
+Virginia,Albemarle,38.023,-78.557,5,0,1,0,0,0,1,3
+Virginia,Alleghany,37.788,-80.007,1,0,0,0,0,0,0,1
+Virginia,Amelia,37.336,-77.976,13,0,1,0,0,0,0,12
+Virginia,Amherst,37.605,-79.145,3,0,0,0,0,0,0,3
+Virginia,Appomattox,37.372,-78.812,1,0,0,0,0,0,0,1
+Virginia,Augusta,38.165,-79.134,1,0,0,0,0,0,0,1
+Virginia,Bath,38.059,-79.741,1,0,0,0,0,0,0,1
+Virginia,Bedford,37.315,-79.524,20,0,1,0,0,0,1,18
+Virginia,Botetourt,37.557,-79.812,1,0,0,0,0,0,0,1
+Virginia,Brunswick,36.765,-77.859,16,0,3,0,0,0,1,12
+Virginia,Buchanan,37.267,-82.036,1,0,0,0,0,0,0,1
+Virginia,Buckingham,37.572,-78.529,3,0,1,0,0,0,0,2
+Virginia,Campbell,37.206,-79.096,11,0,0,0,0,0,1,10
+Virginia,Caroline,38.027,-77.348,8,0,2,0,0,0,1,5
+Virginia,Carroll,36.732,-80.734,1,0,0,0,0,0,0,1
+Virginia,Charles City,37.361,-77.061,2,0,0,0,0,0,0,2
+Virginia,Charlotte,37.012,-78.662,17,0,1,0,0,0,3,13
+Virginia,Chesapeake,36.678,-76.302,5,0,0,0,0,0,0,5
+Virginia,Chesterfield,37.379,-77.588,22,0,1,0,0,0,5,16
+Virginia,Clarke,39.112,-77.997,1,0,0,0,0,0,1,0
+Virginia,Culpeper,38.486,-77.956,3,0,0,0,0,0,1,2
+Virginia,Cumberland,37.512,-78.245,4,0,1,0,0,0,0,3
+Virginia,DInwiddie,37.076,-77.632,1,0,0,0,0,0,0,1
+Virginia,Dinwiddie,37.076,-77.632,214,0,9,0,0,0,11,194
+Virginia,Essex,37.942,-76.952,1,0,0,0,0,0,0,1
+Virginia,Fairfax,38.839,-77.279,10,0,1,0,0,0,7,2
+Virginia,Fauquier,38.739,-77.809,1,0,0,0,0,0,0,1
+Virginia,Floyd,36.931,-80.363,3,0,0,0,0,0,1,2
+Virginia,Franklin,36.992,-79.881,11,0,0,0,0,0,3,8
+Virginia,Giles,37.314,-80.704,3,0,0,0,0,0,0,3
+Virginia,Gloucester,37.424,-76.543,8,0,0,0,0,0,1,7
+Virginia,Goochland,37.722,-77.916,1,0,0,0,0,0,1,0
+Virginia,Grayson,36.657,-81.225,3,0,0,0,0,0,0,3
+Virginia,Greensville,36.676,-77.56,39,0,2,0,0,0,5,32
+Virginia,Halifax,36.767,-78.937,24,0,0,0,0,0,6,18
+Virginia,Hanover,37.76,-77.491,6,0,0,0,0,0,0,6
+Virginia,Henrico,37.538,-77.406,2,0,0,0,0,0,0,2
+Virginia,Henry,36.683,-79.874,2,0,0,0,0,0,1,1
+Virginia,Isle of WIght,36.891,-76.727,1,0,0,0,0,0,0,1
+Virginia,Isle of Wight,36.891,-76.727,20,0,0,0,0,0,3,17
+Virginia,James City,37.325,-76.78,2,0,0,0,0,0,0,2
+Virginia,King George,38.273,-77.157,2,0,0,0,0,0,0,2
+Virginia,King William,37.707,-77.089,3,0,0,0,0,0,2,1
+Virginia,King and Queen,37.723,-76.898,2,0,1,0,0,0,0,1
+Virginia,Lancaster,37.737,-76.463,1,0,0,0,0,0,0,1
+Virginia,Lee,36.705,-83.129,3,0,1,0,0,0,0,2
+Virginia,Loudoun,39.091,-77.636,6,0,0,0,0,0,6,0
+Virginia,Louisa,37.978,-77.963,1,0,0,0,0,0,1,0
+Virginia,Lunenburg,36.946,-78.241,4,0,1,0,0,0,0,3
+Virginia,Madison,38.414,-78.279,1,0,1,0,0,0,0,0
+Virginia,Mathews,37.437,-76.345,14,0,1,0,0,0,4,9
+Virginia,Mecklenburg,36.68,-78.363,141,0,10,0,0,0,2,129
+Virginia,Middlesex,37.634,-76.575,1,0,0,0,0,0,1,0
+Virginia,Montgomery,37.174,-80.387,3,0,0,0,0,0,2,1
+Virginia,Nelson,37.787,-78.887,4,0,0,0,0,0,0,4
+Virginia,Newport News,37.105,-76.518,2,0,0,0,0,0,0,2
+Virginia,Norfolk,36.893,-76.257,3,0,0,0,0,0,0,3
+Virginia,Northampton,37.355,-75.903,3,0,0,0,0,0,1,2
+Virginia,Northumberland,37.889,-76.425,2,0,1,0,0,0,0,1
+Virginia,Orange,38.246,-78.013,3,0,1,0,0,0,0,2
+Virginia,Page,38.62,-78.484,9,0,0,0,0,0,1,8
+Virginia,Patrick,36.678,-80.284,4,0,0,0,0,0,1,3
+Virginia,Petersburg,37.204,-77.391,4,0,0,0,0,0,0,4
+Virginia,Pittsylvania,36.821,-79.397,16,0,0,0,0,0,6,10
+Virginia,Portsmouth,36.845,-76.355,1,0,0,0,0,0,0,1
+Virginia,Powhatan,37.55,-77.915,4,0,0,0,0,0,0,4
+Virginia,Prince Edward,37.224,-78.441,6,0,0,0,0,0,1,5
+Virginia,Prince George,37.181,-77.229,8,0,2,0,0,0,1,5
+Virginia,Prince William,38.704,-77.482,1,0,0,0,0,0,1,0
+Virginia,Pulaski,37.064,-80.714,1,0,0,0,0,0,0,1
+Virginia,Richmond,37.943,-76.725,1,0,0,0,0,0,0,1
+Virginia,Roanoke,37.269,-80.068,7,0,0,0,0,0,0,7
+Virginia,Rockbridge,37.815,-79.448,5,0,0,0,0,0,2,3
+Virginia,Rockingham,38.512,-78.876,7,0,0,0,0,0,1,6
+Virginia,Scott,36.714,-82.603,4,0,0,0,0,0,0,4
+Virginia,Shenandoah,38.858,-78.57,4,0,0,0,0,0,0,4
+Virginia,Smyth,36.844,-81.537,15,0,1,0,0,0,3,11
+Virginia,Southampton,36.72,-77.106,21,0,0,0,0,0,7,14
+Virginia,Spotsylvania,38.185,-77.657,2,0,1,0,0,0,1,0
+Virginia,Stafford,38.421,-77.46,1,0,0,0,0,0,1,0
+Virginia,Suffolk,36.693,-76.641,51,0,1,0,0,0,13,37
+Virginia,Surry,37.109,-76.9,11,0,0,0,0,0,5,6
+Virginia,Sussex,36.922,-77.262,45,0,1,0,0,0,10,34
+Virginia,Tazewell,37.125,-81.561,7,0,0,0,0,0,1,6
+Virginia,Virginia Beach,36.753,-76.059,1,0,0,0,0,0,0,1
+Virginia,Warren,38.909,-78.207,12,0,1,0,0,0,11,0
+Virginia,Washington,36.724,-81.96,17,0,0,0,0,0,7,10
+Virginia,Westmoreland,38.111,-76.805,2,0,0,0,0,0,0,2
+Virginia,Williamsburg,37.269,-76.707,1,0,0,0,0,0,0,1
+Virginia,Wise,36.975,-82.621,1,0,0,0,0,0,0,1
+Virginia,Wythe,36.917,-81.079,2,0,0,0,0,0,1,1
+Virginia,York,37.237,-76.564,6,0,1,0,0,0,0,5

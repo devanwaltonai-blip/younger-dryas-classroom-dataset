@@ -1,0 +1,64 @@
+{
+ "file": "land_and_sea/sea_level_points.csv",
+ "title": "Dated sea-level markers",
+ "description": "The raw evidence for how fast the sea rose: drowned corals and mangroves with their ages and depths.",
+ "rows": 152,
+ "sources": [
+  "CL19",
+  "CL50",
+  "CL64"
+ ],
+ "notes": "Each kind of marker sits at a different height relative to the sea surface. The three places also moved vertically by different amounts.",
+ "columns": [
+  {
+   "name": "place",
+   "description": "Barbados, Tahiti or Sunda Shelf",
+   "unit": ""
+  },
+  {
+   "name": "sample",
+   "description": "Sample name",
+   "unit": ""
+  },
+  {
+   "name": "indicator",
+   "description": "What was dated",
+   "unit": ""
+  },
+  {
+   "name": "age_calBP",
+   "description": "Age",
+   "unit": "cal BP"
+  },
+  {
+   "name": "age_error",
+   "description": "Age uncertainty where given (one sigma, or half the calibrated range)",
+   "unit": "years"
+  },
+  {
+   "name": "sea_level_m",
+   "description": "Height of the indicator relative to today's sea level (negative = below)",
+   "unit": "m"
+  },
+  {
+   "name": "dating",
+   "description": "Dating method",
+   "unit": ""
+  },
+  {
+   "name": "used_in_curve",
+   "description": "yes if the point feeds the curve in sea_level_100yr.csv",
+   "unit": ""
+  },
+  {
+   "name": "reading",
+   "description": "How to turn the indicator into a sea level",
+   "unit": ""
+  },
+  {
+   "name": "source_id",
+   "description": "Row in catalog/sources.csv",
+   "unit": ""
+  }
+ ]
+}

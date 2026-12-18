@@ -1,0 +1,32 @@
+{
+ "file": "causes/laacher_see_reference_curve.csv",
+ "title": "Laacher See dating: the reference curve the buried trees were matched to",
+ "description": "Radiocarbon age against calendar age, year by year, from long-lived Swiss trees of the same time (the file's 'SWILM-14Cplus' record). Plot c14_age against calendar_age_BP, then plot a buried tree's c14_age against (a trial eruption date + years_before_eruption) and slide it until the wiggles line up.",
+ "rows": 262,
+ "sources": [
+  "CL24"
+ ],
+ "notes": "The calendar ages of this reference were themselves worked out by the researchers, with a stated uncertainty of about 8 years; they are not counted back from today ring by ring. The curve is smoothed, as the file says (Savitzky-Golay filter).",
+ "columns": [
+  {
+   "name": "calendar_age_BP",
+   "description": "Calendar age of the tree ring, one row per year",
+   "unit": "BP (years before 1950)"
+  },
+  {
+   "name": "c14_age",
+   "description": "Radiocarbon age that a ring of this calendar age has (smoothed)",
+   "unit": "radiocarbon years BP"
+  },
+  {
+   "name": "c14_error",
+   "description": "One-sigma uncertainty",
+   "unit": "radiocarbon years"
+  },
+  {
+   "name": "period",
+   "description": "Named period of the calendar age",
+   "unit": ""
+  }
+ ]
+}

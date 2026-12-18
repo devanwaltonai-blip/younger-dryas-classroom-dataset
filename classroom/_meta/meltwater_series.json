@@ -1,0 +1,34 @@
+{
+ "file": "causes/meltwater_series.csv",
+ "title": "Meltwater records, point by point",
+ "description": "Every measurement of every record in meltwater_records.csv between 17,500 and 6,500 cal BP, for plotting against time.",
+ "rows": 448,
+ "sources": [
+  "CL41",
+  "CL42",
+  "CL67"
+ ],
+ "notes": "Records use different units, so plot each record_id on its own axis. Read higher_value_means in meltwater_records.csv before interpreting: for the oxygen-isotope records a DROP means more fresh water.",
+ "columns": [
+  {
+   "name": "record_id",
+   "description": "Record code (see meltwater_records.csv)",
+   "unit": ""
+  },
+  {
+   "name": "age_calBP",
+   "description": "Age of the sample. For the two BF_..._D18O records the age was worked out here from the sample's depth (see age_scale in meltwater_records.csv)",
+   "unit": "cal BP"
+  },
+  {
+   "name": "value",
+   "description": "Measured value, in the unit given for that record in meltwater_records.csv",
+   "unit": "see meltwater_records.csv"
+  },
+  {
+   "name": "period",
+   "description": "Named period of the age",
+   "unit": ""
+  }
+ ]
+}

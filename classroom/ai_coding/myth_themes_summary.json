@@ -1,0 +1,27 @@
+{
+ "task": "myth_themes",
+ "labels": 2564,
+ "decisions": 15384,
+ "how_decided": {
+  "both models agree": 15159,
+  "third review": 225
+ },
+ "input_tokens": {
+  "gemini": 1241967,
+  "openai": 2863794
+ },
+ "models": {
+  "openai": "gpt-6-luna",
+  "gemini": "gemini-decision-2"
+ },
+ "prompt": "A recurring story motif from a world catalogue of myths and folktales. Code, title and description: {}",
+ "instructions": "",
+ "categories": {
+  "flood": "Does this story motif involve a great flood, deluge or rising water that covers the land or the world, or people surviving such a flood?",
+  "world_fire": "Does this story motif involve a great fire that burns the world or the land (a world conflagration), or the sun or heat scorching the earth?",
+  "cold_or_darkness": "Does this story motif involve a long or endless winter, great cold, snow or ice covering the world, or a long darkness in which the sun disappears, is stolen or stops shining?",
+  "sky_object_falls": "Does this story motif involve something falling from the sky to the earth, such as a star, the sky itself, stones or fire from the sky, or an extra sun or moon being shot down?",
+  "earlier_world_destroyed": "Does this story motif describe an earlier world, age or race of people being destroyed or replaced before the present one?",
+  "animals_vanish": "Does this story motif involve game animals disappearing, being hidden away, withheld or released, or giant animals of the past dying out?"
+ }
+}

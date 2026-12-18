@@ -1,0 +1,52 @@
+{
+ "file": "places/pollen_climate_500yr.csv",
+ "title": "Climate reconstructed from fossil pollen, by region",
+ "description": "Evidence from the ground to set beside the model: what the plants growing near each lake imply about temperature and rainfall.",
+ "rows": 154,
+ "sources": [
+  "CL58"
+ ],
+ "notes": "Pollen records are dated loosely (often a few radiocarbon dates per core) and vegetation lags climate, so abrupt events are smeared. Northern Hemisphere only. Regions with few sites are unreliable: check n_sites.",
+ "columns": [
+  {
+   "name": "region_id",
+   "description": "Region (see regions.csv)",
+   "unit": ""
+  },
+  {
+   "name": "bin500_calBP",
+   "description": "Midpoint of a 500-year bin",
+   "unit": "cal BP"
+  },
+  {
+   "name": "period",
+   "description": "Named period of the midpoint",
+   "unit": ""
+  },
+  {
+   "name": "july_temp_anomaly_C",
+   "description": "July temperature reconstructed from fossil pollen, as a difference from each site's own 16,000-8,000 average, then averaged over sites",
+   "unit": "deg C"
+  },
+  {
+   "name": "annual_temp_anomaly_C",
+   "description": "The same for mean annual temperature",
+   "unit": "deg C"
+  },
+  {
+   "name": "precip_anomaly_pct",
+   "description": "The same for yearly precipitation, as a percentage of each site's average",
+   "unit": "percent"
+  },
+  {
+   "name": "n_samples",
+   "description": "Pollen samples averaged",
+   "unit": "count"
+  },
+  {
+   "name": "n_sites",
+   "description": "Lake and bog sites contributing",
+   "unit": "count"
+  }
+ ]
+}
