@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: >-
+  If you use this dataset, please cite it as below. Please also cite the original
+  sources of any table you use; they are listed in catalog/sources.csv.
+type: dataset
+title: "The Cold Came Back: A classroom dataset on the Younger Dryas and early human societies"
+authors:
+  - family-names: Walton
+    given-names: Devan
+    affiliation: "University at Albany, State University of New York"
+    orcid: "https://orcid.org/0009-0009-4905-7976"
+  - family-names: Park
+    given-names: Jaesung
+    affiliation: "University at Albany, State University of New York"
+    orcid: "https://orcid.org/0000-0003-0975-248X"
+version: 1.0.0
+date-released: "2026-12-18"
+repository-code: "https://github.com/devanwaltonai-blip/younger-dryas-classroom-dataset"
+url: "https://devanwaltonai-blip.github.io/younger-dryas-classroom-dataset/"
+keywords:
+  - Younger Dryas
+  - palaeoclimate
+  - archaeology
+  - climate education
+  - AI in education

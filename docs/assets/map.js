@@ -85,9 +85,10 @@
         
       }
     }
-    $('#m-sites').textContent = on.sites ? fmt(nS) : '–';
-    $('#m-fauna').textContent = on.fauna ? fmt(nF) : '–';
-    $('#m-ice').textContent = on.ice ? fmt(iceArea / 1e6, 1) : '–';
+    const num = window.YD.num, off = 'layer switched off';
+    num($('#m-sites'), on.sites ? fmt(nS) : null, off);
+    num($('#m-fauna'), on.fauna ? fmt(nF) : null, off);
+    num($('#m-ice'), on.ice ? fmt(iceArea / 1e6, 1) : null, off);
     const p = window.YD.periodOf(age);
     $('#map-says').textContent = { late_glacial: 'The ice age is ending. North America and Scandinavia are still under ice kilometres thick.', bolling_allerod: 'Sudden warmth. The ice pulls back and people move north behind it.', younger_dryas: 'The cold is back. Watch northern Europe: do the lights thin out?', early_holocene: 'Warm again, for good. The last of the big ice melts away and sites multiply.' }[p.id];
   }

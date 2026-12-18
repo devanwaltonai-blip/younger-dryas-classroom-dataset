@@ -16,6 +16,15 @@ It pairs climate records with evidence of human life (dated sites, burials, food
 | Rebuild everything from the original sources | `scripts/` (see "Rebuilding" below) |
 | Check what you may reuse | `LICENSING.md` |
 
+## How to cite
+
+Walton, D., & Park, J. (2026). *The Cold Came Back: A classroom dataset on the Younger Dryas and early human societies* (Version 1.0.0) [Data set]. GitHub. https://github.com/devanwaltonai-blip/younger-dryas-classroom-dataset
+
+- Devan Walton, University at Albany, State University of New York. ORCID: https://orcid.org/0009-0009-4905-7976
+- Jaesung Park, University at Albany, State University of New York. ORCID: https://orcid.org/0000-0003-0975-248X
+
+GitHub's "Cite this repository" button reads the same details from `CITATION.cff`. If you use a table, please also cite the researchers whose records it was built from (`catalog/sources.csv`).
+
 The original downloads (`raw/`, 1.3 GB) are not in this repository; the fetch scripts get them again from their publishers.
 
 ## Start with `classroom/`

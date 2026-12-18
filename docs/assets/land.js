@@ -49,7 +49,7 @@
       $('#d-level').textContent = fmt(level);
       $('#d-extra').textContent = fmt(Math.round(a / 1000) * 1000);
       $('#d-gb').textContent = fmt(a / 209000, 1);
-      $('#d-rate').textContent = prev == null ? '–' : fmt(Math.max(0, Math.round((areaAt(prev) - a) / 100) * 100));
+      window.YD.num($('#d-rate'), prev == null ? null : fmt(Math.max(0, Math.round((areaAt(prev) - a) / 100) * 100)), 'first century: nothing earlier to compare');
     };
     const pick = id => {
       cur = grids.find(g => g.id === id); elev = null;

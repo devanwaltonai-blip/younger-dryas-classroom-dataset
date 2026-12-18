@@ -101,7 +101,28 @@
   const nearest = (pts, age) => pts.reduce((b, p) => Math.abs(p[0] - age) < Math.abs(b[0] - age) ? p : b, pts[0]);
   const meanIn = (arr, from, to) => { const v = arr.filter((x, i) => x != null && BINS[i] <= from && BINS[i] > to); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
 
-  window.YD = { REPO, RAW, BINS, PERIODS, $, $$, el, esc, fmt, periodOf, load, time, chart, tempColor, nearest, meanIn, reduced };
+  /* A readout number. With no value it says why in small type instead of going blank. */
+  const num = (node, text, why) => {
+    if (!node) return;
+    const none = text == null || text === '–';
+    node.classList.toggle('none', none); node.textContent = none ? (why || 'no reading here') : text;
+  };
+  /* Shrink any readout number that is wider than its column (long numbers, narrow screens). */
+  const fitOne = b => {
+    if (b.classList.contains('none')) { b.style.fontSize = ''; return; }
+    b.style.fontSize = b.dataset.fit || '';
+    const col = b.parentElement.clientWidth, r = document.createRange(); r.selectNodeContents(b);
+    const w = r.getBoundingClientRect().width;
+    if (col && w > col) { b.dataset.fit = (parseFloat(getComputedStyle(b).fontSize) * col / w * 0.97).toFixed(1) + 'px'; b.style.fontSize = b.dataset.fit; }
+  };
+  let fitQueued = false;
+  const fitAll = reset => { if (reset) $$('.readout b').forEach(b => { b.dataset.fit = ''; }); $$('.readout b').forEach(fitOne); };
+  new MutationObserver(() => { if (!fitQueued) { fitQueued = true; requestAnimationFrame(() => { fitQueued = false; fitAll(); }); } })
+    .observe(document.body, { subtree: true, childList: true, characterData: true });
+  addEventListener('resize', () => fitAll(true));
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitAll(true));
+
+  window.YD = { REPO, RAW, BINS, PERIODS, $, $$, el, esc, fmt, num, periodOf, load, time, chart, tempColor, nearest, meanIn, reduced };
 
   /* ---------- page furniture ---------- */
   const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add('in'), io.unobserve(e.target))), { threshold: .12 });
@@ -130,8 +151,10 @@
         const i = Math.round((15950 - age) / 100), t = nearest(T, age)[1], ch4 = nearest(f.methane, age), dust = nearest(f.greenland_dust, age);
         $('#r-temp').textContent = fmt(t, 1) + '°';
         $('#r-temp').style.color = tempColor(t);
-        $('#r-ch4').textContent = Math.abs(ch4[0] - age) < 150 ? fmt(ch4[1]) : '–';
-        $('#r-dust').textContent = Math.abs(dust[0] - age) < 150 ? fmt(dust[1]) : '–';
+        // these two records stop before the end of the window: say so instead of showing nothing
+        const stops = pts => `this record stops ${fmt(Math.round(Math.min(...pts.map(p => p[0])) / 100) * 100)} years ago`;
+        num($('#r-ch4'), Math.abs(ch4[0] - age) < 150 ? fmt(ch4[1]) : null, stops(f.methane));
+        num($('#r-dust'), Math.abs(dust[0] - age) < 150 ? fmt(dust[1]) : null, stops(f.greenland_dust));
         $('#r-sea').textContent = fmt(sea.curve.sea_level_m[i]);
         $('#r-sites').textContent = fmt(sites[i]);
       };
@@ -207,7 +230,7 @@
       const row = core.summary.find(s => s.region === cur.id && s.period === 'younger_dryas') || {};
       const ch = (yd / ba - 1) * 100, chn = (ny / nb - 1) * 100;
       $('#p-change').textContent = (ch > 0 ? '+' : '') + fmt(ch) + '%';
-      $('#p-carry').textContent = row.carry_on_pct == null ? '–' : fmt(row.carry_on_pct) + '%';
+      num($('#p-carry'), row.carry_on_pct == null ? null : fmt(row.carry_on_pct) + '%', 'too few sites to say');
       $('#p-sites').textContent = fmt(cur.n_sites);
       says.innerHTML = `<b>${esc(cur.name)}.</b> Dated activity in the Younger Dryas was ${Math.abs(ch) < 8 ? 'about the same as' : ch < 0 ? `<span class="cold">${fmt(-ch)}% lower than</span>` : `<span class="warm">${fmt(ch)}% higher than</span>`} in the thousand years before it.` +
         (showNull ? ` A steady population would have shown a change of ${chn > 0 ? '+' : ''}${fmt(chn)}% from the dating method alone, so ${Math.abs(ch) > 3 * Math.max(4, Math.abs(chn)) ? 'this change is far bigger than the method can explain.' : 'be careful: much of this could be the method, not the people.'}` : ' Before you believe it, turn on the dashed line.') +
