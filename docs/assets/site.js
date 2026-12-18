@@ -45,7 +45,7 @@
     host.classList.add('time');
     host.innerHTML = `<div class="bar"><span class="when" aria-live="polite"></span><span class="period-name"></span>${opts.play === false ? '' : '<button type="button" class="tag small sun" data-play>Play</button>'}</div>
       <div class="track"><canvas aria-hidden="true"></canvas><input type="range" min="0" max="79" step="1" aria-label="${esc(opts.label || 'Time, from 16,000 to 8,000 years ago')}"></div>
-      <div class="ticks" aria-hidden="true"><span>16,000 years ago</span><span>14,000</span><span>12,000</span><span>10,000</span><span>8,000</span></div>`;
+      <div class="ticks" aria-hidden="true"><span>16,000 yr ago</span><span>14,000</span><span>12,000</span><span>10,000</span><span>8,000</span></div>`;
     const input = $('input', host), when = $('.when', host), pn = $('.period-name', host), btn = $('[data-play]', host);
     let timer = null;
     const show = () => {
@@ -72,14 +72,14 @@
 
   /* small SVG line chart with the four periods shaded. series: [{pts:[[age,value],...], color, width, dash, name}] */
   function chart(host, o) {
-    const W = o.width || 1000, H = o.height || 440, m = { l: 96, r: 24, t: 26, b: 62 }, x0 = o.from || 16000, x1 = o.to || 8000;
+    const W = o.width || 1000, H = o.height || 440, m = { l: 96, r: 44, t: 26, b: 62 }, x0 = o.from || 16000, x1 = o.to || 8000;
     const all = o.series.flatMap(s => s.pts.filter(p => p[1] != null && p[0] <= x0 && p[0] >= x1).map(p => p[1]));
     let lo = o.min ?? Math.min(...all), hi = o.max ?? Math.max(...all); if (lo === hi) hi = lo + 1;
     const pad = (hi - lo) * .08; if (o.min == null) lo -= pad; if (o.max == null) hi += pad;
     const X = a => m.l + (x0 - a) / (x0 - x1) * (W - m.l - m.r), Y = v => H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b);
     const dark = o.dark, ink = dark ? '#fff' : '#0E2334', soft = dark ? 'rgba(255,255,255,.28)' : 'rgba(14,35,52,.2)';
     let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.label || '')}" style="font:600 21px var(--body)">`;
-    for (const p of PERIODS) if (p.from > x1 && p.to < x0) {
+    for (const p of PERIODS) if (!o.noBand && p.from > x1 && p.to < x0) {
       const a = X(Math.min(p.from, x0)), b = X(Math.max(p.to, x1));
       s += `<rect x="${a}" y="${m.t}" width="${b - a}" height="${H - m.t - m.b}" fill="${p.id === 'younger_dryas' ? (dark ? 'rgba(140,203,242,.2)' : 'rgba(11,111,194,.13)') : 'none'}"/>`;
       if (p.id === 'younger_dryas') s += `<text x="${(a + b) / 2}" y="${m.t + 26}" text-anchor="middle" fill="${dark ? '#8CCBF2' : '#0B6FC2'}" style="font:800 21px var(--display)">Younger Dryas</text>`;
@@ -150,30 +150,45 @@
       const g = [...guess].sort((a, b) => b[0] - a[0]);
       const series = [{ pts: known, color: '#0E2334', width: 6 }, { pts: [start, ...g], color: '#E2581C', width: 6, dash: '2 12' }];
       if (done) series.push({ pts: truth, color: '#0B6FC2', width: 6 });
-      ch = chart(host, { series, from: 16000, to: 10000, min: -52, max: -28, unit: '°C', label: 'Greenland temperature. Draw your guess for the years after 13,000 years ago.' });
+      ch = chart(host, { series, noBand: !done, from: 16000, to: 10000, min: -52, max: -28, unit: '°C', label: 'Greenland temperature. Draw your guess for the years after 13,000 years ago.' });
       if (!done) ch.svg.insertAdjacentHTML('beforeend', `<text x="${ch.X(11500)}" y="${ch.Y(-30)}" text-anchor="middle" fill="#B4410C" style="font:800 26px var(--display)">${guess.size ? '' : 'Draw here →'}</text>`);
       ch.svg.style.cursor = done ? 'default' : 'crosshair'; ch.svg.style.touchAction = 'none';
     };
+    let last = null;
     const put = e => {
       const r = ch.svg.getBoundingClientRect(), px = (e.clientX - r.left) / r.width * ch.W, py = (e.clientY - r.top) / r.height * ch.H;
-      const age = Math.round(ch.unX(px) / 100) * 100; if (age >= 13000 || age < 10000) return;
-      guess.set(age, Math.max(-52, Math.min(-28, ch.unY(py))));
-      render(); btn.disabled = guess.size < 12;
-      say.textContent = guess.size < 12 ? 'Keep going: draw all the way to the right-hand edge.' : 'Ready when you are.';
+      const age = Math.max(10000, Math.round(ch.unX(px) / 100) * 100), t = Math.max(-52, Math.min(-28, ch.unY(py)));
+      if (age >= 13000) { last = null; return; }
+      // a fast drag skips centuries: fill the gap in a straight line from the last point
+      const from = last || [age, t], step = age < from[0] ? -100 : 100;
+      for (let a = from[0]; a !== age; a += step) guess.set(a, from[1] + (t - from[1]) * (a - from[0]) / (age - from[0]));
+      guess.set(age, t); last = [age, t];
+      const ready = Math.min(...guess.keys()) <= 11500;
+      render(); btn.disabled = !ready;
+      say.textContent = ready ? 'Ready when you are. You can keep adjusting the line.' : 'Keep going: draw further to the right.';
     };
     let down = false;
-    host.addEventListener('pointerdown', e => { if (done) return; down = true; host.setPointerCapture(e.pointerId); put(e); });
+    host.addEventListener('pointerdown', e => { if (done) return; down = true; last = null; host.setPointerCapture(e.pointerId); put(e); });
     host.addEventListener('pointermove', e => down && !done && put(e));
     host.addEventListener('pointerup', () => down = false);
+    host.addEventListener('pointercancel', () => down = false);
+    // keyboard users cannot draw: let them choose a shape instead
+    const quick = $('#guess-quick');
+    if (quick) quick.addEventListener('click', e => {
+      const k = e.target.closest('[data-shape]'); if (!k || done) return;
+      guess.clear();
+      for (let a = 12900; a >= 10000; a -= 100) guess.set(a, start[1] + { up: 4, flat: 0, down: -6 }[k.dataset.shape] * Math.min(1, (13000 - a) / 1500));
+      render(); btn.disabled = false; say.textContent = 'Ready when you are.';
+    });
     btn.addEventListener('click', () => {
-      done = true; render(); btn.hidden = true; again.hidden = false;
+      done = true; render(); btn.hidden = true; again.hidden = false; if (quick) quick.hidden = true;
       const yd = [...guess].filter(([a]) => a <= 12800 && a >= 11700).map(p => p[1]);
       const mine = yd.length ? yd.reduce((a, b) => a + b, 0) / yd.length : null, real = c.records.find(r => r.id === 'gisp2_temperature');
       const diff = mine == null ? null : mine - real.yd;
       say.innerHTML = `The blue line is what the ice recorded. Greenland averaged <b>${fmt(real.ba, 1)} °C</b> in the warm period, then <b>${fmt(real.yd, 1)} °C</b> for the next 1,200 years, then jumped to <b>${fmt(real.eh, 1)} °C</b>. ` +
         (diff == null ? '' : Math.abs(diff) < 2.5 ? 'You were close. Had you heard of the Younger Dryas before?' : diff > 0 ? `Your guess for those cold centuries was about ${fmt(diff, 0)} degrees too warm. Almost everyone expects the warming to carry on.` : `Your guess was about ${fmt(-diff, 0)} degrees too cold: you expected a bigger crash than the one that came.`);
     });
-    again.addEventListener('click', () => { guess.clear(); done = false; btn.hidden = false; btn.disabled = true; again.hidden = true; say.textContent = 'The dark line stops 13,000 years ago, in a warm spell. Drag across the chart to draw what you think came next.'; render(); });
+    again.addEventListener('click', () => { guess.clear(); done = false; if (quick) quick.hidden = false; btn.hidden = false; btn.disabled = true; again.hidden = true; say.textContent = 'The dark line stops 13,000 years ago, in a warm spell. Drag across the chart to draw what you think came next.'; render(); });
     render();
   }
 

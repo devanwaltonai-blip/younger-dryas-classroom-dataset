@@ -52,7 +52,7 @@ a:hover { background: var(--sun); color: var(--ink); text-decoration-color: tran
 button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
 code, .mono { font-family: var(--code); font-size: .92em; }
-code { background: rgb(14 35 52 / .08); padding: .08em .35em; border-radius: 5px; }
+code { background: rgb(14 35 52 / .08); padding: .08em .35em; border-radius: 5px; overflow-wrap: anywhere; }
 .on-ink code { background: rgb(255 255 255 / .14); }
 .num { font-family: var(--display); font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
 .cold { color: var(--cold); } .warm { color: var(--warm-deep); }
@@ -234,4 +234,11 @@ pre { font: 400 1.0625rem/1.5 var(--code); background: var(--ink); color: #fff; 
   .time input[type=range]::-webkit-slider-thumb { height: 56px; }
   .verdict .barrow { grid-template-columns: 6.5em 1fr 2.6em; }
   .tables summary { grid-template-columns: 1fr; }
+}
+
+/* narrow screens: the slider keeps its first, middle and last labels only */
+@media (max-width: 620px) {
+  .time .ticks span:nth-child(2), .time .ticks span:nth-child(4) { display: none; }
+  .time .ticks { font-size: .9rem; }
+  .trap, .suspect, .stage { overflow-wrap: anywhere; }
 }
