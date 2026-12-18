@@ -116,7 +116,9 @@ section { padding-block: var(--space); }
 
 /* ---------- header and opening ---------- */
 .hero { background: var(--ink) center/cover no-repeat; color: #fff; position: relative; isolation: isolate; }
-.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgb(14 35 52 / .93) 0, rgb(14 35 52 / .72) 46%, rgb(14 35 52 / .12) 100%); }
+.hero { background-position: right bottom; }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgb(10 22 36 / .9) 0, rgb(10 22 36 / .6) 42%, rgb(10 22 36 / 0) 72%); }
+@media (max-width: 760px) { .hero::before { background: rgb(10 22 36 / .72); } }
 .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px; padding-block: 26px; }
 .top nav { display: flex; flex-wrap: wrap; gap: 6px 10px; }
 .top a { font: 700 1.1875rem/1.2 var(--display); text-decoration: none; }
@@ -242,3 +244,9 @@ pre { font: 400 1.0625rem/1.5 var(--code); background: var(--ink); color: #fff; 
   .time .ticks { font-size: .9rem; }
   .trap, .suspect, .stage { overflow-wrap: anywhere; }
 }
+
+/* illustrations: always captioned as imagined */
+.artfig { margin: 0; display: grid; gap: 10px; }
+.artfig .art { aspect-ratio: 16 / 7; object-position: center 62%; box-shadow: var(--shadow, 0 10px 30px rgb(14 35 52 / .18)); }
+.artfig figcaption, .artnote { font-size: var(--t-s); opacity: .75; }
+.artnote { margin-top: 8px; }
